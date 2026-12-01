@@ -6,6 +6,8 @@ Cloned at `study/kb`.  Binary sources (pdf, images, audio) are in git-lfs (`.git
 ## Layout (one dir per subject: math physics chemtry biology chinese english)
 
     <subject>/knowledge.jsonl      knowledge points: {id: "<subject>.K.<n>[.<n>...]", name, parent, level, weight, prereq}
+    <subject>/textbooks.jsonl      textbook sections -> knowledge ids: {edition, book, chapter, section, title, knowledge}
+    <subject>/syllabi.jsonl        teaching / exam syllabus documents and whether each exists
     <subject>/sources.jsonl        one row per paper / book / page fetched: {id, kind, rank, url, path, sha256, status}
     <subject>/raw/<source>/        original files (LFS)
     <subject>/ocr/<source>/        MinerU markdown + figure crops (bin/kb.py ocr)
