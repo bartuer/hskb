@@ -1,0 +1,27 @@
+\parindent=0pt
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+\tikzset{
+		flowstart/.style={draw, shape=rectangle, rounded corners=1.5mm, minimum width=26mm, minimum height=10mm, inner xsep=3mm, inner ysep=1.5mm, align=center, line width=0.5pt},
+		flowproc/.style={draw, rectangle, minimum height=0.9cm, align=center, inner sep=3pt, line width=0.5pt},
+		flowdec/.style={draw, diamond, aspect=2.8, align=center, inner sep=3pt, line width=0.5pt},
+		flowio/.style={draw, trapezium, trapezium left angle=75, trapezium right angle=105, minimum height=0.9cm, align=center, inner sep=3pt, line width=0.5pt},
+		flowarrow/.style={-{Stealth[length=2.2mm]}, line width=0.5pt},
+		flowline/.style={line width=0.5pt}
+	}
+	\node[flowstart] (nStart) at (0,0) {开始};
+	\node[flowproc, minimum width=3.4cm] (nInit) at (0,-1.8) {$k=0,s=1$};
+	\node[flowproc, minimum width=3.2cm, minimum height=1.4cm] (nS) at (3.9,-3.3) {$s=\dfrac{s+1}{s}$};
+	\node[flowproc, minimum width=3.0cm] (nK) at (3.9,-5.0) {$k=k+1$};
+	\node[flowdec, minimum width=4.2cm, minimum height=1.6cm] (nCond) at (0,-6.6) {$k<3?$};
+	\node[flowio, minimum width=3.0cm] (nOut) at (0,-8.7) {输出~$s$};
+	\node[flowstart] (nEnd) at (0,-10.2) {结束};
+	\coordinate (J) at (0,-3.3);
+	\coordinate (TurnYes) at (3.9,-6.6);
+	\draw[flowarrow] (nStart.south) -- (nInit.north);
+	\draw[flowarrow] (nInit.south) -- (nCond.north);
+	\draw[flowarrow] (nS.west) -- (J);
+	\draw[flowarrow] (nK.north) -- (nS.south);
+	\draw[flowarrow] (nCond.east) -- node[pos=0.28, above=1mm] {是} (TurnYes) -- (nK.south);
+	\draw[flowarrow] (nCond.south) -- node[midway, right=1mm] {否} (nOut.north);
+	\draw[flowarrow] (nOut.south) -- (nEnd.north);
+\end{tikzpicture}

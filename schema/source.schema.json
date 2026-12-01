@@ -1,21 +1,126 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "$id": "https://github.com/bartuer/hskb/schema/source.schema.json",
- "title": "one source document (plan 06 Context 'Source kinds')",
+ "title": "one source document (plan 06 Context 'Source kinds'); a source not in hand is a row with status unavailable|awaiting-owner + reason",
  "type": "object",
- "required": ["id", "kind", "rank", "path", "sha256", "status"],
+ "required": [
+  "id",
+  "kind",
+  "rank",
+  "status"
+ ],
  "properties": {
-  "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
-  "title": {"type": "string"},
-  "kind": {"enum": ["pdf-digital", "pdf-scan", "photo", "db"]},
-  "rank": {"type": "integer", "minimum": 1, "maximum": 6},
-  "path": {"type": "string", "pattern": "^raw/"},
-  "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
-  "url": {"type": ["string", "null"]},
-  "license": {"type": ["string", "null"]},
-  "year": {"type": ["integer", "null"]},
-  "region": {"type": ["string", "null"]},
-  "pages": {"type": ["integer", "null"]},
-  "status": {"enum": ["fetched", "ocr", "split", "tagged", "verified", "failed"]}
- }
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z0-9][a-z0-9-]*$"
+  },
+  "title": {
+   "type": "string"
+  },
+  "kind": {
+   "enum": [
+    "pdf-digital",
+    "pdf-scan",
+    "photo",
+    "db"
+   ]
+  },
+  "rank": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 6
+  },
+  "path": {
+   "type": "string",
+   "pattern": "^raw/"
+  },
+  "sha256": {
+   "type": "string",
+   "pattern": "^[0-9a-f]{64}$"
+  },
+  "url": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "license": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "year": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "region": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "pages": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "status": {
+   "enum": [
+    "fetched",
+    "ocr",
+    "split",
+    "tagged",
+    "verified",
+    "failed",
+    "unavailable",
+    "awaiting-owner"
+   ]
+  },
+  "reason": {
+   "type": "string",
+   "minLength": 3
+  },
+  "files": {
+   "type": [
+    "integer",
+    "null"
+   ],
+   "description": "files under the source dir (images, extra json) besides path"
+  },
+  "note": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ },
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "enum": [
+       "unavailable",
+       "awaiting-owner"
+      ]
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "reason"
+    ]
+   },
+   "else": {
+    "required": [
+     "path",
+     "sha256"
+    ]
+   }
+  }
+ ]
 }

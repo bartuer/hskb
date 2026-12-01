@@ -1,0 +1,21 @@
+% Original-image geometry verified; calibrated raster measurements are approximate, not new printed data.
+\begin{tikzpicture}
+\begin{axis}[exam statistical template histogram,
+  xmin=0,ymin=0,
+  xtick={0,20,30,40,50,60,70,80,90},
+  ytick={0.01,0.02,0.04},
+  xmax=95,
+  ymax=0.05,
+  xticklabels={,20,30,40,50,60,70,80,90}]
+\addplot[draw=black,fill=white] coordinates
+  {(20,0.0019771242) (30,0.0030065359) (40,0.0050163399) (50,0.01) (60,0.02) (70,0.04) (80,0.02) (90,0)};
+\draw[dashed] (axis cs:0,0.04) -- (axis cs:70,0.04);
+\draw[dashed] (axis cs:0,0.02) -- (axis cs:90,0.02);
+\draw[dashed] (axis cs:0,0.01) -- (axis cs:60,0.01);
+\examstatxbreak{10}{0}
+\examstatylabel{$\frac{\text{频率}}{\text{组距}}$}
+\examstatxlabel{分数}
+
+\node[anchor=east,inner sep=0pt,xshift=-4pt] at (current axis.left of origin) {0};
+\end{axis}
+\end{tikzpicture}

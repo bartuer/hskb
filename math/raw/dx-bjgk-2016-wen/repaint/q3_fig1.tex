@@ -1,0 +1,27 @@
+% 2016_beijing_liberal_q3_fig1 final (round 2: OUTS/END 下移3mm, 否右移至9pt)
+% nodes: 开始 / k=0,s=0 / k≤2 / s=s+k^3 / k=k+1 / 输出s / 结束 (7)
+% edges: 开始->init; init->diamond(主干,途经J); diamond->sbox(是,左);
+%   sbox->kbox; kbox->J(上行后右行,箭头向东入主干);
+%   diamond->输出s(否,下); 输出s->结束
+\begin{tikzpicture}[>=Stealth, line width=0.6pt,
+  every node/.append style={execute at begin node={\setlength{\parindent}{0pt}}},
+  startstop/.style={draw, shape=rectangle, rounded corners=1.5mm, minimum width=26mm, minimum height=10mm, inner xsep=3mm, inner ysep=1.5mm, align=center},
+  proc/.style={draw, rectangle, minimum width=3.2cm, minimum height=1.0cm, align=center, inner sep=5pt},
+  io/.style={draw, trapezium, trapezium left angle=70, trapezium right angle=110, minimum width=3.4cm, minimum height=1.0cm, align=center, inner sep=5pt},
+  dec/.style={draw, diamond, minimum width=3.8cm, minimum height=1.8cm, align=center, inner sep=4pt}]
+  \node[startstop] (START) at (2.6,0) {开始};
+  \node[proc, minimum width=3.6cm] (INIT) at (2.6,-1.9) {$k=0,s=0$};
+  \node[dec] (DIA) at (2.6,-7.3) {$k\leqslant 2$};
+  \node[io] (OUTS) at (2.6,-9.7) {输出 $s$};
+  \node[startstop] (END) at (2.6,-11.5) {结束};
+  \node[proc, minimum width=3.0cm] (KBOX) at (-2.6,-4.1) {$k=k+1$};
+  \node[proc, minimum width=3.4cm, minimum height=1.1cm] (SBOX) at (-2.6,-5.9) {$s=s+k^{3}$};
+  \coordinate (J) at (2.6,-3.1);
+  \draw[->] (START.south) -- (INIT.north);
+  \draw[->] (INIT.south) -- (DIA.north);
+  \draw[->] (DIA.west) -- node[above=3pt, pos=0.15] {是} (-2.6,-7.3) -- (SBOX.south);
+  \draw[->] (SBOX.north) -- (KBOX.south);
+  \draw[->] (KBOX.north) -- (-2.6,-3.1) -- (J);
+  \draw[->] (DIA.south) -- node[midway, right=3pt] {否} (OUTS.north);
+  \draw[->] (OUTS.south) -- (END.north);
+\end{tikzpicture}
