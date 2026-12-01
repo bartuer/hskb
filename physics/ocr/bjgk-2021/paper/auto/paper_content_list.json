@@ -1,0 +1,1874 @@
+[
+    {
+        "type": "text",
+        "text": "2021 北京市通高中学业水平等级性考试",
+        "text_level": 1,
+        "bbox": [
+            235,
+            47,
+            764,
+            73
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "物 理",
+        "text_level": 1,
+        "bbox": [
+            435,
+            91,
+            564,
+            116
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共 8 页，100 分。考试时长 90 分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            57,
+            133,
+            915,
+            178
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            450,
+            198,
+            547,
+            218
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共 14题，每题 3分，共 42 分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            90,
+            237,
+            828,
+            255
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1．硼（B）中子俘获治疗是目前最先进的癌症治疗手段之一。治疗时先给病人注射一种含硼的药物，随后用中子照射，硼俘获中子后，产生高杀伤力的 $\\alpha$ 粒子和锂（Li）离子。这个核反应的方程是",
+        "bbox": [
+            57,
+            272,
+            931,
+            317
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A． 10 1B n+ B $\\mathbf { \\psi } _ { 5 } ^ { 1 1 } \\mathbf { B } + \\mathbf { \\psi } _ { 2 } ^ { 4 } \\mathbf { H } \\mathbf { e }  \\mathbf { \\psi } _ { 7 } ^ { 1 4 } \\mathbf { N } + \\mathbf { \\psi } _ { 0 } ^ { 1 } \\mathbf { n }$ C． 14 4 17 12 8 1 He O H  → + $\\mathrm { D } . \\quad _ { 7 } ^ { 1 4 } \\mathrm { N } + _ { 0 } ^ { 1 } \\mathrm { n }  _ { 6 } ^ { 1 4 } \\mathrm { C } + _ { 1 } ^ { 1 } \\mathrm { H }$ N ",
+        "bbox": [
+            80,
+            336,
+            603,
+            400
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2．如图所示的平面内，光束 $a$ 经圆心 $O$ 射入半圆形玻璃砖，出射光为 $^ { b }$ 、 $c$ 两束单色光。下列说法正确的是",
+        "bbox": [
+            52,
+            419,
+            894,
+            437
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/17d8bd107fbb97c18dae78ea238f7159fda2d03ce9a006500bb17c28b11960a6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            650,
+            453,
+            769,
+            536
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．这是光的干涉现象B．在真空中光束 $^ { b }$ 的波长大于光束 $c$ 的波长C．玻璃砖对光束 $^ { b }$ 的折射率大于对光束 $c$ 的折射率D．在玻璃砖中光束 $^ { b }$ 的传播速度大于光束 $c$ 的传播速度",
+        "bbox": [
+            82,
+            453,
+            524,
+            571
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3．一列简谐横波某时刻的波形图如图所示。此后 $K$ 质点比 $L$ 质点先回到平衡位置。下列判断正确的是",
+        "bbox": [
+            55,
+            588,
+            852,
+            606
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3b5bb001688a3fc56b6a865f90ee2830d1678bf705a65514d3f5dc32f26e19f0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            609,
+            773,
+            709
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．该简谐横波沿 $x$ 轴负方向传播B．此时 $K$ 质点沿 $y$ 轴正方向运动C．此时 $K$ 质点的速度比 $L$ 质点的小D．此时 $K$ 质点的加速度比 $L$ 质点的小",
+        "bbox": [
+            82,
+            621,
+            389,
+            740
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4．比较 $4 5 \\mathrm { { ^ \\circ C } }$ 的热水和 $1 0 0 ^ { \\circ } \\mathrm { C }$ 的水蒸汽，下列说法正确的是 ",
+        "bbox": [
+            55,
+            751,
+            524,
+            769
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．热水分子的平均动能比水蒸汽的大B 热水的内能比相同质量的水蒸汽的小热水分子的速率都比水蒸汽的小D．热水分子的热运动比水蒸汽的剧烈",
+        "bbox": [
+            82,
+            787,
+            398,
+            908
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "1 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5．一正弦式交变电流的 i - t 图像如图所示。下列说法正确的是",
+        "bbox": [
+            55,
+            41,
+            546,
+            58
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．在 $t { = } 0 . 4 ~ \\mathrm s$ 时电流改变方向B．该交变电流的周期为 $0 . 5 \\ : \\mathrm { s }$ C．该交变电流的表达式为 $i =$ t  2cos5π AD．该交变电流的有效值为 $\\frac { \\sqrt { 2 } } { 2 }$ A",
+        "bbox": [
+            84,
+            71,
+            394,
+            199
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/69c5d852227563e0cad6f742a6de67eb1b17d6799b68a1af4e356220f1e3f4f6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            531,
+            85,
+            766,
+            161
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6．2021 年 5 月，“天问一号”探测器成功在火星软着陆，我国成为世界上第一个首次探测火星就实现“绕、落、巡”三项任务的国家。“天问一号”在火星停泊轨道运行时，近火点距离火星表面 $2 . 8 \\times 1 0 ^ { 2 } { \\mathrm { k m } }$ 、远火点距离火星表面$5 . 9 { \\times } 1 0 ^ { 5 } \\mathrm { k m }$ ，则“天问一号”",
+        "bbox": [
+            57,
+            214,
+            939,
+            280
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．在近火点的加速度比远火点的小B．在近火点的运行速度比远火点的小C．在近火点的机械能比远火点的小D 在近火点通过减速可实现绕火星做圆周运动",
+        "bbox": [
+            82,
+            292,
+            455,
+            401
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "如图所示，在竖直向下的匀强磁场中，水平 U 型导体框左端连接一阻值为 $R$ 的电阻，质量为 $m$ 、电阻为 $r$ 的导体棒 ab 置于导体框上。不计导体框的电阻、导体棒与框间的摩擦。 $a b$ 以水平向右的初速度 $\\nu _ { 0 }$ 开始运动，最终停在导体框上。在此过程中",
+        "bbox": [
+            55,
+            413,
+            939,
+            480
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．导体棒做匀减速直线运动  \nB．导体棒中感应电流的方向为 $a  b$   \nC．电阻 $R$ 消耗的总电能为 $\\frac { m v _ { 0 } ^ { 2 } R } { 2 ( R + r ) }$ ′cid:)  \nD．导体棒克服安培力做的总功小于 $\\frac { 1 } { 2 } m v _ { 0 } ^ { 2 }$ ",
+        "bbox": [
+            82,
+            493,
+            410,
+            634
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/0fdc1ffa5cfe7fe044505af868f7c38d95414d39af2fe844769611811a2feabf.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            531,
+            500,
+            766,
+            588
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8．如图所示，高速公路上汽车定速巡航（即保持汽车的速率不变）通过路面 abcd，其中 ab 段为平直上坡路面，bc 段为水平路面，cd 段为平直下坡路面。不考虑整个过程中空气阻力和摩擦阻力的大小变化。下列说法正确的是",
+        "bbox": [
+            57,
+            656,
+            926,
+            730
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/65cded96913585e2d7c3313ab4f785c32c4b58d3158225f4d8bdbdac64973d91.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            84,
+            738,
+            531,
+            785
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．在 ab 段汽车的输出功率逐渐减小 B．汽车在 ab 段的输出功率比 bc 段的大C．在 cd 段汽车的输出功率逐渐减小 D．汽车在 cd段的输出功率比 bc 段的大如图所示的平面内，有静止的等量异号点电荷，M、 $N$ 两点关于两电荷连线对称，M、 $P$ 两点关于两电荷连线的中垂线对称。下列说法正确的是",
+        "bbox": [
+            82,
+            796,
+            727,
+            844
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            57,
+            863,
+            924,
+            908
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "2 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            57,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A． $M$ 点的场强比 $P$ 点的场强大  \nB．M 点的电势比 $N$ 点的电势高  \nC． $N$ 点的场强与 $P$ 点的场强相同  \nD．电子在 $M$ 点的电势能比在 $P$ 点的电势能大",
+        "bbox": [
+            82,
+            41,
+            445,
+            149
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/7988dcb203c3f5f876c5656417d19ade973e9e71c60e0ae16ddbdefc156c7587.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            566,
+            42,
+            771,
+            129
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10．如图所示，圆盘在水平面内以角速度 $\\omega$ 绕中心轴匀速转动，圆盘上距轴 $r$ 处的 $P$ 点有一质量为 $m$ 的小物体随圆盘一起转动。某时刻圆盘突然停止转动，小物体由 $P$ 点滑至圆盘上的某点停止。下列说法正确的是",
+        "bbox": [
+            58,
+            168,
+            937,
+            214
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．圆盘停止转动前，小物体所受摩擦力的方向沿运动轨迹切线方向B．圆盘停止转动前，小物体运动一圈所受摩擦力的冲量大小为2m rC．圆盘停止转动后，小物体沿圆盘半径方向运动D．圆盘停止转动后，小物体整个滑动过程所受摩擦力的冲量大小为m r ",
+        "bbox": [
+            80,
+            229,
+            650,
+            348
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/92fe2078dc641888b85452dcf94b10a801753f9e7d27ad9704aeb701c6ef0da2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            757,
+            225,
+            894,
+            302
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11．某同学搬运如图所示的磁电式电流表时，发现表针晃动剧烈且不易停止。按照老师建议，该同学在两接线柱间接一根导线后再次搬运，发现表针晃动明显减弱且能很快停止。下列说法正确的是",
+        "bbox": [
+            58,
+            365,
+            924,
+            410
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．未接导线时，表针晃动过程中表内线圈不产生感应电动势B．未接导线时，表针晃动剧烈是因为表内线圈受到安培力的作用C．接上导线后，表针晃动过程中表内线圈不产生感应电动势D．接上导线后，表针晃动减弱是因为表内线圈受到安培力的作用",
+        "bbox": [
+            80,
+            425,
+            598,
+            545
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/069b13a81d28f40bb5135ef6a0c0fe3fbd45b52c8d48f843a2b223a2a721afc6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            779,
+            406,
+            917,
+            523
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12．如图所示，在 $x O y$ 坐标系的第一象限内存在匀强磁场。一带电粒子在 $P$ 点以与 $x$ 轴正方向成 $6 0 ^ { \\circ }$ 的方向垂直磁场射入，并恰好垂直于 $y$ 轴射出磁场。已知带电粒子质量为 $m$ 、电荷量为 $q$ $O P \\bumpeq a .$ 不计重力。根据上述信",
+        "bbox": [
+            57,
+            562,
+            939,
+            634
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．带电粒子在磁场中运动的轨迹方程B．带电粒子在磁场中运动的速率C．带电粒子在磁场中运动的时间D．该匀强磁场的磁感应强 度",
+        "bbox": [
+            80,
+            650,
+            384,
+            769
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/919b5c3bef7730ea6b51b634b6006d82e1f971061d9b0bbf1736661bb020cf9d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            609,
+            769,
+            713
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "13．某同学使用轻弹簧$2 0 \\mathrm { c m }$ $4 0 \\mathrm { c m }$ 取竖直向上为正方向，重力加速度大小为 g。下列说法正确的是",
+        "bbox": [
+            55,
+            785,
+            934,
+            888
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "3 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            55,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A． $3 0 \\mathrm { c m }$ 刻度对应的加速度为 $- 0 . 5 g$ B． $4 0 \\mathrm { c m }$ 刻度对应的加速度为 $g$ C． $5 0 \\mathrm { c m }$ 刻度对应的加速度为 $_ { 2 g }$ D．各刻度对应加速度的值是不均匀的",
+        "bbox": [
+            82,
+            47,
+            383,
+            166
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "14．北京高能光源是我国首个第四代同步辐射光源，计划于 2025 年建成。同步辐射光具有光谱范围宽（从远红外到 X 光波段，波长范围约为 $1 0 ^ { - 5 } \\mathrm { m } { \\sim } 1 0 ^ { - 1 1 } \\mathrm { m }$ ，对应能量范围约为 $1 0 ^ { - 1 } \\mathrm { e V } \\mathrm { \\sim } 1 0 ^ { 5 } \\mathrm { e } ^ { \\cdot }$ V）、光源亮度高、偏振性好等诸多特点，在基础科学研究、应用科学和工艺学等领域已得到广泛应用。",
+        "bbox": [
+            58,
+            183,
+            929,
+            255
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "速度接近光速的电子在磁场中偏转时，会沿圆弧轨道切线发出电磁辐射，这个现象最初是在同步加速器上观察到的，称为“同步辐射”。以接近光速运动的单个电子能量约为 $1 0 ^ { 9 } \\mathrm { e V }$ ，回旋一圈辐射的总能量约为 $1 0 ^ { 4 } \\mathrm { e V }$ 。下列说法正确的是",
+        "bbox": [
+            80,
+            271,
+            936,
+            344
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "同步辐射的机理与氢原子发光的机理一样B．用同步辐射光照射氢原子，不能使氢原子电离C．蛋白质分子的线度约为 $1 0 ^ { - 8 } \\mathrm { m }$ ，不能用同步辐射光得到其衍射图样D．尽管向外辐射能量，但电子回旋一圈后能量不会明显减小",
+        "bbox": [
+            80,
+            361,
+            628,
+            481
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            450,
+            532,
+            547,
+            552
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "本部分共 6 题，共 58 分。",
+        "bbox": [
+            58,
+            568,
+            253,
+            583
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "15．（8 分）",
+        "bbox": [
+            58,
+            604,
+            146,
+            619
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "物理实验一般都涉及实验目的、实验原理、实验仪器、实验方法、实验操作、数据分析等。例如：",
+        "bbox": [
+            87,
+            637,
+            836,
+            653
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（1）实验仪器。用游标卡尺测某金属管的内径，示数如图 1 所示。则该金属管的内径为 mm。",
+        "bbox": [
+            92,
+            670,
+            895,
+            688
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/935c80b02940284ad339e0527e876a9eee106876d4bba533b2c4fa02a05fc73c.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            381,
+            696,
+            618,
+            760
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（2）数据分析。打点计时器在随物体做匀变速直线运动的纸带上打点，其中一部分如图 2 所示，B、C、 $D$ 为纸带上标出的连续 3 个计数点，相邻计数点之间还有．．4．个计时点没有标 ．．．．．．．出．。打点计时器接在频率为 $5 0 \\ \\mathrm { H z }$ 的交流电源上。则打 $C$ 点时，纸带运动的速度 $\\nu _ { C } ~ = ~ \\mathrm { . m / s }$ （结果保留小数点后两位）。",
+        "bbox": [
+            92,
+            797,
+            936,
+            872
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "4 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            55,
+            960,
+            932,
+            979
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "o ",
+        "bbox": [
+            843,
+            39,
+            954,
+            164
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/21c3f482a54bca70b9cf75c42da2d52f65d7bb05ede931d6edeed74bc022e2ef.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            231,
+            40,
+            766,
+            92
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3）实验原理。图 3 为“探究加速度与力的关系”的实验装置示意图。认为桶和砂所受的重力等于使小车做匀加速直线运动的合力。实验中平衡了摩擦力后，要求桶和砂的总质量 $m$ 比小车质量M小得多。请分析说明这个要求的理由。",
+        "bbox": [
+            92,
+            130,
+            936,
+            204
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/a02890f74454dccb9db09a6be006a587bf7812dff417545e08119205c3568c38.jpg",
+        "image_caption": [
+            ""
+        ],
+        "image_footnote": [],
+        "bbox": [
+            373,
+            217,
+            623,
+            321
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "16．（10 分）",
+        "bbox": [
+            58,
+            357,
+            154,
+            373
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "在“测量金属丝的电阻率”实验中，某同学用电流表和电压表测量一金属丝的电阻。",
+        "bbox": [
+            84,
+            391,
+            699,
+            407
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）该同学先用欧姆表“ $\\times 1$ ”挡粗测该金属丝的电阻，示数如图 1 所示，对应的读数是 _ 。",
+        "bbox": [
+            87,
+            424,
+            867,
+            441
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/a84b2e01d7ebdc68c4b43c6b728393d3d1db11caee560715d99c764ebd3bfc61.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            371,
+            451,
+            630,
+            542
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（2）除电源（电动势 $3 . 0 \\mathrm { V }$ ，内阻不计）、电压表（量程 $0 \\sim 3 \\mathrm { ~ V ~ }$ ，内阻约 $3 \\mathrm { k } \\Omega$ ）、开关、导线若干外，还提供如下实验器材：",
+        "bbox": [
+            90,
+            579,
+            927,
+            623
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/a59ba5d202e4d0aad7f306583ddd8bc543722e3566c4ec9b594d32a3b0a5707c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            609,
+            695,
+            706
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A．电流表（量程 $0 \\sim 0 . 6 \\mathrm { A }$ ，内阻约 $0 . 1 \\Omega$ ）B．电流表（量程 $0 \\sim 3 . 0 \\mathrm { A }$ ，内阻约 $0 . 0 2 \\Omega$ ）C．滑动变阻器（最大阻值 $1 0 \\Omega$ ，额定电流 2A）D．滑动变阻器（最大阻值 $1 \\ : \\mathrm { k } \\Omega$ ，额定电流 0.5 A）",
+        "bbox": [
+            109,
+            640,
+            497,
+            759
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "为了调节方便、测量准确，实验中电流表应选用 ，滑动变阻器应选用 。（选填实验器材前对应的字母）",
+        "bbox": [
+            107,
+            774,
+            939,
+            820
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3） 该同学测量金属丝两端的电压 $U$ 和通过金属丝的电流 I，得到多组数据，并在坐标图上标出，如图 2 所示。请作出该金属丝的 U - I 图线，根据图线得出该金属丝电阻 $R =$ _ _Ω（结果保留小数点后两位",
+        "bbox": [
+            95,
+            837,
+            932,
+            910
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "5 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            57,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/bb112223587ed109bf1b0874a7b1e085b3a2d25c63142f74e3ae7f2bf58de1f7.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            352,
+            41,
+            657,
+            246
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（4）用电流传感器测量通过定值电阻的电流，电流随时间变化的图线如图 3 所示。将定值电阻替换为小灯泡，电流随时间变化的图线如图 4 所示，请分析说明小灯泡的电流为什么随时间呈现这样的变化。",
+        "bbox": [
+            92,
+            275,
+            907,
+            321
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/c0315145c266a989b31c34ae0c24a196f6775885b991b02391035c099f52d706.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            287,
+            340,
+            487,
+            435
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/4bff6fed82de49c1279b1d8a9b9b232ba70038a2705d46805bca66e5cf6e9c9f.jpg",
+        "image_caption": [
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            510,
+            340,
+            712,
+            435
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "17．（9 分）",
+        "bbox": [
+            57,
+            468,
+            146,
+            483
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "如图所示，小物块 $A$ 、 $B$ 的质量均为 $m = 0 . 1 0 \\mathrm { k g }$ ， $B$ 静止在轨道水平段的末端。 $A$ 以水平速度 $\\nu _ { 0 }$ 与 $B$ 碰撞，$h = 0 . 4 5 ~ \\mathrm { m }$   \n的水平距离为 $s = 0 . 3 0 \\mathrm { m }$ ，取重力加速度 $g = 1 0 \\mathrm { m } / \\mathrm { s } ^ { 2 }$ 。求：（1）两物块在空中运动的时间 $t$ ；  \n（2）两物块碰前 $A$ 的速度 $\\nu _ { 0 }$ 的大小；  \n（3）两物块碰撞过程中损失的机械能 $\\Delta E$ 。",
+        "bbox": [
+            82,
+            497,
+            941,
+            563
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            576,
+            418,
+            655
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/650bdff75fc1e78b43bc3132ad5297b0781db4245a455ecd3d6f87ada3157998.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            82,
+            665,
+            297,
+            771
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "6 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            55,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "18．（9 分）",
+        "bbox": [
+            58,
+            42,
+            146,
+            57
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "如图所示，M 为粒子加速器；N 为速度选择器，两平行导体板之间有方向相互垂直的匀强电场和匀强磁场，磁场的方向垂直纸面向里，磁感应强度为 B。从 S 点释放一初速度为 0、质量为 m、电荷量为 q 的带正电粒子，经 M 加速后恰能以速度 v 沿直线（图中平行于导体板的虚线）通过 N。不计重力。",
+        "bbox": [
+            82,
+            71,
+            937,
+            137
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1）求粒子加速器 M 的加速电压 $U$ ；  \n（2）求速度选择器N两板间的电场强度 $E$ 的大小和方向；  \n（3）仍从 $S$ 点释放另一初速度为 0、质量为 $2 m$ 、电荷量为 $q$ 的带正电粒子，离开 N 时粒子偏离图中虚线的距离为 $d$ ，求该粒子离开 N 时的动能 $E _ { \\mathrm { k } }$ 。",
+        "bbox": [
+            92,
+            151,
+            937,
+            253
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/b791e2cf7574e00b8e50c0297e3aaa65148fcce67d8eba27a591e565be404a34.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            107,
+            266,
+            277,
+            343
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "19．（10 分）",
+        "bbox": [
+            58,
+            355,
+            154,
+            370
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "类比是研究问题的常用方法。",
+        "bbox": [
+            85,
+            385,
+            307,
+            401
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1） 情 1：物体从静止开始下落，除受到重力作用外，还受到一个与运动方向相反的空气阻力 $f = k v$ （ $k$ 为常量）的作用。其速率 $\\nu$ 随时间 $t$ 的变化规律可用方程 $G - k v = m { \\frac { \\Delta v } { \\Delta t } }$ （ $\\textcircled{1}$ 式）描述，其中 $m$ 为物体质量， $G$ 为其重力。求物体下落的最大速率 $v _ { \\mathrm { m } }$ 。",
+        "bbox": [
+            92,
+            414,
+            932,
+            500
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（2）情境 2：如图 1 所示，电源电动势为 $E$ ，线圈自感系数为 $L$ ，电路中的总电阻为 $R$ 。闭合开关 S，发现电路中电流 $I$ 随时间 $t$ 的变化规律与情境 1 中物体速率 $\\nu$ 随时间 $t$ 的变化规律类似。类比 $\\textcircled{1}$ 式，写出电流 I 随时间 $t$ 变化的方程；并在图 2 中定性画出 $I - t$ 图线。",
+        "bbox": [
+            92,
+            513,
+            931,
+            580
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/08dc2a3d4f8b466eaa945f3c51fb1957ca624189e3ced7d6a0e9b0c8d2138243.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            110,
+            595,
+            284,
+            680
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/fdc5ff05e5addfe3251fff0ab1d392e7cdaaaf7212aa09f0a32bb88db8c2a6e2.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            334,
+            593,
+            492,
+            677
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/9f171dc050a1b48ab99662734fba07f80cf12007cd1961474e8c517a7466c8e2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            605,
+            695,
+            705
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）类比情境 1 和情境 2 中的能量转化情况，完成下表。",
+        "bbox": [
+            90,
+            712,
+            531,
+            730
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "table",
+        "img_path": "images/5527496e0f6a7139d446b2d720f38ac11120fbd84c9b7cec91ad3a40ed2bcf45.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>情境1  om</td><td rowspan=1 colspan=1>情境2</td></tr><tr><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>.物体动能的增加量</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>电阻R上消耗的电能</td></tr></table>",
+        "bbox": [
+            235,
+            741,
+            761,
+            868
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            53,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "7 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "20.（12 分）",
+        "bbox": [
+            57,
+            42,
+            151,
+            57
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "秋千由踏板和绳构成，人在秋千上的摆动过程可以简化为单摆的摆动，等效“摆球”的质量为 $m$ ，人蹲在踏板上时摆长为 $l _ { 1 }$ ，人站立时摆长为 $l _ { 2 }$ 。不计空气阻力，重力加速度大小为 g。",
+        "bbox": [
+            82,
+            71,
+            932,
+            114
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$l _ { 1 }$ $\\nu$ $T$   \na．人蹲在踏板上从最大摆角 $\\theta _ { 1 }$ 开始运动，到最低点时突然站起，此后保持站立姿势摆到另一边的最大摆角为$\\theta _ { 2 }$ 。假定人在最低点站起前后“摆球”摆动速度大小不变，通过计算证明 $\\theta _ { 2 } > \\theta _ { 1 }$   \nb．实际上人在最低点快速站起后“摆球”摆动速度的大小会增大。随着摆动越来越高，达到某个最大摆角 $\\theta$ 后，如果再次经过最低点时，通过一次站起并保持站立姿势就能实现在竖直平面内做完整的圆周运动，求在最低点“摆球”增加的动能 $\\Delta E _ { \\mathrm { k } }$ 应满足的条件。",
+        "bbox": [
+            90,
+            127,
+            939,
+            318
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "8 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "（考生务必将答案答在答题卡上，在试卷上作答无效）",
+        "bbox": [
+            292,
+            447,
+            705,
+            463
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            55,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            36,
+            362,
+            183,
+            461
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2021 北京市通高中学业水平等级性考试物理",
+        "text_level": 1,
+        "bbox": [
+            203,
+            47,
+            793,
+            73
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "参考答案",
+        "text_level": 1,
+        "bbox": [
+            436,
+            91,
+            563,
+            116
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "第一部分共 14 题，每题 3 分，共 42 分。",
+        "text_level": 1,
+        "bbox": [
+            337,
+            128,
+            650,
+            145
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "1．A 2．C 3．D 4．B   \n6．D 7．C 8．B 9．C   \n11．D 12．A 13．A 14．D ",
+        "bbox": [
+            55,
+            156,
+            687,
+            247
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "第二部分共 6 题，共 58 分。",
+        "text_level": 1,
+        "bbox": [
+            386,
+            275,
+            601,
+            292
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "15．（8 分）",
+        "bbox": [
+            57,
+            306,
+            146,
+            323
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1）31.4（2） 0.44",
+        "bbox": [
+            92,
+            337,
+            163,
+            353
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            366,
+            164,
+            382
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）设绳的拉力为 $T$ ，小车运动的加速度为 a。对桶和砂，有 $m g - T = m a$ ；对小车，有 $T = M a$ 。得$T = { \\frac { M } { M + m } } m g$ 。小车受到细绳的拉力 $T$ 等于小车受到的合力 $F$ ，即 $F = \\frac { M } { M + m } m g = \\frac { 1 } { 1 + \\displaystyle \\frac { m } { M } } m g$ 。可见，只有桶和砂的总质量 $m$ 比小车质量 $M$ 小得多时，才能认为桶和砂所受的重力 $m g$ 等于使小车做匀加速直线运动的合力$F$ 。",
+        "bbox": [
+            80,
+            397,
+            937,
+            520
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "16．（10 分）",
+        "bbox": [
+            57,
+            533,
+            156,
+            550
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1）6（2）A；C（3）如答图 1；5.80",
+        "bbox": [
+            92,
+            563,
+            176,
+            611
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            624,
+            248,
+            640
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/a1d0f058b50da5b0f9b6c96490e028cf029e95bf001cd86e9a98f44008e11ce2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            84,
+            652,
+            371,
+            871
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（4）刚闭合开关时，灯丝温度较低，电阻较小，电流较大；随着灯丝温度升高，电阻逐渐增大，电流逐渐减小；当灯丝发热与散热平衡时，温度不变，电阻不变，电流保持不变。",
+        "bbox": [
+            87,
+            890,
+            927,
+            908
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "9 / 11 ",
+        "bbox": [
+            478,
+            928,
+            526,
+            941
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            55,
+            960,
+            929,
+            979
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            47,
+            625,
+            64
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "17．（9 分）",
+        "bbox": [
+            58,
+            82,
+            147,
+            97
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）竖直方向为自由落体运动，由 $h = { \\frac { 1 } { 2 } } g t ^ { 2 }$ 1 2 gt 得 t = 0.30 s（2）设 $A$ 、 $B$ 碰后速度为 $v$ ，水平方向为匀速运动，由 $s = v t$ 得 $v = 1 . 0 \\mathrm { m / s }$ 根据动量守恒定律，由 $m v _ { \\scriptscriptstyle 0 } = 2 m v$ 得 $v _ { \\mathrm { 0 } } = 2 . 0  { \\mathrm { m / s } }$ ",
+        "bbox": [
+            90,
+            115,
+            588,
+            141
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            158,
+            470,
+            242
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "18．（9 分） （3）两物体碰撞过程中损失的机械能 中损失的机械能= $\\Delta E = \\frac { 1 } { 2 } m v _ { 0 } ^ { 2 } - \\frac { 1 } { 2 } 2 m v ^ { 2 }$ 得 $\\Delta E { = } 0 . 1 0 \\mathbf { J }$ （1）根据功能关系 $q U = { \\frac { 1 } { 2 } } m v ^ { 2 }$ 得 $U = { \\frac { m v ^ { 2 } } { 2 q } }$ ",
+        "bbox": [
+            58,
+            254,
+            715,
+            318
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            332,
+            484,
+            366
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "电场力与洛伦兹力平衡 $E q = q v B$ 得方向垂直导体板向下。",
+        "bbox": [
+            85,
+            382,
+            420,
+            438
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1ef3e41bf5eff83547a65740a6e716172e68a6d2c9243ee18ab4d05aece19f8a.jpg",
+        "text": "$$\nE = v B\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            382,
+            502,
+            395
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（3）电场力做正功，根据功能关系 $E _ { \\mathrm { k } } = q U + E q d$ 得 $E _ { \\mathrm { k } } = { \\frac { 1 } { 2 } } m v ^ { 2 } + q B v d$ ",
+        "bbox": [
+            87,
+            456,
+            658,
+            481
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "19．（10 分）",
+        "bbox": [
+            58,
+            494,
+            156,
+            510
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）当物体下落速度达到最大速度 $v _ { \\mathrm { m } }$ 时， $G = k v _ { \\mathrm { m } }$ 得 $v _ { \\mathrm { m } } = { \\frac { G } { k } }$ ",
+        "bbox": [
+            92,
+            526,
+            578,
+            556
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（2）a． $E - R I = L { \\frac { \\Delta I } { \\Delta t } } $ b．如答图 2",
+        "bbox": [
+            92,
+            573,
+            260,
+            604
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            618,
+            183,
+            634
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/f10351c587ac1caf5dde7bf814ba523d845277d29589490f7164b3c47a977c8b.jpg",
+        "image_caption": [
+            ""
+        ],
+        "image_footnote": [],
+        "bbox": [
+            82,
+            648,
+            263,
+            756
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（3）",
+        "bbox": [
+            92,
+            784,
+            124,
+            799
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/1cbe985ff5905058048c09bfc1d6a4d70ea6309b2dc7b1bef15fcb18d48a3136.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>情境1</td><td rowspan=1 colspan=1>情境2</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>电源提供的电能</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>线圈磁场能的增加量</td></tr></table>",
+        "bbox": [
+            242,
+            813,
+            756,
+            908
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "10 / 11 ",
+        "bbox": [
+            475,
+            928,
+            531,
+            941
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/20256bac3d7a47eafe13854791cc4d57bb2e551472c90f90d03b14066d20f85c.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>克服阻力做功消耗的机械能</td><td></td></tr></table>",
+        "bbox": [
+            245,
+            41,
+            757,
+            74
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "20.（12 分）",
+        "bbox": [
+            57,
+            73,
+            151,
+            89
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）根据牛顿运动定律 $T - m g = m { \\frac { v ^ { 2 } } { l _ { 1 } } }$ 得 $T = m g + m { \\frac { v ^ { 2 } } { l _ { 1 } } }$ ",
+        "bbox": [
+            90,
+            103,
+            594,
+            137
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            153,
+            146,
+            168
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（2）a．  \n设人在最低点站起前后“摆球”的摆动速度大小分别为 $\\nu _ { 1 }$ 、 $\\nu _ { 2 }$ ，  \n根据功能关系得 $m g l _ { 1 } ( 1 - \\cos \\theta _ { 1 } ) = \\frac { 1 } { 2 } m v _ { 1 } ^ { 2 } \\qquad m g l _ { 2 } ( 1 - \\cos \\theta _ { 2 } ) = \\frac { 1 } { 2 } m v _ { 2 } ^ { 2 }$   \n已知 $\\nu _ { 1 } = \\nu _ { 2 }$ ，得 $m g l _ { 1 } ( 1 - \\cos \\theta _ { 1 } ) = m g l _ { 2 } ( 1 - \\cos \\theta _ { 2 } )$   \n因为 $l _ { 1 } > l _ { 2 }$ ，得 1 2 s cos     \n所以 $\\theta _ { 2 } > \\theta _ { 1 }$   \n设“摆球”由最大摆角 $\\theta$ 摆至最低点时动能为 $E _ { \\mathrm { k } }$ ，根据功能关系得 $E _ { \\mathrm { k } } = m g l _ { 1 } ( 1 - \\cos \\theta )$   \n“摆球”在竖直平面内做完整的圆周运动，通过最高点最小速度为 $v _ { \\mathrm { m } }$   \n根据牛顿运动定律得 $m g = m { \\frac { v _ { \\mathrm { m } } ^ { 2 } } { l _ { 2 } } }$   \n“摆球”在竖直平面内做完整的圆周运动，根据功能关系得 $E _ { \\mathrm { k } } + \\Delta E _ { \\mathrm { k } } \\geq 2 m g l _ { \\mathrm { 2 } } + \\frac { 1 } { 2 } m v _ { \\mathrm { m } } ^ { 2 }$   \n得 k E $\\Delta E _ { \\mathrm { k } } \\geq \\frac 5 2 m g l _ { 2 } - m g l _ { 1 } ( 1 - \\cos \\theta )$ ",
+        "bbox": [
+            84,
+            156,
+            588,
+            343
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            78,
+            363,
+            746,
+            580
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "11 / 11 ",
+        "bbox": [
+            475,
+            928,
+            531,
+            941
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            57,
+            960,
+            931,
+            979
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "关于我们",
+        "text_level": 1,
+        "bbox": [
+            147,
+            99,
+            260,
+            123
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线创办于 2014 年，隶属于北京太星网络科技有限公司，是北京地区极具影响力的中学升学服务平台。主营业务涵盖：北京新高考、高中生涯规划、志愿填报、强基计划、综合评价招生和学科竞赛等。",
+        "bbox": [
+            147,
+            146,
+            853,
+            240
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线旗下拥有网站门户、微信公众平台等全媒体矩阵生态平台。平台活跃用户40W+，网站年度流量数千万量级。用户群体立足于北京，辐射全国 31 省市。",
+        "bbox": [
+            147,
+            256,
+            852,
+            313
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线平台一直秉承‘’精益求精、专业严谨‘’的建设理念，不断探索“K12教育+互联网+大数据”的运营模式，尝试基于大数据理论为广大中学和家长提供新鲜的高考资讯、专业的高考政策解读、科学的升学规划等，为广大高校、中学和教科研单位提供“衔接和桥梁纽带”作用。",
+        "bbox": [
+            146,
+            331,
+            853,
+            461
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "平台自创办以来，为众多重点大学发现和推荐优秀生源，和北京近百所中学达成合作关系，累计举办线上线下升学公益讲座数百场，帮助数十万考生顺利通过考入理想大学，在家长、考生、中学和社会各界具有广泛的口碑影响力",
+        "bbox": [
+            147,
+            479,
+            852,
+            573
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "未来，北京高考在线平台将立足于北京新高考改革，基于对北京高考政策研究及北京高校资源优势，更好的服务全国高中家长和学生。",
+        "bbox": [
+            147,
+            590,
+            852,
+            646
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "微信搜一搜",
+        "text_level": 1,
+        "bbox": [
+            524,
+            683,
+            788,
+            724
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "Q北京高考资讯",
+        "text_level": 1,
+        "bbox": [
+            442,
+            749,
+            763,
+            785
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            601,
+            961,
+            932,
+            979
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "北京高考在线 www.gkaozx.com ",
+        "bbox": [
+            147,
+            23,
+            363,
+            59
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "专注北京高中升学",
+        "bbox": [
+            665,
+            42,
+            825,
+            60
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            188,
+            680,
+            341,
+            787
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            52,
+            961,
+            576,
+            979
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "官方微信公众号：bj-gaokao官方网站：www.gaokzx.com",
+        "bbox": [
+            203,
+            920,
+            445,
+            958
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "咨询热线：010-5751 5980微信客服：gaokzx2018",
+        "bbox": [
+            615,
+            920,
+            840,
+            959
+        ],
+        "page_idx": 11
+    }
+]
