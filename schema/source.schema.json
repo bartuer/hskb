@@ -1,0 +1,21 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/bartuer/hskb/schema/source.schema.json",
+ "title": "one source document (plan 06 Context 'Source kinds')",
+ "type": "object",
+ "required": ["id", "kind", "rank", "path", "sha256", "status"],
+ "properties": {
+  "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+  "title": {"type": "string"},
+  "kind": {"enum": ["pdf-digital", "pdf-scan", "photo", "db"]},
+  "rank": {"type": "integer", "minimum": 1, "maximum": 6},
+  "path": {"type": "string", "pattern": "^raw/"},
+  "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+  "url": {"type": ["string", "null"]},
+  "license": {"type": ["string", "null"]},
+  "year": {"type": ["integer", "null"]},
+  "region": {"type": ["string", "null"]},
+  "pages": {"type": ["integer", "null"]},
+  "status": {"enum": ["fetched", "ocr", "split", "tagged", "verified", "failed"]}
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/bartuer/hskb/schema/item.schema.json",
+ "title": "kb item -- one question (plan 06 Context 'Item schema'; the owner's minimal four fields are required)",
+ "type": "object",
+ "required": ["id", "knowledge", "time_s", "answer"],
+ "properties": {
+  "id": {"type": "string", "pattern": "^(math|physics|chemtry|biology|chinese|english)\\.[a-z0-9-]+(\\.[A-Za-z0-9-]+)+$"},
+  "knowledge": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^(math|physics|chemtry|biology|chinese|english)\\.K(\\.[0-9]+)+$"}},
+  "time_s": {"type": "number", "exclusiveMinimum": 0, "maximum": 7200},
+  "answer": {"type": "string", "minLength": 1},
+  "stem": {"type": "string"},
+  "type": {"enum": ["choice", "blank", "open", "essay", "listening"]},
+  "choices": {"type": "array", "items": {"type": "string"}},
+  "solutions": {"type": "array", "items": {"type": "object", "required": ["src", "text"],
+    "properties": {"src": {"enum": ["official", "book", "llm-checked"]}, "model": {"type": "string"}, "method": {"type": "string"}, "text": {"type": "string"}}}},
+  "answer_src": {"enum": ["official", "book", "llm-checked"]},
+  "score": {"type": "number", "minimum": 0},
+  "difficulty": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+  "score_dist": {"type": ["object", "null"]},
+  "source": {"type": "string"},
+  "source_kind": {"enum": ["pdf-digital", "pdf-scan", "photo", "db"]},
+  "source_rank": {"type": "integer", "minimum": 1, "maximum": 6},
+  "page": {"type": ["integer", "null"]},
+  "figures": {"type": "array", "items": {"type": "string"}},
+  "passage": {"type": ["string", "null"]},
+  "same_as": {"type": ["string", "null"]},
+  "year": {"type": ["integer", "null"], "minimum": 1977, "maximum": 2100},
+  "region": {"type": "string"},
+  "quality": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+  "tags": {"type": "array", "items": {"type": "string"}}
+ }
+}

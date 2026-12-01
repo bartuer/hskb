@@ -1,0 +1,19 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/bartuer/hskb/schema/knowledge.schema.json",
+ "title": "knowledge point (curriculum standard 2017 ed., 2020 rev.) + textbook section map (plan 06 Context)",
+ "type": "object",
+ "required": ["id", "name"],
+ "properties": {
+  "id": {"type": "string", "pattern": "^(math|physics|chemtry|biology|chinese|english)\\.K(\\.[0-9]+)+$"},
+  "name": {"type": "string", "minLength": 1},
+  "name_en": {"type": "string"},
+  "parent": {"type": ["string", "null"]},
+  "level": {"enum": ["know", "understand", "master", "apply", null]},
+  "exam_level": {"type": ["string", "null"]},
+  "exam_level_src": {"type": ["string", "null"]},
+  "weight": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+  "textbook": {"type": "array", "items": {"type": "object", "required": ["edition", "book", "section"],
+    "properties": {"edition": {"type": "string"}, "book": {"type": "string"}, "chapter": {"type": "string"}, "section": {"type": "string"}, "page": {"type": ["integer", "null"]}}}}
+ }
+}
