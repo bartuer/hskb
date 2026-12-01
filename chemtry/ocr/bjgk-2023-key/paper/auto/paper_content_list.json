@@ -1,0 +1,692 @@
+[
+    {
+        "type": "text",
+        "text": "2023 年普通高中学业水平等级性考试",
+        "text_level": 1,
+        "bbox": [
+            275,
+            60,
+            722,
+            83
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(北京卷)",
+        "text_level": 1,
+        "bbox": [
+            447,
+            97,
+            551,
+            121
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "化学",
+        "bbox": [
+            470,
+            134,
+            529,
+            156
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可能用到的相对原子质量：H-1 C-12 N-14 O-16 Mg-24 S-32",
+        "bbox": [
+            92,
+            165,
+            689,
+            184
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "bbox": [
+            457,
+            189,
+            541,
+            205
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共 14 小题，每题 3 分，共 42 分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            87,
+            209,
+            910,
+            249
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【1 题答案】",
+        "bbox": [
+            94,
+            258,
+            186,
+            274
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A",
+        "bbox": [
+            94,
+            286,
+            176,
+            302
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【2 题答案】",
+        "bbox": [
+            95,
+            313,
+            186,
+            330
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            94,
+            342,
+            174,
+            357
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【3 题答案】",
+        "bbox": [
+            95,
+            369,
+            186,
+            385
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】B",
+        "bbox": [
+            94,
+            397,
+            174,
+            413
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【4 题答案】",
+        "bbox": [
+            95,
+            425,
+            186,
+            441
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】B",
+        "bbox": [
+            94,
+            453,
+            174,
+            468
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【5 题答案】",
+        "bbox": [
+            95,
+            481,
+            184,
+            497
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            95,
+            508,
+            174,
+            524
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【6 题答案】",
+        "bbox": [
+            95,
+            536,
+            184,
+            552
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】B",
+        "bbox": [
+            95,
+            564,
+            174,
+            580
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【7 题答案】",
+        "bbox": [
+            95,
+            592,
+            184,
+            607
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            95,
+            620,
+            174,
+            636
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【8 题答案】",
+        "bbox": [
+            95,
+            648,
+            184,
+            663
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】D",
+        "bbox": [
+            95,
+            676,
+            174,
+            692
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【9 题答案】",
+        "bbox": [
+            95,
+            703,
+            184,
+            719
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A",
+        "bbox": [
+            95,
+            731,
+            174,
+            746
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【10 题答案】",
+        "bbox": [
+            95,
+            759,
+            193,
+            775
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A",
+        "bbox": [
+            95,
+            787,
+            174,
+            802
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【11题答案】",
+        "bbox": [
+            95,
+            815,
+            193,
+            831
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】D",
+        "bbox": [
+            94,
+            843,
+            176,
+            858
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【12 题答案】",
+        "bbox": [
+            94,
+            870,
+            194,
+            887
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            94,
+            59,
+            174,
+            74
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【13 题答案】",
+        "bbox": [
+            94,
+            86,
+            194,
+            103
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            94,
+            114,
+            176,
+            130
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【14 题答案】",
+        "bbox": [
+            94,
+            142,
+            194,
+            158
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            94,
+            170,
+            176,
+            186
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            455,
+            193,
+            541,
+            212
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "本部分共 5小题，共 58 分。",
+        "bbox": [
+            89,
+            215,
+            334,
+            235
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【15 题答案】",
+        "bbox": [
+            94,
+            242,
+            196,
+            258
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） $3 \\mathrm { s } ^ { 2 } 3 \\mathrm { p } ^ { 4 }$ ",
+        "bbox": [
+            94,
+            273,
+            255,
+            291
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（2） $\\mathrm { I } _ { 1 } ( \\mathrm { O } ) > \\mathrm { I } _ { 1 } ( \\mathrm { S } )$ ，氧原子半径小，原子核对最外层电子的吸引力大，不易失去一个电子",
+        "bbox": [
+            90,
+            310,
+            791,
+            329
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（3）四面体形 （4） ${ \\ N a _ { 2 } } ^ { 3 2 } \\mathrm { S O } _ { 4 }$ 和 ${ \\mathrm { A g } _ { 2 } } ^ { 3 5 } \\mathrm { S }$ ",
+        "bbox": [
+            95,
+            346,
+            447,
+            367
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（5） $\\textcircled { 1 } . 4 \\qquad \\textcircled { 2 } . \\ \\frac { 4 \\mathrm { M } } { N _ { \\mathrm { A } } \\mathrm { a b c } } { \\times } 1 0 ^ { 2 1 }$ ",
+        "bbox": [
+            95,
+            384,
+            379,
+            422
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（6） $\\mathrm { S } _ { 2 } \\mathrm { O } _ { 3 } ^ { 2 - }$ 中的中心原子 S 的价层电子对数为 4，无孤电子对，不能做配位原子；端基 S原子含有孤电子对，能做配位原子",
+        "bbox": [
+            87,
+            439,
+            910,
+            491
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【16 题答案】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            501,
+            196,
+            518
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） $\\mathrm { A g O C N } + \\mathrm { N H \\Phi _ { 4 } C l = C O \\left( N H \\right) _ { 2 } + A g C l }$ ",
+        "bbox": [
+            94,
+            531,
+            515,
+            552
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（2）ab （3） $\\begin{array} { r l r } { \\textcircled { 1 } . \\mathrm { ~ \\textmu ~ { ~ \\text Q ~ } } } & { { } \\textcircled { 2 } . \\mathrm { ~ 2 N O } _ { 3 } ^ { - } + 1 6 \\mathrm { e } ^ { - } + \\mathrm { C O } _ { 2 } + 1 8 \\mathrm { H } ^ { + } = \\mathrm { C O } \\left( \\mathrm { N H } _ { 2 } \\right) _ { 2 } + 7 \\mathrm { H } _ { 2 } \\mathrm { O } } \\end{array}$ ",
+        "bbox": [
+            87,
+            568,
+            781,
+            590
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（4） $\\textcircled{1}$ . $\\mathrm { N H } _ { 4 } ^ { + }$ $\\textcircled{2}$ . 样品的质量、步骤Ⅲ所加入 $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 }$ 溶液的体积和浓度",
+        "bbox": [
+            90,
+            606,
+            726,
+            626
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【17 题答案】",
+        "bbox": [
+            94,
+            640,
+            196,
+            657
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） $\\mathrm { C H _ { 2 } B r C O O H + C H _ { 3 } C H _ { 2 } O H \\underbrace { \\overset { \\partial \\mathbb { X } \\ : H _ { 2 } S O _ { 4 } } { \\partial t } } _ { \\Delta } C H _ { 2 } B r C O O C H _ { 2 } C H _ { 3 } + H _ { 2 } O }$ ",
+        "bbox": [
+            87,
+            668,
+            752,
+            694
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（2）醛基 （3） $\\textcircled{1}$ . 羰基为强吸电子基团，使得相邻碳原子上的电子偏向羰基上的碳原子，使得相",
+        "bbox": [
+            92,
+            705,
+            912,
+            724
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "邻碳原子上的CH键极性增强",
+        "bbox": [
+            90,
+            774,
+            357,
+            791
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/d229df1f5973dcbffd3c0bab2d3a8342cba22fa07f3e17f020dd11a54da2f01c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            368,
+            733,
+            554,
+            835
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/40ea8962262b33f14afa309d63a274ef3fc8e930d7d8320b4e416d960f81eae8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            94,
+            57,
+            410,
+            253
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【18 题答案】",
+        "bbox": [
+            94,
+            262,
+            196,
+            279
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） ①. > ②. 3Fe  、 2Mn ",
+        "bbox": [
+            92,
+            294,
+            442,
+            313
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（2） $\\textcircled { 1 } . \\ 2 \\mathrm { F e } ^ { 3 + } + \\mathtt { A g } _ { 2 } \\mathtt { S } + 4 \\mathrm { C l } ^ { - } \\Longrightarrow 2 \\mathrm { F e } ^ { 3 + } + 2 \\left[ \\mathtt { A g } \\mathtt { C l } _ { 2 } \\right] ^ { - } + \\mathtt { S } \\qquad \\mathtt { ( 2 ) } . \\ \\mathrm { C l } ^ { - } \\mathtt { H } ^ { - } \\mathtt { H } ^ { - } \\mathtt { H } ^ { \\mp } \\mathtt { H } ^ { \\mp } \\subseteq \\mathtt { A g } _ { 2 } \\ \\mathrm { S d } ^ { - }$ 电离出的 $\\mathrm { A g } ^ { + }$ 结合生成 $\\left[ \\mathrm { A g C l } _ { 2 } \\right] ^ { - }$ ，使平衡正向移动，提高 $\\mathsf { A g } _ { 2 } \\mathsf { S }$ 的浸出率； $\\mathrm { H } ^ { + }$ 是为了抑制 $\\mathrm { F e } ^ { 3 + }$ 水解，防止生成 $\\mathrm { F e ( O H ) } _ { 3 }$ 沉淀 ",
+        "bbox": [
+            90,
+            329,
+            915,
+            425
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（3） $\\textcircled { 1 } . \\ 2 \\big [ \\mathsf { A g C l } _ { 2 } \\big ] ^ { - } + \\mathrm { F e = F e } ^ { 2 + } + 2 \\mathsf { A g } + 4 \\mathrm { C l } ^ { - } \\circ 2 \\mathrm { F e } ^ { 3 + } + \\mathrm { F e = 3 F e } ^ { 2 + } \\qquad \\textcircled { 2 } . \\ \\mathrm { F e } ^ { 2 + } \\sharp \\overset {  } { \\ast } \\overset {  } { \\ast } \\overset {  } { \\ast } \\mathcal { Q } .$ 氧化为 $\\mathrm { F e } ^ { 3 + }$ ，$\\mathrm { F e } ^ { 3 + }$ 把 $\\mathbf { A } \\mathbf { g }$ 氧化为 $\\mathrm { A g } ^ { + }$ ",
+        "bbox": [
+            90,
+            441,
+            915,
+            499
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（4）可将两种矿石中的锰元素同时提取到浸锰液中，得到 $\\mathrm { M n S O } _ { 4 }$ ，同时将银元素和锰元素分离开；生成的 $\\mathrm { F e } ^ { 3 + }$ 还可以用于浸银，节约氧化剂",
+        "bbox": [
+            87,
+            516,
+            914,
+            573
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【19 题答案】",
+        "bbox": [
+            94,
+            587,
+            196,
+            604
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【 答 案 】（ 1 ） < （ 2 ） $\\textcircled{1}$ . 除 去 $\\Gamma _ { 3 } ^ { - }$ ， 防 止 干 扰 后 续 实 验 $\\textcircled{2}$ .$\\begin{array} { r l } & { { \\left[ \\mathrm { C u I } _ { 2 } \\right] } ^ { - } + 2 \\mathrm { N H } _ { 3 } \\cdot \\mathrm { H } _ { 2 } \\mathrm { O } = \\left[ \\mathrm { C u } \\left( \\mathrm { N H } _ { 3 } \\right) _ { 2 } \\right] ^ { + } + 2 \\mathrm { H } _ { 2 } \\mathrm { O } + 2 \\mathrm { I } ^ { - } } \\\\ & { 4 \\Big [ \\mathrm { C u } \\left( \\mathrm { N H } _ { 3 } \\right) _ { 2 } \\Big ] ^ { + } + \\mathrm { O } _ { 2 } + 8 \\mathrm { N H } _ { 3 } \\cdot \\mathrm { H } _ { 2 } \\mathrm { O } = 4 \\Big [ \\mathrm { C u } \\left( \\mathrm { N H } _ { 3 } \\right) _ { 4 } \\Big ] ^ { 2 + } + 4 \\mathrm { O H } ^ { - } + 6 \\mathrm { H } _ { 2 } \\mathrm { O } } \\end{array}$ ",
+        "bbox": [
+            84,
+            618,
+            912,
+            719
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（3） $\\textcircled{1}$ . $2 \\mathrm { C u } + \\mathrm { I } _ { 2 } = 2 \\mathrm { C u I }$ 或 $2 C u + K I _ { 3 } = 2 C u I + K I$ $\\textcircled{2}$ . 白色沉淀逐渐溶解 $\\textcircled{3}$ . 溶液变为无色铜与碘的反应为可逆反应(或 $\\mathrm { I } _ { 3 } ^ { - }$ 浓度小未能氧化全部的 $\\mathrm { C u }$ )",
+        "bbox": [
+            89,
+            728,
+            914,
+            787
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（4）铜、含 $\\mathrm { n m o l I } _ { 2 }$ 的 $4 \\mathrm { m o l } \\cdot \\mathrm { L } ^ { - 1 }$ 的 $\\mathrm { K I }$ 溶液",
+        "bbox": [
+            95,
+            804,
+            430,
+            824
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（5）在实验Ⅰ、实验 $\\mathrm { I I }$ 、实验Ⅲ中 $\\mathrm { C u } ^ { + }$ 可以进一步与 $\\mathrm { I } ^ { - }$ 结合生成 $\\mathrm { C u I }$ 沉淀或 $\\left[ \\mathrm { C u l } _ { 2 } \\right] ^ { - }$ ， $\\mathrm { { C u } ^ { + } }$ 浓度减小使得 $\\mathrm { C u } ^ { 2 + }$ 氧化性增强，发生反应 $2 \\mathrm { C u } ^ { 2 + } + 4 \\mathrm { I } ^ { - } = 2 \\mathrm { C u I } \\downarrow + \\mathrm { I } _ { 2 }$ 和 $2 \\mathrm { C u } ^ { 2 + } + 6 \\mathrm { I } ^ { - } = 2 \\left[ \\mathrm { C u I } _ { 2 } \\right] ^ { - } + \\mathrm { I } _ { 2 }$ 。",
+        "bbox": [
+            87,
+            840,
+            912,
+            898
+        ],
+        "page_idx": 2
+    }
+]
