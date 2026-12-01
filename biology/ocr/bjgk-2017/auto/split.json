@@ -1,0 +1,254 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "学习、记忆是动物适应环境、使个体得到发展的重要功能，通过电刺激实验，发现学习、记忆功能与高等动物的海马脑区（H区）密切相关."
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "玉米（ $2 \\mathrm { n } = 2 0$ ）是我国栽培面积最大的作物，今年来常用的一种单倍体育种技术使玉米新品种选育更加高效."
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "疟原虫是一种单细胞动物．它能使人患疟疾，引起周期性高热、寒战和出汗退热等临床症状，严重时致人死亡."
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "洋葱根尖和小鼠骨髓细胞都能用于观察细胞有丝分裂，比较实验操作和结果，叙述正确的是（）",
+   "choices": [
+    "A．都需要用盐酸溶液使细胞相互分离",
+    "B．都需要用低倍镜找到分裂细胞再换高倍镜观察",
+    "C．在有丝分裂中期都能观察到染色体数目加倍",
+    "D．在有丝分裂末期都能观察到细胞板"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某植物光合作用、呼吸作用与温度的关系如图．据此，对该植物生理特性理解错误的是（）\n\n净光合-100 25 45温度(C）总光合 呼吸 -10 0 10 2030 40 5060 温度(C)",
+   "choices": [
+    "A．呼吸作用的最适温度比光合作用的高",
+    "B．净光合作用的最适温度约为 $2 5 \\mathrm { { ^ \\circ C } }$",
+    "C.在 $0 { \\sim } 2 5 ^ { \\circ } \\mathrm { C }$ 范围内，温度变化对光合速率的影响比对呼吸速率的大",
+    "D．适合该植物生长的温度范围是 $1 0 { \\sim } 5 0 ^ { \\circ } \\mathrm { C }$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "酸雨指pH 小于5.6的大气降水．在实验室中模拟酸雨喷淋樟树和楝树的树苗．结果发现，楝树的高度比对照组低约 $4 0 \\%$ ，而樟树的高度没有明显差异．结合生态学知识所作的合理推测是（）",
+   "choices": [
+    "A．酸雨对楝树种群中个体的株高影响较明显",
+    "B．酸雨对樟树种群密度的影响比对楝树的大",
+    "C．森林生态系统物种丰（富）度不受酸雨影响",
+    "D．楝树生长的群落中，其他树种都不耐酸雨"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细胞外葡萄糖浓度调节胰岛B细胞（β细胞）分泌胰岛素的过程如图，对其理解错误的是（）\n\n![](images/e4b7917fe4d59b61f2f8c8b7674aaf23845a0b0508ac2ef55e1710c0be40e795.jpg)\n胰岛B细胞（β细胞)",
+   "choices": [
+    "A．细胞呼吸将葡萄糖中的化学能贮存在ATP中",
+    "B．Ca²内流促使细胞通过胞吐方式释放胰岛素",
+    "C．细胞外葡萄糖浓度降低会促使胰岛素释放",
+    "D．该过程参与了血糖浓度的反馈调节机制"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "为了增加菊花花色类型，研究者从其他植物中克隆出花色基因C（图1），拟将其与质粒（图2）重组，再借助农杆菌导入菊花中。\n\n![](images/9fe6ba7d5f752784962836116ffac1a34467c9ed915ea255ac623720c5bcb6b2.jpg)\n图1\n\n![](images/6fcafb1f7646c258d7104998b827b193e4b5be1bffcef6dd04a3c68cc43cc6d0.jpg)\n图2\n\n下列操作与实验目的不符的是( ）",
+   "choices": [
+    "A．用限制性核酸内切酶EcoRI和连接酶构建重组质粒",
+    "B．用含C基因的农杆菌侵染菊花愈伤组织，将C基因导入细胞",
+    "C．在培养基中添加卡那霉素，筛选被转化的菊花细胞",
+    "D．用分子杂交方法检测C基因是否整合到菊花染色体上"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在小鼠H区的传入纤维上施加单次强刺激，传入纤维末梢释放的 作用于突触后膜的相关受体，突触后膜出现一个膜电位变化.",
+   "choices": [],
+   "passage": "p1",
+   "answer": "神经递质",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "如果在H 区的传入纤维上施加 100 次/秒、持续 1秒的强刺激（HFS），在刺激后几小时之内，只要再施加单次强刺激，突触后膜的电位变化都会比未受过HFS处理时高 $2 \\sim 3$ 倍，研究者认为是HFS使H区神经细胞产生了“记忆”，下图为这一现象可能的机制.\n\n![](images/7302422446b50808dbe0421910ce2b6feca1f84cedfd43512abfb33017c79103.jpg)\n传入纤维末梢\n海马脑区神经细胞\n\n如图所示，突触后膜上的N受体被激活后， $\\mathrm { C a } ^ { 2 + }$ 会以 方式进入胞内， $\\mathrm { C a } ^ { 2 + }$ 与 共同作用，使C酶的发生改变，C酶被激活.",
+   "choices": [],
+   "passage": "p1",
+   "answer": "易化扩散或协助扩散 钙调蛋白 空间结构",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "为验证图中所示机制，研究者开展了大量工作，如：\n\n$\\textcircled{1}$ 对小鼠H区传入纤维施加 HFS，休息30分钟后，检测到H 区神经细胞的A 受体总量无明显变化，而细胞膜上的A受体数量明显增加．该结果为图中的 （填图中序号）过程提供了实验证据.\n\n$\\textcircled{2}$ 图中A 受体胞内肽段（T）被C酶磷酸化后，A 受体活性增强，为证实A受体的磷酸化位点位于T上，需将一种短肽导入H 区神经细胞内，以干扰C 酶对T 的磷酸化．其中，实验组和对照组所用短肽分别应与T 的氨基酸\n\nA．数目不同序列不同B．数目相同序列相反 C．数目相同序列相同\n$\\textcircled{3}$ 为验证T 的磷酸化能增强神经细胞对刺激的“记忆”这一假设，将T 的磷酸化位点发生突变的一组小鼠，用HFS处理H区传入纤维，30 分钟后检测H区神经细胞突触后膜A 受体能否磷酸化．请评价该实验方案并加以完善",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ I ②CB $\\textcircled{3}$ 不合理 该实验方案存在两处缺陷：第一，应补充一组对未突变小鼠同样处理的对照实验．第二，应补充施加 HFS 后检测和比较以上两组小鼠突触后膜的电位变化的实验",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "图中内容从 水平揭示学习、记忆的一种可能机制，为后续研究提供了理论基础.",
+   "choices": [],
+   "passage": "p1",
+   "answer": "细胞和分子",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "单倍体玉米体细胞的染色体数为 ，因此在_ 分裂过程中染色体无法联会，导致配子中无完整的_",
+   "choices": [],
+   "passage": "p2",
+   "answer": "10 减数第一次染色体组",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "研究者发现一种玉米突变体（S），用S的花粉给普通玉米授粉，会结出一定比例的单倍体籽粒（胚是单倍体：胚乳与二倍体籽粒胚乳相同，是含有一整套精子染色体的三倍体．见图1)\n\n$\\textcircled{1}$ 根据亲本中某基因的差异，通过PCR扩增以确定单倍体胚的来源，结果见图2.\n\n![](images/1c87ab5cfff270850c291a9ad11e62983e5b58d1b60ecfaa0d8e83584de3f0b6.jpg)\n图1\n\n![](images/e0a5908ae56e74db697f535af77455a86d1b14db566816a5c0c876267c2de359.jpg)\n图2\n\nM：标准DNA片段\n1：突变体S（父本)\n2：普通玉米（母本）\n3：F单倍体胚\n4：F1二倍体胚\n\n从图2 结果可以推测单倍体的胚是由 发育而来.\n\n$\\textcircled{2}$ 玉米籽粒颜色由A、a与R、r 两对独立遗传的基因控制，A、R同时存在时籽粒为紫色，缺少A 或R时籽粒为白色，紫粒玉米与白粒玉米杂交，结出的籽粒中紫：白 $= 3$ ：5，出现性状分离的原因是 ·推测白粒亲本的基因型是\n\n$\\textcircled{3}$ 将玉米籽粒颜色作为标记性状，用于筛选S与普通玉米杂交后代中的单倍体，过程如下：\n\nP 早普通玉米 × 突变体S （白粒,aarr) （紫粒，AARR)\n\n$\\mathrm { F } _ { 1 }$ 二倍体籽粒，单倍体籽粒请根据 $\\mathrm { F } _ { 1 }$ 籽粒颜色区分单倍体和二倍体籽粒并写出表现相应的基因型",
+   "choices": [],
+   "passage": "p2",
+   "answer": "普通玉米的卵细胞 紫粒玉米和白粒玉米均为杂合子Aarr或aaRr 单倍体基因型为 ar 为白粒、二倍体基因型为AaRr表现型为紫粒",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "现有高产抗病白粒玉米纯合子（G）、抗旱抗倒伏白粒玉米纯合子（H），欲培育出高产抗病抗旱抗倒伏的品种．结合（2) $\\textcircled{3}$ 中的育种材料与方法，育种流程应为： _；将得到的植株进行染色体加倍以获得纯合子；选出具有优良性状的个体.",
+   "choices": [],
+   "passage": "p2",
+   "answer": "用G和H杂交获得种子，再与突变体杂交得到单倍体，再利用秋水仙素处理萌发种子或幼苗",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在人体内生活并进行细胞分裂的过程中，疟原虫需要的小分子有机物的类别包括 （写出三类）．",
+   "choices": [],
+   "passage": "p3",
+   "answer": "单糖、氨基酸、核苷酸、脂肪酸",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "进入血液循环后，疟原虫选择性地侵入红细胞，说明它能够 并结合红细胞表面受体.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "识别",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "疟原虫大量增殖后胀破红细胞进入血液，刺激吞噬细胞产生致热物质．这些物质与疟原虫的代谢产物共同作用于宿主下丘脑的 中枢，引起发热.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "体温调节",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "疟原虫的主要抗原变异频繁，使疟原虫能避免被宿主免疫系统 性清除，从而使该物种得以",
+   "choices": [],
+   "passage": "p3",
+   "answer": "特异性生存与繁衍",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "临床应用青蒿素治疗疟疾取得了巨大成功，但其抗疟机制尚未完全明了．我国科学家进行了如下实验.\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>实验材料</td><td rowspan=1 colspan=1>实验处理</td><td rowspan=1 colspan=1>实验结果（线粒体膜电位的相对值）</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=2 colspan=1>疟原虫的线粒体</td><td rowspan=1 colspan=1>不加入青蒿素</td><td rowspan=1 colspan=1>100</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>加入青蒿素</td><td rowspan=1 colspan=1>60</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=2 colspan=1>仓鼠细胞的线粒体</td><td rowspan=1 colspan=1>不加入青蒿素</td><td rowspan=1 colspan=1>100</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>加入青蒿素</td><td rowspan=1 colspan=1>97</td></tr></table>\n\n$\\textcircled{1} 1$ 、2组结果表明 ；由3、4组结果可知青蒿素对仓鼠细胞线粒体膜电位无明显影响．据此可以得出的结论是\n\n$\\textcircled{2}$ 将实验中仓鼠细胞的线粒体替换为 —，能为临床应用青蒿素治疗疟疾提供直接的细胞生物学实验证据.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 青蒿素能显著降低疟原虫线粒体膜电位 青蒿素对线粒体膜电位的影响存在物种间差异 $\\textcircled{2}$ 人体细胞的线粒体",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  }
+ ]
+}

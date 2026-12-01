@@ -1,0 +1,3222 @@
+[
+    {
+        "type": "text",
+        "text": "2019年普通等学校招全国统考试（北京卷）",
+        "text_level": 1,
+        "bbox": [
+            190,
+            100,
+            783,
+            124
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "理科综合",
+        "text_level": 1,
+        "bbox": [
+            435,
+            141,
+            585,
+            171
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共16页，共300分。考试时长150分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            138,
+            183,
+            850,
+            216
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可能用到的相对原子质量：H1 C12 N14 016第一部分（选择题共120分）",
+        "bbox": [
+            172,
+            220,
+            603,
+            254
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共20小题，每小题6分，共120分。在每小题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            140,
+            256,
+            851,
+            290
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.玉米根尖纵切片经碱性染料染色，用普通光学显微镜观察到的分生区图像如下。",
+        "bbox": [
+            137,
+            294,
+            779,
+            310
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/45723810a2012974e1a1bdc64c76084d679a262c9ae545c9e5df2e8bb388bbad.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            309,
+            315,
+            670,
+            475
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "对此图像的观察与分析，错误的是",
+        "bbox": [
+            140,
+            479,
+            409,
+            496
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. 先用低倍镜再换倍镜观察符合操作规范可观察到箭头所指细胞的细胞核和细胞壁C. 在图像中可观察到处于分裂期前期的细胞D. 细胞不同结构成分与该染料结合能力不同",
+        "bbox": [
+            137,
+            503,
+            511,
+            587
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.为探究运动对海马脑区发育和学习记忆能力的影响，研究者将实验动物分为运动组和对照组，运动组每天进行适量的有氧运动（跑步/游泳）。数周后，研究人员发现运动组海马脑区发育水平比对照组提高了1．5倍，靠学习记忆找到特定目标的时间缩短了约40%。根据该研究结果可得出",
+        "bbox": [
+            137,
+            614,
+            861,
+            697
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. 有氧运动不利于海马脑区的发育B. 规律且适量的运动促进学习记忆C. 有氧运动会减少神经元间的联系D. 不运动利于海马脑区神经元兴奋",
+        "bbox": [
+            138,
+            703,
+            438,
+            787
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.筛选淀粉分解菌需使用以淀粉为唯一碳源的培养基。接种培养后，若细菌能分解淀粉，培养平板经稀碘液处理，会出现以菌落为中心的透明圈（如图)，实验结果见下表。",
+        "bbox": [
+            138,
+            815,
+            861,
+            854
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            798,
+            93
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-1-页共20页",
+        "bbox": [
+            244,
+            910,
+            755,
+            942
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e0104d69bdd11ecc31cefd745939be87f4984644c85716d9f16e4ace170d5d1e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            144,
+            115,
+            320,
+            196
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/c9ecc55fd73ba4e5e8e648fc052bded0cd818b23a6641c06a5de855e7e624cf3.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>菌种</td><td rowspan=1 colspan=1>菌落直径：C(mm)</td><td rowspan=1 colspan=1>透明圈直径：H(mm)</td><td rowspan=1 colspan=1>HC</td></tr><tr><td rowspan=1 colspan=1>细菌I</td><td rowspan=1 colspan=1>5.1</td><td rowspan=1 colspan=1>11.2</td><td rowspan=1 colspan=1>2.2</td></tr><tr><td rowspan=1 colspan=1>细菌Ⅱ</td><td rowspan=1 colspan=1>8.1</td><td rowspan=1 colspan=1>13.0</td><td rowspan=1 colspan=1>1.6</td></tr></table>",
+        "bbox": [
+            142,
+            233,
+            650,
+            325
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "有关本实验的叙述，错误的是",
+        "bbox": [
+            140,
+            335,
+            375,
+            352
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. 培养基除淀粉外还含有氮源等其他营养物质筛选分解淀粉的细菌时，菌液应稀释后涂布C. 以上两种细菌均不能将淀粉酶分泌至细胞外D. H/C值反映了两种细菌分解淀粉能力的差异",
+        "bbox": [
+            137,
+            360,
+            527,
+            442
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4.甲、乙是严重危害某二倍体观赏植物的病害。研究者先分别获得抗甲、乙的转基因植株，再将二者杂交后得到F，结合单倍体育种技术，培育出同时抗甲、乙的植物新品种。以下对相关操作及结果的叙述，错误的是",
+        "bbox": [
+            137,
+            471,
+            855,
+            530
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. 将含有目的基因和标记基因的载体导入受体细胞B. 通过接种病原体对转基因的植株进行抗病性鉴定C. 调整培养基中植物激素比例获得F1花粉再生植株D. 经花粉离体培养获得的若干再生植株均为二倍体",
+        "bbox": [
+            137,
+            537,
+            562,
+            621
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5.为减少某自然水体中N、P含量过高给水生生态系统带来的不良影响，环保工作者拟利用当地原有水生植物净化水体。选择其中3种植物分别置于试验池中，90天后测定它们吸收N、P的量，结果见下表。",
+        "bbox": [
+            138,
+            648,
+            862,
+            709
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/88b796d92063491dcfb66048fedb1cfbe8d8882f6c9d2525d96f4063921a7501.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>植物种类</td><td rowspan=1 colspan=1>单位水体面积N吸收量(g/m²)</td><td rowspan=1 colspan=1>单位水体面积P吸收量(g/m)</td></tr><tr><td rowspan=1 colspan=1>浮水植物a</td><td rowspan=1 colspan=1>22.30</td><td rowspan=1 colspan=1>1.70</td></tr><tr><td rowspan=1 colspan=1>浮水植物b</td><td rowspan=1 colspan=1>8.51</td><td rowspan=1 colspan=1>0.72</td></tr><tr><td rowspan=1 colspan=1>沉水植物c</td><td rowspan=1 colspan=1>14.61</td><td rowspan=1 colspan=1>2.22</td></tr></table>",
+        "bbox": [
+            144,
+            716,
+            862,
+            802
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "结合表中数据，为达到降低该自然水体中N、P的最佳效果，推断应投放的两种植物及对该水体的生态影响是",
+        "bbox": [
+            140,
+            808,
+            850,
+            845
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. 植物a和b，群落的水平结构将保持不变B. 植物a和b，导致该水体中的食物链缩短",
+        "bbox": [
+            138,
+            853,
+            492,
+            891
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第-2-页共20页",
+        "bbox": [
+            427,
+            927,
+            575,
+            941
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            137,
+            48,
+            800,
+            93
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789",
+        "bbox": [
+            244,
+            910,
+            755,
+            925
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "C. 植物a和c，这两种植物种群密度会增加D. 植物a和c，群落中能量流动方向将改变",
+        "bbox": [
+            138,
+            96,
+            492,
+            134
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "6.下列我国科研成果所涉及材料中，主要成分为同主族元素形成的无机非金属材料的是",
+        "bbox": [
+            137,
+            141,
+            816,
+            157
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.4.03米大口径碳化硅反射镜 ",
+        "bbox": [
+            138,
+            163,
+            379,
+            179
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            138,
+            196,
+            370,
+            258
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "B.2022年冬奥会聚氨酯速滑服",
+        "bbox": [
+            138,
+            277,
+            379,
+            294
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/69cc4c18bfc763176ef0fc6c10a696881561d36dbf22a42fbf8c9b4c6a96bd5d.jpg",
+        "image_caption": [
+            "$\\mathbb { C } .$ 能屏蔽电磁波的碳包覆银纳米线"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            157,
+            304,
+            327,
+            441
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "M ",
+        "bbox": [
+            150,
+            483,
+            311,
+            608
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "D.“玉兔二号”钛合金筛选网轮 ",
+        "bbox": [
+            138,
+            618,
+            394,
+            635
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "O ",
+        "bbox": [
+            159,
+            660,
+            344,
+            798
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "$^ { 7 , }$ 下列示意图与化学用语表述内容不相符的是（水合离子用相应离子符号表示）",
+        "bbox": [
+            138,
+            806,
+            755,
+            824
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/02a456bca201b44daef691b893ad904b132d1f54671f68606b0a0e49f0a9c9b0.jpg",
+        "text": "$$\n\\mathrm { A } , \\ N a C l = N a ^ { \\ast } + C l ^ { - }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            138,
+            838,
+            311,
+            855
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            800,
+            91
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第-3-页共20页",
+        "bbox": [
+            427,
+            927,
+            574,
+            941
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789",
+        "bbox": [
+            244,
+            910,
+            753,
+            925
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/d763da2c7af3510a3e2511219fdd4ce9842ee56532de278cf309f96a1535ea0a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            140,
+            95,
+            427,
+            370
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "B. $C u C l _ { 2 } = C u ^ { 2 + } + 2 C l ^ { - }$ ",
+        "bbox": [
+            138,
+            380,
+            331,
+            401
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/c3616e7d9c82af9974ec38968a37f74eb901252e1d37711d23d31a4941a62669.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            146,
+            414,
+            459,
+            625
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "电解CuCl2溶液 ",
+        "bbox": [
+            172,
+            647,
+            437,
+            678
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "C.CHCOOHCHCOO-+H+ ",
+        "bbox": [
+            137,
+            695,
+            422,
+            718
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-4-页共20页",
+        "bbox": [
+            244,
+            909,
+            757,
+            941
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网 www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            798,
+            93
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "86 醋酸 8 ",
+        "bbox": [
+            155,
+            142,
+            481,
+            297
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "CH₂COOH在水中电离 ",
+        "text_level": 1,
+        "bbox": [
+            155,
+            315,
+            479,
+            344
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "D.H,(g)+C1,(g)=2HC(g) ∆H =−183k/·mol\\~1 ",
+        "bbox": [
+            138,
+            363,
+            346,
+            401
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "436kJ·mol 断裂 键 + 中间 假想能量 CI 断裂 键 物质  \n243kJ·mol 能量H431kJ-mol 431kJ-mol-1能量 能量",
+        "bbox": [
+            144,
+            416,
+            457,
+            585
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\mathrm { H } _ { 2 }$ 与 $\\mathbf { C l } _ { 2 }$ 反应能量变化",
+        "text_level": 1,
+        "bbox": [
+            157,
+            602,
+            461,
+            629
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "8.2019年是元素周期表发表150周年，期间科学家为完善周期表做出了不懈努力。中国科学院院士张青莲教授曾主持测定了铟（ $_ { 4 9 } I n$ ）等9种元素相对原子质量的新值，被采用为国际新标准。铟与铷 $( _ { _ { 3 7 } R b }$ ）同周期。下列说法不正确的是",
+        "bbox": [
+            137,
+            655,
+            862,
+            739
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A.In是第五周期第 $I I A$ 族元素B. $^ { 1 1 5 } _ { 4 9 } I n$ 的中数与电数的差值为 $^ { 1 7 }$ iC.原子半径： $I n > A l$ D.碱性： $I n ( O H ) _ { 3 } > R b O H$ ",
+        "bbox": [
+            137,
+            752,
+            438,
+            858
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-5-页共20页",
+        "bbox": [
+            242,
+            909,
+            757,
+            942
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            501,
+            77,
+            792,
+            91
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com",
+        "bbox": [
+            138,
+            48,
+            301,
+            91
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "9.交联聚合物P的结构段如右图所示。下列说法不正确的是（图中表示链延长）",
+        "bbox": [
+            131,
+            121,
+            816,
+            141
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "wx--x-Y-x-Y-x-Ym wx-y-x-Y-x-y-x-ym + wx-Y-x-Y-x-Y-x-Ym s -O-CH₂-CH-CH-0- X为 Y为 ",
+        "bbox": [
+            164,
+            159,
+            464,
+            365
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.聚合物P中有酯基，能水解  \nB.聚合物P的合成反应为缩聚反应  \nC.聚合物P的原料之一丙三醇可由油脂水解获得  \nD.邻苯二甲酸和乙二醇在聚合过程中也可形成类似聚合物P的交联结构",
+        "bbox": [
+            137,
+            377,
+            694,
+            461
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "10.下列除杂试剂选用正确且除杂过程不涉及氧化还原反应的是",
+        "bbox": [
+            138,
+            487,
+            629,
+            504
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/68ff32eaad1a27fa85357bb07e85dde8b271b197aaa73e9a3cc034cdf715f993.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>电</td><td rowspan=1 colspan=1>物质（括号内为杂志）</td><td rowspan=1 colspan=1>除杂试剂</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>FeCl_溶液（FeCl）</td><td rowspan=1 colspan=1>Fe粉</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>NaC1溶液（MgCl2)</td><td rowspan=1 colspan=1>NaOH溶液、稀HCI</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>C1₂(HC1)</td><td rowspan=1 colspan=1>H₂O、浓H₂SO</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>NO（NO2)</td><td rowspan=1 colspan=1>H2O、无水CaCl_</td></tr></table>",
+        "bbox": [
+            144,
+            513,
+            838,
+            686
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "11.探究草酸 $\\mathrm { ~ ( ~ H ~ } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ )性质，进行如下实验。（已知：室温下，0.1mol· $\\mathrm { L } ^ { \\mathrm { - 1 } } \\mathrm { H } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ 的pH=1.3)",
+        "bbox": [
+            138,
+            727,
+            859,
+            745
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-6-页共20页",
+        "bbox": [
+            244,
+            909,
+            757,
+            941
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            801,
+            93
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/d62918ab1e2e347bce048a98818281037abcc4da87d7fa5de9c457930a0db1cb.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>实验</td><td rowspan=1 colspan=1>装置</td><td rowspan=1 colspan=1>试剂a</td><td rowspan=1 colspan=1>现象</td></tr><tr><td rowspan=1 colspan=1>①</td><td rowspan=1 colspan=1>一草酸</td><td rowspan=1 colspan=1>Ca(OH)2溶液（含酚酞）</td><td rowspan=1 colspan=1>溶液褪色，产生白色沉淀</td></tr><tr><td rowspan=1 colspan=1>②</td><td rowspan=3 colspan=1>试剂a</td><td rowspan=1 colspan=1>少量NaHCO溶液</td><td rowspan=1 colspan=1>产生气泡</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>酸性KMnO溶液</td><td rowspan=1 colspan=1>紫色溶液褪色</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>C2H,OH和浓硫酸</td><td rowspan=1 colspan=1>加热后产生有香味物质</td></tr></table>",
+        "bbox": [
+            144,
+            98,
+            840,
+            309
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "由上述实验所得草酸性质所对应的方程式不正确的是",
+        "bbox": [
+            138,
+            338,
+            551,
+            356
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A. $\\mathrm { ~ H ~ } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ 有酸性， $\\mathrm { C a ( O H ) _ { 2 } + H _ { 2 } C _ { 2 } O _ { 4 } = C a C _ { 2 } O _ { 4 } \\downarrow + 2 H _ { 2 } O }$ B.酸性： $\\mathrm { H _ { 2 } C _ { 2 } O _ { 4 } ^ { - } \\mathrm { \\Delta ^ { - } H _ { 2 } C O _ { 3 } ^ { - } } , \\Delta \\mathrm { N a H C O _ { 3 } ^ { + } H _ { 2 } C _ { 2 } O _ { 4 } ^ { - } \\mathrm { = N a H C _ { 2 } O _ { 4 } ^ { + } C O _ { 2 } ^ { + } H _ { 2 } O } } }$ C. $\\mathrm { ~ H ~ } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ 有还原性， $2 \\mathrm { M n O _ { 4 } ^ { - } } + 5 \\mathrm { C _ { 2 } O _ { 4 } ^ { 2 * } } + 1 6 \\mathrm { H } ^ { - } { = } 2 \\mathrm { M n ^ { 2 + } } + 1 0 \\mathrm { C O _ { 2 } ^ { \\prime } } \\uparrow + 8 \\mathrm { H _ { 2 } O }$ D. $\\mathrm { ~ H ~ } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ 可发生酯化反应，HOOCCOOH+2CH_OH CHOOCCOOCH+2H0",
+        "bbox": [
+            137,
+            368,
+            800,
+            503
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "12.实验测得0.5mol·L'CHCOONa溶液、 $0 . 5 \\mathrm { m o l } \\cdot \\mathrm { L } ^ { - 1 } \\mathrm { C u } \\mathrm { S o } _ { 4 }$ 溶液以及 $_ { \\textrm { H } , \\textrm { O } }$ 的pH随温度变化的曲线如图所示。下列说法正确的是",
+        "bbox": [
+            138,
+            517,
+            861,
+            566
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A.随温度升高，纯水中 $c ( \\mathrm { H } ^ { \\dag } ) > c ( \\mathrm { O H } ^ { \\dag } )$ id  \nB.随温度升高， $\\mathrm { C H } _ { 3 } \\mathrm { C O O N a }$ 的溶液的 $c ( \\mathrm { O H } ^ { * }$ )减小  \nC.随温度升高，CuSO的溶液的pH变化是 $K _ { * }$ 改变与解  \n平衡移动共同作用的结果  \nD.随水温升高，CHCOONa溶液和CuSO溶液的pH均  \n降低，是因为 $\\mathbf { C H _ { 3 } C O O }$ 、 $\\mathrm { { C u } } ^ { 2 + }$ 水解平衡移动方向不同",
+        "bbox": [
+            137,
+            579,
+            612,
+            768
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/8eb245c7d4a6aff6a41ccfea7b12dbfd6286f48719cfd6118440d52a1a79ff31.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            622,
+            600,
+            896,
+            800
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "13．一列简谐横波某时刻的波形如图所示，比较介质中的三个质点A.B.c，则",
+        "bbox": [
+            137,
+            823,
+            737,
+            840
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A.此刻a的加速度最小B.此刻b的速度最小",
+        "bbox": [
+            138,
+            867,
+            320,
+            905
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/3da36cd0ade7db943609ae5499db7c275b9bd5409a101d016c326a602af2dfdf.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            666,
+            846,
+            874,
+            933
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com",
+        "bbox": [
+            138,
+            48,
+            301,
+            90
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "www.zzstep.com 共同分享智慧的结品共同创造丰硕的成果",
+        "bbox": [
+            348,
+            77,
+            792,
+            91
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层",
+        "bbox": [
+            244,
+            910,
+            585,
+            925
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第-7-页共20页",
+        "bbox": [
+            427,
+            927,
+            577,
+            941
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "C.若波沿x轴正方向传播，此刻b向y轴正方向运动D.若波沿x轴负方向传播，a比c先回到平衡位置",
+        "bbox": [
+            137,
+            96,
+            533,
+            134
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "14.利用图1所示的装置（示意图），观察光的干涉、衍射现象，在光屏上得到如图2中甲和乙两种图样。下列关于P处放置的光学元件说法正确的是",
+        "bbox": [
+            138,
+            162,
+            851,
+            201
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A.甲对应单缝，乙对应双缝 B.甲对应双缝，乙对应单缝 C.都是单缝，甲对应的缝宽较大 D．都是双缝，甲对应的双缝间距较大 ",
+        "bbox": [
+            138,
+            230,
+            435,
+            313
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "15.下列说法正确的是",
+        "bbox": [
+            140,
+            342,
+            320,
+            356
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A.温度标志着物体内大量分子热运动的剧烈程度B．内能是物体中所有分子热运动所具有的动能的总和C.气体压强仅与气体分子的平均动能有关D.气体膨胀对外做功且温度降低，分子的平均动能可能不变",
+        "bbox": [
+            138,
+            363,
+            616,
+            445
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/7c431dd568dfc7a187b2a5f4006f6e8b23990df715cb09e90204a67c04e803d3.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            651,
+            207,
+            872,
+            327
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "16.如图所示，正方形区域内存在垂直纸面的匀强磁场。一带电粒子垂直磁场边界从a点射入，从b点射出。下列说法正确的是",
+        "bbox": [
+            138,
+            474,
+            855,
+            512
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A.粒子带正电  \nB.粒子在b点速率大于在a点速率  \nC.若仅减小磁感应强度，则粒子可能从b点右侧射出D．若仅减小入射速率，则粒子在磁场中运动时间变短",
+        "bbox": [
+            137,
+            520,
+            561,
+            602
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "b ",
+        "bbox": [
+            677,
+            551,
+            857,
+            671
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "17.如图所示，A.b两点位于以负点电荷-Q（Q0）为球心的球面上，c点在球面外，则",
+        "bbox": [
+            138,
+            764,
+            585,
+            802
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A.a点场强的大小比b点大B.b点场强的大小比c点小C.a点电势比b点高",
+        "bbox": [
+            137,
+            830,
+            350,
+            892
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/7c8eb9eebd652417b5901c6b3920e03db9a23a967058562f3c06a38e381df2d2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            638,
+            781,
+            838,
+            895
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            798,
+            91
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-8-页共20页",
+        "bbox": [
+            240,
+            909,
+            759,
+            942
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "D.b点电势比c点低 ",
+        "bbox": [
+            138,
+            96,
+            294,
+            112
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "18．2019年5月17日，我国成功发射第45颗北斗导航卫星，该卫星属于地球静止轨道卫星（同步卫星）。该卫星",
+        "bbox": [
+            137,
+            140,
+            859,
+            179
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A.入轨后可以位于北京正上方B.入轨后的速度大于第一宇宙速度C.发射速度大于第二宇宙速度D．若发射到近地圆轨道所需能量较少",
+        "bbox": [
+            138,
+            207,
+            435,
+            290
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "19.光电管是一种利用光照射产生电流的装置，当入射光照在管中金属板上时，可能形成光电流。表中给出了6次实验的结果。",
+        "bbox": [
+            140,
+            318,
+            850,
+            357
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/9a9f8004e08015e892062f9465cf79c22a038eb84798fcafc61b6ecc719f173d.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>组</td><td rowspan=1 colspan=1>次</td><td rowspan=1 colspan=1>入射光子的能量/eV</td><td rowspan=1 colspan=1>相对光强</td><td rowspan=1 colspan=1>光电流大小/mA</td><td rowspan=1 colspan=1>逸出光电子的最大动能/eV</td></tr><tr><td rowspan=1 colspan=1>第一组</td><td rowspan=1 colspan=1>123</td><td rowspan=1 colspan=1>4.04.04.0</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>2943-60</td><td rowspan=1 colspan=1>0.90.90.9</td></tr><tr><td rowspan=1 colspan=1>第二组</td><td rowspan=1 colspan=1>456</td><td rowspan=1 colspan=1>6.06.06.0</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>274055</td><td rowspan=1 colspan=1>2.92.92.9</td></tr></table>",
+        "bbox": [
+            166,
+            372,
+            838,
+            532
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "由表中数据得出的论断中不正确的是",
+        "bbox": [
+            140,
+            568,
+            427,
+            587
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A.两组实验采用了不同频率的入射光  \nB.两组实验所用的金属板材质不同  \nC．若入射光子的能量为5.0eV，逸出光电子的最大动能为1.9eV  \nD．若入射光子的能量为5.0eV，相对光强越强，光电流越大",
+        "bbox": [
+            137,
+            593,
+            631,
+            676
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "20.国际单位制（缩写SI）定义了米（m）、秒（s）等7个基本单位，其他单位均可由物理关系导出。例如，由m和s可以导出速度单位m·。历史上，曾用“米原器”定义米，用平均太阳日定义秒。但是，以实物或其运动来定义基本单位会受到环境和测量方式等因素的影响，而采用物理常量来定义则可避免这种困扰。1967年用铯-133原子基态的两个超精细能级间跃迁辐射的频率△v=9192631770Hz定义s；1983年用真空中的光速 $c =$ 299792 $4 5 8  { \\mathrm { ~ \\textrm ~ { ~ ~ } ~ } }  { \\mathrm { m } }$ s²定义m2018年第26届国际计量大会决定，7个基本单位全部用基本物理常量来定义（对应关系如图，例如，s对应△，m对应c）新SI自2019年5月20日（国际计量日）正式实施，这将对科学和技术发展产深远影响。下列选项不正确的是",
+        "bbox": [
+            138,
+            703,
+            861,
+            876
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            805,
+            93
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-9-页共20页",
+        "bbox": [
+            242,
+            910,
+            755,
+            942
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/09d718d862f73394fb1a31449b965c3b4dbfdf0e9662bedcd09403d1ef16532f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            714,
+            3,
+            912,
+            144
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A．7个基本单位全部用物理常量定义，保证了基本单位的稳定性B.用真空中的光速 $c ~ ( \\boldsymbol { \\mathrm { m } } \\cdot \\boldsymbol { \\mathrm { s } } ^ { - 1 } )$ 定义m，因为长度1与速度v存在l=vt，而s已定义C.用基本电荷e（C）定义安培（A），因为电荷量q与电流I存在I=q/t，而s已定义D.因为普朗克常量h（J·s）的单位中没有kg，所以无法用它来定义质量单位",
+        "bbox": [
+            137,
+            117,
+            779,
+            225
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "第二部分（非选择题共180分）",
+        "bbox": [
+            372,
+            229,
+            618,
+            246
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "本部分共11小题，共180分。",
+        "text_level": 1,
+        "bbox": [
+            175,
+            251,
+            409,
+            268
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "21.（18分）",
+        "bbox": [
+            138,
+            275,
+            246,
+            290
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "用如图1所示装置研究平抛运动。将白纸和复写纸对齐重叠并固定在竖直的硬板上。钢球沿斜槽轨道PQ滑下后从Q点飞出，落在水平挡板MV上。由于挡板靠近硬板一侧较低，钢球落在挡板上时，钢球侧面会在白纸上挤压出一个痕迹点。移动挡板，重新释放钢球，如此重复，白纸上将留下一系列痕迹点。",
+        "bbox": [
+            138,
+            296,
+            862,
+            378
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）下列实验条件必须满足的有 ",
+        "bbox": [
+            150,
+            407,
+            488,
+            424
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A.斜槽轨道光滑  \nB.斜槽轨道末段水平  \nC.挡板高度等间距变化  \nD.每次从斜槽上相同的位置无初速度释放钢球",
+        "bbox": [
+            172,
+            429,
+            533,
+            513
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（2）为定量研究，建立以水平方向为 $\\boldsymbol { x }$ 轴、竖直方向为轴的坐标系。",
+        "bbox": [
+            140,
+            519,
+            605,
+            557
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/104c9b327610e9c40669ff0f44b774841a5dc5b175a495b5eb81ad5cd3e6d7a3.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            616,
+            381,
+            877,
+            546
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "a.取平抛运动的起始点为坐标原点，将钢球静置于 $\\theta$ 点，钢球的 （选填“最上端”、“最下端”或者“球心”）对应白纸上的位置即为原点；在确定轴时 （选填“需要”或者“不需要”）y轴与重锤线平行。",
+        "bbox": [
+            170,
+            563,
+            861,
+            625
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "b.若遗漏记录平抛轨迹的起始点，也可按下述方法处理数据：如图2所示，在轨迹上取",
+        "bbox": [
+            172,
+            630,
+            857,
+            646
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A.B.C三点， $\\scriptstyle A B$ 和BC的水平间距相等且均为x，测得AB和BC的竖直间距分别是和,则 \\$\\fac{}\\$ （选(id:)填“大于”、“等于”或者“小于”）。可求得钢球平抛的初速度大小为 （已知当地重力加速度为g，结果用上述字母表示）。",
+        "bbox": [
+            200,
+            652,
+            622,
+            791
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/e00f8546e620527dffd810d0391e417b2eaa5aed8c88562c5d5f06573802f584.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            638,
+            664,
+            853,
+            786
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（3）为了得到平抛物体的运动轨迹，同学们还提出了以下三种方案，其中可行的是 0",
+        "bbox": [
+            142,
+            819,
+            851,
+            836
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A.从细管水平喷出稳定的细水柱，拍摄照片，即可得到平抛运动轨迹B.用频闪照相在同一底片上记录平抛小球在不同时刻的位置，平滑连接各位置，即可得到平抛运动轨迹",
+        "bbox": [
+            138,
+            841,
+            859,
+            903
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结品共同创道",
+        "bbox": [
+            138,
+            47,
+            709,
+            93
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "第-10-页共20页",
+        "bbox": [
+            425,
+            927,
+            577,
+            941
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789",
+        "bbox": [
+            244,
+            910,
+            755,
+            926
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "C.将铅笔垂直于竖直的白纸板放置，笔尖紧靠白纸板，铅笔以一定初速度水平抛出，将会在白纸上留下笔尖的平抛运动轨迹",
+        "bbox": [
+            138,
+            95,
+            859,
+            134
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（4）伽利略曾研究过平抛运动，他推断：从同一炮台水平发射的炮弹，如果不受空气阻力，不论它们能射多远，在空中飞行的时间都一样。这实际上揭示了平抛物体",
+        "bbox": [
+            138,
+            141,
+            853,
+            179
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "A.在水平方向上做匀速直线运动B.在竖直方向上做自由落体运动C.在下落过程中机械能守恒",
+        "bbox": [
+            137,
+            184,
+            392,
+            246
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（5）牛顿设想，把物体从高山上水平抛出，速度一次比一次大，落地点就一次比一次远，如果速度足够大，物体就不再落回地面，它将绕地球运动，成为人造地球卫星。",
+        "bbox": [
+            140,
+            252,
+            857,
+            290
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "同样是受地球引力，随着抛出速度增大，物体会从做平抛运动逐渐变为做圆周运动，请分析原因。",
+        "bbox": [
+            138,
+            296,
+            859,
+            334
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "22.（16分）",
+        "bbox": [
+            138,
+            342,
+            246,
+            356
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "如图所示，垂直于纸面的匀强磁场磁感应强度为B.纸面内有一正方形均匀金属线框abcd，其边长为L，总电阻为R，ad边与磁场边界平行。从ad边刚进入磁场直至 $b c$ 边刚要进入的过程中，线框在向左的拉力作用下以速度v匀速运动，求：",
+        "bbox": [
+            140,
+            363,
+            859,
+            424
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/623581ee33b3c4930d7efffb576167b674518a3bd22dba9f7e293108b2c34146.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            179,
+            439,
+            357,
+            522
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）感应电动势的大小；(2)拉力做功的功率P；(3)ab边产生的焦耳热 $Q _ { \\circ }$ ",
+        "bbox": [
+            177,
+            541,
+            375,
+            602
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "23.（18分）",
+        "bbox": [
+            138,
+            609,
+            246,
+            625
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "电容器作为储能器件，在生产生活中有广泛的应用。对给定电容值为 $c$ 的电容器充电，无论采用何种充电方式，其两极间的电势差 $\\boldsymbol { u }$ 随电荷量 $q$ 的变化图像都相同。",
+        "bbox": [
+            142,
+            630,
+            846,
+            669
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(1）请在图1中画出上述 ${ \\boldsymbol { U } } ^ { - } { \\boldsymbol { q } }$ 图像。类比直线运动中由 $\\nu - \\tau$ 图像求位移的方法，求两极间电压为U时电容器所储存的电能。",
+        "bbox": [
+            142,
+            697,
+            670,
+            735
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(2)在如图2所示的充电电路中，R表示电阻， $E$ 表示电源（忽略内阻）。通过改变电路中元件的参数对同一电容器进行两次充电，对应的(id $q - t$ 曲线如图3中①②所示。",
+        "bbox": [
+            142,
+            741,
+            670,
+            803
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/2fb526a00da35a57548ca2ef4a10fea724347783121b611429bd62172992eb21.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            681,
+            686,
+            870,
+            775
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "a. $\\textcircled{1}$ ②两条曲线不同是 （选填E或R）的改变造成的：",
+        "bbox": [
+            137,
+            875,
+            661,
+            892
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网 www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            809,
+            91
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第-11-页共20页",
+        "bbox": [
+            425,
+            927,
+            575,
+            941
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789",
+        "bbox": [
+            244,
+            910,
+            755,
+            925
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "b．电容器有时需要快速充电，有时需要均匀充电。依据a中的结论，说明实现这两种充电方式的途径。",
+        "bbox": [
+            138,
+            95,
+            859,
+            134
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/3c552f74a98cfe865f180f21dd9ec791f666120eff5cf68513060a343561fc86.jpg",
+        "image_caption": [
+            ""
+        ],
+        "image_footnote": [],
+        "bbox": [
+            179,
+            173,
+            479,
+            301
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/aa67fef2f21d53524a5bdd5f065794ddfa7f1d7acf008ad9697ee8f84a4ade96.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            516,
+            175,
+            783,
+            310
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）设想使用理想的“恒流源”替换（2）中电源对电容器充电，可实现电容器电荷量随时间均匀增加。请思考使用“恒流源”和（2）中电源对电容器的充电过程，填写下表（选填“增大”、“减小”或“不变”）。",
+        "bbox": [
+            138,
+            347,
+            861,
+            408
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/225c4367eda3528dfe29bf85fd9791cab1f6e7039a9ae0f288d2e8e9a453cfaf.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>“恒流源”</td><td rowspan=1 colspan=1>(2)中电源</td></tr><tr><td rowspan=1 colspan=1>电源两端电压</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>通过电源的电流</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            150,
+            419,
+            827,
+            513
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "24.（20分）",
+        "bbox": [
+            138,
+            526,
+            238,
+            542
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "雨滴落到地面的速度通常仅为几米每秒，这与雨滴下落过程中受到空气阻力有关。雨滴间无相互作用且雨滴质量不变，重力加速度为 $g _ { \\circ }$ ",
+        "bbox": [
+            140,
+            549,
+            859,
+            587
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）质量为 $\\boldsymbol { \\mathit { m } }$ 的雨滴由静止开始，下落高度 $\\textit { h }$ 时速度为 $u ,$ 求这一过程中克服空气阻力所做的功W。",
+        "bbox": [
+            138,
+            593,
+            859,
+            631
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）将滴看作半径为r的球体，设其竖直落向地的过程中所受空阻 $f = { { k } { { r } ^ { 2 } } } { { \\nu } ^ { 2 } }$ ，其中是雨滴的速度，k是比例系数。",
+        "bbox": [
+            140,
+            646,
+            861,
+            692
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "a.设雨滴的密度为p，推导雨滴下落趋近的最大速度v与半径 ${ r } ^ { * }$ 的关系式;",
+        "bbox": [
+            137,
+            702,
+            716,
+            720
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "b.示意图中画出了半径为r、 $r _ { 2 } ( r _ { 1 } > r _ { 2 } )$ 的雨滴在空气中无初速下落的 $\\nu - t$ 图线，其中 对应半径为的雨滴（选填 $\\textcircled{1}$ 、 $\\textcircled{2}$ )：若不计空气阻力，请在图中画出雨滴无初速下落的 $\\nu { - } t$ 图线。",
+        "bbox": [
+            138,
+            740,
+            592,
+            847
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/1f0cf1ffe4656b434455417a2203ef4b189f16902c59b3462b562247b4ec0be9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            603,
+            737,
+            833,
+            851
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网 www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            47,
+            807,
+            91
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-12-页共20页",
+        "bbox": [
+            242,
+            909,
+            757,
+            942
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）由于大量气体分子在各方向运动的几率相等，其对静止雨滴的作用力为零。将雨滴简化为垂直于运动方向面积为S的圆盘，证明：圆盘以速度v下落时受到的空气阻力 （提示：设单位体积内空气分子数为n，空气分子质里为m)。",
+        "bbox": [
+            155,
+            112,
+            825,
+            129
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/b08c18090f84067926b6699cd9f573705daa8d2b5862746c919f41d8e07ae0f5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            757,
+            140,
+            818,
+            157
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            151,
+            155,
+            850,
+            197
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "25.（16分）抗癌药托瑞米芬的前体K的合成路线如下。",
+        "bbox": [
+            138,
+            247,
+            561,
+            264
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/61f1c8e6db543f9cc85497e1605858505422de5f398cfccf5aabb61f4ec15239.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            144,
+            272,
+            825,
+            391
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "已知：",
+        "bbox": [
+            140,
+            401,
+            188,
+            416
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/ee68ee24011c7a6586211d77bbca2016351aae53e8c9426b4354c3927dbf5766.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            144,
+            428,
+            812,
+            505
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "i，有机物结构可用键线式表示,如(CH₃)₂NCH2CH的键线式为（1）有机物A能与 $\\mathrm { N a } _ { 2 } \\mathrm { C O } _ { 3 }$ 溶液反应产 $\\operatorname { C O } _ { 2 ^ { \\prime } }$ 其钠盐可用于食品防腐。有机物 $B$ 能与 $\\mathrm { N a } _ { 2 } \\mathrm { C O } _ { 3 }$ 溶液反应，但不产生 $\\mathrm { C O } _ { 2 }$ ；B加氢可得环己醇。A和B反应生成C的化学方程式是，反应类型是。",
+        "bbox": [
+            138,
+            538,
+            642,
+            563
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/8000cb3736dfaf73394b159e8e3cac3824804eabb9cdfbf780668366bfc359f8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            640,
+            519,
+            724,
+            551
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            140,
+            600,
+            857,
+            656
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（2）D中含有的官能团：。",
+        "bbox": [
+            150,
+            667,
+            346,
+            684
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（3）E的结构简式为。",
+        "bbox": [
+            150,
+            690,
+            311,
+            706
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（4）F是一种天然香料，经碱性水解、酸化，得G和J。J经还原可转化为G。J的结构简式为。",
+        "bbox": [
+            148,
+            711,
+            850,
+            728
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（5）M是J的同分异构体，符合下列条件的M的结构简式是。$\\textcircled{1}$ 包含2个六元环$\\textcircled{2}$ M可水解，与NaOH溶液共热时，1molM最多消耗2mo1NaOH（6）推测E和G反应得到K的过程中，反应物LiAIH和H2O的作用是。",
+        "bbox": [
+            146,
+            733,
+            700,
+            795
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            148,
+            808,
+            672,
+            826
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（7）由K合成托瑞米芬的过程：",
+        "bbox": [
+            148,
+            838,
+            383,
+            854
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com",
+        "bbox": [
+            138,
+            48,
+            301,
+            91
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "共同分享智慧的结品共同创造丰硕的成果",
+        "bbox": [
+            501,
+            77,
+            792,
+            91
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-13-页共20页",
+        "bbox": [
+            238,
+            910,
+            766,
+            941
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "K -HO N 取反 托托瑞米芬具有反式结构，其结构简式是。",
+        "bbox": [
+            205,
+            110,
+            766,
+            174
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            140,
+            188,
+            451,
+            205
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "26.（12分）化学小组用如下方法测定经处理后的废水中苯酚的含量（废水中不含干扰测定的物质）。",
+        "bbox": [
+            138,
+            228,
+            862,
+            263
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "I、用已准确称量的 $K B r O _ { * }$ 固体配制一定体积的 $a \\mathrm { m o l } \\mathrm { c } \\mathrm { L } ^ { - 1 }$ KBrO标准溶液；ⅡI、取 $\\nu _ { \\mathrm { { r } } } m \\mathrm { { L } }$ 上述溶液，加入过量 $K B r$ ，加 $H _ { \\mathrm { \\Omega } } S O _ { \\varepsilon }$ 酸化，溶液颜色呈棕黄色；Ⅲ、向ⅡI所得溶液中加入 $\\nu _ { _ 2 } m \\mathrm { L }$ 废水  \nIv、 向Ⅲ中加入过量 $\\mathrm { K I }$ ;",
+        "bbox": [
+            138,
+            273,
+            746,
+            393
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "V、用bmolL- $\\mathrm { N a } _ { 2 } S _ { 2 } O _ { 3 }$ 标准溶液滴定V中溶液至浅黄时，滴加2滴淀粉溶液，继续滴定至终点，共消耗 $\\mathrm { N a } _ { _ 2 } S _ { _ 2 } O _ { _ 3 }$ 溶液mL。",
+        "bbox": [
+            138,
+            403,
+            859,
+            461
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "已知： $I _ { z } + 2 \\mathrm { N a } _ { z } S _ { z } O _ { 3 } = 2 N a I + \\mathrm { N a } _ { z } S _ { 4 } O _ { 6 }$ i$\\mathrm { N a } _ { _ 2 } S _ { _ 2 } O _ { _ 3 }$ 和 $\\mathrm { N a } _ { _ 2 } S _ { _ 4 } O _ { \\delta }$ 溶液颜色均为无色（1）1中配制溶液用到的玻璃仪器有烧杯、玻璃棒、胶头滴管和（2）Ⅱ中发生反应的离子方程式是 0（3）Ⅲ中发生反应的化学方程式是（4）V中加 $K I$ 前，溶液颜色须为黄色，原因是（5）KI与 $K B r O _ { 3 }$ 物质的量关系为 $n ( K I ) { \\geq } 6 n ( K B r O _ { 3 } )$ 时，KI一定过量，理由是_",
+        "bbox": [
+            138,
+            474,
+            512,
+            534
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            150,
+            563,
+            716,
+            580
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            151,
+            587,
+            487,
+            602
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            151,
+            609,
+            485,
+            625
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            148,
+            630,
+            583,
+            646
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            142,
+            659,
+            851,
+            677
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（6） $V$ 中滴定至终点的现象是 。",
+        "bbox": [
+            150,
+            688,
+            466,
+            703
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（7）废水中苯酚的含量为 $g { \\bullet } { \\cal L } ^ { - 1 }$ （苯酚摩尔质量：94gmol²)",
+        "bbox": [
+            148,
+            714,
+            725,
+            733
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（8）由于Br2具有 性质，ⅡI～IⅣV中反应须在密闭容器中进行，否则会造成测定结果偏高。",
+        "bbox": [
+            140,
+            750,
+            861,
+            796
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "27.（14分）氢能源是最具有应用前景的能源之一，高纯氢的制备是目前的研究热点。",
+        "bbox": [
+            142,
+            836,
+            798,
+            851
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（1）甲烷水蒸气催化重整是制高纯氢的方法之一。",
+        "bbox": [
+            162,
+            855,
+            553,
+            871
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 反应器中初始反应的生成物为 $\\mathbf { H } _ { \\mathbf { \\Phi } _ { 2 } } \\mathcal { \\hat { H } } \\mathbf { \\Phi } \\mathbf { C } \\mathbf { O } _ { \\mathbf { \\Phi } _ { 2 } }$ ，其物质的量之比为4：1，甲烷和水蒸气反应的",
+        "bbox": [
+            151,
+            880,
+            861,
+            899
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "第-14-页共20页",
+        "bbox": [
+            425,
+            927,
+            577,
+            941
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结品共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            796,
+            93
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789",
+        "bbox": [
+            246,
+            910,
+            755,
+            925
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "方程式是",
+        "bbox": [
+            140,
+            95,
+            275,
+            110
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "②已知反应器中还存在如下反应：",
+        "bbox": [
+            155,
+            112,
+            416,
+            129
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "i. ",
+        "bbox": [
+            120,
+            141,
+            138,
+            154
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            177,
+            176,
+            222,
+            195
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "CH(g)+H₂O(g)=CO(g)+3H2(g) ",
+        "bbox": [
+            594,
+            140,
+            837,
+            158
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "ii. ",
+        "bbox": [
+            112,
+            213,
+            138,
+            230
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "CO(g)+H,O(g)=CO2(g)+H(g) ",
+        "bbox": [
+            596,
+            214,
+            820,
+            233
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "△H_₂\\$ iii. ",
+        "bbox": [
+            177,
+            249,
+            225,
+            271
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            103,
+            288,
+            138,
+            304
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "CH4(g)=C(s)+2H₂(g) △H₃ • ",
+        "bbox": [
+            596,
+            287,
+            842,
+            306
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Ⅲ为积碳反应，利用 △H1和 △H2\\$ 计算 △H₃时，还需要利用_ 反应的 $\\mathbf { \\Delta } \\mathbb { H }$ 。",
+        "bbox": [
+            138,
+            327,
+            864,
+            357
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3}$ 反应物投料比采用 $n ( \\mathrm { H } , \\mathrm { O } ) ; n ( \\mathrm { C H } _ { 4 } ) = 4 : 1$ ，大于初始反应的化学计量数之比，目的是（选填字母序号）",
+        "bbox": [
+            138,
+            378,
+            861,
+            425
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "a.促进CH转化b.促进CO转化为 $\\mathrm { C O } _ { 2 }$ c.减少积碳生成",
+        "bbox": [
+            142,
+            435,
+            292,
+            454
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            142,
+            474,
+            342,
+            494
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            142,
+            501,
+            287,
+            519
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{4}$ CaO可以去除 $\\mathrm { C O } _ { 2 }$ 。 $\\mathrm { H } _ { 2 }$ 体积分数和CaO消耗率随时间变化关系如下图所示。",
+        "bbox": [
+            138,
+            529,
+            779,
+            549
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "0 100 200 1/min ",
+        "bbox": [
+            144,
+            560,
+            446,
+            703
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "从时开始， $\\mathrm { H } _ { 2 }$ 体积分数显著降低，单位时间CaO消耗率_ （填“升高”“降低”或“不变”）。此时CaO消耗率约为 $3 5 \\%$ ，但已失效，结合化学方程式解释原因：",
+        "bbox": [
+            138,
+            714,
+            862,
+            769
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-15-页共20页",
+        "bbox": [
+            244,
+            909,
+            757,
+            941
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            800,
+            93
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（2）可利太阳能光伏电池电解制纯氢，作示意图如下。通过控制开关连接 $K _ { r }$ 或 $\\mathbf { K } _ { z }$ ",
+        "bbox": [
+            140,
+            103,
+            857,
+            120
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/484ad7035cd87356e4e1afb40981f265333b13fd990af9195d4e6217ef391af1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            338,
+            152,
+            616,
+            325
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "可交替得到H和 $\\mathbf { O } _ { 2 }$ 20$\\textcircled{1}$ 制H时，连接_ 口产生H_的电极方程式是_",
+        "bbox": [
+            140,
+            328,
+            316,
+            348
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            138,
+            360,
+            416,
+            418
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "②改变开关连接方式，可得 $\\mathrm { O } _ { 2 }$ 2°",
+        "bbox": [
+            138,
+            437,
+            392,
+            456
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3}$ 结合 $\\textcircled{1}$ 和②中电极3的电极反应式，说明电极3的作用： 0",
+        "bbox": [
+            140,
+            465,
+            662,
+            482
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "28.（16分）化学小组实验探究 $\\mathrm { S O } _ { 2 }$ 与AgNO2溶液的反应。",
+        "bbox": [
+            138,
+            511,
+            600,
+            529
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（1）实验一：用如下装置（夹持、加热仪器略）制备 $\\mathbf { S O } _ { 2 }$ ，将足量SO_通入AgNO₂溶液中，迅速反应，得到无色溶液A和白色沉淀B。",
+        "bbox": [
+            138,
+            546,
+            850,
+            595
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/e4d3f1a45166266d51b168203831ed6cf7a6ba5bf22542f917248ac4e68995d6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            166,
+            605,
+            807,
+            736
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "①浓 $\\mathbf { H } _ { 2 } \\mathbf { S O } _ { 4 }$ 与Cu反应的化学方程式是$\\textcircled { 2 }$ 试剂a是。",
+        "bbox": [
+            174,
+            754,
+            477,
+            803
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（2）对体系中有关物质性质分析得出：沉淀B可能为 $\\mathrm { A g } _ { i } \\mathrm { S O } _ { 3 }$ 、 $\\mathrm { { A g } _ { 2 } \\mathrm { { S O } _ { 4 } } }$ 或二者混合物。",
+        "bbox": [
+            140,
+            813,
+            811,
+            833
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（资料：Ag₂SO微溶于水； $\\mathrm { A g } _ { 2 } \\mathrm { S O } _ { 3 }$ 难溶于水）",
+        "bbox": [
+            146,
+            851,
+            511,
+            871
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "实验二：验证B的成分 ",
+        "bbox": [
+            138,
+            882,
+            320,
+            899
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            805,
+            93
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "第-16-页共20页",
+        "bbox": [
+            425,
+            927,
+            575,
+            941
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789",
+        "bbox": [
+            244,
+            910,
+            755,
+            925
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "滤液E 沉淀B_6molL·氨水溶液C过量Ba(NO)，溶液，沉淀D_i洗涤于净 ii.过量稀盐酸 →沉淀F ",
+        "bbox": [
+            148,
+            100,
+            796,
+            158
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "$\\Phi$ 写出AgNO,溶于氨水的离子方程式：。  \n$\\textcircled { 2 }$ 加入盐酸后沉淀D大部分溶解，剩余少量沉淀F。推断D中主要是 $\\mathrm { B a S O } _ { 3 }$ ，进而推断B中含有 $_ { \\mathrm { A g , S O _ { 3 } } }$ 。向滤液E中加入一种试剂，可进一步证实B中含有 $_ { \\mathrm { A g , S O _ { 3 } } }$ 。所用试剂及现象是。",
+        "bbox": [
+            172,
+            176,
+            859,
+            297
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（3）根据沉淀F的存在，推测 ${ \\mathrm { s o } } _ { \\ast } ^ { 2 }$ 的产生有两个途径：",
+        "bbox": [
+            146,
+            309,
+            566,
+            326
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "途径1：实验一中，SO2在AgNO₂溶液中被氧化生成 $\\mathrm { A g } _ { 2 } \\mathrm { S O } _ { 4 }$ ，随沉淀B进入D。",
+        "bbox": [
+            142,
+            347,
+            746,
+            365
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "途径2：实验二中， $\\mathrm { { s o } } _ { \\cdot } ^ { 2 \\cdot }$ 被氧化为sO2进入D。",
+        "bbox": [
+            138,
+            384,
+            494,
+            401
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "实验三：探究 $\\mathrm { S O } _ { \\ast } ^ { 2 }$ 的产生途径",
+        "bbox": [
+            140,
+            420,
+            375,
+            439
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "$\\Phi$ 向溶液A中滴入过量盐酸，产生白色沉淀，证明溶液中含有；取上层清液继续滴加BaCl溶液，未出现白色沉淀，可判断B中不含 $\\mathrm { A g } _ { 2 } \\mathrm { S O } _ { 4 }$ 。做出判断的理由：。",
+        "bbox": [
+            140,
+            458,
+            859,
+            513
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "$\\oslash$ 实验三的结论：。",
+        "bbox": [
+            142,
+            526,
+            285,
+            543
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（4）实验一中 $\\mathrm { { S O } } _ { 2 }$ 与AgNO2溶液反应的离子方程式是。",
+        "bbox": [
+            146,
+            555,
+            577,
+            574
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（5）根据物质性质分析，SO2与AgNO2溶液应该可以发生氧化还原反应。将实验一所得混合物放置一段时间，有 $\\mathbf { A } \\mathbf { g }$ 和 $\\mathrm { { S O } } _ { \\varepsilon } ^ { 2 - }$ 生成。",
+        "bbox": [
+            142,
+            591,
+            859,
+            647
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（6）根据上述实验所得结论：。",
+        "bbox": [
+            148,
+            660,
+            381,
+            676
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "29.（17分）",
+        "bbox": [
+            138,
+            723,
+            242,
+            739
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "流行性感冒（流感)由流感病毒引起，传播速度快、波及范围广，严重时可致人死亡（1）流感病毒必须在 内增殖，当侵染人呼吸道上皮细胞时，会经过 、穿入、脱壳、生物合成和成熟释放等几个阶段。",
+        "bbox": [
+            172,
+            745,
+            820,
+            761
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            140,
+            768,
+            844,
+            806
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（2）流感病毒的抗原刺激人体免疫系统，使B细胞增殖分化为_ 细胞，后者能产生特异性抗体。",
+        "bbox": [
+            140,
+            812,
+            855,
+            850
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（3）HA和NA是流感病毒表面的两种糖蛋白，甲型流感病毒的HA.NA氨基酸序列的变异频率非常高，导致每年流行的病毒毒株可能不同。每年要根据流行预测进行预防接种的免疫学原理",
+        "bbox": [
+            138,
+            857,
+            851,
+            896
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com",
+        "bbox": [
+            138,
+            48,
+            301,
+            91
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "第-17-页共20页",
+        "bbox": [
+            425,
+            927,
+            577,
+            941
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "共同分享智慧的结品共同创造丰硕的成果",
+        "bbox": [
+            500,
+            77,
+            792,
+            91
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789",
+        "bbox": [
+            244,
+            910,
+            755,
+            925
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "是 0",
+        "bbox": [
+            140,
+            96,
+            233,
+            112
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "（4）研究者通过实验观察NA抗体对病毒侵染细胞的抑制作用。主要实验材料包括:感染流感病毒后63天、21天的两位康复者的NA抗体（分别为D63.D21）、对照抗体、流感病毒和易感细胞。",
+        "bbox": [
+            140,
+            119,
+            853,
+            157
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "1007 D63D2150-0 对照抗体0.08 0.26 0.79 2.37 7.11 21.3 64 192抗体浓度（μg/mL）",
+        "bbox": [
+            327,
+            163,
+            668,
+            305
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 实验的主要步骤依次是:培养易感细胞、 (选择并排序)等。",
+        "bbox": [
+            174,
+            310,
+            700,
+            327
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "a.将抗体分别与流感病毒混合b.将各混合物加入同一细胞培养瓶c．将各混合物分别加入不同细胞培养瓶d.检测NA抗体与易感细胞的结合率e.检测培养物中病毒的增殖量f．检测细胞对病毒的损伤程度",
+        "bbox": [
+            137,
+            356,
+            455,
+            483
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 图中实验结果表明，这两位康复者均产了抗NA的抗体，其中对流感病毒抑制效果较好的抗体是 _。选用的对照抗体应不能与_ _特异性结合。",
+        "bbox": [
+            138,
+            533,
+            851,
+            572
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3}$ 依据本实验结果提出疫苗研制的思路。",
+        "bbox": [
+            177,
+            579,
+            488,
+            595
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "（5）若你已被确诊为流感患者，请例举具体的应对措施。",
+        "bbox": [
+            146,
+            601,
+            585,
+            617
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-18-页共20页",
+        "bbox": [
+            244,
+            909,
+            757,
+            941
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com www.zzstep.com 共同分享智慧的结晶共同创造丰硕的成果",
+        "bbox": [
+            138,
+            48,
+            803,
+            91
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "30.（17分）",
+        "bbox": [
+            153,
+            104,
+            233,
+            119
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "油菜是我国重要的油料作物，培育高产优质新品种意义重大。油菜的杂种一代会出现杂种优势（产量等性状优于双亲），但这种优势无法在自交后代中保持。杂种优势的利用可显著提高油菜籽的产量。",
+        "bbox": [
+            153,
+            121,
+            783,
+            169
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（1）油菜具有两性花，去雄是杂交的关键步骤，但人工去雄耗时费力，在生产上不具备可操作性。我国学者发现了油菜雄性不育突变株（雄蒸异常，肉眼可辨），利用该突变株进行的杂交实验如下：",
+        "bbox": [
+            159,
+            171,
+            783,
+            220
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "杂交一 杂交二  \nP维性不育株×品系1 P维性不育株×品系31  \nF, 育性正常 F，均为雄性不育×品系3  \nF，3育性正常：1维性不有 1有性正常：维性不育1 ×品系3（连续多次）1育性正常：1雄性不育",
+        "bbox": [
+            209,
+            224,
+            724,
+            403
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 由杂交一结果推测，育性正常与雄性不育性状受 对等位基因控制。在杂交二中，雄性不育为 性性状。",
+        "bbox": [
+            216,
+            415,
+            870,
+            450
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 杂交一与杂交二的E表现型不同的原因是育性性状由位于同源染色体相同位置上的3个基因（A：、A2、A3）决定。品系1、雄性不育株、品系3的基因型分别为A1A1、A2A2、A3A3。根据杂交一、二的结果，判断A1、A2、A3之间的显隐性关系是 。",
+        "bbox": [
+            218,
+            453,
+            874,
+            505
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（2）利用上述基因间的关系，可大量制备兼具品系1、3优良性状的油菜杂交种子（YF1），供农业生产使用，主要过程如下：",
+        "bbox": [
+            192,
+            508,
+            877,
+            542
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 经过图中虚线框内的杂交后，可将品系3的优良性状与 性状整合在同一植株上，该植株所结种子的基因型及比例为 。",
+        "bbox": [
+            216,
+            545,
+            875,
+            579
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 将上述种子种成母本行，将基因型为_ _的品系种成父本行，用于制备YF1。",
+        "bbox": [
+            220,
+            581,
+            825,
+            597
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{5}$ 为制备YF1，油菜刚开花时应拔除母本行中具有某一育性性状的植株。否则，得到的种农户种植后，会导致油菜籽减产，其原因是（1）上述辨别并拔除特定植株的操作只能在油菜刚开花时（散粉前）完成，供操作的时间短，还有因辨别失误而漏拔的可能。有人设想：“利用某一直观的相对性状在油菜开花前推断植株的育性”，请用控制该性状的等位基因（E.e）及其与A基因在染色体上的位置关系展示这一设想。",
+        "bbox": [
+            212,
+            600,
+            872,
+            615
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            174,
+            634,
+            575,
+            650
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            150,
+            656,
+            861,
+            739
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-19-页共20页",
+        "bbox": [
+            244,
+            909,
+            757,
+            941
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com",
+        "bbox": [
+            138,
+            48,
+            301,
+            91
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "共同分享智慧的结品共同创造丰硕的成果",
+        "bbox": [
+            501,
+            77,
+            792,
+            91
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "31.（16分）",
+        "bbox": [
+            155,
+            100,
+            244,
+            115
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "光合作用是地球上最重要的化学反应，发生在高等植物、藻类和光合细菌中。",
+        "bbox": [
+            174,
+            119,
+            777,
+            136
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "（1）地球上生命活动所需的能量主要来源于光反应吸收的_ 。在碳（暗）反应中，RuBP羧化酶（R酶）催化CO2与RuBP（C3）结合，生成2分子C3。影响该反应的外部因素，除光照条件外还包括 （写出两个）；内部因素包括 （写出两个）。",
+        "bbox": [
+            161,
+            137,
+            874,
+            192
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "（2）R酶由8个大亚基蛋白（L）和8个小亚基蛋白（S）组成。高等植物细胞中L由叶绿体基因编码并在叶绿体中合成，S由细胞核基因编码并在 中由核糖体合成后进入叶绿体，在叶绿体的 中与L组装成有功能的酶。",
+        "bbox": [
+            162,
+            195,
+            874,
+            250
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "（3）研究发现，原核生物蓝藻（蓝细菌）R酶的活性高于高等植物。有人设想通过基因工程技术将蓝藻R酶的S、L基因转入高等植物，以提高后者的光合作用效率。研究人员将蓝藻S、L基因转入某高等植物（甲）的叶绿体DNA中，同时去除甲的L基因。转基因植株能够存活并生长。检测结果表明，转基因植株中的R酶活性高于未转基因的正常植株。",
+        "bbox": [
+            162,
+            252,
+            872,
+            326
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 由上述实验能否得出“转基因植株中有活性的R酶是由蓝藻的S、L组装而成”的推测？请说明理由。",
+        "bbox": [
+            188,
+            328,
+            870,
+            365
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 基于上述实验，下列叙述中能够体现生物统一性的选项包括 。",
+        "bbox": [
+            192,
+            368,
+            738,
+            385
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "蓝藻与甲都以DNA作为遗传物质b.蓝藻与甲都以R酶催化CO2的固定蓝藻R酶大亚基蛋白可在甲的叶绿体中合成4在蓝藻与甲的叶肉细胞中R酶组装的位置不同",
+        "bbox": [
+            200,
+            386,
+            570,
+            462
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "联系地址：北京市东城区龙潭路3号院4号楼三层 电话400-688-1789第-20－页共20页",
+        "bbox": [
+            244,
+            909,
+            757,
+            941
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "中国教育出版网www.zzstep.com",
+        "bbox": [
+            138,
+            48,
+            301,
+            91
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "共同分享智慧的结品共同创造丰硕的成果",
+        "bbox": [
+            501,
+            77,
+            792,
+            91
+        ],
+        "page_idx": 19
+    }
+]

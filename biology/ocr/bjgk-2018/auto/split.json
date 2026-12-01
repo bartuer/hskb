@@ -1,0 +1,290 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "癌症是当前严重危害人类健康的重大疾病。研究人员利用与癌细胞在某些方面具有相似性的诱导多能干细胞（iPSC）进行了抗肿瘤的免疫学研究。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "水稻是我国最重要的粮食作物。稻瘟病是由稻瘟病菌（Mp）侵染水稻引起的病害，严重危害我国粮食生产安全。与使用农药相比，抗稻瘟病基因的利用是控制稻瘟病更加有效、安全和经济的措施。"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "因含N、P元素的污染物大量流入，我国某大型水库曾连续爆发“水华”。为防治“水华”，在控制上游污染源的同时，研究人员依据生态学原理尝试在水库中投放以藻类和浮游动物为食的鲢鱼和鳙鱼，对该水库生态系统进行修复，取得了明显效果。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细胞膜的选择透过性保证了细胞内相对稳定的微环境。下列物质中，以（自由）扩散方式通过细胞膜的是（）",
+   "choices": [
+    "A. Na",
+    "B.二氧化碳",
+    "C. RNA",
+    "D．胰岛素"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "哺乳动物肝细胞的代谢活动十分旺盛，下列细胞结构与对应功能表述有误的是（ ）",
+   "choices": [
+    "A．细胞核：遗传物质储存与基因转录",
+    "B．线粒体：丙酮酸氧化与ATP合成",
+    "C．高尔基体：分泌蛋白的合成与加工",
+    "D．溶酶体：降解失去功能的细胞组分"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "光反应在叶绿体类囊体上进行。在适宜条件下，向类囊体悬液中加入氧化还原指示剂 DCIP，照光后DCIP由蓝色逐渐变为无色，该反应过程中（）",
+   "choices": [
+    "A．需要ATP 提供能量",
+    "B.DCIP被氧化",
+    "C.不需要光合色素参与",
+    "D．会产生氧气"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "以下高中生物学实验中，操作不正确的是（ ）",
+   "choices": [
+    "A．在制作果酒的实验中，将葡萄汁液装满整个发酵装置",
+    "B．鉴定 DNA时，将粗提产物与二苯胺混合后进行沸水浴",
+    "C．用苏丹Ⅲ染液染色，观察花生子叶细胞中的脂肪滴（颗粒）",
+    "D．用龙胆紫染液染色，观察洋葱根尖分生区细胞中的染色体"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "用XhoⅠ和 SalI两种限制性核酸内切酶分别处理同一DNA片段，酶切位点及酶切位点及酶切产物分离结果如图。以下叙述不正确的是（ ）\n\n![](images/bc8eece7396646f59f3f90c342b2401deddfc23cc3a248cc26e2a721e8a8af83.jpg)\n图2电冰结果示意图",
+   "choices": [
+    "A．图1中两种酶识别的核苷酸序列不同",
+    "B．图2中酶切产物可用于构建重组DNA",
+    "C．泳道 $\\textcircled{1}$ 中是用SalI处理得到的酶切产物",
+    "D．图中被酶切的DNA片段是单链DNA"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "癌细胞具有无限 的特点。当体内出现癌细胞时，可激发机体的 系统发挥清除作用。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "增殖免疫",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "研究人员进行的系列实验如下：\n\n免疫组小鼠：每周注射1次含失去增殖活性的iPSC 悬液，连续4周；\n\n空白组小鼠：每周注射1次不含失去增殖活性的iPSC 的缓冲液，连续4周。\n\n实验一：取免疫组和空白组小鼠的血清分别与iPSC、DB7（一种癌细胞）和MEF（一种正常体细胞）混合，检测三种细胞与血清中抗体的结合率，结果见下表。\n\n<table><tr><td rowspan=1 colspan=1>细胞与抗体的结合细胞率(%)血清</td><td rowspan=1 colspan=1>iPSC</td><td rowspan=1 colspan=1>DB7</td><td rowspan=1 colspan=1>MEF</td></tr><tr><td rowspan=1 colspan=1>免疫组</td><td rowspan=1 colspan=1>77</td><td rowspan=1 colspan=1>82</td><td rowspan=1 colspan=1>8</td></tr><tr><td rowspan=1 colspan=1>空白组</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>9</td></tr></table>\n\n$\\textcircled{1}$ 比较表中iPSC与两组小鼠血清作用的结果可知，免疫组的数值明显 空白组的数值，说明iPSC刺激小鼠产生了特异性抗体。\n\n$\\textcircled{2}$ 表中DB7和iPSC与免疫组小鼠血清作用后的检测数据无明显差异，说明DB7有 。\n\n$\\textcircled{3}$ 综合表中全部数据，实验结果表明\n\n实验二：给免疫组和空白组小鼠皮下注射 DB7，一周后皮下形成肿瘤。随后空白组小鼠肿瘤体积逐渐增大，免疫组小鼠肿瘤体积逐渐缩小。由此推测：iPSC 还能刺激机体产生特异性抗肿瘤的 免疫。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 高于 $\\textcircled{2}$ 与iPSC 相似的抗原，可与iPSC 刺激小鼠产生的抗体结合具有类似的抗原，而正常细胞表面没有 细胞",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "研究人员另取小鼠进行实验，验证了上述推测。下图为实验组的实验过程及结果示意图。请在下图中选择A或B填入 $\\textcircled{4}$ 处，从 $\\mathrm { C } { \\sim } \\mathrm { F }$ 中选择字母填入 $\\textcircled{1} \\sim \\textcircled{3}$ 处。\n\n![](images/e12647dea86df54221a7962c3f64d5d6325d87ac15fe1b1099221021539c4a12.jpg)",
+   "choices": [],
+   "passage": "p1",
+   "answer": "①F $\\textcircled{2} \\textcircled{2}$ ③C $\\textcircled{4} \\textcircled{4}$",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "该系列研究潜在的应用前景是iPSC可以用于",
+   "choices": [],
+   "passage": "p1",
+   "answer": "抑制或治疗肿瘤生长",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "水稻对Mp表现出的抗病与感病为一对相对 为判断某抗病水稻是否为纯合子，可通过观察自交子代_来确定。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "性状 是否发生性状分离",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "现有甲（ $\\mathrm { R _ { 1 } R _ { 1 } r _ { 2 } r _ { 2 } r _ { 3 } r _ { 3 } }$ ）、乙 $\\mathrm { . r _ { 1 } r _ { 1 } R _ { 2 } R _ { 2 } r _ { 3 } r _ { 3 } }$ ）、丙 $\\bf { r } _ { 1 } \\bf { r } _ { 1 } \\bf { r } _ { 2 } \\bf { r } _ { 2 } \\bf { R } _ { 3 } \\bf { R } _ { 3 }$ ）三个水稻抗病品种，抗病（R）对感病（r）为显性，三对抗病基因位于不同染色体上。根据基因的 DNA 序列设计特异性引物，用PCR 方法可将样本中的 $\\mathrm { R _ { 1 } }$ $\\mathrm { { r } } _ { 1 } .$ (: $\\mathrm { R _ { 2 } }$ 、 $\\mathrm { { r } _ { 2 } }$ $\\mathrm { R _ { 3 } }$ 、r3 区分开。这种方法可用于抗病品种选育中基因型的鉴定。\n\n$\\textcircled{1}$ 甲品种与感病品种杂交后，对 $\\mathrm { F _ { 2 } }$ 不同植株的 $\\mathrm { R _ { 1 } }$ 、 $\\mathrm { { r } _ { 1 } }$ 进行PCR扩增。已知 $\\mathrm { R _ { 1 } }$ 比 $\\mathrm { { r } _ { 1 } }$ 片段短。从扩增结果（下图）推测可抗病的植株有\n\n![](images/6e85e55e341d90ab53e8e0dfe9ab2ecb17cefebbba996ae50c11908d3e595589.jpg)\n\nM：标准DNA片段\n\n1：植株1\n\n2：植株2\n\n3：植株3\n\n$\\textcircled{2}$ 为了在较短时间内将甲、乙、丙三重品种中的抗病基因整合，选育新的纯合抗病植株，下列育种步骤的正确排序是_ 。\n\na．甲×乙，得到 $\\mathrm { F } _ { 1 }$\nb．用PCR方法选出 $\\mathrm { R _ { 1 } R _ { 1 } R _ { 2 } R _ { 2 } R _ { 3 } R _ { 3 } }$ 植株\nC. $\\mathrm { R _ { 1 } r _ { 1 } R _ { 2 } r _ { 2 } r _ { 3 } r _ { 3 } }$ 植株 $\\times$ 丙，得到不同基因型的子代\n\nd．用PCR方法选出 $\\mathrm { R _ { 1 } r _ { 1 } R _ { 2 } r _ { 2 } R _ { 3 } r _ { 3 } }$ 植株，然后自交得到不同基因型的子代",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 植株1、植株3 $\\textcircled{2}$ acdb",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "研究发现，水稻的抗病表现不仅需要自身抗病基因（ $\\mathrm { R _ { 1 } }$ $\\mathrm { R _ { 2 } }$ $\\mathrm { R _ { 3 } }$ 等）编码的蛋白，也需要 Mp 基因 $( \\mathtt { A _ { 1 } } , \\mathtt { A _ { 2 } } \\mathtt { , }$ $\\mathrm { { A } _ { 3 } }$ 等）编码的蛋白。只有R 蛋白与相应的A蛋白结合，抗病反应才能被激活。若基因型为 $\\mathrm { R _ { 1 } R _ { 1 } r _ { 2 } r _ { 2 } R _ { 3 } R _ { 3 } }$ 和$\\Gamma _ { 1 } \\Gamma _ { 1 } \\mathrm { R _ { 2 } R _ { 2 } R _ { 3 } R _ { 3 } }$ 的水稻，被基因型为 $\\mathrm { a _ { 1 } a _ { 1 } A _ { 2 } A _ { 2 } a _ { 3 } a _ { 3 } }$ 的Mp 侵染，推测这两种水稻的抗病性表现依次为",
+   "choices": [],
+   "passage": "p2",
+   "answer": "感病、抗病",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "研究人员每年用Mp $\\mathrm { . A _ { 1 } A _ { 1 } a _ { 2 } a _ { 2 } a _ { 3 } a _ { 3 } }$ ）人工接种水稻品种甲 $\\mathrm { R _ { 1 } R _ { 1 } r _ { 2 } r _ { 2 } r _ { 3 } r _ { 3 } }$ ），几年后甲品种丧失了抗病性，检测水稻的基因未发现变异。推测甲品种抗病性丧失的原因是 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "MP产生了A1基因突变，使甲品种R1蛋白不能被激活丧失了抗性",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "水稻种植区的 Mp 是由不同的基因型组成的群体。大面积连续种植某个含单一抗病基因的水稻品种，将会引起Mp种群_ —，使该品种抗病性逐渐减弱直至丧失，无法在生产中继续使用。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "编码激活上述水稻R抗病基因的A基因频率升高",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.6",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "根据本题所述水稻与Mp 的关系，为避免水稻品种抗病性丧失过快，请从种植和育种两个方面给出建议",
+   "choices": [],
+   "passage": "p2",
+   "answer": "种植：不要大面积连续种植某个含单一抗病基因的水稻品种，含其它抗病基因的品种都应适当种植；育种：针对不同基因型组成的MP进行多种抗病基因水稻的培育",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在该水库生态系统组成中，引起“水华”的藻类属于 _。水库中各种生物共同构成",
+   "choices": [],
+   "passage": "p3",
+   "answer": "生产者 生物群落",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "为确定鲢、鳙的投放量，应根据食物网中的营养级，调查投放区鲢、鳙 的生物积累量（在本题中指单位面积中生物的总量，以 $\\tan ^ { - 2 }$ 表示）；为保证鲢、鳙的成活率，应捕杀鲢、鳙的",
+   "choices": [],
+   "passage": "p3",
+   "answer": "上一营养级 天敌 （捕食者）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "藻类吸收利用水体中的N、P元素，浮游动物以藻类为食，银鱼主要以浮游动物为食，由右图可知，将鲢、鳙鱼苗以一定比例投放到该水库后，造成银鱼生物积累量 ，引起该变化的原因是 。\n\n□ 投放前 投放一年后 0l 银鱼 编 链",
+   "choices": [],
+   "passage": "p3",
+   "answer": "下降鲢鱼、鳙鱼等以浮游动物为食，是银鱼的竞争者，所以导致银鱼种群数量下降",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "投放鲢、鳙这一方法是通过人为干预，调整了该生态系统食物网中相关物种生物积累量的 ，从而达到改善水质的目的。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "方向",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "鲢鱼和鳙鱼是人们日常食用的鱼类。为继续将投放鲢、鳙的方法综合应用，在保持良好水质的同时增加渔业产量，以实现生态效益和经济效益的双赢，请提出两条具体措施_ 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 适时捕捞银鱼 $\\textcircled{2}$ 减少N、P流入水体 $\\textcircled{3}$ 种植吸收N、P的其他植物",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  }
+ ]
+}
