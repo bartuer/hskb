@@ -198,3 +198,900 @@
 {"id": "chinese.bjgk.2022.q14.2", "source": "bjgk-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T04:21:49Z"}
 {"id": "chinese.bjgk.2022.q7", "source": "bjgk-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T04:21:51Z"}
 {"id": "chinese.bjgk.2022.q1", "source": "bjgk-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T04:21:51Z"}
+{"id": "chinese.hd-em.2016.w1", "source": "hd-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:13Z"}
+{"id": "chinese.hd-em.2016.q19", "source": "hd-em-2016", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:14Z", "first_problems": ["题干中“赤诚1之心”多出数字“1”，原文为“赤诚之心”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2016.q18", "source": "hd-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:11Z"}
+{"id": "chinese.hd-em.2016.q8", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:12Z"}
+{"id": "chinese.hd-em.2016.q11", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:17Z"}
+{"id": "chinese.hd-em.2016.q4", "source": "hd-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:16Z"}
+{"id": "chinese.hd-em.2016.q9", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:18Z"}
+{"id": "chinese.hd-em.2016.q15.2", "source": "hd-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:19Z"}
+{"id": "chinese.hd-em.2016.q21", "source": "hd-em-2016", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:32Z", "first_problems": ["选项C的段落序号有误：原图为“第⑪段中”，记录为“第⑫段中”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2016.q13", "source": "hd-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:23Z"}
+{"id": "chinese.hd-em.2016.q1", "source": "hd-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:23Z"}
+{"id": "chinese.hd-em.2016.q10", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:23Z"}
+{"id": "chinese.hd-em.2016.q7", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:28Z"}
+{"id": "chinese.hd-em.2016.q20", "source": "hd-em-2016", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:28Z", "first_problems": ["A项原文为“第②③段详细介绍小溪渡口及摆渡方式”，记录为“第②段详细介绍小溪渡口及摆渡方式”，漏了“③”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2016.q6", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:27Z"}
+{"id": "chinese.hd-em.2016.q17", "source": "hd-em-2016", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:32Z", "first_problems": ["题干“下阙”应为“下阕”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2016.q3", "source": "hd-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:32Z"}
+{"id": "chinese.hd-em.2016.q14", "source": "hd-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:32Z"}
+{"id": "chinese.hd-em.2016.q5", "source": "hd-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:37Z"}
+{"id": "chinese.hd-em.2016.q23", "source": "hd-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:52:35Z"}
+{"id": "chinese.hd-em.2020.q13", "source": "hd-em-2020", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:41Z"}
+{"id": "chinese.hd-em.2020.q21.1", "source": "hd-em-2020", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:40Z"}
+{"id": "chinese.hd-em.2020.q16.2", "source": "hd-em-2020", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:41Z"}
+{"id": "chinese.hd-em.2020.q9", "source": "hd-em-2020", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:48Z"}
+{"id": "chinese.hd-em.2020.q8", "source": "hd-em-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:57Z"}
+{"id": "chinese.hd-em.2020.w1", "source": "hd-em-2020", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:45Z"}
+{"id": "chinese.hd-em.2020.q15", "source": "hd-em-2020", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:49Z"}
+{"id": "chinese.hd-em.2020.q12", "source": "hd-em-2020", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:56Z"}
+{"id": "chinese.hd-em.2020.q7", "source": "hd-em-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:20Z"}
+{"id": "chinese.hd-em.2020.q2", "source": "hd-em-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:54:57Z"}
+{"id": "chinese.hd-em.2020.q5", "source": "hd-em-2020", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:01Z"}
+{"id": "chinese.hd-em.2020.q11", "source": "hd-em-2020", "page": 11, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:13Z", "first_problems": ["故事原文页面为“仍作洛生咏”，记录误作“仿作洛生咏”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2020.q1", "source": "hd-em-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:03Z"}
+{"id": "chinese.hd-em.2020.q6", "source": "hd-em-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:04Z"}
+{"id": "chinese.hd-em.2020.q4", "source": "hd-em-2020", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:09Z", "first_problems": ["缺少B选项：研究艺术经典，不仅要关注作品，还要关注艺术家所追求的人生境界。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2020.q10", "source": "hd-em-2020", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:11Z"}
+{"id": "chinese.hd-em.2020.q16.1", "source": "hd-em-2020", "page": 18, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:16Z", "first_problems": ["题干缺少第（2）小题：《礼记》上说“经师易得，人师难求”，用韩愈《师说》中的话来说，“经师”是“⑥____”，“人师”是“⑦____”，王阳明当属后者。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2020.q21.2", "source": "hd-em-2020", "page": 27, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:19Z", "first_problems": ["原图题干仅为“（2）在第二段横线处补写恰当的词句，使整段文字语意连贯。（3分）”。记录额外加入了从“例如描述‘云’”到“各有不同的含义和效果”的文字，两张原图中均无此段内容。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2020.w2", "source": "hd-em-2020", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:21Z"}
+{"id": "chinese.hd-em.2020.q14", "source": "hd-em-2020", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:55:20Z"}
+{"id": "chinese.hd-qm.2017.q12", "source": "hd-qm-2017", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:28Z"}
+{"id": "chinese.hd-qm.2017.q7", "source": "hd-qm-2017", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:28Z"}
+{"id": "chinese.hd-qm.2017.w1", "source": "hd-qm-2017", "page": 27, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:31Z", "first_problems": ["第①题“请从‘’中任选三个词语”缺少原文中的备选词语“中国结、微信、灯笼、饺子、高铁”。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2017.q2", "source": "hd-qm-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:35Z"}
+{"id": "chinese.hd-qm.2017.q14", "source": "hd-qm-2017", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:32Z"}
+{"id": "chinese.hd-qm.2017.q10", "source": "hd-qm-2017", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:37Z"}
+{"id": "chinese.hd-qm.2017.q5", "source": "hd-qm-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:35Z"}
+{"id": "chinese.hd-qm.2017.q15", "source": "hd-qm-2017", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:38Z"}
+{"id": "chinese.hd-qm.2017.q16", "source": "hd-qm-2017", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:39Z"}
+{"id": "chinese.hd-qm.2017.q13", "source": "hd-qm-2017", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:39Z"}
+{"id": "chinese.hd-qm.2017.q17.2", "source": "hd-qm-2017", "page": 16, "exact": false, "first_exact": false, "problems": ["所给页面仅显示第17题第(1)小题的部分内容，未出现记录中的第(2)小题，也未出现关于“借代”“鞭声”及《兰亭集序》《陋室铭》的题干，无法与原图对应。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:42Z", "first_problems": ["所给两页图片中未见记录所述第17题第(2)小题，也未见“以‘鞭声’代指征战沙场”及《兰亭集序》《陋室铭》相关题干，无法与原页核实。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2017.q23", "source": "hd-qm-2017", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:48Z"}
+{"id": "chinese.hd-qm.2017.q19", "source": "hd-qm-2017", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:46Z"}
+{"id": "chinese.hd-qm.2017.q20", "source": "hd-qm-2017", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:45Z"}
+{"id": "chinese.hd-qm.2017.q4", "source": "hd-qm-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:47Z"}
+{"id": "chinese.hd-qm.2017.q21", "source": "hd-qm-2017", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:50Z"}
+{"id": "chinese.hd-qm.2017.q22", "source": "hd-qm-2017", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:49Z"}
+{"id": "chinese.hd-qm.2017.q18", "source": "hd-qm-2017", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:49Z"}
+{"id": "chinese.hd-qm.2017.q11", "source": "hd-qm-2017", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:53Z"}
+{"id": "chinese.hd-qm.2017.q9", "source": "hd-qm-2017", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:57:58Z"}
+{"id": "chinese.hd-qm.2019.q11", "source": "hd-qm-2019", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:34Z"}
+{"id": "chinese.hd-qm.2019.q9", "source": "hd-qm-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:34Z"}
+{"id": "chinese.hd-qm.2019.q6.2", "source": "hd-qm-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:35Z"}
+{"id": "chinese.hd-qm.2019.q16", "source": "hd-qm-2019", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:38Z"}
+{"id": "chinese.hd-qm.2019.q6.3", "source": "hd-qm-2019", "page": 7, "exact": false, "first_exact": false, "problems": ["所给两页图片中未出现记录中的第③小题题干，无法核对；图片仅显示第①小题及第②小题的部分内容。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:48Z", "first_problems": ["所提供的两页图片中未出现记录中的第③小题题干，无法核对其文字是否一致。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2019.q17", "source": "hd-qm-2019", "page": 22, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:50Z", "first_problems": ["B项“笔墨趴于槐树梢”与原图不符，原图为“笔墨卧于槐树梢”。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2019.q7", "source": "hd-qm-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:40Z"}
+{"id": "chinese.hd-qm.2019.q14", "source": "hd-qm-2019", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:43Z"}
+{"id": "chinese.hd-qm.2019.q21", "source": "hd-qm-2019", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:45Z"}
+{"id": "chinese.hd-qm.2019.w1", "source": "hd-qm-2019", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:47Z"}
+{"id": "chinese.hd-qm.2019.q12", "source": "hd-qm-2019", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:49Z"}
+{"id": "chinese.hd-qm.2019.q1", "source": "hd-qm-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:52Z"}
+{"id": "chinese.hd-qm.2019.q4", "source": "hd-qm-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:56Z"}
+{"id": "chinese.hd-qm.2019.q20", "source": "hd-qm-2019", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:54Z"}
+{"id": "chinese.hd-qm.2019.q2", "source": "hd-qm-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:55Z"}
+{"id": "chinese.hd-qm.2019.q3", "source": "hd-qm-2019", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:00Z", "first_problems": ["题干多出“好的舆论可以成为发展的‘推进器’、民意的‘晴雨表’、社会的‘__3__’、道德的‘风向标’，不好的舆论可以成为民众的‘迷魂汤’、社会的‘分离器’、杀人的‘软刀子’、动乱的‘催化剂’。”，所给页面中没有这段文字。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2019.q8", "source": "hd-qm-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:58:57Z"}
+{"id": "chinese.hd-qm.2019.q19", "source": "hd-qm-2019", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:02Z"}
+{"id": "chinese.hd-qm.2019.q15", "source": "hd-qm-2019", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:10Z"}
+{"id": "chinese.hd-qm.2019.q18", "source": "hd-qm-2019", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:05Z"}
+{"id": "chinese.hd-qm.2021.q21", "source": "hd-qm-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:05Z"}
+{"id": "chinese.hd-qm.2021.q22.2", "source": "hd-qm-2021", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:06Z"}
+{"id": "chinese.hd-qm.2021.q16.3", "source": "hd-qm-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:12Z"}
+{"id": "chinese.hd-qm.2021.q16.1", "source": "hd-qm-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:10Z"}
+{"id": "chinese.hd-qm.2021.q17", "source": "hd-qm-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:11Z"}
+{"id": "chinese.hd-qm.2021.q7", "source": "hd-qm-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:16Z"}
+{"id": "chinese.hd-qm.2021.q15", "source": "hd-qm-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:15Z"}
+{"id": "chinese.hd-qm.2021.q14", "source": "hd-qm-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:18Z"}
+{"id": "chinese.hd-qm.2021.q12.1", "source": "hd-qm-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:17Z"}
+{"id": "chinese.hd-qm.2021.q8", "source": "hd-qm-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:22Z"}
+{"id": "chinese.hd-qm.2021.q6", "source": "hd-qm-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:24Z"}
+{"id": "chinese.hd-qm.2021.q19", "source": "hd-qm-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:25Z"}
+{"id": "chinese.hd-qm.2021.q11", "source": "hd-qm-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:23Z"}
+{"id": "chinese.hd-qm.2021.q1", "source": "hd-qm-2021", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:26Z"}
+{"id": "chinese.hd-qm.2021.q10", "source": "hd-qm-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:27Z"}
+{"id": "chinese.hd-qm.2021.q5", "source": "hd-qm-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:28Z"}
+{"id": "chinese.hd-qm.2021.q13", "source": "hd-qm-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:33Z"}
+{"id": "chinese.hd-qm.2021.q18", "source": "hd-qm-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:32Z"}
+{"id": "chinese.hd-qm.2021.q16.4", "source": "hd-qm-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:31Z"}
+{"id": "chinese.hd-qm.2021.q12.2", "source": "hd-qm-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:36Z"}
+{"id": "chinese.hd-qm.2024.q19", "source": "hd-qm-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:35Z"}
+{"id": "chinese.hd-qm.2024.w1", "source": "hd-qm-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:36Z"}
+{"id": "chinese.hd-qm.2024.q4", "source": "hd-qm-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:39Z"}
+{"id": "chinese.hd-qm.2024.q17", "source": "hd-qm-2024", "page": 5, "exact": false, "first_exact": false, "problems": ["所附页面没有第17题及记录中的四个选项，无法与原图对应核验。页面所示为第9—15题等内容。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:42Z", "first_problems": ["所附页面为第9—15题，未出现记录中的第17题题干及A—D选项，记录与页面内容不符。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2024.q18", "source": "hd-qm-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:41Z"}
+{"id": "chinese.hd-qm.2024.q15.2", "source": "hd-qm-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:42Z"}
+{"id": "chinese.hd-qm.2024.q2", "source": "hd-qm-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:43Z"}
+{"id": "chinese.hd-qm.2024.q12", "source": "hd-qm-2024", "page": 6, "exact": false, "first_exact": false, "problems": ["题干中“理解与赏析”应为“理解与分析”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:48Z", "first_problems": ["题干中“理解与赏析”应为“理解与分析”。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2024.q13", "source": "hd-qm-2024", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:53Z", "first_problems": ["题干中“岛岛川上平”应为“皛皛川上平”。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2024.q3", "source": "hd-qm-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:47Z"}
+{"id": "chinese.hd-qm.2024.q11", "source": "hd-qm-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:03Z"}
+{"id": "chinese.hd-qm.2024.q14.3", "source": "hd-qm-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:57Z"}
+{"id": "chinese.hd-qm.2024.q14.2", "source": "hd-qm-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:57Z"}
+{"id": "chinese.hd-qm.2024.q20.1", "source": "hd-qm-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T19:59:58Z"}
+{"id": "chinese.hd-qm.2024.w2", "source": "hd-qm-2024", "page": 10, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:05Z", "first_problems": ["第（2）题原文为“汗下沾襟”，记录误作“泪下沾襟”。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2024.q20.2", "source": "hd-qm-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:02Z"}
+{"id": "chinese.hd-qm.2024.q7", "source": "hd-qm-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:06Z"}
+{"id": "chinese.hd-qm.2024.q1", "source": "hd-qm-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:07Z"}
+{"id": "chinese.hd-qm.2024.q9", "source": "hd-qm-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:11Z"}
+{"id": "chinese.hd-qm.2024.q5", "source": "hd-qm-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:13Z"}
+{"id": "chinese.hd-ym.2016.q19", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:11Z"}
+{"id": "chinese.hd-ym.2016.q16", "source": "hd-ym-2016", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:21Z", "first_problems": ["A项“洛阳园苑尤纷孥”中的“孥”与原图不符，原图为“拏”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2016.q21.1", "source": "hd-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:29Z"}
+{"id": "chinese.hd-ym.2016.q14.2", "source": "hd-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:16Z"}
+{"id": "chinese.hd-ym.2016.q21.2", "source": "hd-ym-2016", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:20Z", "first_problems": ["链接材料中人名原文为“夏丏尊”，记录误作“夏丐尊”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2016.q1", "source": "hd-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:23Z"}
+{"id": "chinese.hd-ym.2016.q15", "source": "hd-ym-2016", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:27Z", "first_problems": ["选段中三处“曰”误作“日”：应为“公欣然曰”“兄子胡儿①曰”“兄女②曰”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2016.q10", "source": "hd-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:26Z"}
+{"id": "chinese.hd-ym.2016.q12", "source": "hd-ym-2016", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:43Z", "first_problems": ["文段开头“卫其书盔以得其为人”中的“盔”与原图相应字不符。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2016.q4", "source": "hd-ym-2016", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:31Z", "first_problems": ["题干中“不准确的一项”应为“不正确的一项”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2016.q17", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:37Z"}
+{"id": "chinese.hd-ym.2016.q6", "source": "hd-ym-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:35Z"}
+{"id": "chinese.hd-ym.2016.q9", "source": "hd-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:35Z"}
+{"id": "chinese.hd-ym.2016.w2", "source": "hd-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:40Z"}
+{"id": "chinese.hd-ym.2016.q3", "source": "hd-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:39Z"}
+{"id": "chinese.hd-ym.2016.q11", "source": "hd-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:44Z"}
+{"id": "chinese.hd-ym.2016.q18", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:46Z"}
+{"id": "chinese.hd-ym.2016.q5", "source": "hd-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:03Z"}
+{"id": "chinese.hd-ym.2016.q8", "source": "hd-ym-2016", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:02Z", "first_problems": ["B项多出“漠”字：原图为“贻诸子孙，永为模范范：榜样”，记录为“贻诸子孙，永为模范漠范：榜样”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2016.q14.1", "source": "hd-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:51Z"}
+{"id": "chinese.hd-ym.2017.q19", "source": "hd-ym-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:50Z"}
+{"id": "chinese.hd-ym.2017.q23", "source": "hd-ym-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:55Z"}
+{"id": "chinese.hd-ym.2017.q16", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:01Z", "first_problems": ["题干“刘诗额联”应为“刘诗颔联”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2017.q3", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:00:59Z"}
+{"id": "chinese.hd-ym.2017.q15", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:05Z"}
+{"id": "chinese.hd-ym.2017.q12.1", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:14Z", "first_problems": ["题干缺少原题第②句的翻译内容。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2017.q8", "source": "hd-ym-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:07Z"}
+{"id": "chinese.hd-ym.2017.q7", "source": "hd-ym-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:07Z"}
+{"id": "chinese.hd-ym.2017.q18", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:10Z"}
+{"id": "chinese.hd-ym.2017.q2", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:11Z"}
+{"id": "chinese.hd-ym.2017.q14", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:20Z"}
+{"id": "chinese.hd-ym.2017.q24", "source": "hd-ym-2017", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:14Z", "first_problems": ["题干段落序号有误：原图为“第⑥段文字写出了”，记录为“第⑦段文字写出了”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2017.q1", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:20Z"}
+{"id": "chinese.hd-ym.2017.w2", "source": "hd-ym-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:20Z"}
+{"id": "chinese.hd-ym.2017.q21", "source": "hd-ym-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:21Z"}
+{"id": "chinese.hd-ym.2017.q5", "source": "hd-ym-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:25Z"}
+{"id": "chinese.hd-ym.2017.q12.2", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:25Z"}
+{"id": "chinese.hd-ym.2017.q17", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:28Z"}
+{"id": "chinese.hd-ym.2017.q13", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:29Z"}
+{"id": "chinese.hd-ym.2017.q20", "source": "hd-ym-2017", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:01:33Z", "first_problems": ["D项缺少选项正文：本文从虫鸣写起，引出骚坛吟唱，表达了对传统文化传承现状的关注。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2019.q10", "source": "hd-ym-2019", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:13Z", "first_problems": ["题干“判新下列句中”应为“判断下列句中”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2019.q12.1", "source": "hd-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:13Z"}
+{"id": "chinese.hd-ym.2019.q4", "source": "hd-ym-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:16Z"}
+{"id": "chinese.hd-ym.2019.w2", "source": "hd-ym-2019", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:22Z"}
+{"id": "chinese.hd-ym.2019.q16", "source": "hd-ym-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:24Z"}
+{"id": "chinese.hd-ym.2019.q13", "source": "hd-ym-2019", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:28Z", "first_problems": ["B项“六剌走波澜”与原图“六刺走波澜”不符。", "D项“白浪翻长鯨”与原图“白浪翻长鲸”不符。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2019.q21", "source": "hd-ym-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:22Z"}
+{"id": "chinese.hd-ym.2019.q8", "source": "hd-ym-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:27Z"}
+{"id": "chinese.hd-ym.2019.q5", "source": "hd-ym-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:26Z"}
+{"id": "chinese.hd-ym.2019.w1", "source": "hd-ym-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:30Z"}
+{"id": "chinese.hd-ym.2019.q11", "source": "hd-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:34Z"}
+{"id": "chinese.hd-ym.2019.q12.3", "source": "hd-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:34Z"}
+{"id": "chinese.hd-ym.2019.q19", "source": "hd-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:33Z"}
+{"id": "chinese.hd-ym.2019.q1", "source": "hd-ym-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:35Z"}
+{"id": "chinese.hd-ym.2019.q7", "source": "hd-ym-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:38Z"}
+{"id": "chinese.hd-ym.2019.q17", "source": "hd-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:42Z"}
+{"id": "chinese.hd-ym.2019.q14", "source": "hd-ym-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:40Z"}
+{"id": "chinese.hd-ym.2019.q2", "source": "hd-ym-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:41Z"}
+{"id": "chinese.hd-ym.2019.q18", "source": "hd-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:44Z"}
+{"id": "chinese.hd-ym.2019.q3", "source": "hd-ym-2019", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:46Z", "first_problems": ["B项“太空损索”应为“太空探索”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2020.q13", "source": "hd-ym-2020", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:47Z"}
+{"id": "chinese.hd-ym.2020.q11.2", "source": "hd-ym-2020", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:46Z"}
+{"id": "chinese.hd-ym.2020.w2", "source": "hd-ym-2020", "page": 30, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:53Z", "first_problems": ["记录末尾多出“要求：思想健康，内容充实，感情真挚；可写实，可想象；运用记叙、描写和抒情等多种表达方式；语言得体。”，所提供的两页原图中未见这段文字。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2020.q20", "source": "hd-ym-2020", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:51Z"}
+{"id": "chinese.hd-ym.2020.q14", "source": "hd-ym-2020", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:54Z"}
+{"id": "chinese.hd-ym.2020.q8", "source": "hd-ym-2020", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:56Z", "first_problems": ["题干中“下列对文意的理解”应为“下列对文章的理解”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2020.q12", "source": "hd-ym-2020", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:57Z"}
+{"id": "chinese.hd-ym.2020.q1", "source": "hd-ym-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:02:59Z"}
+{"id": "chinese.hd-ym.2020.q15", "source": "hd-ym-2020", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:01Z"}
+{"id": "chinese.hd-ym.2020.q21.1", "source": "hd-ym-2020", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:02Z"}
+{"id": "chinese.hd-ym.2020.q10", "source": "hd-ym-2020", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:04Z", "first_problems": ["题干原文为“第二段中的”，记录误为“第三段中的”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2020.q18", "source": "hd-ym-2020", "page": 25, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:06Z", "first_problems": ["A项“釆访”应为“采访”。", "A项末尾缺少“体现了作家对生活的深入关注。”"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2020.q11.1", "source": "hd-ym-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:06Z"}
+{"id": "chinese.hd-ym.2020.q19", "source": "hd-ym-2020", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:06Z"}
+{"id": "chinese.hd-ym.2020.q21.2", "source": "hd-ym-2020", "page": 28, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:14Z", "first_problems": ["题干额外包含“很多人认为葡萄上的白霜是农药残留的痕迹……”等三句带空缺的文字；所给原页中本题题干仅有补写语句的要求，未出现这些文字。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2020.w1", "source": "hd-ym-2020", "page": 28, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:12Z", "first_problems": ["第②题缺少文字：“请拟写一则微信，劝说自己的长辈接受该倡议。要求：有理有据，语言得体。150字”。原文在“倡议。”后接上述文字，再接“左右。”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2020.q3", "source": "hd-ym-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:11Z"}
+{"id": "chinese.hd-ym.2020.q4", "source": "hd-ym-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:13Z"}
+{"id": "chinese.hd-ym.2020.q5", "source": "hd-ym-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:17Z"}
+{"id": "chinese.hd-ym.2020.q7", "source": "hd-ym-2020", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:31Z"}
+{"id": "chinese.hd-ym.2021.q8", "source": "hd-ym-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:18Z"}
+{"id": "chinese.hd-ym.2021.q20", "source": "hd-ym-2021", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:20Z", "first_problems": ["题干多出“又”字：原文为“第⑨段说”，记录为“第⑨段又说”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2021.q5", "source": "hd-ym-2021", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:24Z"}
+{"id": "chinese.hd-ym.2021.q7", "source": "hd-ym-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:22Z"}
+{"id": "chinese.hd-ym.2021.w2", "source": "hd-ym-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:28Z"}
+{"id": "chinese.hd-ym.2021.q16", "source": "hd-ym-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:29Z"}
+{"id": "chinese.hd-ym.2021.q13", "source": "hd-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:30Z"}
+{"id": "chinese.hd-ym.2021.q11.1", "source": "hd-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:32Z"}
+{"id": "chinese.hd-ym.2021.q9", "source": "hd-ym-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:34Z"}
+{"id": "chinese.hd-ym.2021.q11.2", "source": "hd-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:34Z"}
+{"id": "chinese.hd-ym.2021.q15.3", "source": "hd-ym-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:38Z"}
+{"id": "chinese.hd-ym.2021.q17", "source": "hd-ym-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:36Z"}
+{"id": "chinese.hd-ym.2021.q14", "source": "hd-ym-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:39Z"}
+{"id": "chinese.hd-ym.2021.q18", "source": "hd-ym-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:40Z"}
+{"id": "chinese.hd-ym.2021.q10", "source": "hd-ym-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:41Z"}
+{"id": "chinese.hd-ym.2021.q21.2", "source": "hd-ym-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:42Z"}
+{"id": "chinese.hd-ym.2021.q15.1", "source": "hd-ym-2021", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:46Z", "first_problems": ["第（1）小题在“__3__”后漏掉了“，粪土当年万户侯”。虽世殊时异，但关注社会的”，导致其直接接上“精神一脉相承”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2021.q12", "source": "hd-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:46Z"}
+{"id": "chinese.hd-ym.2021.q19", "source": "hd-ym-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:46Z"}
+{"id": "chinese.hd-ym.2021.q4", "source": "hd-ym-2021", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:47Z"}
+{"id": "chinese.hd-ym.2022.q5", "source": "hd-ym-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:52Z"}
+{"id": "chinese.hd-ym.2022.q14", "source": "hd-ym-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:52Z"}
+{"id": "chinese.hd-ym.2022.q15.2", "source": "hd-ym-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:53Z"}
+{"id": "chinese.hd-ym.2022.q13", "source": "hd-ym-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:52Z"}
+{"id": "chinese.hd-ym.2022.q10", "source": "hd-ym-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:58Z"}
+{"id": "chinese.hd-ym.2022.q21.1", "source": "hd-ym-2022", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:03Z"}
+{"id": "chinese.hd-ym.2022.q16", "source": "hd-ym-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:03:57Z"}
+{"id": "chinese.hd-ym.2022.q15.1", "source": "hd-ym-2022", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:02Z", "first_problems": ["题干缺少第（2）部分：中国古代文人有登高望远的情结，他们登高揽胜，寄托情志：杜甫登临岳阳楼，面对“⑦，乾坤日夜浮”的洞庭湖，顿生忧国之思；黄庭坚登上快阁，看落木千山、澄江月明，而生归隐江湖之念，吟唱道“万里归船弄长笛，⑧”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2022.q9", "source": "hd-ym-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:03Z"}
+{"id": "chinese.hd-ym.2022.q17", "source": "hd-ym-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:04Z"}
+{"id": "chinese.hd-ym.2022.q6", "source": "hd-ym-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:16Z"}
+{"id": "chinese.hd-ym.2022.q3", "source": "hd-ym-2022", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:10Z", "first_problems": ["题干多出“扎实推动共同富裕，是心怀‘国之大者’的__3__”，原图第3题仅有“根据材料三，在文中横线处填写恰当的词语。（2分）”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2022.w2", "source": "hd-ym-2022", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:10Z", "first_problems": ["题干中“按要求作答”应为“按要求作文”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2022.q18", "source": "hd-ym-2022", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:11Z", "first_problems": ["原图第8题题干为“下列对文章内容的理解，不正确的一项是（3分）”，记录多出“和赏析”。", "记录的A—D选项均与原图不符。原图为：A．作者借“农蚕之名”揭示了“好名”的弊端，借“饱暖之名”阐释了“名”的意义。B．第二段以介之推为例，证明凭自身之“实”可获得美名，但名声未必能立刻得到。C．第二段写了“似有知而实未深知者”众多，“好名者”借此“得一时之名”的现象。D．第三段指出“好名者”之所以揣摩他人之情，迎合一时风尚，是为了求一己之名利。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2022.q12", "source": "hd-ym-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:17Z"}
+{"id": "chinese.hd-ym.2022.q19", "source": "hd-ym-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:14Z"}
+{"id": "chinese.hd-ym.2022.q8", "source": "hd-ym-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:18Z"}
+{"id": "chinese.hd-ym.2022.q21.2", "source": "hd-ym-2022", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:22Z"}
+{"id": "chinese.hd-ym.2022.q4", "source": "hd-ym-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:22Z"}
+{"id": "chinese.hd-ym.2022.q11.2", "source": "hd-ym-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:21Z"}
+{"id": "chinese.hd-ym.2024.w1", "source": "hd-ym-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:25Z"}
+{"id": "chinese.hd-ym.2024.q10", "source": "hd-ym-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:26Z"}
+{"id": "chinese.hd-ym.2024.q13", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:33Z"}
+{"id": "chinese.hd-ym.2024.q18", "source": "hd-ym-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:28Z"}
+{"id": "chinese.hd-ym.2024.q16", "source": "hd-ym-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:32Z"}
+{"id": "chinese.hd-ym.2024.q19", "source": "hd-ym-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:31Z"}
+{"id": "chinese.hd-ym.2024.q15.1", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:36Z"}
+{"id": "chinese.hd-ym.2024.q8", "source": "hd-ym-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:37Z"}
+{"id": "chinese.hd-ym.2024.q3", "source": "hd-ym-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:48Z"}
+{"id": "chinese.hd-ym.2024.q12", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:42Z"}
+{"id": "chinese.hd-ym.2024.q15.2", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:42Z"}
+{"id": "chinese.hd-ym.2024.q14", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:42Z"}
+{"id": "chinese.hd-ym.2024.q9", "source": "hd-ym-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:46Z"}
+{"id": "chinese.hd-ym.2024.q20.2", "source": "hd-ym-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:46Z"}
+{"id": "chinese.hd-ym.2024.q6", "source": "hd-ym-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:49Z"}
+{"id": "chinese.hd-ym.2024.q5", "source": "hd-ym-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:51Z"}
+{"id": "chinese.hd-ym.2024.q1", "source": "hd-ym-2024", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:54Z", "first_problems": ["缺少D选项：长尾理论带来了新认识，在二八定律看来不值得投入关注的变得值得投入关注。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2024.q4", "source": "hd-ym-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:58Z"}
+{"id": "chinese.hd-ym.2024.q11.1", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:54Z"}
+{"id": "chinese.hd-ym.2024.q15.3", "source": "hd-ym-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:57Z"}
+{"id": "chinese.xc-em.2016.w1", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:00Z"}
+{"id": "chinese.xc-em.2016.q4", "source": "xc-em-2016", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:04:59Z", "first_problems": ["缺少A选项：沈从文对湘西的少数民族同胞抱有深切的同情和关注。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2016.q7", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:01Z"}
+{"id": "chinese.xc-em.2016.q11", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:04Z"}
+{"id": "chinese.xc-em.2016.q25", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:05Z"}
+{"id": "chinese.xc-em.2016.q9", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:08Z"}
+{"id": "chinese.xc-em.2016.q14", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:05Z"}
+{"id": "chinese.xc-em.2016.q2", "source": "xc-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:09Z"}
+{"id": "chinese.xc-em.2016.q13", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:09Z"}
+{"id": "chinese.xc-em.2016.q23", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:09Z"}
+{"id": "chinese.xc-em.2016.q20", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:13Z"}
+{"id": "chinese.xc-em.2016.q5", "source": "xc-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:13Z"}
+{"id": "chinese.xc-em.2016.q15", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:15Z"}
+{"id": "chinese.xc-em.2016.q16", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:15Z"}
+{"id": "chinese.xc-em.2016.q21", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:19Z"}
+{"id": "chinese.xc-em.2016.q12", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:19Z"}
+{"id": "chinese.xc-em.2016.q22", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:20Z"}
+{"id": "chinese.xc-em.2016.w2", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:23Z"}
+{"id": "chinese.xc-em.2016.q18", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:25Z"}
+{"id": "chinese.xc-em.2016.q3", "source": "xc-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:05:25Z"}
+{"id": "chinese.xc-em.2019.q6", "source": "xc-em-2019", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:06:55Z", "first_problems": ["C项“瞬间与水恒”应为“瞬间与永恒”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2019.q2", "source": "xc-em-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:06:54Z"}
+{"id": "chinese.xc-em.2019.q14", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:00Z", "first_problems": ["B项“作者深感自已全无容身之所”中的“自已”应为“自己”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2019.q4", "source": "xc-em-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:06:59Z"}
+{"id": "chinese.xc-em.2019.q5", "source": "xc-em-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:02Z"}
+{"id": "chinese.xc-em.2019.q8", "source": "xc-em-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:06Z"}
+{"id": "chinese.xc-em.2019.q17.1", "source": "xc-em-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:06Z"}
+{"id": "chinese.xc-em.2019.w1", "source": "xc-em-2019", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:07Z"}
+{"id": "chinese.xc-em.2019.q21", "source": "xc-em-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:07Z"}
+{"id": "chinese.xc-em.2019.q7", "source": "xc-em-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:10Z"}
+{"id": "chinese.xc-em.2019.q20", "source": "xc-em-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:12Z"}
+{"id": "chinese.xc-em.2019.q22", "source": "xc-em-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:12Z"}
+{"id": "chinese.xc-em.2019.q19", "source": "xc-em-2019", "page": 11, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:13Z", "first_problems": ["C选项缺失标号及前半部分。原文为：C．春节过后，当“我”支起画板重画小师傅时，才意识到自己对他的关注与思念，并决定前往其家乡寻找他。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2019.w2", "source": "xc-em-2019", "page": 13, "exact": false, "first_exact": false, "problems": ["题干中“请综合材料内容及含意”与原文不符，原文为“请结合材料内容及含意”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:19Z", "first_problems": ["题目①材料缺文：“尽情吸纳；”之后、“歌曲能在全民中流行；”之前，漏掉了“很多文学、音乐奖不再受到大家过分关注，海量的作品中，没有几部小说、几首”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2019.q13", "source": "xc-em-2019", "page": 5, "exact": false, "first_exact": false, "problems": ["所提供页面仅展示第8—12题，未见记录中的题干（概述弟子认为王通可与孔子相提并论的依据），无法核实其文字是否与原题一致。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:20Z", "first_problems": ["所提供页面仅显示第8—12题，未显示记录中的题干。文中虽有对应引文，但无法核对其后关于概述依据的设问及“6分”标注。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2019.q16", "source": "xc-em-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:21Z"}
+{"id": "chinese.xc-em.2019.q18", "source": "xc-em-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:20Z"}
+{"id": "chinese.xc-em.2019.q3", "source": "xc-em-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:25Z"}
+{"id": "chinese.xc-em.2019.q17.2", "source": "xc-em-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:25Z"}
+{"id": "chinese.xc-em.2019.q11.2", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:25Z"}
+{"id": "chinese.xc-em.2020.q15.4", "source": "xc-em-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:25Z"}
+{"id": "chinese.xc-em.2020.q17", "source": "xc-em-2020", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:31Z"}
+{"id": "chinese.xc-em.2020.q21.2", "source": "xc-em-2020", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:30Z", "first_problems": ["题干中“请把修改好的句了抄写在答题卡上”的“句了”应为“句子”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2020.w2", "source": "xc-em-2020", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:29Z"}
+{"id": "chinese.xc-em.2020.q19", "source": "xc-em-2020", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:29Z"}
+{"id": "chinese.xc-em.2020.q15.3", "source": "xc-em-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:36Z"}
+{"id": "chinese.xc-em.2020.q14", "source": "xc-em-2020", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:40Z"}
+{"id": "chinese.xc-em.2020.q4", "source": "xc-em-2020", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:36Z", "first_problems": ["B项“已经岀现成效”的“岀”应为“出”，原文为“已经出现成效”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2020.q21.1", "source": "xc-em-2020", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:35Z"}
+{"id": "chinese.xc-em.2020.q15.1", "source": "xc-em-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:40Z"}
+{"id": "chinese.xc-em.2020.q9", "source": "xc-em-2020", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:43Z"}
+{"id": "chinese.xc-em.2020.q1", "source": "xc-em-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:42Z"}
+{"id": "chinese.xc-em.2020.q6", "source": "xc-em-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:46Z"}
+{"id": "chinese.xc-em.2020.w1", "source": "xc-em-2020", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:45Z"}
+{"id": "chinese.xc-em.2020.q15.2", "source": "xc-em-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:47Z"}
+{"id": "chinese.xc-em.2020.q11", "source": "xc-em-2020", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:48Z"}
+{"id": "chinese.xc-em.2020.q5", "source": "xc-em-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:49Z"}
+{"id": "chinese.xc-em.2020.q16", "source": "xc-em-2020", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:51Z"}
+{"id": "chinese.xc-em.2020.q20", "source": "xc-em-2020", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:51Z"}
+{"id": "chinese.xc-em.2020.q10", "source": "xc-em-2020", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:07:52Z"}
+{"id": "chinese.xc-em.2023.q12", "source": "xc-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:35Z"}
+{"id": "chinese.xc-em.2023.q17", "source": "xc-em-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:39Z"}
+{"id": "chinese.xc-em.2023.q16", "source": "xc-em-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:40Z"}
+{"id": "chinese.xc-em.2023.q20.2", "source": "xc-em-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:41Z"}
+{"id": "chinese.xc-em.2023.q14.1", "source": "xc-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:44Z"}
+{"id": "chinese.xc-em.2023.q20.1", "source": "xc-em-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:44Z"}
+{"id": "chinese.xc-em.2023.q9", "source": "xc-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:46Z"}
+{"id": "chinese.xc-em.2023.q15.1", "source": "xc-em-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:46Z"}
+{"id": "chinese.xc-em.2023.q7", "source": "xc-em-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:55Z"}
+{"id": "chinese.xc-em.2023.q10", "source": "xc-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:55Z"}
+{"id": "chinese.xc-em.2023.q11", "source": "xc-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:52Z"}
+{"id": "chinese.xc-em.2023.q14.2", "source": "xc-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:51Z"}
+{"id": "chinese.xc-em.2023.q6", "source": "xc-em-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:57Z"}
+{"id": "chinese.xc-em.2023.q18", "source": "xc-em-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:08:57Z"}
+{"id": "chinese.xc-em.2023.q4", "source": "xc-em-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:02Z"}
+{"id": "chinese.xc-em.2023.q1", "source": "xc-em-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:01Z"}
+{"id": "chinese.xc-em.2023.w2", "source": "xc-em-2023", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:03Z", "first_problems": ["第（1）题中，“引发”后漏掉了“社会广泛关注。”"], "fixed_tried": true}
+{"id": "chinese.xc-em.2023.q5", "source": "xc-em-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:01Z"}
+{"id": "chinese.xc-em.2023.w1", "source": "xc-em-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:06Z"}
+{"id": "chinese.xc-em.2023.q19", "source": "xc-em-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:07Z"}
+{"id": "chinese.xc-em.2024.q6", "source": "xc-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:06Z"}
+{"id": "chinese.xc-em.2024.q15.3", "source": "xc-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:07Z"}
+{"id": "chinese.xc-em.2024.q8", "source": "xc-em-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:12Z"}
+{"id": "chinese.xc-em.2024.q17", "source": "xc-em-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:11Z"}
+{"id": "chinese.xc-em.2024.q5.1", "source": "xc-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:12Z"}
+{"id": "chinese.xc-em.2024.q2", "source": "xc-em-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:12Z"}
+{"id": "chinese.xc-em.2024.q14.2", "source": "xc-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:20Z"}
+{"id": "chinese.xc-em.2024.q14.1", "source": "xc-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:20Z"}
+{"id": "chinese.xc-em.2024.q1", "source": "xc-em-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:16Z"}
+{"id": "chinese.xc-em.2024.q16", "source": "xc-em-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:20Z"}
+{"id": "chinese.xc-em.2024.q15.1", "source": "xc-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:24Z"}
+{"id": "chinese.xc-em.2024.q20.2", "source": "xc-em-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:25Z"}
+{"id": "chinese.xc-em.2024.q20.1", "source": "xc-em-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:27Z"}
+{"id": "chinese.xc-em.2024.q19", "source": "xc-em-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:25Z"}
+{"id": "chinese.xc-em.2024.q7", "source": "xc-em-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:33Z"}
+{"id": "chinese.xc-em.2024.q12", "source": "xc-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:31Z"}
+{"id": "chinese.xc-em.2024.q13", "source": "xc-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:31Z"}
+{"id": "chinese.xc-em.2024.q15.2", "source": "xc-em-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:33Z"}
+{"id": "chinese.xc-em.2024.q18", "source": "xc-em-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:35Z"}
+{"id": "chinese.xc-em.2024.q5.2", "source": "xc-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:09:36Z"}
+{"id": "chinese.xc-qm.2018.q9", "source": "xc-qm-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:09Z"}
+{"id": "chinese.xc-qm.2018.q12", "source": "xc-qm-2018", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:11Z"}
+{"id": "chinese.xc-qm.2018.q4", "source": "xc-qm-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:13Z"}
+{"id": "chinese.xc-qm.2018.q24", "source": "xc-qm-2018", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:14Z"}
+{"id": "chinese.xc-qm.2018.q10", "source": "xc-qm-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:18Z"}
+{"id": "chinese.xc-qm.2018.q6", "source": "xc-qm-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:16Z"}
+{"id": "chinese.xc-qm.2018.q23", "source": "xc-qm-2018", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:18Z"}
+{"id": "chinese.xc-qm.2018.q15", "source": "xc-qm-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:19Z"}
+{"id": "chinese.xc-qm.2018.q20", "source": "xc-qm-2018", "page": 9, "exact": false, "first_exact": false, "problems": ["图片中没有记录所述的西海固相关文章题目及选项。第13题题干为“下列对文意的理解，不正确的一项是（3分）”，没有“与赏析”；其A—D选项分别涉及太翁因幼子读书难见成效被嘲笑、厚礼邀请同族饱学之士教进士公读书、欲用大棒打死儿子，以及进士公梦到神人为自己“换心”，均与记录中的选项不符。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:22Z", "first_problems": ["图片中没有记录所述的西海固文章题目及选项。第13题题干为“下列对文意的理解，不正确的一项是（3分）”，没有“与赏析”；其A—D选项围绕太翁、进士公读书及梦中“换心”，与记录的四个选项均不符。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2018.q2", "source": "xc-qm-2018", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:24Z", "first_problems": ["A项读音与原图不符：原图为“qiè”，记录为“qìe”。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2018.q3", "source": "xc-qm-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:27Z"}
+{"id": "chinese.xc-qm.2018.q14", "source": "xc-qm-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:26Z"}
+{"id": "chinese.xc-qm.2018.w1", "source": "xc-qm-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:26Z"}
+{"id": "chinese.xc-qm.2018.q1", "source": "xc-qm-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:27Z"}
+{"id": "chinese.xc-qm.2018.q22", "source": "xc-qm-2018", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:31Z"}
+{"id": "chinese.xc-qm.2018.w2", "source": "xc-qm-2018", "page": 17, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:36Z", "first_problems": ["题干②中，原文为“日平均不止4小时”，记录为“日平均不少于4小时”。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2018.q18", "source": "xc-qm-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:31Z"}
+{"id": "chinese.xc-qm.2018.q13", "source": "xc-qm-2018", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:32Z"}
+{"id": "chinese.xc-qm.2018.q17", "source": "xc-qm-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:38Z"}
+{"id": "chinese.xc-qm.2018.q7", "source": "xc-qm-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:35Z"}
+{"id": "chinese.xc-qm.2019.q15", "source": "xc-qm-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:37Z"}
+{"id": "chinese.xc-qm.2019.q6", "source": "xc-qm-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:38Z"}
+{"id": "chinese.xc-qm.2019.q4", "source": "xc-qm-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:40Z"}
+{"id": "chinese.xc-qm.2019.q22", "source": "xc-qm-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:42Z"}
+{"id": "chinese.xc-qm.2019.q14", "source": "xc-qm-2019", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:49Z", "first_problems": ["A项“馀春景物”与原图不符，原图为“暮春景物”。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2019.q3", "source": "xc-qm-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:43Z"}
+{"id": "chinese.xc-qm.2019.q16", "source": "xc-qm-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:45Z"}
+{"id": "chinese.xc-qm.2019.q1", "source": "xc-qm-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:46Z"}
+{"id": "chinese.xc-qm.2019.q2", "source": "xc-qm-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:49Z"}
+{"id": "chinese.xc-qm.2019.w1", "source": "xc-qm-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:51Z"}
+{"id": "chinese.xc-qm.2019.q17.5", "source": "xc-qm-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:50Z"}
+{"id": "chinese.xc-qm.2019.q17.2", "source": "xc-qm-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:55Z"}
+{"id": "chinese.xc-qm.2019.q17.4", "source": "xc-qm-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:54Z"}
+{"id": "chinese.xc-qm.2019.q17.3", "source": "xc-qm-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:57Z"}
+{"id": "chinese.xc-qm.2019.q17.1", "source": "xc-qm-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:56Z"}
+{"id": "chinese.xc-qm.2019.q19", "source": "xc-qm-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:59Z"}
+{"id": "chinese.xc-qm.2019.q12", "source": "xc-qm-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:10:59Z"}
+{"id": "chinese.xc-qm.2019.w2", "source": "xc-qm-2019", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:09Z", "first_problems": ["第（1）题第二则材料开头缺失。原文从“近日，某地一位在大学门口做生意的老爷爷”开始，接着叙述小吃、二维码及有人欺负老人年纪大的情况；记录直接从“纪大了不会用手机”开始，漏掉了此前整段文字（包括“年纪”的“年”字）。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2019.q7", "source": "xc-qm-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:00Z"}
+{"id": "chinese.xc-qm.2019.q10", "source": "xc-qm-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:05Z"}
+{"id": "chinese.xc-qm.2022.q11", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:04Z"}
+{"id": "chinese.xc-qm.2022.w2", "source": "xc-qm-2022", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:09Z"}
+{"id": "chinese.xc-qm.2022.q19", "source": "xc-qm-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:09Z"}
+{"id": "chinese.xc-qm.2022.q13", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:10Z"}
+{"id": "chinese.xc-qm.2022.q2", "source": "xc-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:16Z"}
+{"id": "chinese.xc-qm.2022.q4", "source": "xc-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:15Z"}
+{"id": "chinese.xc-qm.2022.q15.2", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:20Z"}
+{"id": "chinese.xc-qm.2022.q15.1", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:16Z"}
+{"id": "chinese.xc-qm.2022.q20.1", "source": "xc-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:20Z"}
+{"id": "chinese.xc-qm.2022.q3", "source": "xc-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:23Z"}
+{"id": "chinese.xc-qm.2022.q12", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:23Z"}
+{"id": "chinese.xc-qm.2022.q20.2", "source": "xc-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:26Z"}
+{"id": "chinese.xc-qm.2022.q1", "source": "xc-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:26Z"}
+{"id": "chinese.xc-qm.2022.q17", "source": "xc-qm-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:29Z"}
+{"id": "chinese.xc-qm.2022.w1", "source": "xc-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:28Z"}
+{"id": "chinese.xc-qm.2022.q7", "source": "xc-qm-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:34Z"}
+{"id": "chinese.xc-qm.2022.q9", "source": "xc-qm-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:32Z"}
+{"id": "chinese.xc-qm.2022.q14.6", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:33Z"}
+{"id": "chinese.xc-qm.2022.q18", "source": "xc-qm-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:38Z"}
+{"id": "chinese.xc-qm.2022.q6", "source": "xc-qm-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:39Z"}
+{"id": "chinese.xc-qm.2023.q11", "source": "xc-qm-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:39Z"}
+{"id": "chinese.xc-qm.2023.w2", "source": "xc-qm-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:42Z"}
+{"id": "chinese.xc-qm.2023.q20.1", "source": "xc-qm-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:43Z"}
+{"id": "chinese.xc-qm.2023.q17", "source": "xc-qm-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:53Z"}
+{"id": "chinese.xc-qm.2023.q10", "source": "xc-qm-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:44Z"}
+{"id": "chinese.xc-qm.2023.q16", "source": "xc-qm-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:47Z"}
+{"id": "chinese.xc-qm.2023.q20.2", "source": "xc-qm-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:48Z"}
+{"id": "chinese.xc-qm.2023.q19", "source": "xc-qm-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:51Z"}
+{"id": "chinese.xc-qm.2023.q14.1", "source": "xc-qm-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:52Z"}
+{"id": "chinese.xc-qm.2023.q18", "source": "xc-qm-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:52Z"}
+{"id": "chinese.xc-qm.2023.w1", "source": "xc-qm-2023", "page": 10, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:55Z", "first_problems": ["第（2）题在“‘红色旅游’”后缺少文字：“备受关注。请写一段文字表达你的看法。要求：观点明确，条理清晰。”"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2023.q4", "source": "xc-qm-2023", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:04Z", "first_problems": ["D项“若以音速巡航飞行”与原文不符，原文为“若以高速巡航飞行”。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2023.q14.4", "source": "xc-qm-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:11:57Z"}
+{"id": "chinese.xc-qm.2023.q6", "source": "xc-qm-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:03Z"}
+{"id": "chinese.xc-qm.2023.q14.2", "source": "xc-qm-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:01Z"}
+{"id": "chinese.xc-qm.2023.q13", "source": "xc-qm-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:04Z"}
+{"id": "chinese.xc-qm.2023.q12", "source": "xc-qm-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:05Z"}
+{"id": "chinese.xc-qm.2023.q15.1", "source": "xc-qm-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:08Z"}
+{"id": "chinese.xc-qm.2023.q5", "source": "xc-qm-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:08Z"}
+{"id": "chinese.xc-qm.2023.q2", "source": "xc-qm-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:09Z"}
+{"id": "chinese.xc-qm.2024.q13", "source": "xc-qm-2024", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:14Z", "first_problems": ["C项作者姓名错误：原图为“辛弃疾”，记录为“李弃疾”。", "D项作者姓名错误：原图为“蒋捷”，记录为“蒋徒”。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2024.q4", "source": "xc-qm-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:13Z"}
+{"id": "chinese.xc-qm.2024.q8", "source": "xc-qm-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:13Z"}
+{"id": "chinese.xc-qm.2024.q19", "source": "xc-qm-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:13Z"}
+{"id": "chinese.xc-qm.2024.q15.1", "source": "xc-qm-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:20Z"}
+{"id": "chinese.xc-qm.2024.q20.1", "source": "xc-qm-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:18Z"}
+{"id": "chinese.xc-qm.2024.q5", "source": "xc-qm-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:20Z"}
+{"id": "chinese.xc-qm.2024.q15.4", "source": "xc-qm-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:20Z"}
+{"id": "chinese.xc-qm.2024.q2", "source": "xc-qm-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:24Z"}
+{"id": "chinese.xc-qm.2024.q18", "source": "xc-qm-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:24Z"}
+{"id": "chinese.xc-qm.2024.q9", "source": "xc-qm-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:26Z"}
+{"id": "chinese.xc-qm.2024.q3", "source": "xc-qm-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:26Z"}
+{"id": "chinese.xc-qm.2024.q15.3", "source": "xc-qm-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:29Z"}
+{"id": "chinese.xc-qm.2024.q20.2", "source": "xc-qm-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:28Z"}
+{"id": "chinese.xc-qm.2024.w2", "source": "xc-qm-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:30Z"}
+{"id": "chinese.xc-qm.2024.q15.2", "source": "xc-qm-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:35Z"}
+{"id": "chinese.xc-qm.2024.q14", "source": "xc-qm-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:33Z"}
+{"id": "chinese.xc-qm.2024.q11.1", "source": "xc-qm-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:36Z"}
+{"id": "chinese.xc-qm.2024.w1", "source": "xc-qm-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:36Z"}
+{"id": "chinese.xc-qm.2024.q7", "source": "xc-qm-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:39Z"}
+{"id": "chinese.xc-ym.2016.q15", "source": "xc-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:39Z"}
+{"id": "chinese.xc-ym.2016.q3", "source": "xc-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:41Z"}
+{"id": "chinese.xc-ym.2016.q16", "source": "xc-ym-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:41Z"}
+{"id": "chinese.xc-ym.2016.q11", "source": "xc-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:44Z"}
+{"id": "chinese.xc-ym.2016.q13", "source": "xc-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:44Z"}
+{"id": "chinese.xc-ym.2016.q2", "source": "xc-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:46Z"}
+{"id": "chinese.xc-ym.2016.w1", "source": "xc-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:50Z"}
+{"id": "chinese.xc-ym.2016.q7", "source": "xc-ym-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:47Z"}
+{"id": "chinese.xc-ym.2016.q5", "source": "xc-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:50Z"}
+{"id": "chinese.xc-ym.2016.q14", "source": "xc-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:49Z"}
+{"id": "chinese.xc-ym.2016.q19", "source": "xc-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:50Z"}
+{"id": "chinese.xc-ym.2016.q18", "source": "xc-ym-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:55Z"}
+{"id": "chinese.xc-ym.2016.q20", "source": "xc-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:54Z"}
+{"id": "chinese.xc-ym.2016.q8", "source": "xc-ym-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:54Z"}
+{"id": "chinese.xc-ym.2016.q4", "source": "xc-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:55Z"}
+{"id": "chinese.xc-ym.2016.q6", "source": "xc-ym-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:12:57Z"}
+{"id": "chinese.xc-ym.2016.q17", "source": "xc-ym-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:03Z"}
+{"id": "chinese.xc-ym.2016.q12", "source": "xc-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:03Z"}
+{"id": "chinese.xc-ym.2016.q9", "source": "xc-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:00Z"}
+{"id": "chinese.xc-ym.2016.q21", "source": "xc-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:00Z"}
+{"id": "chinese.xc-ym.2017.w1", "source": "xc-ym-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:05Z"}
+{"id": "chinese.xc-ym.2017.q3", "source": "xc-ym-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:07Z"}
+{"id": "chinese.xc-ym.2017.q13", "source": "xc-ym-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:06Z"}
+{"id": "chinese.xc-ym.2017.q7", "source": "xc-ym-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:09Z"}
+{"id": "chinese.xc-ym.2017.q2", "source": "xc-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:10Z"}
+{"id": "chinese.xc-ym.2017.q16", "source": "xc-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:11Z"}
+{"id": "chinese.xc-ym.2017.q11", "source": "xc-ym-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:12Z"}
+{"id": "chinese.xc-ym.2017.q10", "source": "xc-ym-2017", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:16Z", "first_problems": ["A项解释中，原图为“（郑君）”，记录误为“（邾君）”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2017.q4", "source": "xc-ym-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:15Z"}
+{"id": "chinese.xc-ym.2017.q9", "source": "xc-ym-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:16Z"}
+{"id": "chinese.xc-ym.2017.q17.2", "source": "xc-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:19Z"}
+{"id": "chinese.xc-ym.2017.q17.3", "source": "xc-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:23Z"}
+{"id": "chinese.xc-ym.2017.q19", "source": "xc-ym-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:20Z"}
+{"id": "chinese.xc-ym.2017.q15", "source": "xc-ym-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:22Z"}
+{"id": "chinese.xc-ym.2017.q17.1", "source": "xc-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:26Z"}
+{"id": "chinese.xc-ym.2017.q5", "source": "xc-ym-2017", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:27Z", "first_problems": ["题干中“不‘奸’”与原文不符，原图为“不‘好’”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2017.q20", "source": "xc-ym-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:26Z"}
+{"id": "chinese.xc-ym.2017.q18", "source": "xc-ym-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:27Z"}
+{"id": "chinese.xc-ym.2017.q21", "source": "xc-ym-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:31Z"}
+{"id": "chinese.xc-ym.2017.q14", "source": "xc-ym-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:13:32Z"}
+{"id": "chinese.xc-ym.2019.q7", "source": "xc-ym-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:02Z"}
+{"id": "chinese.xc-ym.2019.q11.1", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:10Z", "first_problems": ["题干缺少第②句：人主之立法，先自为检式仪表，故令行于天下。（3分）"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2019.q6", "source": "xc-ym-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:14Z"}
+{"id": "chinese.xc-ym.2019.q12", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:19Z"}
+{"id": "chinese.xc-ym.2019.q11.2", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:22Z"}
+{"id": "chinese.xc-ym.2019.q18", "source": "xc-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:25Z"}
+{"id": "chinese.xc-ym.2019.q5", "source": "xc-ym-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:28Z"}
+{"id": "chinese.xc-ym.2019.q17.4", "source": "xc-ym-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:30Z"}
+{"id": "chinese.xc-ym.2019.q3", "source": "xc-ym-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:34Z"}
+{"id": "chinese.xc-ym.2019.w2", "source": "xc-ym-2019", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:42Z", "first_problems": ["第三组候选校训中，原文为“律己”，记录误为“律已”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2019.q17.1", "source": "xc-ym-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:40Z"}
+{"id": "chinese.xc-ym.2019.q20", "source": "xc-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:44Z"}
+{"id": "chinese.xc-ym.2019.q17.2", "source": "xc-ym-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:47Z"}
+{"id": "chinese.xc-ym.2019.q19", "source": "xc-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:48Z"}
+{"id": "chinese.xc-ym.2019.q2", "source": "xc-ym-2019", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:50Z", "first_problems": ["C项“以策三人称统领”应为“以第三人称统领”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2019.q8", "source": "xc-ym-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:54Z"}
+{"id": "chinese.xc-ym.2019.q23", "source": "xc-ym-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:51Z"}
+{"id": "chinese.xc-ym.2019.q22", "source": "xc-ym-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:53Z"}
+{"id": "chinese.xc-ym.2019.q1", "source": "xc-ym-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:58Z"}
+{"id": "chinese.xc-ym.2019.q13", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:15:57Z"}
+{"id": "chinese.xc-ym.2020.q16.4", "source": "xc-ym-2020", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:00Z"}
+{"id": "chinese.xc-ym.2020.q5", "source": "xc-ym-2020", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:00Z"}
+{"id": "chinese.xc-ym.2020.q3", "source": "xc-ym-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:01Z"}
+{"id": "chinese.xc-ym.2020.q14", "source": "xc-ym-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:04Z"}
+{"id": "chinese.xc-ym.2020.q10", "source": "xc-ym-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:03Z"}
+{"id": "chinese.xc-ym.2020.q9", "source": "xc-ym-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:06Z"}
+{"id": "chinese.xc-ym.2020.q17", "source": "xc-ym-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:06Z"}
+{"id": "chinese.xc-ym.2020.q16.1", "source": "xc-ym-2020", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:08Z"}
+{"id": "chinese.xc-ym.2020.w1", "source": "xc-ym-2020", "page": 10, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:11Z", "first_problems": ["缺少第①题正文：“家庭生活中一定有引发你关注的细节。请以一次家庭聊天作为背景，刻画聊天场景以及你的心理状态。”，仅保留了其后的“150字左右”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2020.q13", "source": "xc-ym-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:12Z"}
+{"id": "chinese.xc-ym.2020.q11", "source": "xc-ym-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:11Z"}
+{"id": "chinese.xc-ym.2020.q21.1", "source": "xc-ym-2020", "page": 9, "exact": false, "first_exact": false, "problems": ["句子②原文为“雌性杨树得到授粉后发育结籽”，记录为“雌性杨树得到授粉后育结籽”，漏了“发”字。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:18Z", "first_problems": ["句子②原文为“雌性杨树得到授粉后育结籽”，记录为“雌性杨树得到授粉后发育结籽”，多了“发”字。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2020.q8", "source": "xc-ym-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:18Z"}
+{"id": "chinese.xc-ym.2020.q7", "source": "xc-ym-2020", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:21Z", "first_problems": ["D项“计事必审中机会而后发”多出“审”字，原文为“计事必中机会而后发”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2020.q16.3", "source": "xc-ym-2020", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:17Z"}
+{"id": "chinese.xc-ym.2020.q2", "source": "xc-ym-2020", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:23Z"}
+{"id": "chinese.xc-ym.2020.q12", "source": "xc-ym-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:23Z"}
+{"id": "chinese.xc-ym.2020.q20", "source": "xc-ym-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:22Z"}
+{"id": "chinese.xc-ym.2020.q6", "source": "xc-ym-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:28Z"}
+{"id": "chinese.xc-ym.2020.q1", "source": "xc-ym-2020", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:28Z"}
+{"id": "chinese.xc-ym.2021.q19", "source": "xc-ym-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:26Z"}
+{"id": "chinese.xc-ym.2021.q12", "source": "xc-ym-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:28Z"}
+{"id": "chinese.xc-ym.2021.q15.1", "source": "xc-ym-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:32Z"}
+{"id": "chinese.xc-ym.2021.q7", "source": "xc-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:33Z"}
+{"id": "chinese.xc-ym.2021.q16", "source": "xc-ym-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:32Z"}
+{"id": "chinese.xc-ym.2021.w1", "source": "xc-ym-2021", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:35Z"}
+{"id": "chinese.xc-ym.2021.w2", "source": "xc-ym-2021", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:39Z", "first_problems": ["第（1）题材料有漏文：原文为“科普爱好者穿梭在各种专业网站之间获取知识、分享智慧；卖瓜菜的小摊贩们都在各自摊位前贴上二维码，无现金交易方便省事”，记录却为“科普爱好者穿梭在各种专业网站之方便省事”，遗漏了“间获取知识、分享智慧；卖瓜菜的小摊贩们都在各自摊位前贴上二维码，无现金交易”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2021.q5", "source": "xc-ym-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:36Z"}
+{"id": "chinese.xc-ym.2021.q3", "source": "xc-ym-2021", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:38Z"}
+{"id": "chinese.xc-ym.2021.q6", "source": "xc-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:41Z"}
+{"id": "chinese.xc-ym.2021.q21.2", "source": "xc-ym-2021", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:44Z", "first_problems": ["题干多出“⑤《衣尚中国》的成功再次表明：一个优秀的文化节目既要__1__，又要__2__。”，所给原页中没有这句话。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2021.q8", "source": "xc-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:43Z"}
+{"id": "chinese.xc-ym.2021.q10", "source": "xc-ym-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:50Z"}
+{"id": "chinese.xc-ym.2021.q15.4", "source": "xc-ym-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:45Z"}
+{"id": "chinese.xc-ym.2021.q1", "source": "xc-ym-2021", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:47Z"}
+{"id": "chinese.xc-ym.2021.q14", "source": "xc-ym-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:48Z"}
+{"id": "chinese.xc-ym.2021.q2", "source": "xc-ym-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:52Z"}
+{"id": "chinese.xc-ym.2021.q15.2", "source": "xc-ym-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:52Z"}
+{"id": "chinese.xc-ym.2021.q17", "source": "xc-ym-2021", "page": 11, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:54Z", "first_problems": ["C项原文为“意在说明大娘家生活的贫苦落后”，记录为“意在说明大娘家的生活的贫苦落后”，在“家”后多了一个“的”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2021.q20", "source": "xc-ym-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:16:55Z"}
+{"id": "chinese.xc-ym.2023.q15.1", "source": "xc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:29Z"}
+{"id": "chinese.xc-ym.2023.q19", "source": "xc-ym-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:28Z"}
+{"id": "chinese.xc-ym.2023.q7", "source": "xc-ym-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:31Z"}
+{"id": "chinese.xc-ym.2023.q14.4", "source": "xc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:31Z"}
+{"id": "chinese.xc-ym.2023.q14.1", "source": "xc-ym-2023", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:34Z", "first_problems": ["题干缺失第（1）小题开头文字：‘有关陶渊明的“归来意”，要想准确作出把握，首先需要关注陶渊明自己在《归去来’，记录直接从‘兮辞》中的表达’开始。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2023.w2", "source": "xc-ym-2023", "page": 10, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:33Z", "first_problems": ["题干缺少原文句子：“品，体现出人们对周围生活的积极关注，也包含着人们对自己内心的潜在诉求。”"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2023.q6", "source": "xc-ym-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:39Z"}
+{"id": "chinese.xc-ym.2023.w1", "source": "xc-ym-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:37Z"}
+{"id": "chinese.xc-ym.2023.q2", "source": "xc-ym-2023", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:38Z", "first_problems": ["缺少C选项：主张关注生活现实，强调传递主流价值思想。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2023.q18", "source": "xc-ym-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:39Z"}
+{"id": "chinese.xc-ym.2023.q10", "source": "xc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:41Z"}
+{"id": "chinese.xc-ym.2023.q17", "source": "xc-ym-2023", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:42Z"}
+{"id": "chinese.xc-ym.2023.q16", "source": "xc-ym-2023", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:44Z"}
+{"id": "chinese.xc-ym.2023.q14.3", "source": "xc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:44Z"}
+{"id": "chinese.xc-ym.2023.q3", "source": "xc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:45Z"}
+{"id": "chinese.xc-ym.2023.q12", "source": "xc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:47Z"}
+{"id": "chinese.xc-ym.2023.q13", "source": "xc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:49Z"}
+{"id": "chinese.xc-ym.2023.q5", "source": "xc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:48Z"}
+{"id": "chinese.xc-ym.2023.q11", "source": "xc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:49Z"}
+{"id": "chinese.xc-ym.2023.q9", "source": "xc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:52Z"}
+{"id": "chinese.xc-ym.2024.q12", "source": "xc-ym-2024", "page": 5, "exact": false, "first_exact": false, "problems": ["A项开头“手挹冻醪”与原图用字不一致。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:10Z", "first_problems": ["A项首句“手挹冻醪秋露重”与原图文字不符，存在错字。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2024.q18", "source": "xc-ym-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:53Z"}
+{"id": "chinese.xc-ym.2024.q14.2", "source": "xc-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:55Z"}
+{"id": "chinese.xc-ym.2024.q14.1", "source": "xc-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:17:58Z"}
+{"id": "chinese.xc-ym.2024.q13", "source": "xc-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:06Z"}
+{"id": "chinese.xc-ym.2024.q15.6", "source": "xc-ym-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:00Z"}
+{"id": "chinese.xc-ym.2024.q5", "source": "xc-ym-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:04Z"}
+{"id": "chinese.xc-ym.2024.q20.1", "source": "xc-ym-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:03Z"}
+{"id": "chinese.xc-ym.2024.q15.5", "source": "xc-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:10Z"}
+{"id": "chinese.xc-ym.2024.q3", "source": "xc-ym-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:09Z"}
+{"id": "chinese.xc-ym.2024.q15.4", "source": "xc-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:11Z"}
+{"id": "chinese.xc-ym.2024.q16", "source": "xc-ym-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:15Z"}
+{"id": "chinese.xc-ym.2024.q8", "source": "xc-ym-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:15Z"}
+{"id": "chinese.xc-ym.2024.q17", "source": "xc-ym-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:15Z"}
+{"id": "chinese.xc-ym.2024.q11", "source": "xc-ym-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:16Z"}
+{"id": "chinese.xc-ym.2024.q20.2", "source": "xc-ym-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:19Z"}
+{"id": "chinese.xc-ym.2024.q15.3", "source": "xc-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:21Z"}
+{"id": "chinese.xc-ym.2024.q2", "source": "xc-ym-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:22Z"}
+{"id": "chinese.xc-ym.2024.q15.2", "source": "xc-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:23Z"}
+{"id": "chinese.xc-ym.2024.w1", "source": "xc-ym-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T20:18:25Z"}
+{"id": "chinese.hd-em.2017.q17", "source": "hd-em-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:14Z"}
+{"id": "chinese.hd-em.2017.q22", "source": "hd-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:14Z"}
+{"id": "chinese.hd-em.2017.w2", "source": "hd-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:14Z"}
+{"id": "chinese.hd-em.2017.q4", "source": "hd-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:15Z"}
+{"id": "chinese.hd-em.2017.q16", "source": "hd-em-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:26Z"}
+{"id": "chinese.hd-em.2017.q5", "source": "hd-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:21Z"}
+{"id": "chinese.hd-em.2017.q20", "source": "hd-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:22Z"}
+{"id": "chinese.hd-em.2017.q2", "source": "hd-em-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:20Z"}
+{"id": "chinese.hd-em.2017.w1", "source": "hd-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:26Z"}
+{"id": "chinese.hd-em.2017.q1", "source": "hd-em-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:27Z"}
+{"id": "chinese.hd-em.2017.q24", "source": "hd-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:26Z"}
+{"id": "chinese.hd-em.2017.q23", "source": "hd-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:32Z"}
+{"id": "chinese.hd-em.2017.q18", "source": "hd-em-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:39Z"}
+{"id": "chinese.hd-em.2017.q15", "source": "hd-em-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:33Z"}
+{"id": "chinese.hd-em.2017.q3", "source": "hd-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:33Z"}
+{"id": "chinese.hd-em.2017.q19", "source": "hd-em-2017", "page": 7, "exact": false, "first_exact": false, "problems": ["A项原文为“迤迤逦逦（婀娜多姿）”，记录误作“逶逶迤迤（婀娜多姿）”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:39Z", "first_problems": ["C项原文为“分辨（分辩）”，记录误写为“分辩（分辨）”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2017.q21", "source": "hd-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:37Z"}
+{"id": "chinese.hd-em.2018.q18.3", "source": "hd-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:39Z"}
+{"id": "chinese.hd-em.2018.q17", "source": "hd-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:43Z"}
+{"id": "chinese.hd-em.2018.q11", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:44Z"}
+{"id": "chinese.hd-em.2018.q3", "source": "hd-em-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:44Z"}
+{"id": "chinese.hd-em.2018.w1", "source": "hd-em-2018", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:44Z"}
+{"id": "chinese.hd-em.2018.q6", "source": "hd-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:48Z"}
+{"id": "chinese.hd-em.2018.q23", "source": "hd-em-2018", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:51Z", "first_problems": ["【乙】原文为“父子俩一块儿喝，喝得蛙鸣虫叫，草木散香”，记录将两处“喝”误写为“唱”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2018.q4", "source": "hd-em-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:50Z"}
+{"id": "chinese.hd-em.2018.q5", "source": "hd-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:49Z"}
+{"id": "chinese.hd-em.2018.q16", "source": "hd-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:54Z"}
+{"id": "chinese.hd-em.2018.w2", "source": "hd-em-2018", "page": 10, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:01Z", "first_problems": ["题目②中，原文为“成为具有中国影响力的龙头企业”，记录误为“成为具有国际影响力的龙头企业”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2018.q8", "source": "hd-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:54Z"}
+{"id": "chinese.hd-em.2018.q7", "source": "hd-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:55Z"}
+{"id": "chinese.hd-em.2018.q14", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:19:59Z"}
+{"id": "chinese.hd-em.2018.q1", "source": "hd-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:01Z"}
+{"id": "chinese.hd-em.2018.q19", "source": "hd-em-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:02Z"}
+{"id": "chinese.hd-em.2018.q12.1", "source": "hd-em-2018", "page": 5, "exact": false, "first_exact": false, "problems": ["题干缺少原图第12题的第②句（以“有富家不愿”开头的待译句）。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:36Z", "first_problems": ["①中“令必健者”与原图文字不符，该处存在识别错误。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2018.q12.2", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:10Z", "first_problems": ["原文为“有章殊不怿”，记录误作“有章殊不意”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2018.q2-24", "source": "hd-em-2018", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:06Z", "first_problems": ["题干引文中“儿子看看老铁”应为“儿子看着老铁”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2018.q15", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:09Z"}
+{"id": "chinese.hd-em.2019.q11", "source": "hd-em-2019", "page": 6, "exact": false, "first_exact": false, "problems": ["C项“但见满纸蚯蛇结”中的“蚯”应为“蚓”，原文为“但见满纸蚓蛇结”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:16Z", "first_problems": ["C项“满纸鳅蛇结”中的“鳅”与原图不符，原图为“蚯”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2019.q17.2", "source": "hd-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:13Z"}
+{"id": "chinese.hd-em.2019.q12", "source": "hd-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:15Z"}
+{"id": "chinese.hd-em.2019.w1", "source": "hd-em-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:18Z"}
+{"id": "chinese.hd-em.2019.q15", "source": "hd-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:19Z"}
+{"id": "chinese.hd-em.2019.q17.1", "source": "hd-em-2019", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:23Z", "first_problems": ["题干缺少开头一句：“‘崇清尚洁’自古就是贤者的精神守望。”"], "fixed_tried": true}
+{"id": "chinese.hd-em.2019.q18", "source": "hd-em-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:27Z"}
+{"id": "chinese.hd-em.2019.q14", "source": "hd-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:24Z"}
+{"id": "chinese.hd-em.2019.q3", "source": "hd-em-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:27Z"}
+{"id": "chinese.hd-em.2019.q7", "source": "hd-em-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:28Z"}
+{"id": "chinese.hd-em.2019.q21", "source": "hd-em-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:31Z"}
+{"id": "chinese.hd-em.2019.q5", "source": "hd-em-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:32Z"}
+{"id": "chinese.hd-em.2019.q8", "source": "hd-em-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:34Z"}
+{"id": "chinese.hd-em.2019.q1", "source": "hd-em-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:36Z"}
+{"id": "chinese.hd-em.2019.q6", "source": "hd-em-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:38Z"}
+{"id": "chinese.hd-em.2019.q2", "source": "hd-em-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:39Z"}
+{"id": "chinese.hd-em.2019.q13", "source": "hd-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:41Z"}
+{"id": "chinese.hd-em.2019.q22", "source": "hd-em-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:42Z"}
+{"id": "chinese.hd-em.2019.q16", "source": "hd-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:42Z"}
+{"id": "chinese.hd-em.2019.q19", "source": "hd-em-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:44Z"}
+{"id": "chinese.hd-em.2023.q18", "source": "hd-em-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:49Z"}
+{"id": "chinese.hd-em.2023.q15.4", "source": "hd-em-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:48Z"}
+{"id": "chinese.hd-em.2023.q19", "source": "hd-em-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:47Z"}
+{"id": "chinese.hd-em.2023.q15.2", "source": "hd-em-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:50Z"}
+{"id": "chinese.hd-em.2023.w1", "source": "hd-em-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:53Z"}
+{"id": "chinese.hd-em.2023.q12", "source": "hd-em-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:55Z"}
+{"id": "chinese.hd-em.2023.q5", "source": "hd-em-2023", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:00Z", "first_problems": ["文段末尾原文为“发语解譬”，记录误作“发语解释”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2023.q15.3", "source": "hd-em-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:58Z"}
+{"id": "chinese.hd-em.2023.q4", "source": "hd-em-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:00Z"}
+{"id": "chinese.hd-em.2023.q11", "source": "hd-em-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:02Z"}
+{"id": "chinese.hd-em.2023.q7", "source": "hd-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:05Z"}
+{"id": "chinese.hd-em.2023.q16.2", "source": "hd-em-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:07Z"}
+{"id": "chinese.hd-em.2023.q9", "source": "hd-em-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:08Z"}
+{"id": "chinese.hd-em.2023.q13", "source": "hd-em-2023", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:11Z", "first_problems": ["B项中的“空揽”与原图不符，原图为“空拙”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2023.q20", "source": "hd-em-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:11Z"}
+{"id": "chinese.hd-em.2023.q6", "source": "hd-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:15Z"}
+{"id": "chinese.hd-em.2023.q21.1", "source": "hd-em-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:12Z"}
+{"id": "chinese.hd-em.2023.q21.2", "source": "hd-em-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:15Z"}
+{"id": "chinese.hd-em.2023.q2", "source": "hd-em-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:17Z"}
+{"id": "chinese.hd-em.2023.q8", "source": "hd-em-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:20Z"}
+{"id": "chinese.hd-em.2024.w1", "source": "hd-em-2024", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:19Z"}
+{"id": "chinese.hd-em.2024.q17", "source": "hd-em-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:19Z"}
+{"id": "chinese.hd-em.2024.q12", "source": "hd-em-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:23Z"}
+{"id": "chinese.hd-em.2024.q16", "source": "hd-em-2024", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:29Z", "first_problems": ["B项原文为“看稳了才扳火　扳火：扣动扳机”，记录将两处“扳火”误写为“抠火”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2024.q9", "source": "hd-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:23Z"}
+{"id": "chinese.hd-em.2024.q11", "source": "hd-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:25Z"}
+{"id": "chinese.hd-em.2024.q14.2", "source": "hd-em-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:28Z"}
+{"id": "chinese.hd-em.2024.q20.2", "source": "hd-em-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:29Z"}
+{"id": "chinese.hd-em.2024.q8", "source": "hd-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:31Z"}
+{"id": "chinese.hd-em.2024.q10", "source": "hd-em-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:32Z"}
+{"id": "chinese.hd-em.2024.q14.4", "source": "hd-em-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:35Z"}
+{"id": "chinese.hd-em.2024.q18", "source": "hd-em-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:33Z"}
+{"id": "chinese.hd-em.2024.q13", "source": "hd-em-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:36Z"}
+{"id": "chinese.hd-em.2024.q3", "source": "hd-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:38Z"}
+{"id": "chinese.hd-em.2024.q7", "source": "hd-em-2024", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:41Z", "first_problems": ["记录缺少原题的A、B、C、D四个选项。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2024.q4", "source": "hd-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:39Z"}
+{"id": "chinese.hd-em.2024.q2", "source": "hd-em-2024", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:54Z", "first_problems": ["D项“点竿累戳二丈”中的“累”与原图不符，原图为“絜”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2024.q19", "source": "hd-em-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:41Z"}
+{"id": "chinese.hd-em.2024.w2", "source": "hd-em-2024", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:45Z"}
+{"id": "chinese.hd-em.2024.q5", "source": "hd-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:45Z"}
+{"id": "chinese.hd-em.2025.q5", "source": "hd-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:46Z"}
+{"id": "chinese.hd-em.2025.q20.1", "source": "hd-em-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:48Z"}
+{"id": "chinese.hd-em.2025.q6", "source": "hd-em-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:49Z"}
+{"id": "chinese.hd-em.2025.q2", "source": "hd-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:50Z"}
+{"id": "chinese.hd-em.2025.q10", "source": "hd-em-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:54Z"}
+{"id": "chinese.hd-em.2025.w1", "source": "hd-em-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:56Z"}
+{"id": "chinese.hd-em.2025.q1", "source": "hd-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:54Z"}
+{"id": "chinese.hd-em.2025.q3", "source": "hd-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:01Z"}
+{"id": "chinese.hd-em.2025.q19", "source": "hd-em-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:21:58Z"}
+{"id": "chinese.hd-em.2025.q14", "source": "hd-em-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:00Z"}
+{"id": "chinese.hd-em.2025.q13", "source": "hd-em-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:02Z"}
+{"id": "chinese.hd-em.2025.q11.2", "source": "hd-em-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:04Z"}
+{"id": "chinese.hd-em.2025.q4", "source": "hd-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:05Z"}
+{"id": "chinese.hd-em.2025.q16", "source": "hd-em-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:06Z"}
+{"id": "chinese.hd-em.2025.q15.1", "source": "hd-em-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:09Z"}
+{"id": "chinese.hd-em.2025.w2", "source": "hd-em-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:10Z"}
+{"id": "chinese.hd-em.2025.q8", "source": "hd-em-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:11Z"}
+{"id": "chinese.hd-em.2025.q20.2", "source": "hd-em-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:11Z"}
+{"id": "chinese.hd-em.2025.q17", "source": "hd-em-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:15Z"}
+{"id": "chinese.hd-em.2025.q7", "source": "hd-em-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:16Z"}
+{"id": "chinese.hd-qm.2018.q24", "source": "hd-qm-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:15Z"}
+{"id": "chinese.hd-qm.2018.q19", "source": "hd-qm-2018", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:20Z"}
+{"id": "chinese.hd-qm.2018.q16", "source": "hd-qm-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:22Z"}
+{"id": "chinese.hd-qm.2018.q14", "source": "hd-qm-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:20Z"}
+{"id": "chinese.hd-qm.2018.w2", "source": "hd-qm-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:23Z"}
+{"id": "chinese.hd-qm.2018.q2", "source": "hd-qm-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:24Z"}
+{"id": "chinese.hd-qm.2018.q13", "source": "hd-qm-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:24Z"}
+{"id": "chinese.hd-qm.2018.q23", "source": "hd-qm-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:26Z"}
+{"id": "chinese.hd-qm.2018.w1", "source": "hd-qm-2018", "page": 16, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:36Z", "first_problems": ["②中名句前的标号不符：原图为“B：德不孤，必有邻。 C：君子和而不同。”，记录改成了“甲、乙”。"], "fixed_tried": true}
+{"id": "chinese.hd-qm.2018.q17", "source": "hd-qm-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:29Z"}
+{"id": "chinese.hd-qm.2018.q5", "source": "hd-qm-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:28Z"}
+{"id": "chinese.hd-qm.2018.q1.1", "source": "hd-qm-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:34Z"}
+{"id": "chinese.hd-qm.2018.q6", "source": "hd-qm-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:32Z"}
+{"id": "chinese.hd-qm.2018.q1.2", "source": "hd-qm-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:35Z"}
+{"id": "chinese.hd-qm.2018.q22", "source": "hd-qm-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:35Z"}
+{"id": "chinese.hd-qm.2018.q4", "source": "hd-qm-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:38Z"}
+{"id": "chinese.hd-qm.2018.q20", "source": "hd-qm-2018", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:40Z"}
+{"id": "chinese.hd-qm.2018.q12", "source": "hd-qm-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:40Z"}
+{"id": "chinese.hd-qm.2018.q15", "source": "hd-qm-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:52Z"}
+{"id": "chinese.hd-qm.2018.q3", "source": "hd-qm-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:42Z"}
+{"id": "chinese.hd-ym.2018.q4", "source": "hd-ym-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:52Z", "first_problems": ["C项原文为“种植位置与树种相适”，记录误作“种植位置与树种相关”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2018.q21", "source": "hd-ym-2018", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:45Z"}
+{"id": "chinese.hd-ym.2018.q14.2", "source": "hd-ym-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:47Z"}
+{"id": "chinese.hd-ym.2018.q18.2", "source": "hd-ym-2018", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:49Z"}
+{"id": "chinese.hd-ym.2018.q7", "source": "hd-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:51Z"}
+{"id": "chinese.hd-ym.2018.q23", "source": "hd-ym-2018", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:53Z"}
+{"id": "chinese.hd-ym.2018.q16", "source": "hd-ym-2018", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:56Z"}
+{"id": "chinese.hd-ym.2018.q1", "source": "hd-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:57Z"}
+{"id": "chinese.hd-ym.2018.q24", "source": "hd-ym-2018", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:57Z"}
+{"id": "chinese.hd-ym.2018.q6", "source": "hd-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:22:56Z"}
+{"id": "chinese.hd-ym.2018.q13", "source": "hd-ym-2018", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:01Z"}
+{"id": "chinese.hd-ym.2018.q17", "source": "hd-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:00Z"}
+{"id": "chinese.hd-ym.2018.q2", "source": "hd-ym-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:00Z"}
+{"id": "chinese.hd-ym.2018.q10", "source": "hd-ym-2018", "page": 11, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:04Z", "first_problems": ["A项“悦而喜其归也”中的“喜”与原图不符，原图为“志”（悦而志其归也）。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2018.w2", "source": "hd-ym-2018", "page": 28, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但原页只有文字和水印，没有对应的题目插图。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:06Z", "first_problems": ["记录的figures非空，但原页该题只有文字，没有对应插图。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2018.q14.1", "source": "hd-ym-2018", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:03Z"}
+{"id": "chinese.hd-ym.2018.q20", "source": "hd-ym-2018", "page": 21, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:08Z", "first_problems": ["D项“但缺少宁清寂的气氛”漏了“静”字，原文为“但缺少宁静清寂的气氛”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2018.q9", "source": "hd-ym-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:08Z"}
+{"id": "chinese.hd-ym.2018.q19", "source": "hd-ym-2018", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:07Z"}
+{"id": "chinese.hd-ym.2018.q18.1", "source": "hd-ym-2018", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:10Z"}
+{"id": "chinese.xc-em.2017.q13", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:13Z"}
+{"id": "chinese.xc-em.2017.q16", "source": "xc-em-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:13Z"}
+{"id": "chinese.xc-em.2017.q2", "source": "xc-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:14Z"}
+{"id": "chinese.xc-em.2017.q9", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:19Z"}
+{"id": "chinese.xc-em.2017.q20", "source": "xc-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:18Z"}
+{"id": "chinese.xc-em.2017.q10", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:30Z", "first_problems": ["C项原文为“夫与郯接壤，而当吴越之路”，解释为“那与郯国接壤，并且正处在通往吴越的道路上的”；记录将两处“郯”均误写为“邾”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2017.q18", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:21Z"}
+{"id": "chinese.xc-em.2017.q11.1", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:23Z", "first_problems": ["题干缺少第②句：“归述于费令，亦奇之。”"], "fixed_tried": true}
+{"id": "chinese.xc-em.2017.q7", "source": "xc-em-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:24Z"}
+{"id": "chinese.xc-em.2017.q11.2", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:29Z", "first_problems": ["题干缺少第①句：“不意若辈中有此通品。”"], "fixed_tried": true}
+{"id": "chinese.xc-em.2017.q8", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:29Z"}
+{"id": "chinese.xc-em.2017.q22", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:29Z"}
+{"id": "chinese.xc-em.2017.q19", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:35Z"}
+{"id": "chinese.xc-em.2017.q1", "source": "xc-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:34Z"}
+{"id": "chinese.xc-em.2017.q6", "source": "xc-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:34Z"}
+{"id": "chinese.xc-em.2017.q2-12", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:44Z"}
+{"id": "chinese.xc-em.2017.q21.1", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:40Z"}
+{"id": "chinese.xc-em.2017.q4", "source": "xc-em-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:40Z"}
+{"id": "chinese.xc-em.2017.q17.3", "source": "xc-em-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:41Z"}
+{"id": "chinese.xc-em.2017.w2", "source": "xc-em-2017", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:46Z"}
+{"id": "chinese.xc-em.2018.w1", "source": "xc-em-2018", "page": 22, "exact": false, "first_exact": false, "problems": ["场景②原文为“宝玉向妙玉乞求折一枝梅花”，记录写成“宝玉向妙玉乞折一枝梅花”，漏了“求”字。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:48Z", "first_problems": ["场景③中，原图为“大雨中”，记录误为“大雪中”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2018.q10", "source": "xc-em-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:52Z"}
+{"id": "chinese.xc-em.2018.q16", "source": "xc-em-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:50Z"}
+{"id": "chinese.xc-em.2018.q3", "source": "xc-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:50Z"}
+{"id": "chinese.xc-em.2018.q7", "source": "xc-em-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:52Z"}
+{"id": "chinese.xc-em.2018.q19", "source": "xc-em-2018", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:56Z", "first_problems": ["题干不符：原图为“下列对文中加点字词的注音或解释，正确的一项是（2分）”。", "A项不符：原图为“伶仃 ‘仃’读作‘ting’”。", "B项不符：原图为“应运而生 ‘应’读作‘ying’”。", "C项不符：原图为“涵盖 ‘涵’意思是‘包含’”。", "D项不符：原图为“赞誉 ‘誉’意思是‘名声’”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2018.w2", "source": "xc-em-2018", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:55Z"}
+{"id": "chinese.xc-em.2018.q9", "source": "xc-em-2018", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:05Z"}
+{"id": "chinese.xc-em.2018.q22", "source": "xc-em-2018", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:57Z"}
+{"id": "chinese.xc-em.2018.q6", "source": "xc-em-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:01Z"}
+{"id": "chinese.xc-em.2018.q1", "source": "xc-em-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:03Z"}
+{"id": "chinese.xc-em.2018.q18.1", "source": "xc-em-2018", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:01Z"}
+{"id": "chinese.xc-em.2018.q12", "source": "xc-em-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:05Z"}
+{"id": "chinese.xc-em.2018.q21", "source": "xc-em-2018", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:06Z"}
+{"id": "chinese.xc-em.2018.q13.2", "source": "xc-em-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:06Z"}
+{"id": "chinese.xc-em.2018.q14", "source": "xc-em-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:11Z"}
+{"id": "chinese.xc-em.2018.q2", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:08Z"}
+{"id": "chinese.xc-em.2018.q24", "source": "xc-em-2018", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:12Z"}
+{"id": "chinese.xc-em.2018.q17", "source": "xc-em-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:10Z"}
+{"id": "chinese.xc-em.2018.q5", "source": "xc-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:11Z"}
+{"id": "chinese.xc-em.2021.q11.1", "source": "xc-em-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:16Z"}
+{"id": "chinese.xc-em.2021.q19.2", "source": "xc-em-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:16Z"}
+{"id": "chinese.xc-em.2021.q4", "source": "xc-em-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:18Z"}
+{"id": "chinese.xc-em.2021.q5", "source": "xc-em-2021", "page": 1, "exact": false, "first_exact": false, "problems": ["所提供页面未出现记录中的《红楼梦》“御田胭脂米”、“澹泊宁静”遗址相关题干及设问，无法与原页对应。原页显示的题目为“根据材料一，下列各种物质不属于考古遗址中植物遗存的一项是”，并附有A—D选项。", "记录开头“阅读下的材料，完成后的题。(6分)”与原页“阅读下面的材料，完成1—5题。”不符。", "记录末尾“小学全”不见于原页题干，属于多余文字。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:23Z", "first_problems": ["记录中的引导语“阅读下的材料，完成后的题。(6分)”与原页“阅读下面的材料，完成1—5题。”不符。", "所提供的两页中未出现记录中的《红楼梦》、“澹泊宁静”遗址相关题干及设问，无法与原页对应核实。", "题干末尾的“小学全”为多余文字，原页无此题干内容。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2021.q10", "source": "xc-em-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:21Z"}
+{"id": "chinese.xc-em.2021.q15.3", "source": "xc-em-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:22Z"}
+{"id": "chinese.xc-em.2021.q9", "source": "xc-em-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:25Z"}
+{"id": "chinese.xc-em.2021.q16", "source": "xc-em-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:26Z"}
+{"id": "chinese.xc-em.2021.q15.1", "source": "xc-em-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:28Z"}
+{"id": "chinese.xc-em.2021.q21.1", "source": "xc-em-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:28Z"}
+{"id": "chinese.xc-em.2021.q17", "source": "xc-em-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:31Z"}
+{"id": "chinese.xc-em.2021.q3", "source": "xc-em-2021", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:33Z", "first_problems": ["B项末尾原文为“其可信度还可进一步提升”，记录为“其可信度还可进一步提高”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2021.q20", "source": "xc-em-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:34Z"}
+{"id": "chinese.xc-em.2021.q12", "source": "xc-em-2021", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:35Z", "first_problems": ["B项“批写檄文之快”与原图不符，原图为“拟写檄文之快”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2021.q1", "source": "xc-em-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:36Z"}
+{"id": "chinese.xc-em.2021.q15.2", "source": "xc-em-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:40Z"}
+{"id": "chinese.xc-em.2021.q11.2", "source": "xc-em-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:38Z"}
+{"id": "chinese.xc-em.2021.q8", "source": "xc-em-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:41Z"}
+{"id": "chinese.xc-em.2021.q6", "source": "xc-em-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:43Z"}
+{"id": "chinese.xc-em.2021.q14", "source": "xc-em-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:44Z"}
+{"id": "chinese.xc-em.2025.q9", "source": "xc-em-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:46Z"}
+{"id": "chinese.xc-em.2025.q6", "source": "xc-em-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:49Z"}
+{"id": "chinese.xc-em.2025.q20.2", "source": "xc-em-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:47Z"}
+{"id": "chinese.xc-em.2025.q13", "source": "xc-em-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:50Z"}
+{"id": "chinese.xc-em.2025.q11", "source": "xc-em-2025", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:12Z", "first_problems": ["C项“风吼龙吟”有误，原图为“鼍吼龙吟”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2025.q5", "source": "xc-em-2025", "page": 3, "exact": false, "first_exact": false, "problems": ["题干中“贺信”与原图不符，原图为“贺语”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:55Z", "first_problems": ["题干中“寄语”与原图不符，原图为“贺信”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2025.q2", "source": "xc-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:54Z"}
+{"id": "chinese.xc-em.2025.q18", "source": "xc-em-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:53Z"}
+{"id": "chinese.xc-em.2025.q4", "source": "xc-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:24:58Z"}
+{"id": "chinese.xc-em.2025.q10", "source": "xc-em-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:01Z"}
+{"id": "chinese.xc-em.2025.q1", "source": "xc-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:00Z"}
+{"id": "chinese.xc-em.2025.q3", "source": "xc-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:04Z"}
+{"id": "chinese.xc-em.2025.q7", "source": "xc-em-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:06Z"}
+{"id": "chinese.xc-em.2025.q16", "source": "xc-em-2025", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:06Z"}
+{"id": "chinese.xc-em.2025.q14.2", "source": "xc-em-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:10Z"}
+{"id": "chinese.xc-em.2025.q19", "source": "xc-em-2025", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:12Z", "first_problems": ["题干中“‘三江源’在那里”应为“‘三江源’在哪里”，“那”应为“哪”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2025.q8", "source": "xc-em-2025", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:22Z", "first_problems": ["A项原句中，页面为“崔烈尝以赇求备位于公辅”，记录将“赇”误作“贿”。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2025.w2", "source": "xc-em-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:14Z"}
+{"id": "chinese.xc-em.2025.q15.1", "source": "xc-em-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:16Z"}
+{"id": "chinese.xc-em.2025.q15.2", "source": "xc-em-2025", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:40Z", "first_problems": ["题干引文中的“博学宏览”应为“博学宏览”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q18.1", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:37Z", "first_problems": ["题干引文不符：记录中的“风卷地”在原页中为“风雨如晦”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q24", "source": "xc-ym-2018", "page": 8, "exact": false, "first_exact": false, "problems": ["C项原文为“傩送面临着”，记录写成了“傩送曾面临”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:49Z", "first_problems": ["C项原文为“后者代表了自己想要的爱情”，记录写成“后者则代表了自己想要的爱情”，多了“则”字。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q17", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:29Z"}
+{"id": "chinese.xc-ym.2018.w1", "source": "xc-ym-2018", "page": 8, "exact": false, "first_exact": false, "problems": ["第（2）题原文为“已经过世的亲人”，记录写成了“已经去世的亲人”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:44Z", "first_problems": ["第（2）题原文为“翠翠对爷爷”，记录误为“翠翠对妈妈”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q10", "source": "xc-ym-2018", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:02Z", "first_problems": ["D项“岂料后之遵为法令哉”中的“遵”与原图不符，原图为“奉”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q13", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:49Z", "first_problems": ["D项原文为“作者希望尹似村早些觉悟”，记录误作“作者恳劝尹似村早些觉悟”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q14", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:06Z"}
+{"id": "chinese.xc-ym.2018.q19", "source": "xc-ym-2018", "page": 8, "exact": false, "first_exact": false, "problems": ["A项释义与原图不符：原图为“形容技巧娴熟”，记录为“形容技巧高超”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:59Z", "first_problems": ["D项原文为“如火如荼：形容感情热烈。”，记录将“感情”写成了“情感”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q5", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:54Z"}
+{"id": "chinese.xc-ym.2018.q7", "source": "xc-ym-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:57Z"}
+{"id": "chinese.xc-ym.2018.q4", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:03Z"}
+{"id": "chinese.xc-ym.2018.q8", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:05Z"}
+{"id": "chinese.xc-ym.2018.q3", "source": "xc-ym-2018", "page": 2, "exact": false, "first_exact": false, "problems": ["A项“迩”的注音原图为“ěr”，记录误为“ér”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:20Z", "first_problems": ["A项原图中“迩”的注音为“ér”，记录为“ěr”。", "C项原图中“中”的注音为“zhòng”，记录为“zhōng”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q16", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:22Z"}
+{"id": "chinese.xc-ym.2018.q1", "source": "xc-ym-2018", "page": 1, "exact": false, "first_exact": false, "problems": ["A项文字与原图不符。原图为“对‘学’的全面理解是正确解读孔子儒学思想的前提”，并非记录中的表述。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:20Z", "first_problems": ["C项原文为“不过人道比天道更容易把握”，记录写成了“不过人道比天道更易于把握”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q12.1", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:32Z"}
+{"id": "chinese.xc-ym.2018.q22", "source": "xc-ym-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:51Z"}
+{"id": "chinese.xc-ym.2018.q21", "source": "xc-ym-2018", "page": 8, "exact": false, "first_exact": false, "problems": ["题干中两处“如此讲究戏律”的“戏律”与原图文字不符。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:45Z", "first_problems": ["题干引文及后文概括对象中的“戒律”与原图用词不符。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2018.q18.2", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:28Z"}
+{"id": "chinese.xc-ym.2018.q15", "source": "xc-ym-2018", "page": 5, "exact": false, "first_exact": false, "problems": ["D项中“故乡山林的建筑依然”与原图文字不符。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:57Z", "first_problems": ["D项“故乡山林的遗迹依然”中的“遗迹”与原图文字不符。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2022.q2", "source": "xc-ym-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:36Z"}
+{"id": "chinese.xc-ym.2022.q16", "source": "xc-ym-2022", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:43Z", "first_problems": ["B项原文为“看到朴素的‘春草二号’”，记录误作“春草一号”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2022.w1", "source": "xc-ym-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:48Z"}
+{"id": "chinese.xc-ym.2022.w2", "source": "xc-ym-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:52Z"}
+{"id": "chinese.xc-ym.2022.q3", "source": "xc-ym-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:54Z"}
+{"id": "chinese.xc-ym.2022.q17", "source": "xc-ym-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:07Z"}
+{"id": "chinese.xc-ym.2022.q9", "source": "xc-ym-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:00Z"}
+{"id": "chinese.xc-ym.2022.q14", "source": "xc-ym-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:00Z"}
+{"id": "chinese.xc-ym.2022.q11.1", "source": "xc-ym-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:02Z"}
+{"id": "chinese.xc-ym.2022.q13", "source": "xc-ym-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:05Z"}
+{"id": "chinese.xc-ym.2022.q15.6", "source": "xc-ym-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:06Z"}
+{"id": "chinese.xc-ym.2022.q15.4", "source": "xc-ym-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:07Z"}
+{"id": "chinese.xc-ym.2022.q7", "source": "xc-ym-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:16Z"}
+{"id": "chinese.xc-ym.2022.q15.2", "source": "xc-ym-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:11Z"}
+{"id": "chinese.xc-ym.2022.q11.2", "source": "xc-ym-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:12Z"}
+{"id": "chinese.xc-ym.2022.q15.3", "source": "xc-ym-2022", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:15Z", "first_problems": ["题干中“载身覆舟”应为“载舟覆舟”。"], "fixed_tried": true}
+{"id": "chinese.xc-ym.2022.q15.5", "source": "xc-ym-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:18Z"}
+{"id": "chinese.xc-ym.2022.q10", "source": "xc-ym-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:17Z"}
+{"id": "chinese.xc-ym.2022.q20.2", "source": "xc-ym-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:20Z"}
+{"id": "chinese.xc-ym.2022.q5", "source": "xc-ym-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:20Z"}
+{"id": "chinese.xc-ym.2025.q12", "source": "xc-ym-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:25Z"}
+{"id": "chinese.xc-ym.2025.q17", "source": "xc-ym-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:25Z"}
+{"id": "chinese.xc-ym.2025.q13", "source": "xc-ym-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:24Z"}
+{"id": "chinese.xc-ym.2025.q15.2", "source": "xc-ym-2025", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:25Z"}
+{"id": "chinese.xc-ym.2025.q18", "source": "xc-ym-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:28Z"}
+{"id": "chinese.xc-ym.2025.q9", "source": "xc-ym-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:29Z"}
+{"id": "chinese.xc-ym.2025.q2", "source": "xc-ym-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:30Z"}
+{"id": "chinese.xc-ym.2025.q11", "source": "xc-ym-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:31Z"}
+{"id": "chinese.xc-ym.2025.q6", "source": "xc-ym-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:34Z"}
+{"id": "chinese.xc-ym.2025.q10", "source": "xc-ym-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:34Z"}
+{"id": "chinese.xc-ym.2025.q1", "source": "xc-ym-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:33Z"}
+{"id": "chinese.xc-ym.2025.q4", "source": "xc-ym-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:37Z"}
+{"id": "chinese.xc-ym.2025.q14.2", "source": "xc-ym-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:39Z"}
+{"id": "chinese.xc-ym.2025.w2", "source": "xc-ym-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:39Z"}
+{"id": "chinese.xc-ym.2025.q19", "source": "xc-ym-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:38Z"}
+{"id": "chinese.xc-ym.2025.q14.1", "source": "xc-ym-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:42Z"}
+{"id": "chinese.xc-ym.2025.q16", "source": "xc-ym-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:44Z"}
+{"id": "chinese.xc-ym.2025.q8", "source": "xc-ym-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:45Z"}
+{"id": "chinese.xc-ym.2025.q5", "source": "xc-ym-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:46Z"}
+{"id": "chinese.xc-ym.2025.q15.1", "source": "xc-ym-2025", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:47Z"}
