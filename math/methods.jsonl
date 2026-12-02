@@ -1,0 +1,149 @@
+{"id": "math.M.1", "name": "定义直接计算", "name_en": "compute directly from the definition", "src": "seed"}
+{"id": "math.M.2", "name": "公式代入", "name_en": "substitute into a formula", "src": "seed"}
+{"id": "math.M.3", "name": "等价变形化简", "name_en": "equivalent transformation / simplification", "src": "seed"}
+{"id": "math.M.4", "name": "因式分解", "name_en": "factorisation", "src": "seed"}
+{"id": "math.M.5", "name": "配方", "name_en": "completing the square", "src": "seed"}
+{"id": "math.M.6", "name": "换元", "name_en": "substitution of variable", "src": "seed"}
+{"id": "math.M.7", "name": "待定系数", "name_en": "undetermined coefficients", "src": "seed"}
+{"id": "math.M.8", "name": "分类讨论（参数）", "name_en": "case split on a parameter", "src": "seed"}
+{"id": "math.M.9", "name": "分类讨论（情形）", "name_en": "case split on cases / positions", "src": "seed"}
+{"id": "math.M.10", "name": "数形结合", "name_en": "use the graph / figure", "src": "seed"}
+{"id": "math.M.11", "name": "构造函数", "name_en": "construct an auxiliary function", "src": "seed"}
+{"id": "math.M.12", "name": "求导判断单调性", "name_en": "derivative -> monotonicity", "src": "seed"}
+{"id": "math.M.13", "name": "求导求极值最值", "name_en": "derivative -> extrema", "src": "seed"}
+{"id": "math.M.14", "name": "零点存在性与个数", "name_en": "existence / count of zeros", "src": "seed"}
+{"id": "math.M.15", "name": "不等式放缩", "name_en": "bounding / scaling an inequality", "src": "seed"}
+{"id": "math.M.16", "name": "基本不等式", "name_en": "AM-GM / basic inequality", "src": "seed"}
+{"id": "math.M.17", "name": "恒成立转化为最值", "name_en": "for-all condition -> extreme value", "src": "seed"}
+{"id": "math.M.18", "name": "参变分离", "name_en": "separate the parameter", "src": "seed"}
+{"id": "math.M.19", "name": "建立空间直角坐标系", "name_en": "set up 3D coordinates", "src": "seed"}
+{"id": "math.M.20", "name": "法向量求角与距离", "name_en": "normal vector -> angle / distance", "src": "seed"}
+{"id": "math.M.21", "name": "线面垂直平行的判定", "name_en": "perpendicular / parallel theorems", "src": "seed"}
+{"id": "math.M.22", "name": "联立方程韦达定理", "name_en": "simultaneous equations + Vieta", "src": "seed"}
+{"id": "math.M.23", "name": "设而不求", "name_en": "set but not solve", "src": "seed"}
+{"id": "math.M.24", "name": "弦长与面积公式", "name_en": "chord length / area formula", "src": "seed"}
+{"id": "math.M.25", "name": "几何条件代数化", "name_en": "translate a geometric condition into algebra", "src": "seed"}
+{"id": "math.M.26", "name": "三角恒等变换", "name_en": "trigonometric identities", "src": "seed"}
+{"id": "math.M.27", "name": "正余弦定理解三角形", "name_en": "law of sines / cosines", "src": "seed"}
+{"id": "math.M.28", "name": "三角函数图像性质", "name_en": "trig graph properties", "src": "seed"}
+{"id": "math.M.29", "name": "数列通项求法", "name_en": "general term of a sequence", "src": "seed"}
+{"id": "math.M.30", "name": "数列求和（错位相减/裂项）", "name_en": "sequence sums (shift-subtract / telescoping)", "src": "seed"}
+{"id": "math.M.31", "name": "数学归纳与递推", "name_en": "induction / recursion", "src": "seed"}
+{"id": "math.M.32", "name": "等差等比性质", "name_en": "arithmetic / geometric properties", "src": "seed"}
+{"id": "math.M.33", "name": "计数原理与排列组合", "name_en": "counting / permutations", "src": "seed"}
+{"id": "math.M.34", "name": "概率计算（古典/独立/条件）", "name_en": "probability computation", "src": "seed"}
+{"id": "math.M.35", "name": "分布列与期望方差", "name_en": "distribution, mean, variance", "src": "seed"}
+{"id": "math.M.36", "name": "统计图表读取与估计", "name_en": "read statistics charts / estimate", "src": "seed"}
+{"id": "math.M.37", "name": "向量运算与坐标表示", "name_en": "vector operations / coordinates", "src": "seed"}
+{"id": "math.M.38", "name": "复数运算", "name_en": "complex number arithmetic", "src": "seed"}
+{"id": "math.M.39", "name": "集合运算", "name_en": "set operations", "src": "seed"}
+{"id": "math.M.40", "name": "逻辑与充要条件判断", "name_en": "logic / necessary-sufficient", "src": "seed"}
+{"id": "math.M.41", "name": "逐项检验排除", "name_en": "test each option and eliminate", "src": "seed"}
+{"id": "math.M.42", "name": "特殊值法", "name_en": "special values", "src": "seed"}
+{"id": "math.M.43", "name": "反证法", "name_en": "proof by contradiction", "src": "seed"}
+{"id": "math.M.44", "name": "对称性与周期性", "name_en": "symmetry / periodicity", "src": "seed"}
+{"id": "math.M.45", "name": "函数性质（奇偶单调）", "name_en": "function properties: parity, monotonicity", "src": "seed"}
+{"id": "math.M.46", "name": "新定义题理解与转化", "name_en": "understand and translate a newly defined concept", "src": "seed"}
+{"id": "math.M.47", "name": "结论检验与作答", "name_en": "check and state the answer", "src": "seed"}
+{"id": "math.M.48", "name": "程序逐步模拟", "name_en": "Step-by-step Program Simulation", "example": "输入a=1，初始化k=0，b=1。", "src": "llm"}
+{"id": "math.M.49", "name": "逆向分析", "name_en": "Backward Analysis", "example": "因此，只需求出 a₆ 即可求出 S₆。", "src": "llm"}
+{"id": "math.M.50", "name": "逆向推理", "name_en": "Backward reasoning", "example": "设双曲线的半焦距为 c，由 c²=a²+b² 可知，求 a 只需确定 c 及 a、b 的关系。", "src": "llm", "same_as": "math.M.49"}
+{"id": "math.M.51", "name": "辅助元素构造", "name_en": "Auxiliary Construction", "example": "取AD的中点O。", "src": "llm"}
+{"id": "math.M.52", "name": "三视图识读", "name_en": "Interpretation of Orthographic Views", "example": "由俯视图可知，四棱柱的底面为梯形。", "src": "llm"}
+{"id": "math.M.53", "name": "辅助点构造", "name_en": "Auxiliary Point Construction", "example": "设O为AD的中点。", "src": "llm", "same_as": "math.M.51"}
+{"id": "math.M.54", "name": "平面几何性质推理", "name_en": "Plane Geometry Reasoning", "example": "由PA=PD及O为AD的中点，得PO⊥AD。", "src": "llm"}
+{"id": "math.M.55", "name": "平面几何度量计算", "name_en": "Plane Geometry Metric Calculation", "example": "由PA=PD、PA⊥PD及已知长度，得AO=PO=1。", "src": "llm"}
+{"id": "math.M.56", "name": "辅助线构造", "name_en": "Auxiliary Line Construction", "example": "在底面内作CH⊥AD，垂足为H。", "src": "llm", "same_as": "math.M.51"}
+{"id": "math.M.57", "name": "相似三角形法", "name_en": "Similar Triangles", "example": "由CH∥AE，得△DHC∽△DAE。", "src": "llm"}
+{"id": "math.M.58", "name": "平面交线确定", "name_en": "Determining Plane Intersections", "example": "由P、E均为平面PAB与平面PCD的公共点，知两平面的交线是PE。", "src": "llm"}
+{"id": "math.M.59", "name": "求导计算", "name_en": "Differentiation", "example": "求导得 f′(x)=3x²+8x+4。", "src": "llm"}
+{"id": "math.M.60", "name": "三角形中位线定理", "name_en": "Triangle Midsegment Theorem", "example": "在△PAB中，E、F分别为AB、PB的中点，由中位线定理得EF∥PA。", "src": "llm"}
+{"id": "math.M.61", "name": "枚举法", "name_en": "Enumeration", "example": "从四人中随机选出两人，共有6种等可能选法：AB、AC、AD、BC、BD、CD。", "src": "llm"}
+{"id": "math.M.62", "name": "连续性确定值域", "name_en": "Determining Range by Continuity", "example": "该表达式随x连续变化，故最小值与最大值之间的所有值均能取得。", "src": "llm"}
+{"id": "math.M.63", "name": "柯西不等式", "name_en": "Cauchy-Schwarz inequality", "example": "由柯西不等式及 cos²θ+sin²θ=1，得 |cosθ-m sinθ|≤r。", "src": "llm"}
+{"id": "math.M.64", "name": "设元表示", "name_en": "Variable introduction", "example": "设B中有m个非零元素。", "src": "llm"}
+{"id": "math.M.65", "name": "集合构造", "name_en": "Set construction", "example": "记0为零向量，e_i为第i个坐标为1、其余坐标均为0的向量，取B={0，e_1，e_2，…，e_n}。", "src": "llm"}
+{"id": "math.M.66", "name": "构造实例", "name_en": "Example Construction", "example": "取B={(1，0，0，0)，(0，1，0，0)，(0，0，1，0)，(0，0，0，1)}。", "src": "llm"}
+{"id": "math.M.67", "name": "小概率事件判定", "name_en": "Rare Event Identification", "example": "概率0.04很小，因此这是一个小概率事件。", "src": "llm"}
+{"id": "math.M.68", "name": "统计假设检验", "name_en": "Statistical Hypothesis Testing", "example": "根据小概率事件在一次试验中几乎不可能发生的原理，有充分理由认为本月这一人数发生了变化（增加）。", "src": "llm"}
+{"id": "math.M.69", "name": "建立平面直角坐标系", "name_en": "Establish a Cartesian Coordinate System in the Plane", "example": "以A为原点，AB、AD所在直线分别为x轴、y轴建立平面直角坐标系。", "src": "llm"}
+{"id": "math.M.70", "name": "加权平均性质", "name_en": "Properties of Weighted Averages", "example": "因此，除去一年级后，其余年级的男生占比估计值小于3/5。", "src": "llm"}
+{"id": "math.M.71", "name": "罗尔定理", "name_en": "Rolle's theorem", "example": "由罗尔定理，存在c∈(0,1)，使f′(c)=0。", "src": "llm"}
+{"id": "math.M.72", "name": "函数凸性判定与应用", "name_en": "Function convexity analysis", "example": "由f″(x)>0，知函数图象严格下凸。", "src": "llm"}
+{"id": "math.M.73", "name": "极限计算", "name_en": "Limit computation", "example": "当x→±∞时，f(x)=(3-2x)/(x²+4)→0。", "src": "llm"}
+{"id": "math.M.74", "name": "连续性判定", "name_en": "Continuity Determination", "example": "又g(x)在[0,+∞)上连续。", "src": "llm"}
+{"id": "math.M.75", "name": "单调有界收敛定理", "name_en": "Monotone Convergence Theorem", "example": "由{a_n}正项且递减，可设a_n→L>0。", "src": "llm"}
+{"id": "math.M.76", "name": "极限运算", "name_en": "Limit Operations", "example": "由S_n=9/a_n，得S_n→9/L，即{S_n}收敛。", "src": "llm", "same_as": "math.M.73"}
+{"id": "math.M.77", "name": "数列极限定义应用", "name_en": "Application of the Definition of Sequence Limits", "example": "由a_n→0，知存在小于1/100的项，④正确。", "src": "llm"}
+{"id": "math.M.78", "name": "抽屉原理", "name_en": "Pigeonhole principle", "example": "m 个数 S_1,…,S_m 只有 m-1 个可能取值，故存在 1≤X<Y≤m，使 S_X=S_Y。", "src": "llm"}
+{"id": "math.M.79", "name": "定积分求面积", "name_en": "Area by Definite Integration", "example": "面积为S=∫₁²(x²−x) dx。", "src": "llm"}
+{"id": "math.M.80", "name": "定积分计算", "name_en": "Definite Integral Evaluation", "example": "计算得S=[x³/3−x²/2]₁²=5/6。", "src": "llm"}
+{"id": "math.M.81", "name": "函数图象伸缩变换", "name_en": "Function Graph Scaling", "example": "将 y=3^x 图象上所有点的横坐标变为原来的 1/2 倍，纵坐标不变，所得点满足 y=3^{2x}=9^x。", "src": "llm"}
+{"id": "math.M.82", "name": "奇偶性分析", "name_en": "Parity Analysis", "example": "因此，(x_{i+1}+y_{i+1})−(x_i+y_i)为奇数。", "src": "llm"}
+{"id": "math.M.83", "name": "祖暅原理", "name_en": "Cavalieri's principle", "example": "由祖暅原理，两立体体积相等，所求体积等于水平底面积乘高的一半。", "src": "llm"}
+{"id": "math.M.84", "name": "求原函数", "name_en": "Finding an antiderivative", "example": "由 f'(x)=ln(1+x)/(1+x)，得 f(x)=½[ln(1+x)]²+C。", "src": "llm"}
+{"id": "math.M.85", "name": "不变量法", "name_en": "Invariant method", "example": "每次变换使每组恰有一项加1，因此s次变换后，每组的组内和均增加s。", "src": "llm"}
+{"id": "math.M.86", "name": "贪心构造法", "name_en": "Greedy construction", "example": "每次从当前余量最大的两组中各取一个奇下标，可将剩余奇增量两两配完。", "src": "llm"}
+{"id": "math.M.87", "name": "几何概型概率计算", "name_en": "Geometric probability calculation", "example": "随机点落入曲线下方区域的概率等于该区域面积与单位正方形面积之比，即P=S。", "src": "llm"}
+{"id": "math.M.88", "name": "闭区间连续函数最值定理", "name_en": "Extreme Value Theorem", "example": "由闭区间上连续函数的最值定理，f(x)在[−1,1]上有最小值和最大值。", "src": "llm"}
+{"id": "math.M.89", "name": "捆绑法", "name_en": "Block Method", "example": "将2本数学书捆绑为一个整体。", "src": "llm"}
+{"id": "math.M.90", "name": "极限定义应用", "name_en": "Application of the Definition of a Limit", "example": "对任意a>-1，由上述极限可取充分小的正数x，使f(x)<a。", "src": "llm", "same_as": "math.M.77"}
+{"id": "math.M.91", "name": "函数图象平移", "name_en": "Translation of Function Graphs", "example": "把 y=ln(-x) 的图象向右平移2个单位，所得解析式为 y=ln[-(x-2)]=ln(2-x)。", "src": "llm"}
+{"id": "math.M.92", "name": "参数消去法", "name_en": "Parameter Elimination", "example": "两式平方相加，利用cos²t＋sin²t＝1，得x²＋(y－1)²＝a²。", "src": "llm"}
+{"id": "math.M.93", "name": "坐标方程转换", "name_en": "Coordinate Equation Conversion", "example": "代入x²＋y²＝ρ²、y＝ρsinθ，得C₁的极坐标方程ρ²－2ρsinθ＋1－a²＝0。", "src": "llm"}
+{"id": "math.M.94", "name": "抽样方案设计", "name_en": "Sampling Design", "example": "为提高样本数据的代表性，应采用分层抽样。", "src": "llm"}
+{"id": "math.M.95", "name": "抽样方案评价", "name_en": "Sampling Design Evaluation", "example": "按植物覆盖面积分层，可使同层内地块的相关特征较为接近。", "src": "llm"}
+{"id": "math.M.96", "name": "拉格朗日中值定理", "name_en": "Lagrange Mean Value Theorem", "example": "补充：当0<x<a时，由中值定理得g(x)=2/ξ，其中x<ξ<a，故g(x)>2/a。", "src": "llm"}
+{"id": "math.M.97", "name": "反射变换", "name_en": "Reflection transformation", "example": "把该前缀中的0与1全部互换，其余各项不变。", "src": "llm"}
+{"id": "math.M.98", "name": "双射计数", "name_en": "Bijective counting", "example": "因此，上述变换使不合格数列与含5个0、3个1的数列一一对应。", "src": "llm"}
+{"id": "math.M.99", "name": "泰勒展开与余项估计", "name_en": "Taylor Expansion and Remainder Estimation", "example": "对0<t<0.35，由带积分余项的泰勒公式，e^t=P₄(t)+(1/24)∫₀ᵗe^u(t−u)⁴du。", "src": "llm"}
+{"id": "math.M.100", "name": "几何体分割", "name_en": "Solid Decomposition", "example": "因此，该多面体可分成一个长方体和一个三棱柱。", "src": "llm"}
+{"id": "math.M.101", "name": "容斥原理", "name_en": "Inclusion-exclusion principle", "example": "由容斥原理，28=15+8+14-3-3-x。", "src": "llm"}
+{"id": "math.M.102", "name": "论证框架构建", "name_en": "Argument structuring", "example": "按“思想突破—基础作用—理性反思”的思路组织报告。", "src": "llm"}
+{"id": "math.M.103", "name": "一一对应法", "name_en": "One-to-one correspondence", "example": "因此，正整数集与正偶数集之间存在一一对应。", "src": "llm"}
+{"id": "math.M.104", "name": "归纳概括", "name_en": "Inductive generalization", "example": "这说明有限集合的部分经验不能直接用于无限集合。", "src": "llm"}
+{"id": "math.M.105", "name": "史实分析", "name_en": "Historical analysis", "example": "康托尔进一步证明了实数集不可数。", "src": "llm"}
+{"id": "math.M.106", "name": "比较分析", "name_en": "Comparative analysis", "example": "实数集不可数而正整数集可数，说明无限集合的基数并非都相同。", "src": "llm"}
+{"id": "math.M.107", "name": "概念分析", "name_en": "Conceptual analysis", "example": "集合及其运算为描述数学对象提供了统一框架。", "src": "llm"}
+{"id": "math.M.108", "name": "文献查阅", "name_en": "Literature consultation", "example": "可查阅哈尔莫斯《朴素集合论》及《大英百科全书》中“Set theory”“Georg Cantor”相关条目。", "src": "llm"}
+{"id": "math.M.109", "name": "辩证评价", "name_en": "Dialectical evaluation", "example": "对评价的理解应有限度，不能把赞誉理解为“理论毫无问题”。", "src": "llm"}
+{"id": "math.M.110", "name": "整数整除性推理", "name_en": "Integer divisibility reasoning", "example": "由p³＝2q³，知p为偶数。", "src": "llm"}
+{"id": "math.M.111", "name": "整数奇偶性分析", "name_en": "Integer Parity Analysis", "example": "n与n+1是相邻整数，其中必有一个偶数。", "src": "llm"}
+{"id": "math.M.112", "name": "作差比较法", "name_en": "Difference Comparison", "example": "用作差法比较：前式减去后式，差为正则前式大，差为负则前式小。", "src": "llm"}
+{"id": "math.M.113", "name": "描点作图", "name_en": "Point plotting", "example": "在平面直角坐标系中描出上述各点。", "src": "llm"}
+{"id": "math.M.114", "name": "类比推理", "name_en": "Analogical reasoning", "example": "由“若x=y，则x³=y³”类比提出：若x>y，则x³>y³。", "src": "llm"}
+{"id": "math.M.115", "name": "坐标系平移", "name_en": "Translation of Coordinate Axes", "example": "保持坐标轴方向及单位长度不变，将新坐标原点移到原坐标系中的(φ,−k)。", "src": "llm"}
+{"id": "math.M.116", "name": "信息技术绘图", "name_en": "Technology-assisted Graphing", "example": "在GeoGebra等绘图软件中输入y=2sin(x)。", "src": "llm"}
+{"id": "math.M.117", "name": "模型评价与改进", "name_en": "Model Evaluation and Refinement", "example": "结合实施效果、供电成本和用户负担调整时段及价差，避免形成新的用电高峰。", "src": "llm"}
+{"id": "math.M.118", "name": "测量工具选择", "name_en": "Measurement Tool Selection", "example": "选用测角仪、卷尺作为测量工具。", "src": "llm"}
+{"id": "math.M.119", "name": "实地测量与记录", "name_en": "Field Measurement and Recording", "example": "用卷尺测量测点到旗杆底部的水平距离d。", "src": "llm"}
+{"id": "math.M.120", "name": "测量误差控制", "name_en": "Measurement Error Control", "example": "实际测量时可重复测量以减小读数误差，并注意测点与旗杆底部应处于同一水平面。", "src": "llm"}
+{"id": "math.M.121", "name": "尺规作图", "name_en": "Straightedge and Compass Construction", "example": "分别以O、D为圆心，以2为半径画弧。", "src": "llm"}
+{"id": "math.M.122", "name": "计算机代数运算", "name_en": "Computer algebra computation", "example": "借助Python的SymPy，对x²+1、x³-x²+x-1、x⁴+4分别执行factor(p, extension=I)，在复数范围内因式分解。", "src": "llm"}
+{"id": "math.M.123", "name": "代数学基本定理应用", "name_en": "Application of the fundamental theorem of algebra", "example": "由代数学基本定理，任意n次实系数多项式（n≥1）在复数集中可写为P(x)=aₙ(x-z₁)⋯(x-zₙ)，各根按重数计算。", "src": "llm"}
+{"id": "math.M.124", "name": "分割增量计数", "name_en": "Incremental partition counting", "example": "每加入一个平面，若它被已有平面的交线分成k个区域，空间就增加k部分。", "src": "llm"}
+{"id": "math.M.125", "name": "斜二测画法", "name_en": "Oblique Drawing", "example": "画对应的x′轴、y′轴，使x′轴水平，y′轴与x′轴成45°角，交点为O′。", "src": "llm"}
+{"id": "math.M.126", "name": "空间几何体直观图绘制", "name_en": "Drawing Solid Sketches", "example": "画一个椭圆，表示圆柱的上底面，也是半球的底面。", "src": "llm"}
+{"id": "math.M.127", "name": "几何体示意图绘制", "name_en": "Geometric Solid Sketching", "example": "作图时，先画一个圆柱。", "src": "llm", "same_as": "math.M.126"}
+{"id": "math.M.128", "name": "几何建模", "name_en": "Geometric modeling", "example": "以教学楼和图书馆为例，将它们近似看成长方体。", "src": "llm"}
+{"id": "math.M.129", "name": "斜二测作图", "name_en": "Oblique drawing", "example": "确定长所在方向为水平方向。", "src": "llm", "same_as": "math.M.125"}
+{"id": "math.M.130", "name": "空间几何示意作图", "name_en": "Spatial geometry diagramming", "example": "（1）先用平行四边形表示平面α。", "src": "llm", "same_as": "math.M.126"}
+{"id": "math.M.131", "name": "调查问卷设计", "name_en": "Questionnaire design", "example": "设计《同学生活与学习情况调查问卷》，说明匿名填写、仅用于统计分析，请根据实际情况作答。", "src": "llm"}
+{"id": "math.M.132", "name": "统计图表绘制", "name_en": "Statistical Chart Construction", "example": "在各组区间上分别作宽为50、高为对应频率/组距的相邻矩形，即得频率分布直方图。", "src": "llm"}
+{"id": "math.M.133", "name": "三角不等式", "name_en": "Triangle inequality", "example": "由向量三角不等式，√(x²+y²)+√((1-x)²+(1-y)²)≥√([x+(1-x)]²+[y+(1-y)]²)。", "src": "llm"}
+{"id": "math.M.134", "name": "近似计算与取整", "name_en": "Approximation and Rounding", "example": "将长半轴长精确到1 km，得a≈7783 km。", "src": "llm"}
+{"id": "math.M.135", "name": "无理数性质推理", "name_en": "Reasoning with Irrationality", "example": "两侧系数均为整数，而√2是无理数，故i+k-2j=0，即i+k=2j。", "src": "llm"}
+{"id": "math.M.136", "name": "切线近似", "name_en": "Tangent Line Approximation", "example": "在t=3附近，有f(t)≈65-4(t-3)。", "src": "llm"}
+{"id": "math.M.137", "name": "双重计数法", "name_en": "Double counting", "example": "因此C_n^k·C_{n-k}^{m-k}＝C_n^m·C_m^k。", "src": "llm"}
+{"id": "math.M.138", "name": "间接计数法", "name_en": "Complementary Counting", "example": "从全部排列中排除相邻的排列，不相邻的加工顺序共有5!－4!×2!＝120－48＝72种。", "src": "llm"}
+{"id": "math.M.139", "name": "插空法", "name_en": "Gap Method", "example": "这3道工序的两端及中间共有4个空隙。", "src": "llm"}
+{"id": "math.M.140", "name": "查表求值", "name_en": "Table Lookup", "example": "查标准正态分布表，得P(|X|≤1)≈0.6826895。", "src": "llm"}
+{"id": "math.M.141", "name": "作商比较法", "name_en": "Quotient Comparison", "example": "要比较两式的大小，可考察比值[f(x_1)f(x_2)]/f(x_1+x_2)。", "src": "llm"}
+{"id": "math.M.142", "name": "变量互换", "name_en": "Variable interchange", "example": "交换$x$与$y$，得反函数$f^{-1}(x)=\\dfrac{2-x}{3}$。", "src": "llm"}
+{"id": "math.M.143", "name": "旋转变换", "name_en": "Rotation Transformation", "example": "平面内任意点(x，y)绕原点顺时针旋转π/2后，坐标变为(y，−x)。", "src": "llm"}
+{"id": "math.M.144", "name": "算法设计与实现", "name_en": "Algorithm Design and Implementation", "example": "算法第一步：输入角的弧度数α。", "src": "llm"}
+{"id": "math.M.145", "name": "梯形中位线定理", "name_en": "Trapezoid Midsegment Theorem", "example": "由梯形中位线定理，EF∥AB∥A₁B₁。", "src": "llm"}
+{"id": "math.M.146", "name": "展开图折叠还原", "name_en": "Net Folding and Reconstruction", "example": "沿虚线折叠，使相应的边重合。", "src": "llm"}
+{"id": "math.M.147", "name": "几何模型制作", "name_en": "Geometric Model Construction", "example": "制作时，沿各图的外轮廓剪下。", "src": "llm"}
+{"id": "math.M.148", "name": "信息技术辅助几何观察", "name_en": "Technology-assisted Geometric Observation", "example": "使用“旋转3D视图”工具拖动视图。", "src": "llm"}
+{"id": "math.M.149", "name": "平移变换", "name_en": "Translation transformation", "example": "将∠CPD平移，使顶点P与O重合。", "src": "llm"}
