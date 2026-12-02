@@ -1,0 +1,82 @@
+{"id": "english.M.1", "name": "定位原文信息", "name_en": "locate the detail in the text", "src": "seed"}
+{"id": "english.M.2", "name": "同义替换识别", "name_en": "match a paraphrase / synonym", "src": "seed"}
+{"id": "english.M.3", "name": "推断隐含意义", "name_en": "infer an implied meaning", "src": "seed"}
+{"id": "english.M.4", "name": "概括主旨大意", "name_en": "summarise the main idea", "src": "seed"}
+{"id": "english.M.5", "name": "判断作者态度意图", "name_en": "judge the writer's attitude / purpose", "src": "seed"}
+{"id": "english.M.6", "name": "根据上下文猜词义", "name_en": "guess a word's meaning from context", "src": "seed"}
+{"id": "english.M.7", "name": "指代关系判断", "name_en": "resolve a reference (it / this / they)", "src": "seed"}
+{"id": "english.M.8", "name": "篇章结构分析", "name_en": "analyse text structure / paragraph role", "src": "seed"}
+{"id": "english.M.9", "name": "逻辑关系与连接词", "name_en": "logical relation / linking word", "src": "seed"}
+{"id": "english.M.10", "name": "上下文语义衔接", "name_en": "check coherence with the sentences around", "src": "seed"}
+{"id": "english.M.11", "name": "原词复现与呼应", "name_en": "spot a repeated / echoed word", "src": "seed"}
+{"id": "english.M.12", "name": "逐项检验排除", "name_en": "test each option and eliminate", "src": "seed"}
+{"id": "english.M.13", "name": "词义辨析", "name_en": "distinguish near-synonyms", "src": "seed"}
+{"id": "english.M.14", "name": "固定搭配与短语", "name_en": "fixed collocation / phrase", "src": "seed"}
+{"id": "english.M.15", "name": "词性与构词转换", "name_en": "word class / word formation", "src": "seed"}
+{"id": "english.M.16", "name": "动词时态语态", "name_en": "verb tense / voice", "src": "seed"}
+{"id": "english.M.17", "name": "非谓语动词", "name_en": "non-finite verb form", "src": "seed"}
+{"id": "english.M.18", "name": "主谓一致", "name_en": "subject-verb agreement", "src": "seed"}
+{"id": "english.M.19", "name": "从句引导词选择", "name_en": "choose a clause connector (relative / noun / adverbial)", "src": "seed"}
+{"id": "english.M.20", "name": "冠词代词介词", "name_en": "article / pronoun / preposition", "src": "seed"}
+{"id": "english.M.21", "name": "情态动词与虚拟语气", "name_en": "modal verb / subjunctive", "src": "seed"}
+{"id": "english.M.22", "name": "句子成分分析", "name_en": "parse the sentence (subject, verb, object)", "src": "seed"}
+{"id": "english.M.23", "name": "听力关键词捕捉", "name_en": "catch the key words in listening", "src": "seed"}
+{"id": "english.M.24", "name": "审题明确写作任务", "name_en": "read the task: purpose, audience, points", "src": "seed"}
+{"id": "english.M.25", "name": "列提纲组织内容", "name_en": "outline and organise the content", "src": "seed"}
+{"id": "english.M.26", "name": "运用高级词汇句式", "name_en": "use richer vocabulary / sentence patterns", "src": "seed"}
+{"id": "english.M.27", "name": "段落衔接过渡", "name_en": "link paragraphs / transitions", "src": "seed"}
+{"id": "english.M.28", "name": "观点论证与举例", "name_en": "support a view with reasons / examples", "src": "seed"}
+{"id": "english.M.29", "name": "续写情节构思", "name_en": "plan a story continuation consistent with the text", "src": "seed"}
+{"id": "english.M.30", "name": "结合自身经历表达观点", "name_en": "give a personal view from one's own experience", "src": "seed"}
+{"id": "english.M.31", "name": "结论检验与作答", "name_en": "check and state the answer", "src": "seed"}
+{"id": "english.M.32", "name": "审题明确听力任务", "name_en": "Identifying the listening task", "example": "本题要求根据对话内容判断谈话地点。", "src": "llm"}
+{"id": "english.M.33", "name": "信息充分性检查", "name_en": "Information sufficiency check", "example": "题目未提供录音或听力原文。", "src": "llm"}
+{"id": "english.M.34", "name": "题型识别", "name_en": "Question Type Identification", "example": "本题考查细节理解。", "src": "llm"}
+{"id": "english.M.35", "name": "名词单复数判断", "name_en": "Determining noun number", "example": "因此应使用复数形式。", "src": "llm"}
+{"id": "english.M.36", "name": "名词复数变化", "name_en": "Noun plural formation", "example": "以“辅音字母＋y”结尾的名词变复数时，要变 y 为 i，再加 -es。", "src": "llm"}
+{"id": "english.M.37", "name": "形容词比较等级判断", "name_en": "Adjective Degree Selection", "example": "空格后的 than 表示两者之间的比较，因此应使用形容词 smart 的比较级。", "src": "llm"}
+{"id": "english.M.38", "name": "形容词比较级构成", "name_en": "Comparative Adjective Formation", "example": "smart 是单音节形容词，直接加 -er。", "src": "llm"}
+{"id": "english.M.39", "name": "单词音节与拼写结构分析", "name_en": "Syllable and spelling structure analysis", "example": "jog是以一个辅音字母结尾的重读闭音节单词。", "src": "llm"}
+{"id": "english.M.40", "name": "动词过去式构成", "name_en": "Past tense verb formation", "example": "变过去式时要双写词尾g，再加-ed，即jogged。", "src": "llm"}
+{"id": "english.M.41", "name": "动词过去分词构成", "name_en": "Past participle formation", "example": "achieve的过去分词为achieved。", "src": "llm"}
+{"id": "english.M.42", "name": "书信格式运用", "name_en": "Letter format conventions", "example": "Dear Jim,", "src": "llm"}
+{"id": "english.M.43", "name": "时间跨度计算", "name_en": "Time Span Calculation", "example": "会员期限是九个月。", "src": "llm"}
+{"id": "english.M.44", "name": "费用计算", "name_en": "Cost calculation", "example": "Propeller Island两个人仅为91＋20＝111美元。", "src": "llm"}
+{"id": "english.M.45", "name": "数值比较", "name_en": "Numerical comparison", "example": "最低为111美元。", "src": "llm"}
+{"id": "english.M.46", "name": "比例计算", "name_en": "Proportional calculation", "example": "6800*1/2=3400。", "src": "llm"}
+{"id": "english.M.47", "name": "基数词与序数词辨析", "name_en": "Cardinal and ordinal number distinction", "example": "此处应是第十八个生日，用序数词。", "src": "llm"}
+{"id": "english.M.48", "name": "大小写规则运用", "name_en": "Applying capitalization rules", "example": "空格位于句首，首字母须大写。", "src": "llm"}
+{"id": "english.M.49", "name": "形容词最高级构成", "name_en": "Formation of superlative adjectives", "example": "large的最高级是在词尾加-st，即largest。", "src": "llm"}
+{"id": "english.M.50", "name": "信息比较归纳", "name_en": "Information Comparison and Synthesis", "example": "三地共同提到的都是美食。", "src": "llm"}
+{"id": "english.M.51", "name": "角度计算", "name_en": "Angle calculation", "example": "A偏离正前方约85°。", "src": "llm"}
+{"id": "english.M.52", "name": "逆向规划", "name_en": "Backward Planning", "example": "Work backwards from the email you will write and check each question in turn.", "src": "llm"}
+{"id": "english.M.53", "name": "关键词检索", "name_en": "Keyword Search", "example": "Search for phrases such as “Chinese martial arts influence on Okinawan karate” and “tai chi worldwide”.", "src": "llm"}
+{"id": "english.M.54", "name": "信息核实", "name_en": "Information Verification", "example": "Verify the information using reliable reference works or cultural institutions before sharing.", "src": "llm"}
+{"id": "english.M.55", "name": "信息来源筛选", "name_en": "Information source selection", "example": "For research, prioritise official sources such as FIBA, the NBA and the Olympics.", "src": "llm"}
+{"id": "english.M.56", "name": "信息核验", "name_en": "Information verification", "example": "Check publication dates before presenting.", "src": "llm"}
+{"id": "english.M.57", "name": "研究信息记录", "name_en": "Research information recording", "example": "Record publication dates for the final presentation.", "src": "llm"}
+{"id": "english.M.58", "name": "除法计算", "name_en": "Division calculation", "example": "93 ÷ 2 = 46.5 billion light years.", "src": "llm"}
+{"id": "english.M.59", "name": "数值计算", "name_en": "Numerical calculation", "example": "Giving it a diameter of about 93 billion light-years.", "src": "llm"}
+{"id": "english.M.60", "name": "有感情朗读", "name_en": "Expressive reading", "example": "Read them aloud with suitable stress and intonation.", "src": "llm"}
+{"id": "english.M.61", "name": "背景知识调用", "name_en": "Background knowledge recall", "example": "Martin Luther King Jr. fought for equal rights for Black people in the United States.", "src": "llm"}
+{"id": "english.M.62", "name": "韵式标注", "name_en": "Rhyme scheme notation", "example": "Using the same letter for repeated end sounds throughout the poem gives ABCB ADED.", "src": "llm"}
+{"id": "english.M.63", "name": "摘要压缩", "name_en": "Summary Condensation", "example": "Leave out minor examples and repetition.", "src": "llm"}
+{"id": "english.M.64", "name": "修辞手法识别", "name_en": "Rhetorical Device Identification", "example": "The metaphor of roots and shoots", "src": "llm"}
+{"id": "english.M.65", "name": "专有名词转写", "name_en": "Proper Noun Transliteration", "example": "“易解放”按姓名拼音写作 Yi Jiefang。", "src": "llm"}
+{"id": "english.M.66", "name": "英汉翻译", "name_en": "English-Chinese translation", "example": "Translation: 他去了一座大量生产铁的城市。", "src": "llm"}
+{"id": "english.M.67", "name": "角色扮演", "name_en": "Role-playing", "example": "Act out the interview in pairs, taking turns to play the interviewer and Anne Sullivan.", "src": "llm"}
+{"id": "english.M.68", "name": "事实与观点区分", "name_en": "Distinguishing facts from opinions", "example": "A fact is a statement that can be checked against evidence.", "src": "llm"}
+{"id": "english.M.69", "name": "合规建议", "name_en": "Compliance Advice", "example": "Using work that requires permission: obtain permission as required.", "src": "llm"}
+{"id": "english.M.70", "name": "同伴互评", "name_en": "Peer Review", "example": "In class, exchange drafts with a partner.", "src": "llm"}
+{"id": "english.M.71", "name": "反馈驱动修改", "name_en": "Feedback-Based Revision", "example": "Revise any points they identify.", "src": "llm"}
+{"id": "english.M.72", "name": "句子重音预测", "name_en": "Sentence stress prediction", "example": "1. hear 是主要动词，通常重读。", "src": "llm"}
+{"id": "english.M.73", "name": "听辨句子重音", "name_en": "Identifying sentence stress", "example": "Listen for words that sound more prominent through pitch changes, greater loudness or longer duration.", "src": "llm"}
+{"id": "english.M.74", "name": "标点规范检查", "name_en": "Punctuation checking", "example": "Check punctuation.", "src": "llm"}
+{"id": "english.M.75", "name": "语音对比", "name_en": "Phonetic comparison", "example": "1. present / pleasant：注意 present 中的 /r/ 和 /z/，与 pleasant 中的 /l/ 和 /z/ 后的元音等发音区别。", "src": "llm"}
+{"id": "english.M.76", "name": "单词重音判断", "name_en": "Word stress identification", "example": "confident 重音在第一音节。", "src": "llm"}
+{"id": "english.M.77", "name": "剧本格式运用", "name_en": "Script Formatting", "example": "Usually write them in brackets or italics.", "src": "llm"}
+{"id": "english.M.78", "name": "词汇造句", "name_en": "Sentence construction", "example": "The astronaut went on a spacewalk outside the space station.", "src": "llm"}
+{"id": "english.M.79", "name": "演讲目光交流", "name_en": "Speech Eye Contact", "example": "During delivery, look at different members of the audience.", "src": "llm"}
+{"id": "english.M.80", "name": "间接引语转换", "name_en": "Reported speech transformation", "example": "Time expressions may also change: “next week” becomes “the following week”.", "src": "llm"}
+{"id": "english.M.81", "name": "字母提取", "name_en": "Letter extraction", "example": "Taking one of the filled-in letters from each row gives N–O–T–H–I–N–G–M–A–T–T–E–R–S.", "src": "llm"}
+{"id": "english.M.82", "name": "图文匹配", "name_en": "Matching Images to Text", "example": "Place a picture of a teacher helping students beside the opening.", "src": "llm"}
