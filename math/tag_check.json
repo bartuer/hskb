@@ -1,408 +1,420 @@
 {
  "tagger": "gpt-6.1-sol",
- "retagger": "gpt-6-astra",
+ "retagger": "claude-opus-5-5",
  "n": 30,
- "agree": 30,
- "mean_jaccard": 0.967,
- "first_equal": 29,
+ "agree": 29,
+ "mean_jaccard": 0.783,
+ "first_equal": 25,
  "rows": [
   {
-   "id": "math.gkmm.2018.mcqs46",
+   "id": "math.tb-pepa-bx2.9.1.7",
    "tagger": [
-    "math.K.2.1.2",
-    "math.K.2.1.4",
-    "math.K.6.2.4"
+    "math.K.4.2.3",
+    "math.K.4.2.1"
    ],
    "retagger": [
-    "math.K.2.1.2",
-    "math.K.6.2.4",
-    "math.K.2.1.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.gkb.2017.iimcqs95",
-   "tagger": [
-    "math.K.7.2.7"
-   ],
-   "retagger": [
-    "math.K.7.2.7"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-bx1.3.4.101",
-   "tagger": [
-    "math.K.2.4.3"
-   ],
-   "retagger": [
-    "math.K.2.4.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-xb3.7.1.1",
-   "tagger": [
-    "math.K.8.2.1"
-   ],
-   "retagger": [
-    "math.K.8.2.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2019-li.q19.3",
-   "tagger": [
-    "math.K.6.2.5",
-    "math.K.2.1.3"
-   ],
-   "retagger": [
-    "math.K.6.2.5",
-    "math.K.2.1.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2022.q10",
-   "tagger": [
-    "math.K.3.1.4"
-   ],
-   "retagger": [
-    "math.K.3.1.4",
-    "math.K.3.1.3"
-   ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepb-xb1.1.1.111",
-   "tagger": [
-    "math.K.3.1.4"
-   ],
-   "retagger": [
-    "math.K.3.1.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-bx2.10.3.1",
-   "tagger": [
-    "math.K.4.1.6"
-   ],
-   "retagger": [
-    "math.K.4.1.6"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2025.q10",
-   "tagger": [
-    "math.K.3.1.2",
-    "math.K.3.1.4",
-    "math.K.3.1.5"
-   ],
-   "retagger": [
-    "math.K.3.1.2",
-    "math.K.3.1.4",
-    "math.K.3.1.5"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-bx1.1.4.102",
-   "tagger": [
-    "math.K.1.2.1"
-   ],
-   "retagger": [
-    "math.K.1.2.1",
-    "math.K.7.2.5"
-   ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-xb1.3.0.14",
-   "tagger": [
-    "math.K.2.4.3",
-    "math.K.7.2.8"
-   ],
-   "retagger": [
-    "math.K.2.4.3",
-    "math.K.7.2.8"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2020.q8",
-   "tagger": [
-    "math.K.6.1.2",
-    "math.K.6.1.1"
-   ],
-   "retagger": [
-    "math.K.6.1.2",
-    "math.K.6.1.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepb-xb3.6.0.14",
-   "tagger": [
-    "math.K.6.2.6",
-    "math.K.6.2.4"
-   ],
-   "retagger": [
-    "math.K.6.2.6",
-    "math.K.6.2.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-bx2.8.4.104",
-   "tagger": [
-    "math.K.3.3.5"
-   ],
-   "retagger": [
-    "math.K.3.3.5"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.gkb.2014.ifillinthebl17",
-   "tagger": [
-    "math.K.1.1.3"
-   ],
-   "retagger": [
-    "math.K.1.1.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2018-wen.q12",
-   "tagger": [
-    "math.K.7.2.7"
-   ],
-   "retagger": [
-    "math.K.7.2.7"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2024.q6",
-   "tagger": [
-    "math.K.2.3.5"
-   ],
-   "retagger": [
-    "math.K.2.3.5"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-bx1.5.3.3",
-   "tagger": [
-    "math.K.2.3.3"
-   ],
-   "retagger": [
-    "math.K.2.3.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-bx1.5.0.7",
-   "tagger": [
-    "math.K.2.3.4",
-    "math.K.2.1.3"
-   ],
-   "retagger": [
-    "math.K.2.3.4",
-    "math.K.2.1.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2021.q21.3",
-   "tagger": [
-    "math.K.6.1.1",
-    "math.K.6.1.4"
-   ],
-   "retagger": [
-    "math.K.6.1.1",
-    "math.K.6.1.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.gkb.2014.imcqs42",
-   "tagger": [
-    "math.K.2.3.7",
-    "math.K.2.3.6"
-   ],
-   "retagger": [
-    "math.K.2.3.7",
-    "math.K.2.3.6"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2024.q20.2",
-   "tagger": [
-    "math.K.6.2.1",
-    "math.K.6.2.4",
-    "math.K.6.2.6"
-   ],
-   "retagger": [
-    "math.K.6.2.1",
-    "math.K.6.2.6",
-    "math.K.6.2.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-xb1.1.3.102",
-   "tagger": [
-    "math.K.7.1.2",
-    "math.K.3.3.7"
-   ],
-   "retagger": [
-    "math.K.7.1.2",
-    "math.K.3.3.7"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-bx1.5.1.6",
-   "tagger": [
-    "math.K.2.3.1"
-   ],
-   "retagger": [
-    "math.K.2.3.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.bjgk.2020.q13",
-   "tagger": [
-    "math.K.3.1.4",
-    "math.K.3.1.3",
-    "math.K.3.1.2"
-   ],
-   "retagger": [
-    "math.K.3.1.4",
-    "math.K.3.1.2",
-    "math.K.3.1.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepb-xb1.2.0.1",
-   "tagger": [
-    "math.K.7.2.2"
-   ],
-   "retagger": [
-    "math.K.7.2.2"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.tb-pepa-xb1.2.1.104",
-   "tagger": [
-    "math.K.7.2.1"
-   ],
-   "retagger": [
-    "math.K.7.2.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.gkb.2020.iifillintheb71",
-   "tagger": [
-    "math.K.6.1.1",
-    "math.K.6.1.4"
-   ],
-   "retagger": [
-    "math.K.6.1.1",
-    "math.K.6.1.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "math.gkb.2018.ifillinthebl52",
-   "tagger": [
-    "math.K.2.3.5",
-    "math.K.2.4.1"
-   ],
-   "retagger": [
-    "math.K.2.4.1",
-    "math.K.2.3.5"
+    "math.K.4.2.1",
+    "math.K.4.2.3"
    ],
    "jaccard": 1.0,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "math.tb-pepa-xb2.5.3.11",
+   "id": "math.gkb.2019.iopenendedqu78",
    "tagger": [
-    "math.K.2.4.3",
+    "math.K.1.3.2"
+   ],
+   "retagger": [
+    "math.K.1.3.2",
+    "math.K.1.3.1"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.tb-pepa-xb3.7.4.102",
+   "tagger": [
+    "math.K.8.2.5",
+    "math.K.4.1.5"
+   ],
+   "retagger": [
+    "math.K.8.2.5",
+    "math.K.4.1.5"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.bjgk.2025.q18.1",
+   "tagger": [
+    "math.K.4.1.6"
+   ],
+   "retagger": [
+    "math.K.4.1.6"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2016.iimcqs71",
+   "tagger": [
+    "math.K.3.2.1",
+    "math.K.3.2.2"
+   ],
+   "retagger": [
+    "math.K.3.2.2",
+    "math.K.3.2.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "math.xc-em.2024.q12",
+   "tagger": [
+    "math.K.7.2.4",
+    "math.K.7.2.5"
+   ],
+   "retagger": [
+    "math.K.7.2.4",
+    "math.K.7.2.5"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2014.iiopenendedq31",
+   "tagger": [
+    "math.K.1.3.2",
+    "math.K.1.4.2",
+    "math.K.2.1.2"
+   ],
+   "retagger": [
+    "math.K.1.3.2",
+    "math.K.1.3.1",
+    "math.K.1.4.2"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.tb-pepa-xb2.4.1.102",
+   "tagger": [
+    "math.K.6.1.1"
+   ],
+   "retagger": [
+    "math.K.6.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.xc-ym.2024.q11",
+   "tagger": [
+    "math.K.3.2.2",
+    "math.K.3.2.1"
+   ],
+   "retagger": [
+    "math.K.3.2.2",
+    "math.K.3.2.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2017.iifillintheb39",
+   "tagger": [
+    "math.K.3.1.4",
+    "math.K.3.1.2"
+   ],
+   "retagger": [
+    "math.K.3.1.4",
+    "math.K.3.1.3"
+   ],
+   "jaccard": 0.333,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.tb-pepb-xb2.4.3.2",
+   "tagger": [
+    "math.K.8.3.2"
+   ],
+   "retagger": [
+    "math.K.8.3.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.hd-qm.2025.q16.2",
+   "tagger": [
+    "math.K.2.3.7",
+    "math.K.2.3.5",
     "math.K.2.1.3"
    ],
    "retagger": [
-    "math.K.2.4.3",
+    "math.K.2.3.5",
+    "math.K.2.3.7"
+   ],
+   "jaccard": 0.667,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "math.bjgk.2022.q18.2",
+   "tagger": [
+    "math.K.8.2.4",
+    "math.K.4.1.6",
+    "math.K.4.1.5"
+   ],
+   "retagger": [
+    "math.K.8.2.4",
+    "math.K.8.2.3",
+    "math.K.4.1.5"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2020.iimcqs182",
+   "tagger": [
+    "math.K.2.1.4",
     "math.K.2.1.3"
    ],
+   "retagger": [
+    "math.K.2.1.4",
+    "math.K.2.1.3",
+    "math.K.2.2.1"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.tb-pepb-bx2.6.1.5",
+   "tagger": [
+    "math.K.1.3.1"
+   ],
+   "retagger": [
+    "math.K.3.1.2"
+   ],
+   "jaccard": 0.0,
+   "first_equal": false,
+   "agree": false
+  },
+  {
+   "id": "math.tb-pepb-bx2.4.0.12",
+   "tagger": [
+    "math.K.2.2.4",
+    "math.K.2.2.3"
+   ],
+   "retagger": [
+    "math.K.2.2.4",
+    "math.K.2.2.5",
+    "math.K.2.2.3"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2015.iimcqs50",
+   "tagger": [
+    "math.K.3.1.3",
+    "math.K.3.1.2"
+   ],
+   "retagger": [
+    "math.K.3.1.3",
+    "math.K.3.1.2"
+   ],
    "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.hd-ym.2025.q20.1",
+   "tagger": [
+    "math.K.6.2.1",
+    "math.K.6.2.2"
+   ],
+   "retagger": [
+    "math.K.6.2.1",
+    "math.K.6.2.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2010.iiopenendedq3",
+   "tagger": [
+    "math.K.6.2.4",
+    "math.K.6.2.6"
+   ],
+   "retagger": [
+    "math.K.6.2.6",
+    "math.K.6.2.4",
+    "math.K.6.2.2"
+   ],
+   "jaccard": 0.667,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "math.xc-qm.2021.q17.2",
+   "tagger": [
+    "math.K.3.1.6",
+    "math.K.2.3.6"
+   ],
+   "retagger": [
+    "math.K.3.1.6",
+    "math.K.2.3.6",
+    "math.K.2.3.3"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.tb-pepb-bx2.4.4.5",
+   "tagger": [
+    "math.K.2.2.1",
+    "math.K.2.1.1"
+   ],
+   "retagger": [
+    "math.K.2.2.1",
+    "math.K.2.1.1",
+    "math.K.2.2.2"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2017.iifillintheb48",
+   "tagger": [
+    "math.K.3.1.6"
+   ],
+   "retagger": [
+    "math.K.3.1.6"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.xc-ym.2019-li.q16.1",
+   "tagger": [
+    "math.K.3.3.6"
+   ],
+   "retagger": [
+    "math.K.3.3.6",
+    "math.K.7.1.4"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2016.imcqs71",
+   "tagger": [
+    "math.K.3.2.1"
+   ],
+   "retagger": [
+    "math.K.3.2.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.hd-ym.2019-li.q20.2",
+   "tagger": [
+    "math.K.6.1.1",
+    "math.K.6.1.2"
+   ],
+   "retagger": [
+    "math.K.6.1.1",
+    "math.K.6.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.xc-ym.2024.q12",
+   "tagger": [
+    "math.K.2.3.4"
+   ],
+   "retagger": [
+    "math.K.2.3.4",
+    "math.K.2.3.6"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.gkb.2020.iifillintheb70",
+   "tagger": [
+    "math.K.6.2.1",
+    "math.K.6.2.2"
+   ],
+   "retagger": [
+    "math.K.6.2.1",
+    "math.K.6.2.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.xc-ym.2022.q19.1",
+   "tagger": [
+    "math.K.7.2.6"
+   ],
+   "retagger": [
+    "math.K.7.2.6"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.xc-ym.2025.q3",
+   "tagger": [
+    "math.K.8.1.4"
+   ],
+   "retagger": [
+    "math.K.8.1.4"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "math.tb-pepa-xb3.8.0.6",
+   "tagger": [
+    "math.K.8.3.2",
+    "math.K.8.3.1"
+   ],
+   "retagger": [
+    "math.K.8.3.2",
+    "math.K.8.3.1",
+    "math.K.2.4.3"
+   ],
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   }
