@@ -1,0 +1,424 @@
+{
+ "tagger": "gpt-6.1-sol",
+ "retagger": "gpt-6-astra",
+ "n": 30,
+ "agree": 30,
+ "mean_jaccard": 0.894,
+ "first_equal": 26,
+ "rows": [
+  {
+   "id": "chinese.bjgk.2022.q16",
+   "tagger": [
+    "chinese.K.1.1.3",
+    "chinese.K.3.1.1"
+   ],
+   "retagger": [
+    "chinese.K.1.1.3",
+    "chinese.K.3.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2019.q2",
+   "tagger": [
+    "chinese.K.2.1.1",
+    "chinese.K.2.4.1"
+   ],
+   "retagger": [
+    "chinese.K.2.1.1",
+    "chinese.K.2.4.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2023.q21",
+   "tagger": [
+    "chinese.K.6.1.1",
+    "chinese.K.7.2.1"
+   ],
+   "retagger": [
+    "chinese.K.6.1.1",
+    "chinese.K.7.2.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.w1",
+   "tagger": [
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.1",
+    "chinese.K.6.1.2"
+   ],
+   "retagger": [
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.1",
+    "chinese.K.6.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.q19",
+   "tagger": [
+    "chinese.K.3.1.1"
+   ],
+   "retagger": [
+    "chinese.K.3.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2024.q4",
+   "tagger": [
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.1"
+   ],
+   "retagger": [
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2021.q15",
+   "tagger": [
+    "chinese.K.4.3.1",
+    "chinese.K.4.3.2"
+   ],
+   "retagger": [
+    "chinese.K.4.3.1"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2025.q22",
+   "tagger": [
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.1"
+   ],
+   "retagger": [
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2019.q18",
+   "tagger": [
+    "chinese.K.3.1.3",
+    "chinese.K.3.1.2"
+   ],
+   "retagger": [
+    "chinese.K.3.1.3",
+    "chinese.K.3.1.2",
+    "chinese.K.3.1.1"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2022.q4",
+   "tagger": [
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.1"
+   ],
+   "retagger": [
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.q15",
+   "tagger": [
+    "chinese.K.4.2.1",
+    "chinese.K.4.2.3"
+   ],
+   "retagger": [
+    "chinese.K.4.2.1",
+    "chinese.K.4.2.3"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2024.w1",
+   "tagger": [
+    "chinese.K.6.1.1",
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.2"
+   ],
+   "retagger": [
+    "chinese.K.6.1.1",
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2021.q7",
+   "tagger": [
+    "chinese.K.4.1.2"
+   ],
+   "retagger": [
+    "chinese.K.4.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2018.q3",
+   "tagger": [
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.2"
+   ],
+   "retagger": [
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.q10",
+   "tagger": [
+    "chinese.K.4.1.2",
+    "chinese.K.4.1.1"
+   ],
+   "retagger": [
+    "chinese.K.4.1.2",
+    "chinese.K.4.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.q23",
+   "tagger": [
+    "chinese.K.3.1.2",
+    "chinese.K.3.1.1"
+   ],
+   "retagger": [
+    "chinese.K.3.1.1",
+    "chinese.K.3.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2020.q13",
+   "tagger": [
+    "chinese.K.4.2.1",
+    "chinese.K.4.2.3"
+   ],
+   "retagger": [
+    "chinese.K.4.2.1",
+    "chinese.K.4.2.3"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2020.q9",
+   "tagger": [
+    "chinese.K.4.1.5"
+   ],
+   "retagger": [
+    "chinese.K.4.1.5"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.q18",
+   "tagger": [
+    "chinese.K.4.3.1"
+   ],
+   "retagger": [
+    "chinese.K.4.3.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2018.q10",
+   "tagger": [
+    "chinese.K.4.1.4"
+   ],
+   "retagger": [
+    "chinese.K.4.1.4"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.q24",
+   "tagger": [
+    "chinese.K.3.1.3",
+    "chinese.K.1.2.1",
+    "chinese.K.3.1.4"
+   ],
+   "retagger": [
+    "chinese.K.1.2.1",
+    "chinese.K.3.1.3",
+    "chinese.K.3.1.2"
+   ],
+   "jaccard": 0.5,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2021.q19",
+   "tagger": [
+    "chinese.K.3.1.3",
+    "chinese.K.2.1.1",
+    "chinese.K.3.1.2"
+   ],
+   "retagger": [
+    "chinese.K.2.1.1",
+    "chinese.K.3.1.3",
+    "chinese.K.3.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2020.q10",
+   "tagger": [
+    "chinese.K.4.1.4"
+   ],
+   "retagger": [
+    "chinese.K.4.1.4",
+    "chinese.K.4.1.3"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2016.q16",
+   "tagger": [
+    "chinese.K.4.2.3"
+   ],
+   "retagger": [
+    "chinese.K.4.2.3",
+    "chinese.K.4.2.2"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2024.q5",
+   "tagger": [
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.1"
+   ],
+   "retagger": [
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.1",
+    "chinese.K.2.4.1"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2021.w1",
+   "tagger": [
+    "chinese.K.6.1.1",
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.2"
+   ],
+   "retagger": [
+    "chinese.K.6.1.1",
+    "chinese.K.6.1.3",
+    "chinese.K.6.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2017.q6",
+   "tagger": [
+    "chinese.K.2.1.1"
+   ],
+   "retagger": [
+    "chinese.K.2.1.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2018.q6",
+   "tagger": [
+    "chinese.K.2.1.2",
+    "chinese.K.2.1.3"
+   ],
+   "retagger": [
+    "chinese.K.2.1.2"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2022.q14.3",
+   "tagger": [
+    "chinese.K.4.3.2",
+    "chinese.K.4.3.1"
+   ],
+   "retagger": [
+    "chinese.K.4.3.1",
+    "chinese.K.4.3.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "chinese.bjgk.2022.q14.2",
+   "tagger": [
+    "chinese.K.4.3.1"
+   ],
+   "retagger": [
+    "chinese.K.4.3.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  }
+ ]
+}
