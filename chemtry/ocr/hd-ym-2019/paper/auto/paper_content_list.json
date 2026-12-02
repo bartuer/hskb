@@ -1,0 +1,2384 @@
+[
+    {
+        "type": "text",
+        "text": "2019 年北京市海淀区高三一模化学考试逐题解析",
+        "text_level": 1,
+        "bbox": [
+            208,
+            59,
+            788,
+            84
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可能用到的相对原子质量：H 1 C 12 O 16 I 127第一部分（选择题 共 42 分）",
+        "bbox": [
+            94,
+            98,
+            616,
+            120
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            342,
+            135,
+            643,
+            156
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "6. 纪录片《我在故宫修文物》表现了文物修复者穿越古今与百年之前的人进行对话的职业体验，让我们领略到历史与文化的传承。下列文物修复和保护的过程中涉及化学变化的是",
+        "bbox": [
+            57,
+            172,
+            942,
+            268
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/5a12ade52c229e36e94d327dbd16bad8c6946ad347022c43fde2f58cc43f0c46.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>新东方</td><td rowspan=1 colspan=1>D</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>银器用除锈剂见新</td><td rowspan=1 colspan=1>变形的金属香炉复原</td><td rowspan=1 colspan=1>古画水洗除尘</td><td rowspan=1 colspan=1>木器表面擦拭烫蜡</td></tr></table>",
+        "bbox": [
+            84,
+            275,
+            917,
+            463
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A",
+        "bbox": [
+            67,
+            473,
+            169,
+            492
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【解析】银器除锈是利用化学反应去除银器表面氧化物，是化学变化，故 A 正确。B，C，D 选项均未涉及化学变化。",
+        "bbox": [
+            60,
+            508,
+            939,
+            568
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "7. 下列事实不能用元素周期律解释的是",
+        "bbox": [
+            57,
+            583,
+            468,
+            604
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．碱性：NaOH>LiOH B．热稳定性：Na2CO3>NaHCO3 C．酸性：HClO4>H2SO4 ．气态氢化物的稳定性：HBr>HI ",
+        "bbox": [
+            89,
+            620,
+            895,
+            680
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】B",
+        "bbox": [
+            68,
+            695,
+            168,
+            714
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【解析】碳酸氢钠加热易分解，碳酸钠加热难分解，热稳定性碳酸钠强于碳酸氢钠，与元素周期律无关，故 B 错误。元素的金属性越强，最高价氧化物对应的水化物的碱性越强，金属性：Na>Li，则碱性：NaOH>LiOH，能用元素周期律解释，故 A 正确。元素的非金属性越强，最高价氧化物对应的水化物的酸性越强，非金属性：Cl>S，则酸性：HClO4>H2SO4，能用元素周期律解释，故 C 正确。元素的非金属性越强，气态氢化物的热稳定性越强，非金属性：Br>I，热稳定性：HBr>HI，故 D 正确。",
+        "bbox": [
+            57,
+            732,
+            946,
+            902
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "1 ",
+        "bbox": [
+            492,
+            940,
+            504,
+            951
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            61,
+            722,
+            83
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8. 下列实验沉淀过程中，与氧化还原反应无关的是",
+        "bbox": [
+            55,
+            98,
+            586,
+            120
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/96969c8cd77c0ca12ad3133b564fb9b77fd0b8105bcfb01f039d155952b94df4.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>D</td></tr><tr><td rowspan=1 colspan=1>实验</td><td rowspan=1 colspan=1>将NaOH溶液滴入FeSO₄溶液</td><td rowspan=1 colspan=1>将 SO₂通入稀硝酸酸化的 BaCl₂溶液</td><td rowspan=1 colspan=1>将CI₂通入稀硝酸酸化的 AgNO₃溶液</td><td rowspan=1 colspan=1>将生石灰投入饱和Na₂CO₃溶液</td></tr><tr><td rowspan=1 colspan=1>现象</td><td rowspan=1 colspan=1>产生白色沉淀，最终变为红褐色</td><td rowspan=1 colspan=1>产生白色沉淀单热育</td><td rowspan=1 colspan=1>产生白色沉淀新东方</td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            62,
+            127,
+            937,
+            319
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】D",
+        "bbox": [
+            67,
+            328,
+            169,
+            348
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【解析】生石灰投入饱和 Na2CO3溶液，生成白色沉淀 CaCO3，无化合价变化，与氧化还原反应无关，故 D 正确。A 选项，白色沉淀氢氧化亚铁被氧化变成红褐色氢氧化铁，铁元素化合价变化，与氧化还原反应有关。B 选项，SO2溶于水生成的 H2SO3会被稀硝酸氧化为 H2SO4，硫元素化合价变化，与氧化还原反应有关。C 选项，氯气与水反应，氯元素化合价变化，与氧化还原反应有关。",
+        "bbox": [
+            55,
+            365,
+            944,
+            535
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9. 辣椒素是影响辣椒辣味的活性成分的统称，其中一种分子的结构如下图所示。下列有关该分子的说法不正确 的是",
+        "bbox": [
+            57,
+            549,
+            937,
+            605
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．分子式 C18H27NO3B．含有氧原子的官能团有 3 种C．能发生加聚反应、水解反应D．该分子不存在顺反异构",
+        "bbox": [
+            102,
+            624,
+            430,
+            757
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/7989cc10070dfcdeda8a6112a80aab7447e094bee869d92dc5dadcc2292c32dc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            512,
+            609,
+            843,
+            709
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】D",
+        "bbox": [
+            67,
+            772,
+            169,
+            793
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【解析】该有机物有顺反异构，故 D 错误。通过查碳原子，氢原子，氮原子，氧原子的数目验证 A 选项正确。该有机物含氧官能团有酚羟基，肽键，醚键，故 B 正确。该有机物含有碳碳双键和肽键，故可以发生加聚、水解反应，故 C 正确。",
+        "bbox": [
+            57,
+            809,
+            942,
+            906
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "2 ",
+        "bbox": [
+            492,
+            939,
+            505,
+            951
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "10. 我国科学家在绿色化学领域取得新进展。利用双催化剂 Cu 和 Cu2O，在水溶液中用 H 原子将 CO2高效还原为重要工业原料之一的甲醇，反应机理如图所示。下列有关说法不正确 ．．．的是",
+        "bbox": [
+            57,
+            60,
+            926,
+            155
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/b538f95966d807b6b0666b0c22212681ba043942507e2e6cc039ede7b89c4748.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            169,
+            172,
+            798,
+            248
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．CO2生成甲醇是通过多步还原反应实现的B．催化剂 Cu 结合氢原子，催化剂 Cu2O 结合含碳微粒C．该催化过程中只涉及化学键的形成，未涉及化学键的断裂D．有可能通过调控反应条件获得甲醛等有机物",
+        "bbox": [
+            89,
+            265,
+            724,
+            399
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            67,
+            414,
+            168,
+            435
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【解析】A 选项，根据图中提示可以发现甲醇的生成路径是一个逐渐加 H 的过程，在有机反应中属于还原过程，A 正确；B 选项，根据图示可知，“黑色半球状”图示代表 Cu，与 H 原子结合，“灰色锯齿状”图示代表 Cu2O，与 C 原子结合，B 正确；C 选项，二氧化碳的 C=O 键会在流程中逐步断裂，C 错误；D 选项，反应路径中产生醛基（-CHO），可以控制反应条件使路径停在这一步产生甲醛，D 正确。故选 C。",
+        "bbox": [
+            55,
+            450,
+            946,
+            621
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11. 三氯氢硅(SiHCl3)是光伏产业的一种关键化学原料，制备反应的方程式为",
+        "bbox": [
+            58,
+            637,
+            645,
+            695
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "同时还有其他副反应发生。当反应体系的压强为 0.05MPa 时，分别改变进料比[n(HCl):n(Si)]和反应温度，二者对 SiHCl3产率影响如右图所示。下列说法正确的是",
+        "bbox": [
+            92,
+            746,
+            645,
+            845
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．降低压强有利于提高 SiHCl3的产率B．制备 SiHCl3的反应为放热反应",
+        "bbox": [
+            90,
+            858,
+            484,
+            917
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/2d09bbb74d486c2d53a3ad004cc1a4f80b0211066b40bc30599be46e7ee83163.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            672,
+            642,
+            944,
+            841
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "3 ",
+        "bbox": [
+            492,
+            939,
+            504,
+            951
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "C．温度为 450K，平衡常数：K(x)>K(y)＞K(z)D．增加 HCl 的用量，SiHCl3的产率一定会增加",
+        "bbox": [
+            90,
+            60,
+            569,
+            120
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】B",
+        "bbox": [
+            67,
+            136,
+            169,
+            156
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【解析】A 选项，该反应中 Si 是固体，正反应是一个气体系数减小的反应，减小压强平衡逆向移动，不利于提高 SiHCl3的产率，A 错误；B 选项，根据图示，随温度升高，SiHCl3的产率降低，意味着温度升高平衡逆向移动，该反应为放热反应，B 正确；C 选项，平衡常数只随温度变化，温度相同时平衡常数相同，C 错误；D 选项，根据图示当进料比达到 6：1 时，SiHCl3的产率反而最低，D 错误。故选 B。",
+        "bbox": [
+            55,
+            172,
+            944,
+            343
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "12. 某实验小组同学把小块木炭在酒精灯上烧至红热，迅速投入热的浓硝酸中，发生剧烈反应，同时有大量红棕色气体产生，液面上木炭迅速燃烧发出光亮。经查阅资料可知浓硝酸分解产生 NO2和 O2。为了探究“液面上木炭迅速燃烧发出光亮”的原因，该小组同学用下图装置完成以下实验：",
+        "bbox": [
+            58,
+            359,
+            942,
+            492
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/56202580ea8af74d3586c2ebdc1aa6067062a1b3f4f4d91ac476d4040ba67657.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>实验新东方</td><td rowspan=1 colspan=1>实验Ⅱ</td></tr><tr><td rowspan=1 colspan=1>集气瓶中所盛气体</td><td rowspan=1 colspan=1>KDI02</td><td rowspan=1 colspan=1>加热浓硝酸产生的气体</td></tr><tr><td rowspan=1 colspan=1>现象</td><td rowspan=1 colspan=1>木炭迅速燃烧发出亮光</td><td rowspan=1 colspan=1>木炭迅速燃烧发出亮光</td></tr></table>",
+        "bbox": [
+            99,
+            497,
+            736,
+            650
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/7941c0dfb74fc4550ae94b87c8707e3c6afd494bb4d2417bb0f7a707f95e98d5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            764,
+            510,
+            969,
+            626
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "下列说法正确的是",
+        "bbox": [
+            100,
+            692,
+            289,
+            713
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A．浓硝酸分解产生的 V(NO2):V(O2)=1:1  \nB．红棕色气体的产生表明木炭与浓硝酸发生了反应  \nC．能使液面上木炭迅速燃烧发出亮光的主要气体是氧气  \nD．以上实验不能确定使液面上木炭迅速燃烧发出亮光的主要气体一定是 NO2",
+        "bbox": [
+            89,
+            730,
+            887,
+            863
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】D",
+        "bbox": [
+            67,
+            878,
+            169,
+            898
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【解析】A 选项，HNO3分解过程中，生成 NO2降低 1 价，生成 O2升高 4 价，故比例应为 4:1，A 错误；B 选项，根据资料，浓硝酸分解可以产生 NO2，不一定是和 C 反应的还原产物，B 错误；C 选项，根据 A 选项的解析，实验 II 的集气瓶中，O2含量只有 20%，和实验 I 中纯氧现象相同，故实验 II 中，能使液面上木炭迅速燃烧发出亮光的主要气体不止是氧气，C 错误；D 选项，题干中没有进行 NO2对实验现象影响的相关实验，无法确定 NO2在其中有无作用，D 正确。故选 D。",
+        "bbox": [
+            60,
+            915,
+            941,
+            936
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "4 ",
+        "bbox": [
+            494,
+            940,
+            504,
+            951
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            57,
+            60,
+            944,
+            231
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "第二部分（非选择题 共 58 分）",
+        "text_level": 1,
+        "bbox": [
+            329,
+            247,
+            655,
+            268
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "25. （17 分）",
+        "bbox": [
+            57,
+            285,
+            193,
+            304
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "“点击化学”是指快速、高效连接分子的一类反应，例如铜催化的 Huisgen 环加成反应：",
+        "bbox": [
+            57,
+            321,
+            937,
+            343
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/8be51f6ca66b22c995fa5383d6782c25787d333b7321284324ac1733f8fe3fab.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            265,
+            353,
+            731,
+            397
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "我国科研人员利用该反应设计、合成了具有特殊结构的聚合物 F 并研究其水解反应。合成线路如下图所示：",
+        "bbox": [
+            72,
+            412,
+            939,
+            470
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/09021d7e40d8eb22a78a90f4257668209b9684ba28f2f12ba18469d53acbdaf5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            99,
+            469,
+            919,
+            702
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "HO+ -NH2 ∆ CH=N + H2O已知： 水解反应",
+        "bbox": [
+            60,
+            706,
+            726,
+            751
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）化合物 A 的官能团是 ",
+        "bbox": [
+            68,
+            766,
+            450,
+            788
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（2）反应①的反应类型是 O",
+        "bbox": [
+            68,
+            803,
+            455,
+            826
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3）关于 B 和 C，下列说法正确的是 （填字母序号）。",
+        "bbox": [
+            65,
+            840,
+            714,
+            863
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "a.利用质谱法可以鉴别 B 和 C",
+        "bbox": [
+            92,
+            878,
+            394,
+            900
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "b.B 可以发生氧化、取代、消去反应",
+        "bbox": [
+            92,
+            915,
+            463,
+            935
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "5 ",
+        "bbox": [
+            492,
+            939,
+            504,
+            951
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "c.可用酸性高锰酸钾溶液检验 C 中含有碳碳三键",
+        "bbox": [
+            90,
+            61,
+            586,
+            83
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（4）B 生成 C 的过程中还有另一种生成物 X，分子式 C3H6O，核磁共振氢谱显示只有一种峰，X 的结构简式为 o",
+        "bbox": [
+            58,
+            98,
+            941,
+            158
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（5）反应②的化学方程式为 ",
+        "bbox": [
+            68,
+            172,
+            478,
+            195
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（6）E 的结构简式为 O",
+        "bbox": [
+            68,
+            210,
+            394,
+            231
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（7）为了探究连接基团对聚合反应的影响，设计了单体 K，I 合成路线如下，写出 H、",
+        "bbox": [
+            68,
+            247,
+            937,
+            268
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "I、J 的结构简式:",
+        "bbox": [
+            57,
+            284,
+            230,
+            305
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/80b1c9f17d2e5603d117b9e6e466f1a081b7dfda30170ed6a47de97b1cfb5c2a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            72,
+            302,
+            926,
+            432
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（8）聚合物 F 的结构简式为 ",
+        "bbox": [
+            68,
+            450,
+            472,
+            472
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【答案】",
+        "bbox": [
+            67,
+            489,
+            146,
+            508
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）醛基 溴原子",
+        "bbox": [
+            70,
+            524,
+            265,
+            546
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（2）取代反应",
+        "bbox": [
+            68,
+            563,
+            215,
+            583
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（3）a b",
+        "bbox": [
+            68,
+            601,
+            149,
+            619
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/ccaa6b36516deecc515e4230f6f55d8f8f755a4605fb1a15d389dec82d793e3d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            321,
+            478,
+            517,
+            543
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "text_level": 1,
+        "bbox": [
+            532,
+            463,
+            643,
+            499
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/e5bb8a1b44d88b298bf6160df60e5a56f2457d1db0fb6c454d5fb7b2545de0b1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            67,
+            623,
+            830,
+            824
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/fc5cc1195bfa3f1313eeeb017941ae581ae777e383c4c8bcaf7dfb0a15951ef1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            68,
+            838,
+            828,
+            900
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "6 ",
+        "bbox": [
+            492,
+            940,
+            504,
+            951
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/c5f316ce2b85b81bc4ab924738d9253fd25955c7aebc7d7f179e07a288e53d18.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            68,
+            57,
+            882,
+            123
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【解析】（1）由题意 A 的结构式可知 A 的官能团为醛基和溴原子",
+        "bbox": [
+            65,
+            135,
+            726,
+            158
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（2）根据题意 A→B 为取代反应",
+        "bbox": [
+            70,
+            173,
+            393,
+            193
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）根据题意 B 和 C 的结构可知，二者分子量不同，可用质谱法鉴别，故 a 正确，B结构含醛基，羟基，碳碳三键官能团，可发生氧化，取代，消去反应，故 b 正确，C结构中存在醛基也可使酸性高锰酸钾溶液褪色，故 c 错误",
+        "bbox": [
+            55,
+            210,
+            944,
+            305
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（4）由 B→C 反应，X 核磁共振氢谱只有一种峰，X 为丙酮（5）对比 C→D 的结构和分子式，结合已知信息，可知 C→D 为醛基和氨基脱一分子水",
+        "bbox": [
+            68,
+            321,
+            665,
+            342
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            72,
+            359,
+            942,
+            380
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "的反应，所以该题答案是：",
+        "bbox": [
+            58,
+            434,
+            329,
+            453
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/e2948a9a16367cec753d4a39db6e35b45b96cf005a01401574fd2f3a3c72ee72.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            342,
+            393,
+            870,
+            444
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（6）由 D→E 反应，对比 D，E，G 结构和分子式，可推知 D 中氮原子对位的 F 原子被",
+        "bbox": [
+            68,
+            468,
+            941,
+            492
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "取代为-N3 ，故 E 的结构简式为：",
+        "bbox": [
+            58,
+            546,
+            389,
+            568
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/26947adec2ad4370a36fe1cb3651e991e779041d0fa698adb797740cdca2b034.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            400,
+            500,
+            653,
+            564
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（7）根据题意，结合反应条件氧气催化剂，该反应为醛基催化氧化为羧基，可以推出H 的结构简式为： -Br 根据反应信息和条件，结合 K 的结构，可以推知，（8）根据题意，结合 G 和 E 的结构，利用已知信息中的水解反应，聚合物 F 水解反应",
+        "bbox": [
+            58,
+            580,
+            941,
+            659
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/d2f785d19d78c442b358ec5b89cef8bda177365e9f26bf79276a6c23d3b81841.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            697,
+            613,
+            734
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/833c9b2cc0e44ddf4815f9009216d4927a678ccad38b7f68d8a9d03e041372b0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            621,
+            670,
+            858,
+            732
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            67,
+            747,
+            942,
+            770
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "得到 G，可以推知 F 为：",
+        "bbox": [
+            58,
+            828,
+            342,
+            848
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/04ad48b491a6f2260359df6f3fa38c5ca2e96229979e40b459c03f33972236e4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            359,
+            778,
+            929,
+            847
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/ffcc6e32916081541f5180072e9fe1defbbe2e4b3b00122c6949c0611e2b345b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            57,
+            856,
+            236,
+            920
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "7 ",
+        "bbox": [
+            492,
+            939,
+            504,
+            951
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "26. （12 分）",
+        "bbox": [
+            58,
+            61,
+            193,
+            82
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "羟基自由基（·OH，O 为-1 价）是一种活性含氧微粒。常温下，利用·OH 处理含苯酚废水，可将其转化为无毒的氧化物。",
+        "bbox": [
+            57,
+            98,
+            939,
+            156
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（1）·OH 的电子式为 ",
+        "bbox": [
+            68,
+            172,
+            396,
+            195
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（2）pH=3 时 Fe3+催化 H2O2的分解过程中产生·OH 中间体，催化循环反应如下。  \n将 ii 补充完整。",
+        "bbox": [
+            55,
+            209,
+            873,
+            268
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/e44f949c1a945c4f30406251ce93bc0630e4992eee51821ca8d0242eadafdc3a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            89,
+            269,
+            816,
+            349
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（3）已知:羟基自由基容易发生猝灭 2·OH=H2O2。用 H2O2分解产生的·OH 脱除苯酚，当其他条件不变时，不同温度下，苯酚的浓度随时间变化如图 1 所示。0\\~20 min 时，温度从 40℃上升到 50℃，反应速率基本不变的原因是 _。",
+        "bbox": [
+            55,
+            357,
+            942,
+            455
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/dfd545c900a4303f0e0280cce548bb96070133becc0578fe353f4402d734bf80.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            169,
+            479,
+            386,
+            657
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/5c4345c9c397d6b45aaffa763363f528ffb67edf41113848492ee54f4dbae09a.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            549,
+            482,
+            800,
+            659
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（4）利用电化学高级氧化技术可以在电解槽中持续产生·OH，使处理含苯酚废水更加高效，装置如图 2 所示。已知 a 极主要发生的反应是 O2生成 H2O2，然后在电解液中产生·OH 并迅速与苯酚反应。",
+        "bbox": [
+            57,
+            692,
+            939,
+            788
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "①b 极连接电源的 极（填“正”或“负”）。",
+        "bbox": [
+            92,
+            803,
+            596,
+            825
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "②a 极的电极反应式为 ",
+        "bbox": [
+            92,
+            840,
+            450,
+            863
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "③电解液中发生的主要反应方程式为 ",
+        "bbox": [
+            92,
+            878,
+            598,
+            900
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1）",
+        "bbox": [
+            67,
+            915,
+            146,
+            934
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "8 ",
+        "bbox": [
+            492,
+            939,
+            504,
+            951
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            68,
+            58,
+            174,
+            85
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）2 Fe3++2·OH == 2Fe2++O2↑+2H+ ",
+        "bbox": [
+            68,
+            99,
+            421,
+            118
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）从图 1 可知，0\\~20 min，40\\~50℃，升高温度化学反应速率应该加快；但是 50℃时，温度升高羟基自由基发生猝灭（或温度升高过氧化氢分解产生氧气），导致 c(·OH)下降，所以，温度从 40℃上升到 50℃，反应速率不基本不变。",
+        "bbox": [
+            57,
+            135,
+            944,
+            231
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（4）",
+        "bbox": [
+            68,
+            248,
+            109,
+            266
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "①正",
+        "bbox": [
+            58,
+            282,
+            115,
+            305
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "②O2+2e-+2H+ == H2O2 ",
+        "bbox": [
+            60,
+            321,
+            284,
+            342
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "③Fe2++H2O2+H+ == Fe3++H2O+·OH ",
+        "bbox": [
+            58,
+            359,
+            393,
+            379
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "28·OH +C6H6O == 6CO2+17H2O ",
+        "bbox": [
+            60,
+            398,
+            352,
+            416
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【解析】（1）O 最外层 6 个电子，H 最外层 1 个电子，应共用一对电子，故羟基自由基的电子式为 。",
+        "bbox": [
+            60,
+            432,
+            941,
+            495
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）根据题干信息·OH 是分解过程的中间体，则·OH 应作为反应物，且 Fe2+作为催化剂应先消耗再生成，故答案为 2 Fe3++2·OH == 2Fe2++O2↑+2H+。",
+        "bbox": [
+            58,
+            506,
+            942,
+            564
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）温度升高，速率加快，根据题干信息，·OH 容易发生淬灭反应，温度升高淬灭反应同样加快，使 c(·OH)下降，又使速率降低，最终导致速率几乎不变。故答案为从图 1可知，0\\~20 min，40\\~50℃，升高温度化学反应速率应该加快；但是 50℃时，温度升高羟基自由基发生猝灭（或温度升高过氧化氢分解产生氧气），导致 c(·OH)下降，所以，温度从 40℃上升到 50℃，反应速率不基本不变。",
+        "bbox": [
+            57,
+            580,
+            944,
+            751
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（4）①根据题干信息 a 极发生的反应是 O2生成 H2O2，化合价降低为还原反应，a 极是阴极，b 极是阳极，故 b 极连接电源的正极。",
+        "bbox": [
+            58,
+            765,
+            942,
+            825
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "②根据题干信息 a 极发生的反应是 O2生成 H2O2，溶液 pH=3 为酸性环境。根据电子转移守恒和原子守恒，a 极的电极反应为 O2+2e-+2H+== H2O2。",
+        "bbox": [
+            57,
+            840,
+            942,
+            900
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "③根据图 2，电解池 Fe 为阳极发生氧化反应提供 Fe2+，故电解液中产生·OH 的反应为",
+        "bbox": [
+            53,
+            914,
+            937,
+            936
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            51
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "9 ",
+        "bbox": [
+            492,
+            940,
+            505,
+            951
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Fe2++H2O2+H+ == Fe3++H2O+·OH。根据题干产生的·OH 迅速与苯酚反应，方程式为 28·OH+C6H6O == 6CO2+17H2O。",
+        "bbox": [
+            57,
+            61,
+            942,
+            120
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "27. （13 分）阳离子交换膜法电解饱和食盐水具有综合能耗低、环境污染小等优点。生产流程如下图所示：",
+        "bbox": [
+            55,
+            135,
+            924,
+            195
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/3576a30b50a5aa3ea82761f9b7aa5ffd898531eb15e1cd3c5cbf99e7ad08df8f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            273,
+            206,
+            763,
+            325
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）电解饱和食盐水的化学方程式为 o（2）电解结束后，能够脱去阳极液中游离氯的试剂或方法是 （填字母序号）。",
+        "bbox": [
+            65,
+            338,
+            763,
+            361
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            73,
+            376,
+            917,
+            398
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "a．Na2SO4 b．Na2SO3 c．热空气吹出 d．降低阳极区液面上方的气压（3）食盐水中的 I-若进入电解槽，可被电解产生的 Cl2氧化为 ICl，并进一步转化为 IO3-。IO3-可继续被氧化为高碘酸根（IO4-），与 Na+结合生成溶解度较小的 NaIO4沉积于阳离子交换膜上，影响膜的寿命。",
+        "bbox": [
+            85,
+            413,
+            919,
+            435
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            450,
+            939,
+            546
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "①从原子结构的角度解释 ICl 中碘元素的化合价为+1 价的原因： o",
+        "bbox": [
+            94,
+            562,
+            910,
+            585
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "②NaIO3被氧化为 NaIO4的离子方程式为 __（4）在酸性条件下加入 NaCIO 溶液，可将食盐水中的 I-转化为 I2，再进一步除去。通过测定体系的吸光度，可以检测不同 pH 下 I2的生成量随时间的变化，如下图所示。已知：吸光度越高表明该体系中 c(I2)越大。",
+        "bbox": [
+            90,
+            599,
+            828,
+            621
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            57,
+            637,
+            942,
+            732
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/5a41da59aa376abe6b759ce5136a88c9db8e7ef0af81c2b62b777a085e2f6437.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            364,
+            751,
+            603,
+            895
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "①结合化学用语解释 10min 时不同 pH 体系吸光度不同的原因： o",
+        "bbox": [
+            94,
+            914,
+            909,
+            936
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "10 ",
+        "bbox": [
+            490,
+            940,
+            509,
+            951
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "②pH=4.0 时，体系的吸光度很快达到最大值，之后快速下降。吸光度快速下降的可能原因： 。",
+        "bbox": [
+            92,
+            60,
+            937,
+            120
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "③研究表明食盐水中 I-含量 ≤ 0.2 mg·L-1 时对离子交换膜影响可忽略。现将 1 m3 含I-浓度为 1.47 mg·L-1的食盐水进行处理，为达到使用标准，理论上至少需要 0.05 mol-1NaCIO 溶液_ _L。（已知 NaCIO 的反应产物为 NaCI，溶液体积变化忽略不计）",
+        "bbox": [
+            90,
+            135,
+            941,
+            233
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【答案】",
+        "bbox": [
+            67,
+            248,
+            146,
+            267
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）2NaCl+2H2O 2NaOH+H2↑+Cl2↑",
+        "bbox": [
+            70,
+            281,
+            453,
+            307
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（2）bcd ",
+        "bbox": [
+            68,
+            323,
+            156,
+            341
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（3）①碘元素和氯元素处于同一主族（VIIA），二者最外层电子数均为 7，ICl 中共用一对电子，由于碘原子半径大于氯原子，碘原子得电子能力弱于氯原子，故共用电子对偏离碘原子，使得碘元素显+1 价。",
+        "bbox": [
+            57,
+            359,
+            944,
+            454
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "②Na++IO3-+Cl2+H2O=NaIO4↓+2H++2Cl-",
+        "bbox": [
+            57,
+            469,
+            442,
+            489
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "text_level": 1,
+        "bbox": [
+            534,
+            463,
+            643,
+            498
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（4）①ClO-+2H++2I-=I2+Cl-+H2O，10 min 时 pH 越低，c(H+)越大，反应速率加快（或 ClO-氧化性增强），c(I2)越高，吸光度越大。",
+        "bbox": [
+            57,
+            507,
+            941,
+            565
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "②c(H+)较高，ClO-继续将 I2氧化为高价含碘微粒，c(I2)降低，吸光度下降。",
+        "bbox": [
+            62,
+            581,
+            816,
+            602
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "③0.1 ",
+        "bbox": [
+            60,
+            617,
+            122,
+            638
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "text_level": 1,
+        "bbox": [
+            67,
+            656,
+            146,
+            675
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）电解饱和食盐水，方程式为：2NaCl+2H2O 2NaOH+H2↑+Cl2↑。",
+        "bbox": [
+            65,
+            690,
+            769,
+            715
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（2）Na2SO4无法与 Cl2反应，a 错误；Na2SO3可以与 Cl2反应，b 正确；c、d 是通过物理方法脱去游离氯，c、d 正确。故选 bcd。",
+        "bbox": [
+            57,
+            730,
+            944,
+            788
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（3）①碘元素和氯元素处于同一主族（VIIA），二者最外层电子数均为 7，ICl 中共用一对电子，由于碘原子半径大于氯原子，碘原子得电子能力弱于氯原子，故共用电子对偏离碘原子，使得碘元素显+1 价。",
+        "bbox": [
+            57,
+            803,
+            942,
+            900
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "②NaIO3 被 Cl2 氧化为 NaIO4，离子方程式：Na++IO3-+Cl2+H2O=NaIO4↓+2H++2Cl-",
+        "bbox": [
+            53,
+            915,
+            850,
+            936
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "11 ",
+        "bbox": [
+            489,
+            939,
+            507,
+            952
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（4）①溶液中发生反应：ClO-+2H++2I-=I2+Cl-+H2O，10 min 时 pH 越低，c(H+)越大，反应速率加快（或 ClO-氧化性增强），c(I2)越高，吸光度越大。",
+        "bbox": [
+            57,
+            63,
+            944,
+            120
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "②pH=4 时，溶液中 c(H+)较高，在该条件下，ClO-继续将 I2 氧化为高价含碘微粒，导致c(I2)降低，吸光度下降。",
+        "bbox": [
+            58,
+            135,
+            944,
+            193
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "③1 m3食盐水中碘离子含量达标，需要消耗 I-物质的量 0.01mol，根据氧化还原配平，需要次氯酸钠溶液 0.1L。",
+        "bbox": [
+            57,
+            210,
+            941,
+            268
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "28. （16分）某实验小组对FeCl3分别与Na2SO3、NaHSO3的反应进行探究。",
+        "bbox": [
+            58,
+            284,
+            800,
+            305
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【甲同学的实验】",
+        "bbox": [
+            65,
+            322,
+            240,
+            341
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/200d2d566f60490507ce7cb87401523077b5905500b28f68ea73e36013341d13.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>装置</td><td rowspan=1 colspan=1>编号</td><td rowspan=1 colspan=1>试剂x</td><td rowspan=1 colspan=1>实验现象</td></tr><tr><td rowspan=2 colspan=1>。石墨、盐机1 mol·L-11 mol·L-1FeCl3溶液 试剂X(pH≈1)</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>Na₂SO₃溶液(pH≈9)</td><td rowspan=1 colspan=1>闭合开关后，灵敏电流计指针发生偏转</td></tr><tr><td rowspan=1 colspan=1>ⅡI</td><td rowspan=1 colspan=1>NaHSO₃溶液（pH≈5)新乐t学教育</td><td rowspan=1 colspan=1>闭合开关后，灵敏电流计指针未发生偏转</td></tr></table>",
+        "bbox": [
+            119,
+            349,
+            880,
+            501
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）配置 FeCl3溶液时，先将 FeCl3溶于浓盐酸，再稀释至指定浓度。结合化学用语说  \n明浓盐酸的作用： o",
+        "bbox": [
+            58,
+            508,
+            941,
+            568
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）甲同学探究实验Ⅰ的电极产物。",
+        "bbox": [
+            68,
+            583,
+            438,
+            604
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "①取少量 Na2SO3溶液电极附近的混合液，加入_ _，产生白色沉淀，证明产生了SO42-。",
+        "bbox": [
+            55,
+            620,
+            936,
+            678
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "②该同学又设计实验探究另一电极的产物，其试验方案为 。",
+        "bbox": [
+            80,
+            693,
+            870,
+            717
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）实验Ⅰ中负极的电极反应式为 o",
+        "bbox": [
+            70,
+            731,
+            613,
+            752
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【乙同学的实验】",
+        "text_level": 1,
+        "bbox": [
+            65,
+            768,
+            242,
+            789
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "乙同学进一步探究FeCl3溶液与NaHSO3溶液能否发生反应，设计、完成实验并记录如下：",
+        "bbox": [
+            58,
+            804,
+            929,
+            827
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "12 ",
+        "bbox": [
+            490,
+            940,
+            509,
+            951
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/fa24aea6ee27ac9ba9de53d31aab097b7e76ce4379e9794940bdec97391a5b00.jpg",
+        "table_caption": [
+            "北京新东方优能中学&优能 1 对 1 联合出品"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>装置</td><td rowspan=1 colspan=1>编号</td><td rowspan=1 colspan=1>反应时间</td><td rowspan=1 colspan=1>实验现象</td></tr><tr><td rowspan=3 colspan=1>0.5mL1 mol·L-1FeCl3溶液(pH≈1)2mL1 mol·L-1国  NaHSO3溶液(pH≈5)</td><td rowspan=3 colspan=1>川</td><td rowspan=1 colspan=1>0～1min</td><td rowspan=1 colspan=1>产生红色沉淀，有刺激性气味气体逸出</td></tr><tr><td rowspan=1 colspan=1>1~30min</td><td rowspan=1 colspan=1>沉淀迅速溶解形成红色溶液，随后溶液逐渐变为橙色，之后几乎无色</td></tr><tr><td rowspan=1 colspan=1>30min后</td><td rowspan=1 colspan=1>与空气接触部分的上层溶液又变为浅红色，随后逐渐变为浅橙色</td></tr></table>",
+        "bbox": [
+            126,
+            53,
+            872,
+            227
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（4）乙同学认为刺激性气味气体的产生原因有两种可能，用离子方程式表示②的可能原因。",
+        "bbox": [
+            58,
+            235,
+            941,
+            291
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "①Fe3+ + 3HSO3- Fe(OH)3 + 3SO2 ;",
+        "bbox": [
+            92,
+            305,
+            462,
+            330
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（5）查阅资料：溶液中Fe3+、SO32-、OH-三种微粒会形成红色配合物并存在如下转化：",
+        "bbox": [
+            62,
+            346,
+            937,
+            368
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e1679ee3b2156552157253116d43ed01533f869b78364ac63cc078290098966b.jpg",
+        "bbox": [
+            307,
+            384,
+            640,
+            424
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "从反应速率和化学平衡两个角度解释1-30min的实验现象：___________。",
+        "bbox": [
+            87,
+            438,
+            840,
+            460
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（6）解释30 min后上层溶液又变为浅红色的可能原因：__ o",
+        "bbox": [
+            68,
+            475,
+            853,
+            498
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【实验反思】",
+        "text_level": 1,
+        "bbox": [
+            67,
+            513,
+            194,
+            533
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（7）分别对比Ⅰ和Ⅱ和Ⅲ，FeCl3能否与Na2SO3或NaHSO3发生氧化还原反应和_有关（写出两条）。",
+        "bbox": [
+            62,
+            551,
+            853,
+            608
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【答案】",
+        "bbox": [
+            67,
+            625,
+            146,
+            645
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（1）Fe3++3H2O ⇌Fe(OH)3+3H+，盐酸抑制氯化铁水解（2）①足量盐酸和 BaCl2溶液",
+        "bbox": [
+            70,
+            659,
+            601,
+            683
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            70,
+            697,
+            376,
+            720
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "② 取少量 FeCl3溶液电极附近的混合液，加入铁氰化钾溶液，产生蓝色沉淀，证明产生了 Fe2+",
+        "bbox": [
+            58,
+            736,
+            944,
+            793
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（3）3SO2-3 -2e－+H2O == SO2-4 +2HSO-3（或 SO2-3 -2e－+H2O == SO2-4 +2H＋）",
+        "bbox": [
+            65,
+            810,
+            727,
+            832
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（4）②H+ + HSO-3 == H2O + SO2↑ ",
+        "bbox": [
+            68,
+            846,
+            396,
+            869
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（5）生成红色配合物的反应速率快，红色配合物生成橙色配合物的速率较慢；在 O2",
+        "bbox": [
+            70,
+            884,
+            941,
+            906
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "13 ",
+        "bbox": [
+            490,
+            939,
+            509,
+            951
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "HOFeOSO₂HOFeOSO2的作用下，橙色的 HOFeOSO2浓度下降，平衡 （红色） 不断正向移动，最终溶液几乎无色",
+        "bbox": [
+            57,
+            59,
+            942,
+            139
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（6）反应后的 Fe2+被空气氧化为 Fe3+，过量的 HSO-3电离提供 SO2-3 ，溶液中 Fe3+、SO2-3 、OH－三种微粒会继续反应形成红色配合物",
+        "bbox": [
+            57,
+            153,
+            939,
+            214
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（7）溶液 pH 不同、Na2SO3、NaHSO3 溶液中 SO2-浓度不同（或 Na2SO3与 NaHSO3 不同，或 Na2SO3与 NaHSO3的阴离子不同）、反应物是否接触形成红色配合物（任写两条）",
+        "bbox": [
+            58,
+            228,
+            929,
+            287
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            67,
+            303,
+            146,
+            323
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（1）Fe3++3H2O ⇌ Fe(OH)3+3H+，加入浓盐酸，H+浓度增加，平衡逆向移动，可以抑制Fe3+的水解",
+        "bbox": [
+            57,
+            340,
+            942,
+            398
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（2）①BaCl2溶液检验 SO2-离子，产生白色的 BaSO4沉淀，需要加盐酸酸化排除 SO2-的干扰",
+        "bbox": [
+            60,
+            413,
+            942,
+            474
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "②Fe3+被还原成 Fe2+，Fe2+用铁氰化钾溶液检验（3）负极失去电子被氧化，SO2-失去 2 个电子被氧化成 SO2-，根据电荷守恒配平方程（4）滴加的 FeCl3溶液 pH 约为 1，容易联想到 H＋也参与了反应（5）Fe3+、OH－和 SO2-结合成红色的 HOFeOSO2的速率快，所以最初三者快速形成红色的 HOFeOSO2的溶液。但红色的 HOFeOSO2生成橙色的 HOFeOSO2 较慢，所以可以观察到红色变成橙色的过程。之后，橙色的 HOFeOSO2在氧气作用下不断分解成颜色较浅的HOFeOSO₂HOFeOSO2Fe2+和 SO2-，橙色的 HOFeOSO2 浓度降低，促使了平衡 （红色） 正向移动。",
+        "bbox": [
+            57,
+            487,
+            541,
+            510
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            73,
+            525,
+            936,
+            546
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            72,
+            562,
+            722,
+            585
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            599,
+            942,
+            757
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（6）上层溶液与空气直接接触，容易联想到 Fe2+被空气中 O2氧化成 Fe3+，Fe3+继续与SO2-3 、OH－结合产生红色的 HOFeSO2",
+        "bbox": [
+            57,
+            765,
+            942,
+            826
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（7）本实验中控制的变量主要有溶液的 pH 值，溶液中阴离子的构成，此外题中还给了红色配合物 HOFeOSO2的信息。",
+        "bbox": [
+            60,
+            840,
+            941,
+            900
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方优能中学&优能 1 对 1 联合出品",
+        "bbox": [
+            352,
+            35,
+            645,
+            49
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "14 ",
+        "bbox": [
+            490,
+            939,
+            509,
+            951
+        ],
+        "page_idx": 13
+    }
+]

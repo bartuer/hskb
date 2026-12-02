@@ -1,0 +1,2262 @@
+[
+    {
+        "type": "text",
+        "text": "2022北京海淀高三一模 ",
+        "text_level": 1,
+        "bbox": [
+            351,
+            43,
+            660,
+            68
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "化 学",
+        "text_level": 1,
+        "bbox": [
+            443,
+            85,
+            569,
+            110
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共8页，100 分。考试时长 90 分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            60,
+            146,
+            942,
+            187
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可能用到的相对原子质量：H1C12O16Na 23 Si 28Fe 56",
+        "bbox": [
+            60,
+            195,
+            563,
+            211
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "bbox": [
+            468,
+            219,
+            542,
+            235
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共 14 题，每题 3 分，共 42 分。在每题列出的四个选项中，选出最符合题目要求  \n的一项。",
+        "bbox": [
+            60,
+            243,
+            734,
+            284
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1．北京 2022 年冬奥会中使用了大量新材料，下列属于金属材料的是",
+        "bbox": [
+            60,
+            292,
+            594,
+            309
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/49c404010caea284a5346584a78c635fc81e05d3e6b7872dda658adb57e860ec.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>D</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>速滑冰刀中的钛合金</td><td rowspan=1 colspan=1>“飞扬”火炬中的聚硅氮烷树脂</td><td rowspan=1 colspan=1>颁奖礼服中的石墨烯发热材料</td><td rowspan=1 colspan=1>可降解餐具中的聚乳酸材料</td></tr></table>",
+        "bbox": [
+            105,
+            316,
+            892,
+            495
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2．下列化学用语或图示表达正确的是",
+        "bbox": [
+            60,
+            497,
+            356,
+            512
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.N₂的结构式：N=N B.顺-2-丁烯的球棍模型：C.CO2的空间填充模型： ● D.基态N原子的轨道表示式",
+        "bbox": [
+            58,
+            543,
+            512,
+            592
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3．下列说法正确的是",
+        "bbox": [
+            60,
+            601,
+            233,
+            617
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e46245a72b121f0b99b8bf90b3ca90d5033bcc48ea4f0c4bf73d5d3e6388e450.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            605,
+            692,
+            701
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．标准状况下，1molH2O的体积为22.4LB．同温同压下，等体积的N₂和CO所含分子数相同D．丁烷所含碳原子数是相同质量乙烷的2倍C.pH=1 的盐酸中，c(H+)为1 mol·L-1",
+        "bbox": [
+            60,
+            625,
+            470,
+            715
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4．下列方程式能准确解释事实的是",
+        "bbox": [
+            60,
+            722,
+            339,
+            739
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.呼吸面具中用Na₂O₂吸收CO₂并供氧：2Na₂O₂+2CO₂==2Na₂CO₃+O₂高溫、高压  \nB.自然界的高能固氮：N₂+3H2 2NH3催化剂  \nC.苯酚钠溶液通入CO₂后变浑浊：准化",
+        "bbox": [
+            60,
+            746,
+            601,
+            812
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "a -OH2 +H2O+CO2- +Na2CO3D.白醋可除去水壶中的水垢：2H++ CaCO3 == Ca²++ CO2↑ +H₂O",
+        "bbox": [
+            60,
+            818,
+            566,
+            882
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5.下列实验中的颜色变化与氧化还原反应无关的是",
+        "bbox": [
+            60,
+            909,
+            455,
+            927
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2022.03 ",
+        "bbox": [
+            890,
+            124,
+            952,
+            140
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            473,
+            519,
+            552,
+            557
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "1/ 10关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            53,
+            938,
+            964,
+            971
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/43e8a4c7bfe6f5f05b4fa6204f170ae4bc486fdad74c62b100bf5fc57dd5d205.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>D</td></tr><tr><td rowspan=1 colspan=1>实验</td><td rowspan=1 colspan=1>NaOH溶液滴入FeSO4溶液中</td><td rowspan=1 colspan=1>SO2通入Na2S溶液中</td><td rowspan=1 colspan=1>KI溶液滴入AgC1浊液中</td><td rowspan=1 colspan=1>铜丝加热后，高老伸入无水乙醇中</td></tr><tr><td rowspan=1 colspan=1>现象</td><td rowspan=1 colspan=1>产生白色沉淀，最终变为红褐色</td><td rowspan=1 colspan=1>产生淡黄色沉淀</td><td rowspan=1 colspan=1>沉淀由白色逐渐变为黄色</td><td rowspan=1 colspan=1>先变黑，后重新变为红色</td></tr></table>",
+        "bbox": [
+            191,
+            41,
+            821,
+            186
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6．铋可改善钢的加工性能。周期表中铋与砷（As）同主族，其最稳定的同位素为3Bi。下列说法不正确的是",
+        "bbox": [
+            65,
+            187,
+            895,
+            204
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.Bi是第六周期元素 B.3Bi的中子数是126C. Bi的原子半径比 As 的小 D.38 Bi和20Bi具有相同的电子数",
+        "bbox": [
+            60,
+            211,
+            579,
+            253
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "7.配制银氨溶液并进行实验，过程如下图。",
+        "bbox": [
+            60,
+            260,
+            389,
+            275
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "滴加氨水， 3滴乙醛 至生成的 水浴加热 沉淀恰好溶解 Z H 2%AgNO₃溶液 银氨溶液 光亮的银镜 下列对该实验的说法不正确的是 ",
+        "bbox": [
+            339,
+            281,
+            662,
+            376
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            63,
+            387,
+            314,
+            405
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.用银镜反应可以检验醛基  \nB.滴加稀氨水后沉淀溶解，是因为形成了[Ag(NH₃)₂]+离子  \nC.实验后，可以用硝酸洗掉试管上的银镜  \nD.将乙醛换成蔗糖，同样可以得到光亮的银镜",
+        "bbox": [
+            58,
+            412,
+            510,
+            501
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.某科研团队研究用不同金属氧化物催化肉桂醛制苯甲醛（反应如下，部分产物略去）。反应时间和其它条件相同时，测得实验数据如下表。",
+        "bbox": [
+            62,
+            508,
+            951,
+            549
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/28714654bbc8c41dadd0bbe510bb15d42eba9a4ca74acf14dbfb8a9709ccef90.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            349,
+            556,
+            662,
+            593
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/accaadcb8db42906a6602535f41a646492f1992d8f774b3e28f315815914faac.jpg",
+        "table_caption": [
+            "肉桂醛 苯甲醛 "
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>催化剂种类</td><td rowspan=1 colspan=1>金属元素的电负性</td><td rowspan=1 colspan=1>肉桂醛转化率(%)</td><td rowspan=1 colspan=1>苯甲醛选择性(%)</td></tr><tr><td rowspan=1 colspan=1>BaO</td><td rowspan=1 colspan=1>0.9</td><td rowspan=1 colspan=1>80.7.79</td><td rowspan=1 colspan=1>71.93</td></tr><tr><td rowspan=1 colspan=1>CaO</td><td rowspan=1 colspan=1>1.0</td><td rowspan=1 colspan=1>78.27</td><td rowspan=1 colspan=1>60.51</td></tr><tr><td rowspan=1 colspan=1>Al203</td><td rowspan=1 colspan=1>1.5  V</td><td rowspan=1 colspan=1>74.21</td><td rowspan=1 colspan=1>54.83</td></tr><tr><td rowspan=1 colspan=1>ZnO</td><td rowspan=1 colspan=1>1.6</td><td rowspan=1 colspan=1>76.46</td><td rowspan=1 colspan=1>48.57</td></tr><tr><td rowspan=1 colspan=1>CuO</td><td rowspan=1 colspan=1>m</td><td rowspan=1 colspan=1>75.34</td><td rowspan=1 colspan=1>41.71</td></tr></table>",
+        "bbox": [
+            178,
+            624,
+            833,
+            760
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "资料： i.选择性 S(B) = (生成B所用的原料)专化的原料ii.Ba与Ca同主族。 京下列说法不正确的是",
+        "bbox": [
+            60,
+            763,
+            440,
+            838
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.肉桂醛制苯甲醛的反应属于氧化反应B.用ZnO作催化剂可以获得比用Al₂O3更大的主反应速率C.使用CuO 作催化剂时，反应后副产物最多D.金属氧化物中金属元素的电负性越小，苯甲醛选择性越好",
+        "bbox": [
+            60,
+            845,
+            532,
+            935
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "2/10关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            57,
+            938,
+            966,
+            971
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.硅橡胶是一种兼具有机和无机物性质、热稳定性好的高分子材料。两种硅橡胶L 和 M 的结构片段如下图（图中\\~表示链延长)。",
+        "bbox": [
+            60,
+            41,
+            952,
+            83
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "二甲基硅橡胶L： \\~Xm\\~甲基乙烯基硅橡胶M：\\~Xn—Yp——Xq\\~",
+        "bbox": [
+            60,
+            90,
+            371,
+            131
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "CH3 HC=CH2\\$ \\$+9-0f X为 CH3 Y为 CH₃ ",
+        "bbox": [
+            60,
+            140,
+            322,
+            215
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "已知：Si的性质与C相似，L可由(CH3)₂SiCl₂在酸催化下水解、聚合制得。",
+        "bbox": [
+            60,
+            222,
+            638,
+            240
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "下列关于硅橡胶的说法不正确的是",
+        "bbox": [
+            62,
+            247,
+            331,
+            265
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.L、M的热稳定性好与 Si-O键键能大有关B.由(CH3)₂SiCl₂制得L的过程中，有HC1产生C.M可通过加成反应交联，形成网状结构D.硅橡胶的抗氧化性：L<M kaoz",
+        "bbox": [
+            58,
+            271,
+            423,
+            361
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10.下列关于实验现象的解释或所得结论正确的是",
+        "bbox": [
+            62,
+            369,
+            455,
+            385
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/814c86325a87548d8e53448dc8685a44ef098818322337e13799f4d66a6b550c.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>选项</td><td rowspan=1 colspan=1>实验操作</td><td rowspan=1 colspan=1>现象</td><td rowspan=1 colspan=1>解释或结论</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>向某补血口服液中滴加几滴酸性 KMnO4溶液</td><td rowspan=1 colspan=1>酸性KMnO4溶液紫色褪去</td><td rowspan=1 colspan=1>该补血口服液中一定含有Fe2+</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>用蒸馏水溶解CuCl₂固体，并继续加水稀释</td><td rowspan=1 colspan=1>溶液由绿色逐渐变为蓝色</td><td rowspan=1 colspan=1>[CuCl4]2-+4H2O=[Cu(H2O)4]²++4C1正向移动</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>将25°C 0.1 mol·L-1Na2SO3溶液加热到40°℃，用传感器监测溶液 pH变化</td><td rowspan=1 colspan=1>溶液的pH逐渐减小</td><td rowspan=1 colspan=1>移动北</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>将铜与浓硫酸反应产生的气体通入BaCl₂溶液中</td><td rowspan=1 colspan=1>产生白色沉淀</td><td rowspan=1 colspan=1>该气体中一定含有 SO2</td></tr></table>",
+        "bbox": [
+            129,
+            392,
+            884,
+            686
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11.实验小组用双指示剂法测定NaOH样品（杂质为Na₂CO₃）的纯度，步骤如下：",
+        "bbox": [
+            57,
+            687,
+            690,
+            702
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "①称取mg的样品，并配制成100mL溶液；用浓度为cmol·L-1的盐酸滴定至溶液恰好褪色（溶质为NaCl消耗盐酸体积为V₂mL。  \n下列说法正确的是 91  \nA.①中配制溶液时，需在容量瓶中加入100mL水  \nB.②中溶液恰好褪色时，c(Na+)=c(HCO3)+2c(CO₃²-)+c(Cl-)  \nC.NaOH样品纯度为：4c(V₁-V₂)×40× ×100%1000m  \nD.配制溶液时放置时间过长，会导致最终测定结果偏高",
+        "bbox": [
+            58,
+            707,
+            949,
+            825
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            60,
+            832,
+            510,
+            927
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "3 / 10关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            48,
+            938,
+            966,
+            971
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12.用铁粉在弱酸性条件下去除废水中NO₃的反应原理如下图。",
+        "bbox": [
+            58,
+            41,
+            546,
+            58
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/2498b0d42188df14d57651093809cb474807a26dda9ea0d6fd944df1b9903639.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            64,
+            460,
+            137
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "下列说法正确的是",
+        "bbox": [
+            62,
+            142,
+            206,
+            159
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A．上述条件下加入的Fe能完全反应B．正极的电极反应式：NO3+8e^+9H+===NH₃+3H₂OC.FeO(OH)的产生与 Fe²+被氧化和溶液 pH升高有关D．废水中溶解氧的含量不会影响NO3的去除率",
+        "bbox": [
+            60,
+            166,
+            468,
+            256
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/5e6bc7777eb03c3c793c4ee650954bfccc9c1ddf58f69d29349c1415ca806ce0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            531,
+            158,
+            678,
+            254
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "13.合成氨原料气中的 CO可通过水煤气变换反应CO(g) + H₂O(g)=CO₂(g) + H₂(g)除去。某合成氨原料气中N₂、、5%。一定温度下按不同投料[2)]通入蒸气，平衡后混合气体中CO的体积分数如下表。",
+        "bbox": [
+            58,
+            263,
+            939,
+            335
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/60434ba75fe9d7a52a2a0eaf6f77e9b5f0f73003e42273ea5b835f71262c9ce4.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>投料比CO的数/%1℃温度</td><td rowspan=1 colspan=1>n(H20)=1n(CO)</td><td rowspan=1 colspan=1>n(H20)=3n(CO)</td><td rowspan=1 colspan=1>n(H2O)=5n(CO)</td></tr><tr><td rowspan=1 colspan=1>200</td><td rowspan=1 colspan=1>1.70</td><td rowspan=1 colspan=1>0.21</td><td rowspan=1 colspan=1>0.02</td></tr><tr><td rowspan=1 colspan=1>250</td><td rowspan=1 colspan=1>2.73</td><td rowspan=1 colspan=1>0.30</td><td rowspan=1 colspan=1>0.06</td></tr><tr><td rowspan=1 colspan=1>300</td><td rowspan=1 colspan=1>6.00</td><td rowspan=1 colspan=1>0.84</td><td rowspan=1 colspan=1>0.43</td></tr><tr><td rowspan=1 colspan=1>350</td><td rowspan=1 colspan=1>7.85</td><td rowspan=1 colspan=1>1.52</td><td rowspan=1 colspan=1>0.80</td></tr></table>",
+        "bbox": [
+            156,
+            344,
+            855,
+            458
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "下列说法不正确的是",
+        "bbox": [
+            63,
+            466,
+            225,
+            483
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.从表中数据可知，水煤气变换反应的 ΔH<0  \nB.温度相同时，投料比n(H₂O)/n(CO)大，CO的转化率高  \nC.按n(H₂O)/n(CO)=1通入水蒸气后，反应前 CO在混合气体中的体积分数为 20%D.根据 n(H₂O)/n(CO)=1 时数据推算，300°C时水煤气变换反应的平衡常数K为46",
+        "bbox": [
+            58,
+            491,
+            690,
+            581
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "14.实验小组探究双氧水与KI的反应，实验方案如下表。",
+        "bbox": [
+            60,
+            588,
+            497,
+            604
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/10ab4b68cf3d4ca20b25fe5e3621ecfa0f462505ded6ae342f235046a3a2955b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>①</td><td rowspan=1 colspan=1>②</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>实验装置及操作</td><td rowspan=1 colspan=1>10滴稀硫酸3mL5%H2O2溶液</td><td rowspan=1 colspan=1>10滴蒸馏水和0.5gKI固体3mL5%H2O2溶液</td><td rowspan=1 colspan=1>10滴稀硫酸和0.5gKI固体3mL5%H2O2溶液</td></tr><tr><td rowspan=1 colspan=1>实验现象</td><td rowspan=1 colspan=1>溶液无明显变化</td><td rowspan=1 colspan=1>溶液立即变为黄色，产生大量无色气体；溶液温度升高；最终溶液仍为黄色</td><td rowspan=1 colspan=1>溶液立即变为棕黄色，产生少量无色气体；溶液颜色逐渐加深，温度无明显变化；最终有紫黑色沉淀析出</td></tr></table>",
+        "bbox": [
+            156,
+            612,
+            855,
+            752
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "下列说法不正确的是",
+        "bbox": [
+            62,
+            760,
+            225,
+            778
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.KI对H₂O₂的分解有催化作用 kao  \nB.对比②和③，酸性条件下H₂O₂氧化KI的速率更大  \nC.对比②和③，②中的现象可能是因为H₂O₂分解的速率大于H₂O₂氧化KI的速率  \nD.实验②③中的温度差异说明，H₂O₂氧化KI的反应放热",
+        "bbox": [
+            60,
+            784,
+            695,
+            875
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "bbox": [
+            468,
+            883,
+            542,
+            898
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "本部分共5题，共58分。",
+        "bbox": [
+            62,
+            907,
+            257,
+            922
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "4 / 10 ",
+        "bbox": [
+            484,
+            939,
+            534,
+            952
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            57,
+            953,
+            963,
+            970
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "15.（10分）硅是地壳中储量仅次于氧的元素，在自然界中主要以 SiO₂和硅酸盐的形式存在。",
+        "bbox": [
+            60,
+            41,
+            774,
+            58
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）基态硅原子的价电子排布式为 。",
+        "bbox": [
+            70,
+            66,
+            435,
+            82
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（2）硅、金刚石和碳化硅晶体的熔点从高到低依次是 O",
+        "bbox": [
+            68,
+            90,
+            576,
+            107
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3）晶态SiO2的晶胞如右图。",
+        "bbox": [
+            70,
+            115,
+            299,
+            130
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "①硅原子的杂化方式为",
+        "bbox": [
+            62,
+            139,
+            327,
+            155
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "②已知 SiO₂晶胞的棱长均为apm，则 SiO₂晶体的密度ρ= _g·cm^3（列出计算式）",
+        "bbox": [
+            67,
+            162,
+            721,
+            180
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（4）硅元素最高价氧化物对应的水化物为原硅酸（H₄SiO4）。",
+        "bbox": [
+            67,
+            187,
+            541,
+            204
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "OHHO-Si-OH资料：原硅酸( OH)可溶于水，原硅酸中的羟基可发生分子间脱水，逐渐转化为硅酸、硅胶。",
+        "bbox": [
+            62,
+            211,
+            828,
+            261
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/5f9d07784e3d1b5163c447cd2ac79e9d9353726de4e78b8f449120f497ad3bde.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            757,
+            55,
+            942,
+            141
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "①原硅酸钠（Na₄SiO4）溶液吸收空气中的CO₂会生成H₄SiO₄，结合元素周期律解释原因：",
+        "bbox": [
+            52,
+            268,
+            857,
+            285
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "②从结构的角度解释 H4SiO4脱水后溶解度降低的原因： O",
+        "bbox": [
+            62,
+            292,
+            600,
+            309
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "16.（12 分）氯碱工业是化工产业的重要基础，其装置示意图如右图。生产过程中产生的氯酸盐副产物需要处理。",
+        "bbox": [
+            65,
+            317,
+            929,
+            334
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "已知：当pH升高时，C1O-易歧化为CiO₃和CI。",
+        "bbox": [
+            65,
+            342,
+            433,
+            357
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）电解饱和食盐水的离子方程式为 O（2）下列关于CIO3产生的说法中，合理的是_ （填序号）。",
+        "bbox": [
+            67,
+            366,
+            463,
+            381
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            68,
+            390,
+            610,
+            406
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "a.ClO3主要在阴极室产生b.CI在电极上放电，可能产生C1O3c.阳离子交换膜破损导致 OH-向阳极室迁移，可能产生 CIO3（3）测定副产物C1O₃含量的方法如下图。",
+        "bbox": [
+            58,
+            414,
+            257,
+            430
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            60,
+            438,
+            336,
+            455
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            60,
+            462,
+            526,
+            479
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            70,
+            487,
+            389,
+            502
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/41333001da9570c22500fff5ff8add9df72151051cd0558a90610d263bdea65b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            672,
+            338,
+            932,
+            449
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/5406279e7ff79fdafe914e1ad6a543993bf2687c6c688043ee7988436968e40a.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=\"2\">待测水样V1mL （含C1O3）</td><td rowspan=\"2\">适量H₂O2$</td><td rowspan=\"2\">溶液a</td><td>足量V2mLxmol·L-1</td><td rowspan=\"2\">溶液b</td><td>y mol·L-1 滴定</td></tr><tr><td>FeSO4标准液</td><td>酸性KMnO溶液</td></tr></table>",
+        "bbox": [
+            178,
+            511,
+            840,
+            548
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "①加入H₂O₂的目的是消耗水样中残留的Cl₂和C1O⁻。若测定中未加入H₂O₂，则水样中C1O₃的浓度将aoNy（填“偏大”偏小”或“不受影响”）。",
+        "bbox": [
+            60,
+            557,
+            926,
+            598
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "②滴定至终点时消耗V₃mL酸性 KMnO4溶液，水样中c(C1O3)的计算式为（4）可用盐酸处理淡盐水中的C1O3并回收Cl₂。",
+        "bbox": [
+            60,
+            606,
+            635,
+            645
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            70,
+            655,
+            433,
+            671
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "①反应的离子方程式为",
+        "bbox": [
+            62,
+            678,
+            337,
+            695
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "②处理CIO3时，HCl可能的作用是：",
+        "bbox": [
+            62,
+            703,
+            342,
+            719
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "i.提高 c(H+)，使 C1O₃氧化性提高或Cr还原性提高；",
+        "bbox": [
+            62,
+            727,
+            458,
+            744
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "ii.提高 c(Cl)， O",
+        "bbox": [
+            62,
+            752,
+            270,
+            768
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "③用右图装置验证i，请补全操作和现象：闭合K， 至指针读数稳定后 。",
+        "bbox": [
+            57,
+            776,
+            726,
+            793
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/6460d3fe543204ad843e8e487ca32626e6434d41927e5d2a15819098a1766875.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            672,
+            606,
+            912,
+            724
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "17.（11分）MnO₂在电池中有重要应用。以软锰矿（主要成分为MnO₂）为原料制备粗二 氧化锰颗粒的过程如下： WW",
+        "bbox": [
+            60,
+            800,
+            949,
+            839
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "软锰矿 浸出 (主舍M) 净、分 MnCO3 热解 粗二氧化锰颗粒",
+        "bbox": [
+            168,
+            848,
+            850,
+            884
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）浸出",
+        "bbox": [
+            68,
+            891,
+            144,
+            907
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "①用硫酸和FeSO₄可溶解软锰矿，请补全该反应的离子方程式：",
+        "bbox": [
+            60,
+            915,
+            549,
+            932
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "5 / 10关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            60,
+            938,
+            966,
+            970
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "□MnO2 + +□_ = □Mn2+ + □Fe3+ + □ ",
+        "bbox": [
+            58,
+            41,
+            519,
+            58
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "②浸出时可用SO2代替硫酸和FeSO4。下列说法正确的是 （填序号）。",
+        "bbox": [
+            58,
+            63,
+            678,
+            80
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "a.SO₂在反应中作氧化剂  \nb.用SO2浸出可减少酸的使用  \nc.该法可同时处理烟气中的SO2，减少大气污染",
+        "bbox": [
+            60,
+            87,
+            433,
+            153
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（2）净化、分离",
+        "bbox": [
+            68,
+            161,
+            198,
+            177
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "①软锰矿浸出液中的Fe3+、A13+可通过加碱转化为沉淀去除，分离出清液的方法是N  \n②为减少碱用量，可以通过稀释浸出液除去Fe3+，结合离子方程式解释原理：",
+        "bbox": [
+            62,
+            184,
+            828,
+            225
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（3）热解",
+        "bbox": [
+            68,
+            234,
+            144,
+            248
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "在一定空气流速下，相同时间内MnCO3热解过程中涉及如下化学反应：",
+        "bbox": [
+            60,
+            256,
+            941,
+            298
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "i. MnCO3(s) === MnO(s)+CO2(g) ii. 4MnO(s)+O2(g)= =2Mn₂O3(s)ΛH< ii. 2Mn2O3(s) +O2(g) =4MnO2(s) ∆ H <0 ",
+        "bbox": [
+            60,
+            306,
+            405,
+            372
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "①为了增大产物中MnO₂的占比，可以采用的措施是答出两 条",
+        "bbox": [
+            58,
+            379,
+            568,
+            419
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "②温度升高，产物中MnO的占比均降低，可能的原因是。",
+        "bbox": [
+            55,
+            428,
+            499,
+            468
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "70 60 Mn(Ⅱ) （450.55） \\$00 50 Mn(Ⅲ) 20 10 Mn(V) 0 300 340 380 420 460 500 热解温度/℃ ",
+        "bbox": [
+            611,
+            305,
+            947,
+            456
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "6 / 10关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            58,
+            938,
+            968,
+            970
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "18.（12分）靛蓝类色素是人类所知最古老的色素之一，广泛用于食品、医药和印染工业。靛蓝（化合物X）和多环化合物Y的一种合成路线如下所示（部分反应条件或试剂略去）。",
+        "bbox": [
+            62,
+            40,
+            936,
+            83
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/2fdc34f4daa24173187bc9f6a9163660e2c1e3f8d4bb5f553da809e3bf5c8eea.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            63,
+            92,
+            757,
+            290
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "已知：",
+        "bbox": [
+            62,
+            296,
+            107,
+            311
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "i. R1−CHO + R2−CH−C-R3 0 OH B-CHCHCR₃ OH R1−CH=C−CR3 0   \nR2 R2 ",
+        "bbox": [
+            57,
+            323,
+            569,
+            368
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1）A的名称是 。",
+        "bbox": [
+            70,
+            378,
+            247,
+            393
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（2）下列说法中，正确的是 _（填序号）。",
+        "bbox": [
+            72,
+            403,
+            420,
+            418
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "a 由A制备B时，需要使用浓硝酸和浓硫酸  \nb.D中含有的官能团只有硝基  \nc.D→E可以通过取代反应实现",
+        "bbox": [
+            57,
+            426,
+            408,
+            491
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）E→G的化学方程式是（4）I的结构简式是",
+        "bbox": [
+            70,
+            499,
+            324,
+            516
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            70,
+            524,
+            270,
+            539
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（5）J在一定条件下发生反应，可以生成化合物X、乙酸和水，生成物中化合物X和乙酸 的物质的量比是_。 NX（6）K中除苯环外，还含有一个五元环，K的结构简式是 。",
+        "bbox": [
+            60,
+            548,
+            905,
+            588
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            68,
+            595,
+            559,
+            612
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（7）已知：",
+        "bbox": [
+            68,
+            621,
+            151,
+            636
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "i,R−−R2+ R-NH₂ 一定条件",
+        "bbox": [
+            60,
+            646,
+            394,
+            678
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "N-R2i.亚胺结构(R1−CH2−−R )中 C=N 键性质类似于羰基，在一定条件下能发生类似i的反应。",
+        "bbox": [
+            60,
+            690,
+            757,
+            719
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "M与L在一定条件下转化为Y的一种路线如下图。",
+        "bbox": [
+            60,
+            730,
+            450,
+            746
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "HOOC H 一定条件 M+L -H₂O -H₂O Y ",
+        "bbox": [
+            63,
+            757,
+            625,
+            828
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "写出中间产物1、中间产物2的结构简式 (cd:)",
+        "bbox": [
+            60,
+            831,
+            482,
+            848
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "7 /10关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            53,
+            938,
+            966,
+            971
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "19.（13分）某兴趣小组同学探究 KMnO₄溶液与草酸（H₂C2O4）溶液反应速率的影响因素。配制1.0×10-3mol·L-1KMnO4溶液、0.40 mol·L-1草酸溶液。将 KMnO4溶液与草酸溶液按如下比例混合。",
+        "bbox": [
+            60,
+            40,
+            936,
+            83
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【设计实验】",
+        "bbox": [
+            67,
+            90,
+            164,
+            107
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "table",
+        "img_path": "images/8c93cf9b7fe05881d8bea0f1bc82c5ccf112d6a01a9b486f60813610f0fc90bf.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>V(KMnO4) / mL</td><td rowspan=1 colspan=1>V(草酸)/mL</td><td rowspan=1 colspan=1>V(H2O) /mL</td><td rowspan=1 colspan=1>反应温度</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>1.0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>20</td></tr></table>",
+        "bbox": [
+            228,
+            114,
+            783,
+            190
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（1）实验①和②的目的是",
+        "bbox": [
+            70,
+            190,
+            363,
+            206
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（2）甲认为上述实验应控制pH相同，可加入的试剂是 （填序号） O",
+        "bbox": [
+            67,
+            214,
+            668,
+            230
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "a.盐酸 b.硫酸 c.草酸",
+        "bbox": [
+            62,
+            239,
+            352,
+            255
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【实施实验】",
+        "bbox": [
+            67,
+            262,
+            164,
+            279
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "小组同学将溶液pH调至1 并进行实验①和②，发现紫色并未直接褪去，而是分成两个阶段：i.紫色溶液变为青色coF  \n溶液，i.青色溶液逐渐褪至无色溶液。",
+        "bbox": [
+            60,
+            286,
+            939,
+            328
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "资料：(a)Mn²+在溶液中无色，在草酸中不能形成配合物；",
+        "bbox": [
+            62,
+            335,
+            504,
+            351
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(b) Mn³+无色，有强氧化性，发生反应Mn3³++2C2O₄²——[Mn(C2O4)₂]（青绿色）后氧化性减弱；",
+        "bbox": [
+            58,
+            360,
+            803,
+            376
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（c）MnO4²呈绿色，在酸性条件下不稳定，迅速分解产生MnO₄和MnO2。",
+        "bbox": [
+            68,
+            384,
+            642,
+            401
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(3）乙同学从氧化还原角度推测阶段i中可能产生了MnO₄²。你认为该观点是否合理，并说明理由：",
+        "bbox": [
+            63,
+            407,
+            840,
+            449
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【深入探究】",
+        "bbox": [
+            67,
+            457,
+            163,
+            473
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "进一步实验证明溶液中含有[Mn(C₂O4)2]，反应过程中MnO₄-和[Mn(C₂O4)a]浓度随时间的变化如下图。",
+        "bbox": [
+            62,
+            481,
+            878,
+            499
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/7f9cbc79ec1a03a42450168f2152adfbddcdb99c4599a90586eae19976de31a1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            297,
+            505,
+            712,
+            674
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（4）第i阶段中检测到有CO₂气体产生，反应的离子方程式为 。",
+        "bbox": [
+            70,
+            678,
+            652,
+            696
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（5）实验②在第i阶段的反应速率较大，可能的原因是（6）据此推测，若在第i阶段将 c(H+)调节至0.2mol/L，溶液褪至无色的时间会_ （填“增加”减少”或“不变”）。 ",
+        "bbox": [
+            70,
+            702,
+            605,
+            719
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            62,
+            727,
+            946,
+            766
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【结论与反思】",
+        "bbox": [
+            68,
+            776,
+            181,
+            793
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（7）上述实验涉及的反应中，草酸的作用是结论：反应可能是分阶段进行的。草酸浓度的改变对不同阶段反应速率的影响可能不同。",
+        "bbox": [
+            65,
+            800,
+            497,
+            816
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            62,
+            824,
+            744,
+            841
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "8/10 ",
+        "bbox": [
+            482,
+            938,
+            534,
+            952
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            55,
+            953,
+            964,
+            970
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "参考答案",
+        "text_level": 1,
+        "bbox": [
+            445,
+            43,
+            569,
+            68
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "第一部分共14题，每小题 3 分，共 42 分。",
+        "bbox": [
+            60,
+            83,
+            386,
+            99
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/5ac2613cc38603118e05874f91185f6700a6ca20522fb78fb593dcd21f455453.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>题号</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>答案</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>题号</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>14</td></tr><tr><td rowspan=1 colspan=1>答案</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>DN</td><td rowspan=1 colspan=1>D</td></tr></table>",
+        "bbox": [
+            60,
+            107,
+            880,
+            208
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "第二部分共5题，共58分（未注明分值的空，即为2分）。",
+        "bbox": [
+            60,
+            209,
+            519,
+            224
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "15（10分）",
+        "bbox": [
+            62,
+            233,
+            149,
+            248
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(1）3s²3p2（1分) ",
+        "bbox": [
+            70,
+            256,
+            211,
+            273
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）金刚石>碳化硅>硅（3）①sp3（1分） 2 480NA×a3x10-30",
+        "bbox": [
+            70,
+            280,
+            268,
+            296
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            70,
+            305,
+            321,
+            329
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（4）①C和 Si同主族，非金属性C>Si，空气中的CO₂溶于水形成H₂CO₃，最高价氧化物对应水化物的酸性H₂CO3>H₄SiO4，故H₂CO3可与 Na4SiO4反应制 H₄SiO4",
+        "bbox": [
+            60,
+            336,
+            934,
+            376
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "②原硅酸脱水后，羟基相对数量减少，与水形成氢键的数目减少，同时可能发生交联 形成空间网状结构分",
+        "bbox": [
+            57,
+            385,
+            889,
+            423
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1）2H₂O+2Cr=电解=H₂↑+Cl₂↑+2OH",
+        "bbox": [
+            70,
+            434,
+            357,
+            450
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(2) bc ",
+        "bbox": [
+            70,
+            460,
+            126,
+            473
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）①偏大（1分)",
+        "bbox": [
+            68,
+            481,
+            220,
+            498
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "② xV2−5yV3  \n6V1",
+        "bbox": [
+            60,
+            505,
+            146,
+            530
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（4) ①C1O3 + 6H+ + 5CI = 3H2O + 3Cl2↑",
+        "bbox": [
+            70,
+            537,
+            379,
+            554
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "②使Cl还原性增强（1分）",
+        "bbox": [
+            62,
+            562,
+            272,
+            577
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "③先向左侧烧杯中加入少量硫酸，观察电压表示数是否变化；再向右侧烧杯中加入等量额酸，观察电压表示数 是否变化",
+        "bbox": [
+            60,
+            586,
+            939,
+            626
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "17（11分）",
+        "bbox": [
+            62,
+            634,
+            149,
+            650
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1) ①MnO2 + _2 Fe2+ + _4 H+ === Mn2+ + 2Fe3+ + 2 H₂O②bc",
+        "bbox": [
+            65,
+            658,
+            527,
+            699
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）①过滤（1分)",
+        "bbox": [
+            68,
+            707,
+            218,
+            722
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "②稀释使溶液的pH升高，有利于Fe3+3H₂O Fe(OH)3+3H+正向移动（沉淀写FeOOH且配平正确，也给com  \n分）",
+        "bbox": [
+            57,
+            731,
+            931,
+            772
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）①控制温度在450C左右，增大空气流速②MnO占比降低是由于反应速率iü>i（或i已反应完，i的反应速率变快)",
+        "bbox": [
+            65,
+            780,
+            631,
+            821
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "18 （12分(1)甲苯（1分)",
+        "bbox": [
+            62,
+            829,
+            146,
+            844
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            70,
+            853,
+            201,
+            869
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(2) ac ",
+        "bbox": [
+            70,
+            879,
+            124,
+            892
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "9 / 10 ",
+        "bbox": [
+            482,
+            939,
+            534,
+            952
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            55,
+            953,
+            963,
+            970
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "CH2OH CHO Cu （3）2 +02 +2H2O NO2 ∆ NO2 ",
+        "bbox": [
+            68,
+            40,
+            571,
+            91
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "0（4） （1分）H3C -CH3",
+        "bbox": [
+            70,
+            99,
+            263,
+            139
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（5）1:2",
+        "bbox": [
+            68,
+            147,
+            132,
+            162
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/4f7ece226ec7f2d66a670b0e673f32b40634392e8f944e06665a9c361edaa2f4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            68,
+            171,
+            223,
+            237
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/75fff66660197cc4318f98e25b3e0832b69b326ee985c86c72dc03262c498f3c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            67,
+            246,
+            458,
+            344
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/30b2b5bf6a158d022c8598a05ea51aee3b826b3f0a8a51aef729c46cc29e0f74.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            467,
+            266,
+            731,
+            325
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "19（13分）",
+        "bbox": [
+            62,
+            355,
+            147,
+            370
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）探究草酸浓度对反应速率的影响（1分)",
+        "bbox": [
+            72,
+            380,
+            413,
+            395
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            73,
+            404,
+            121,
+            419
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（3）不合理，酸性条件下MnO₄²-不稳定，未观察到溶液中产生黑色（MnO₂）沉淀（4) MnO4- + 4H₂C204 = [Mn(C2O4)2]- + 4CO2↑ + 4H₂0",
+        "bbox": [
+            68,
+            428,
+            705,
+            445
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            70,
+            453,
+            485,
+            469
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（5）实验②中c(H₂C2O4)低，电离产生的c(C2O42-)低，Mn3+ +2C2O42−=[Mn(C2O4)2]- 平衡逆移，c(Mn3+)增大，反应速率加快。",
+        "bbox": [
+            57,
+            476,
+            941,
+            517
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（6）减少",
+        "bbox": [
+            70,
+            525,
+            144,
+            541
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（7）作还原剂，电离出C₂O₄²-与Mn³+形成配合物",
+        "bbox": [
+            68,
+            549,
+            453,
+            567
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "10 / 10关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            53,
+            938,
+            968,
+            971
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "2022 北京高三各区一模试题下载",
+        "text_level": 1,
+        "bbox": [
+            299,
+            107,
+            697,
+            130
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "北京高考资讯公众号搜集整理了【2022 北京各区高三一模试题&答案】，想要获取试题资料，关注公众号，点击菜单栏【高三一模】—【一模试题】，即可免费获取全部一模试题及答案，欢迎大家下载练习！",
+        "bbox": [
+            146,
+            161,
+            853,
+            255
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "还有更多一模排名等信息，考后持续更新!",
+        "bbox": [
+            149,
+            274,
+            478,
+            292
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "微信搜一搜",
+        "text_level": 1,
+        "bbox": [
+            527,
+            392,
+            810,
+            435
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "北京高考资讯",
+        "bbox": [
+            505,
+            466,
+            739,
+            497
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/c9fe55bffd06b6268f602a52d4a8fbf309154b5dd76bc271ab8a2a3096e981dd.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            154,
+            661,
+            927,
+            907
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            433,
+            388,
+            515,
+            436
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            191,
+            387,
+            354,
+            504
+        ],
+        "page_idx": 10
+    }
+]

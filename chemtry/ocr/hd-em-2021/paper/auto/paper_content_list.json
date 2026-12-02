@@ -1,0 +1,2421 @@
+[
+    {
+        "type": "text",
+        "text": "2021北京海淀高三二模",
+        "text_level": 1,
+        "bbox": [
+            344,
+            42,
+            655,
+            68
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "化 学",
+        "text_level": 1,
+        "bbox": [
+            435,
+            90,
+            563,
+            116
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共8页，100分。考试时长90分钟。考生务必将答案答在答题纸上，在试卷上作答无效。考试结束后，W将本试卷和答题纸一并交回。",
+        "bbox": [
+            57,
+            164,
+            915,
+            205
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可能用到的相对原子质量：H1 C12 N14 016 Na23 S32 C1 35.5",
+        "bbox": [
+            84,
+            217,
+            786,
+            237
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            462,
+            252,
+            536,
+            268
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共14题，每题3分，共42分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            85,
+            281,
+            801,
+            299
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.下列安全标识不适合在加油站张贴的是",
+        "bbox": [
+            58,
+            312,
+            376,
+            328
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3d7f075876248400a2d57002b3f81b76fc92a8142ab279b9171803c8a29231aa.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            53,
+            341,
+            801,
+            434
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.下列化学用语正确的是",
+        "bbox": [
+            53,
+            444,
+            252,
+            461
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "H  \nA.氨的电子式：H=NH  \nB.中子数为20的C1的核素：29C1  \nC.甲烷的球棍模型：CH₃-CH-CH-CH₃  \nD. ，的系统命名：3-甲基-2-丁醇CH₃OH",
+        "bbox": [
+            82,
+            474,
+            546,
+            649
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.下列说法不正确的是",
+        "bbox": [
+            57,
+            662,
+            235,
+            677
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.水泥、玻璃和陶瓷均属于无机非金属材料B.麦芽糖在酸或酶的催化下可水解为葡萄糖C.煤的干馏是实现煤综合利用的主要途径之D.利用油脂在碱性条件下的水解反应可获得人造脂肪",
+        "bbox": [
+            82,
+            692,
+            497,
+            800
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4.某品牌牙膏的成分含水、丙三醇、二氧化硅、苯甲酸钠、十二烷基硫酸钠和氟化钠等。",
+        "bbox": [
+            55,
+            813,
+            736,
+            829
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "知：牙釉质中含有羟基磷酸钙[Cas(PO₄₃OH]，是牙齿的保护层。在牙齿表面存在平衡： Cas(PO4)3OH(s)—5Ca2+ (aq) + 3PO3 (aq) + OH− (aq); Ksp [Cas(PO4)3OH]>Ksp [Cas(PO4)₃F] ",
+        "bbox": [
+            70,
+            843,
+            805,
+            898
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2021.05 ",
+        "bbox": [
+            878,
+            136,
+            941,
+            152
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "1 /13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "长注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            952,
+            952,
+            970
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "下列说法不正确的是",
+        "bbox": [
+            87,
+            48,
+            248,
+            66
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.若使牙膏呈弱酸性，更有利于保护牙釉质  \nB.丙三醇的俗称是甘油  \nC.SiO₂是摩擦剂，有助于去除牙齿表面的污垢  \nD.NaF能将Ca(PO4)₃OH转化为更难溶的Ca(PO4)₃F，减少龋齿的发生",
+        "bbox": [
+            82,
+            78,
+            648,
+            185
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5.用下列仪器或装置进行相应实验，能达到实验目的的是",
+        "bbox": [
+            55,
+            190,
+            499,
+            206
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/5633f5f67ffc13eccfbc6ea0b5a0d553fbe330838302bcfe0b4fe7788d9d50b4.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>家合专在线</td><td rowspan=1 colspan=1>家合专在线</td><td rowspan=1 colspan=2>100mLH2O家合专在线0.585gNaC1</td></tr><tr><td rowspan=1 colspan=1>A.真大结晶制备wWVNaHCO   体</td><td rowspan=1 colspan=1>B.分离苯和溴苯wWV</td><td rowspan=1 colspan=1>C.实验室制取蒸馏水</td><td rowspan=1 colspan=1>D.配置100mL0.100mol/LNaCl 溶液</td></tr></table>",
+        "bbox": [
+            84,
+            219,
+            914,
+            417
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6.下列方程式与所给事实不相符的是",
+        "bbox": [
+            57,
+            423,
+            341,
+            441
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.向KMnO₄酸性溶液中滴加H₂C₂O₄溶液，溶液褪色：  \n2MnO4 + 5H2C2O4, + 6H+ = 2Mn2+ +10CO2 ↑ +8H20  \nB.向沸水中滴加饱和FeCl₃，溶液Fe（OH)₃胶体：Fe³3++3H₂O——Fe（OH)₃↓+3H+  \nC.向银氨溶液中滴加乙醛，水浴加热，析出光亮银镜：  \nCH₃CHO + 2Ag(NH )2 OH—→CH₃COONH4 + 2Ag ↓ +3NH3 + H2O 京高を  \nD. Na₂O₂用作潜水艇供氧剂：2Na₂O₂ +2H₂O=4NaOH+O₂↑；2Na₂0 十 a",
+        "bbox": [
+            82,
+            453,
+            830,
+            619
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "7.下表是周期表中5种元素的相关信息，其中Q、W、X位于同一周期。",
+        "bbox": [
+            58,
+            631,
+            591,
+            648
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/3e19175496a443dafc871196d705e68af0e2c59339752b188c66f880cbe19c28.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>元素</td><td rowspan=1 colspan=1>信息</td><td rowspan=1 colspan=1>元素</td><td rowspan=1 colspan=1>信息</td></tr><tr><td rowspan=1 colspan=1>Q</td><td rowspan=1 colspan=1>位于周期表的第3周期第ⅢA族</td><td rowspan=1 colspan=1>Y</td><td rowspan=1 colspan=1>焰色反应为紫色</td></tr><tr><td rowspan=1 colspan=1>W</td><td rowspan=1 colspan=1>最高正化合价为+7价</td><td rowspan=2 colspan=1>老</td><td rowspan=2 colspan=1>原子结构示意图为 +35 28187n</td></tr><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>本周期中原子半径最</td></tr></table>",
+        "bbox": [
+            80,
+            652,
+            805,
+            777
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "下列说法正确的是",
+        "bbox": [
+            87,
+            783,
+            231,
+            799
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.Q在地壳中含量最高  \nC 气态氢化物的稳定性：Z>W  \nD.Q的最高价氧化物对应的水化物既能与NaOH反应，又能与HCI反应",
+        "bbox": [
+            80,
+            813,
+            621,
+            919
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "2 / 13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            68,
+            952,
+            952,
+            970
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "or ",
+        "bbox": [
+            786,
+            46,
+            946,
+            148
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.糠醛 \"）与苯酚可以发生聚合反应，得到糠醛树脂，其结构类似于酚醛树脂，糠醛树脂可用作砂 列纸、砂布的黏合剂。下列说法不正确的是",
+        "bbox": [
+            55,
+            40,
+            941,
+            95
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.糠醛的分子式为C₃H₄O₂B.糠醛的同分异构体可能含羧基C.合成糠醛树脂的反应属于缩聚反应D.线型糠醛树脂的结构简式为",
+        "bbox": [
+            82,
+            102,
+            373,
+            223
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/5ec1a05a84390494f97c9bdeed02fb9ba83a180a671bd55f73a6f945dd3c73b1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            317,
+            183,
+            495,
+            246
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9.CO₂催化加氢制备CH₃OH是CO₂资源化利用的重要途径。已知下图所示的反应的能量变化。",
+        "bbox": [
+            53,
+            260,
+            784,
+            279
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/fb6c78850b3652a6d35bf5cdddd327852cc0f89219b4b44b4212c8212dd17847.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            65,
+            284,
+            430,
+            451
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/3ae14648e166d67cf60a9f1503e3507135f31c651facf457c6235240bd8bf3cc.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            440,
+            287,
+            783,
+            447
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "下列说法不正确的是",
+        "bbox": [
+            87,
+            479,
+            248,
+            498
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.由图1推知反应物断键吸收的能量小于生成物成键释放的能量B.图2中，若生成的H2O为液态，则能量变化曲线为C.CO2(g)+ 3H2(g) =CH₂OH (g) +H2O (g)ΔH = +310kJ / molD.制备CH₃OH的反应使用催化剂时，其ΔH不变",
+        "bbox": [
+            84,
+            510,
+            571,
+            615
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10.工业上用氨水作为沉淀剂去除酸性废水中的铅元素。除铅时，体系中含铅微粒的物质的量分数（d）与溶液pH的关系如右图。[已知：pb（OH)₂难溶于水]",
+        "bbox": [
+            58,
+            627,
+            926,
+            669
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/9dd2260fcb5fd9ff15e4e7cf1a2ed46c762344725a2e665c7ade99f9e916592a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            85,
+            676,
+            371,
+            818
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "下列说法不正确是",
+        "bbox": [
+            85,
+            838,
+            233,
+            856
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.水中： c(NH+) + c(H+) = c(OH)B.酸性废水中的含铅微粒有pb²+、pb（OH)+",
+        "bbox": [
+            80,
+            869,
+            425,
+            916
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "3 / 13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            68,
+            952,
+            951,
+            970
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "C.pH=12时，溶液中的离子有且仅有pb（OH)₃、pb（OH)2、OH和H+D.pH=10时，除铅效果最好",
+        "bbox": [
+            82,
+            47,
+            652,
+            96
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "11.在体积恒为1L的密闭容器中发生反应：A（g)+B（g)—C（g）+D（g)ΔH <0。测得不同条件下A的平衡ON转化率a（A）如下表。 🚀",
+        "bbox": [
+            58,
+            107,
+            921,
+            147
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/fb7e93e8e2474984f84160be92ca2f03197cbcaca7b757f47481b7286aba5e9b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=2 colspan=1>实验序号</td><td rowspan=2 colspan=1>实验温度</td><td rowspan=1 colspan=2>初始投料量</td><td rowspan=2 colspan=1>www.9</td></tr><tr><td rowspan=1 colspan=1>n0(A)/ m01</td><td rowspan=1 colspan=1>n(B)) / mol</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>T</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>50</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>T2</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>A</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>T </td><td rowspan=1 colspan=1>15</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>40</td></tr></table>",
+        "bbox": [
+            92,
+            154,
+            806,
+            318
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "下列说法正确的是",
+        "bbox": [
+            87,
+            324,
+            231,
+            341
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.当容器内压强不变时，反应达到化学平衡状态  \nB.T时，反应的化学平衡常数值为2  \nC.若T₂<T，则a<50  \nD. T = T",
+        "bbox": [
+            82,
+            354,
+            458,
+            461
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "12.化学家利用“自然化学连接法”提高蛋白质合成的效率，反应机理如右图(其中 _和…各表示一种多肽片段)。下列说法不正确的是 🌈",
+        "bbox": [
+            60,
+            473,
+            909,
+            516
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "H₂N-SRH -COOHa NH 2b过程1（快反应）3S -COOHH₂N-m 0 \\$NH_2过程2（慢反应）SHdH₂N- N -COOHH 0",
+        "bbox": [
+            85,
+            520,
+            393,
+            717
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.过程1中有C-S键和34s-H键的断裂B.a、b生成c的同时还生成RHCc和d互为同分异构体（ .gkaoz)D.总反应的化学反应速率主要取决于过程2",
+        "bbox": [
+            84,
+            734,
+            416,
+            841
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "13. 图是“海水河水\"浓差电池装置示意图(不考虑溶解氧的影响)，其中a、b均为Ag/AgCl复合电极，b的电极反应式为AgCl+e¬= Ag +CI。下列说法正确的是",
+        "bbox": [
+            58,
+            853,
+            942,
+            895
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "4 / 13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "∈注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息.",
+        "bbox": [
+            70,
+            952,
+            947,
+            970
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "模拟海水  \n(0.5mol/L  \nNaCl溶液） A  \n模拟河水  \n(0.01 mol/L b  \nNaCl溶液)  \nA.a的电极反应式为Ag−e = Ag+  \nB.内电路中，Na+由b极区向a极区迁移  \nC.工作一段时间后，两极 AgCI溶液的浓度差减小  \nD.电路中转移 1mole 时，理论上a极区模拟海水的质量减少23g",
+        "bbox": [
+            87,
+            40,
+            470,
+            191
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            211,
+            568,
+            318
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "14.同学们探究不同金属和浓硫酸的反应。向三等份浓硫酸中分别加入大小相同的不同金属片，加热，用生成气体进行下表实验操作并记录实验现象。",
+        "bbox": [
+            57,
+            330,
+            927,
+            370
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/434645b17242b3b3eaf9a592b3056dd2bb0bd7828e7a7db8bdd296ea31240253.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=2 colspan=1></td><td rowspan=1 colspan=3>实验现象</td></tr><tr><td rowspan=1 colspan=1>金属为铜</td><td rowspan=1 colspan=1>金属为锌</td><td rowspan=1 colspan=1>金属为铝</td></tr><tr><td rowspan=1 colspan=1>点燃</td><td rowspan=1 colspan=1>不燃烧</td><td rowspan=1 colspan=1>燃烧</td><td rowspan=1 colspan=1>燃烧</td></tr><tr><td rowspan=1 colspan=1>通入KMnO4酸性溶液</td><td rowspan=1 colspan=1>褪色</td><td rowspan=1 colspan=1>褪色</td><td rowspan=1 colspan=1>褪色</td></tr><tr><td rowspan=1 colspan=1>通入CuSO4溶液</td><td rowspan=1 colspan=1>无明显变化</td><td rowspan=1 colspan=1>无明显变化</td><td rowspan=1 colspan=1>出现黑色沉淀</td></tr><tr><td rowspan=1 colspan=1>通入品红溶液</td><td rowspan=1 colspan=1>褪色</td><td rowspan=1 colspan=1>褪色</td><td rowspan=1 colspan=1>不褪色</td></tr></table>",
+        "bbox": [
+            124,
+            376,
+            875,
+            561
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "已知：H₂S +CuSO₄ = CuS ↓+H₂SO₄（CuS 为黑色固体)；H₂S可燃下列说法不正确的是",
+        "bbox": [
+            85,
+            567,
+            605,
+            615
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A.加入铜片的实验中，使KMnO₄酸性溶液褪色的气体是SO₂B加入铝片的实验中，燃烧现象能证明生成气体中一定含H₂SC.加入锌片的实验中，生成的气体一定是混合气体D.金属与浓硫酸反应的还原产物与金属活动性强弱有关",
+        "bbox": [
+            84,
+            626,
+            556,
+            732
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            462,
+            745,
+            536,
+            762
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "本部分共5题，共58分。",
+        "bbox": [
+            94,
+            775,
+            268,
+            790
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "15.(11分)氧族元素(O、S、Se等)及其化合物在生产生活中发挥着巨大作用。",
+        "bbox": [
+            58,
+            804,
+            635,
+            821
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(1)实验室用70%H₂SO₄溶液和Na₂SO₃粉末在常温下反应制备SO₂，装置如右图。",
+        "bbox": [
+            78,
+            834,
+            707,
+            851
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "5 / 13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "长注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            952,
+            949,
+            970
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/135ebf893acae29594c7caa2a5a405c467253816ff45bdbc57388c6ee7c6fe90.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            114,
+            39,
+            478,
+            198
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "①将虚线框a内的仪器补充完整(夹持装置可省略)。",
+        "bbox": [
+            112,
+            215,
+            499,
+            233
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "②b为尾气吸收装置，其中的试剂为",
+        "bbox": [
+            114,
+            246,
+            436,
+            262
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(2)生物浸出法可有效回收含硫矿石中的有色金属，某种生物浸出法中主要物质的转化路径如右图。",
+        "bbox": [
+            84,
+            268,
+            840,
+            285
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "①步骤I反应的离子方程式为。",
+        "bbox": [
+            112,
+            299,
+            389,
+            316
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "②生物浸出法的总反应的氧化剂是(3)以工业硒为原料制备高纯硒的流程如下图。",
+        "bbox": [
+            112,
+            329,
+            428,
+            346
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            360,
+            435,
+            376
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Wv 嗜酸氧化亚铁硫杆菌02Fe3 步骤Ⅱ Fe2+步骤Ⅰ水体含硫矿石(CuS）",
+        "bbox": [
+            112,
+            388,
+            438,
+            556
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "燃烧 水洗 还原 纯化工业硒(Se) SeO2 → H2SeO3→ Se→ 高纯硒过程i 过程i 过程ii 过程iv",
+        "bbox": [
+            115,
+            574,
+            544,
+            607
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "①下列说法正确的是 (填字母序号)。",
+        "bbox": [
+            114,
+            620,
+            425,
+            637
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "a.过程i到过程üi均为氧化还原反应b.H₂SeO₃既有氧化性，又有还原性c. SeO2能与NaOH 反应生成Na2SeO₃和H₂Od. Se与H₂化合比S与H₂化合容易",
+        "bbox": [
+            114,
+            650,
+            386,
+            667
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            681,
+            386,
+            697
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            112,
+            714,
+            460,
+            731
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            747,
+            384,
+            764
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "②过程ii中使用的还原剂为N_H₄·nH₂O，对应产物是N₂。理论上，过程i消耗的O₂与过程消耗的N₂H4•nH₂O的物质的量之比为__(工业硒中杂质与O₂的反应可忽略)。",
+        "bbox": [
+            110,
+            780,
+            870,
+            824
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "16.(9分)合理利用废旧铅蓄电池可缓解铅资源短缺，同时减少污染。",
+        "bbox": [
+            57,
+            840,
+            574,
+            857
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "I.一种从废旧铅蓄电池的铅膏中回收铅的生产流程如下图(部分产物已略去)。",
+        "bbox": [
+            80,
+            870,
+            665,
+            887
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "6 / 13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息.",
+        "bbox": [
+            72,
+            952,
+            947,
+            970
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(含PbO₂PSO0)) 物质验 PbSO NCO PbCO, 过量LSF溶液 H₂SiFa、PbSiFG混合溶波",
+        "bbox": [
+            92,
+            43,
+            860,
+            90
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "已知：",
+        "bbox": [
+            85,
+            105,
+            129,
+            121
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "①不同铅化合物的溶度积(25°C): Ksp (pbSO4)= 2.5×10-⁸, Kp(pbCO₃)= 7.2×10-14 ",
+        "bbox": [
+            107,
+            136,
+            731,
+            155
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "②pbSiFg和H₂SiF均为能溶于水的强电解质。",
+        "bbox": [
+            114,
+            173,
+            460,
+            190
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(1)过程i中，物质a表现__(填“氧化”或“还原”)性。",
+        "bbox": [
+            112,
+            205,
+            517,
+            222
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(2)过程ü需要加入(NH₄)₂CO₃溶液，从化学平衡的角度解释其作用原理: O(3)过程ⅲ发生反应的离子方程式为_",
+        "bbox": [
+            112,
+            236,
+            712,
+            253
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            112,
+            271,
+            442,
+            286
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "II.工业上用pbSiFg、H₂SiF混合溶液作电解液，用电解法实现粗铅(主要杂质为Cu、Ag、Fe、Zn，杂质总质量分数约为4%)提纯，装置示意图如下。",
+        "bbox": [
+            85,
+            300,
+            932,
+            343
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/2339cf1d349ac3bbdb9f693f2fc50373221f17cd53a27b393a0dbb761c896718.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            47,
+            357,
+            332,
+            514
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(4)下列说法正确的是 (填字母序号)。",
+        "bbox": [
+            85,
+            530,
+            398,
+            546
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "a.阴极为粗铅，纯铅在阳极析出  \nb.电解产生的阳极泥的主要成分为 Cu 和 Ag  \nc.工作一段时间后，需要补充pb²+以保持溶液中c(pb²+)的稳定",
+        "bbox": [
+            110,
+            561,
+            600,
+            642
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(5)铅的电解精炼需要调控好电解液中的c(H₂SiFg)。其他条件相同时，测得槽电压(槽电压越小，对应铅产率越高)随起始时溶液中c(H₂SiF)的变化趋势如右图。由图可推知，随c(H₂SiF)增大，铅产率先增大后减小，减小的原因可能是 。",
+        "bbox": [
+            85,
+            659,
+            934,
+            733
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "0.5 0.6 北京高考 0.4 WW 0.3 708 8090100110120 c(H2SiF6)(g/L) ",
+        "bbox": [
+            87,
+            745,
+            379,
+            891
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "17.(13 分)普瑞巴林(K)是一种抗癫痫药物，可用异戊二烯(A)为原料来合成，路线如下图。",
+        "bbox": [
+            55,
+            900,
+            739,
+            917
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "7 / 13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            72,
+            952,
+            949,
+            970
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "催化剂/△B化剂 CMOD Ch Cu/ E A H /H e京高 COOH H₂N COOH Br,NAOHCH.N,MH.H.CH0, CHO.-CO COOH HoOc K (C1HO₂) ",
+        "bbox": [
+            92,
+            47,
+            902,
+            216
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "已知：",
+        "bbox": [
+            58,
+            229,
+            102,
+            244
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "RCHO +HO0 NEt, R-HC=CCOOCH+H,O COOC₂H CooC_H ",
+        "bbox": [
+            87,
+            259,
+            563,
+            321
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "ii. RCONH2 Br2,NaOH(1)A的官能团是_ (写中文名称)。",
+        "bbox": [
+            84,
+            335,
+            304,
+            354
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            368,
+            361,
+            386
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(2)C 的结构简式为(3) D→E的化学方程式是(4) F→G的反应类型为(5)I中含有一个六元环，H生成I的化学方程式是(6)若H未发生脱水缩合生成L根据H的酸性推断其直接与过量NH3·H2O反应的产物是",
+        "bbox": [
+            85,
+            399,
+            287,
+            416
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            429,
+            336,
+            445
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            460,
+            319,
+            476
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            489,
+            519,
+            506
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            520,
+            821,
+            537
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "cu(7)将K中的碳原子编号标记为 www.gk字母序号)",
+        "bbox": [
+            84,
+            552,
+            932,
+            648
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "a.1,2,3,4 b.1,3,4 c.2,3,4 d.1, 2,3 ",
+        "bbox": [
+            77,
+            661,
+            744,
+            677
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "18.(12 分)具有十八面体结构的AgPO4 晶体是一种高效光催化剂，可用于实现“碳中和”，也可用于降解有机污染物。",
+        "bbox": [
+            58,
+            690,
+            921,
+            731
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "I.配位-沉淀法制备 Ag₃PO₄高效光催化剂",
+        "bbox": [
+            84,
+            745,
+            401,
+            762
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "逐滴加入氨水 银氨溶液 NaHPO溶液 离心分离 Ag₃PO高效光催化剂 洗涤干燥 ",
+        "bbox": [
+            178,
+            782,
+            843,
+            816
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "已知i.Ag₃PO₄难溶于水，可溶于硝酸；",
+        "bbox": [
+            85,
+            838,
+            388,
+            854
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "ii.Ag₃PO₄沉淀的生成速率会影响其结构和形貌，从而影响其光催化性能；",
+        "bbox": [
+            110,
+            870,
+            682,
+            888
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "ii银氨溶液中存在: Ag(NH₃)cAg+ + 2NH₃(1)配制银氨溶液时的反应现象是(2)加入Na₂HPO₄溶液时，发生以下反应，请将离子方程式补充完整：",
+        "bbox": [
+            110,
+            907,
+            478,
+            926
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "8/13 ",
+        "bbox": [
+            475,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "∈注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            952,
+            949,
+            970
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            41,
+            423,
+            58
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            110,
+            72,
+            645,
+            89
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Ag(NH,)+[ ]NH3+□(3) AgNO₃和Na₃PO₄在溶液中反应也可制得 Ag₃PO₄固体，但制得的Ag₃PO₄固体光催化性能极差。从速率角度解释其原因: 。",
+        "bbox": [
+            114,
+            104,
+            791,
+            134
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            151,
+            932,
+            195
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "ⅡI.Ag₃PO4光催化剂的使用和再生",
+        "bbox": [
+            85,
+            209,
+            349,
+            225
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "已知：Ag₃PO₄晶体在光照条件下发挥催化作用时，首先引发以下反应。",
+        "bbox": [
+            112,
+            241,
+            655,
+            259
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "a. Ag3PO4 —可见光[Ag₃PO4]+e ",
+        "bbox": [
+            114,
+            275,
+            363,
+            297
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(4) Ag₃PO₄光催化CO₂制备甲醇可实现“碳中和”，a的后续反应如下。",
+        "bbox": [
+            110,
+            311,
+            648,
+            328
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "2H2O+ 4[Ag₃PO4] 见光 O2 + 4H+ + 4Ag3PO4 , CO2 + 6e− + 6H+ = CH3OH + H2O则由CO₂制备甲醇的总反应的化学方程式为(5) Ag₃PO₄光催化降解RhB (代表有机污染物)，RhB被氧化成CO₂和H₂O。a的后续反应如下。",
+        "bbox": [
+            110,
+            344,
+            749,
+            365
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            112,
+            381,
+            510,
+            398
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            414,
+            855,
+            431
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7d8f88c2d72bb6e1e5b4e3aa5420cf7b37be4357b775c06254a23146882c50b5.jpg",
+        "bbox": [
+            112,
+            450,
+            526,
+            470
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "注：Ag₃PO₄在该催化过程中可能发生光腐蚀，生成单质银，影响其光催化性能。",
+        "bbox": [
+            110,
+            483,
+            726,
+            501
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "用Ag₃PO₄依次降解三份相同的废水，测得3 次降解过程中RhB的残留率(c/c。，即时浓度与起始浓度之比)随时间变化的曲线如右图。",
+        "bbox": [
+            110,
+            518,
+            944,
+            561
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "1.0   \n0.6 0.8   \n0.4 (25,0.4)   \n0.2   \n0.0 0 100 200 300 00 t(min) ",
+        "bbox": [
+            117,
+            574,
+            415,
+            762
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "①下列说法正确的是(填字母序号)。",
+        "bbox": [
+            112,
+            775,
+            416,
+            793
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "a.OH和O3是降解RhB的重要氧化剂b.第1次使用后Ag₃PO₄的光催化性能降低c.该实验条件下，Ag₃PO₄使用两次即基本失效",
+        "bbox": [
+            112,
+            808,
+            406,
+            825
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            840,
+            475,
+            891
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "9 / 13 ",
+        "bbox": [
+            477,
+            938,
+            526,
+            951
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "∈注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            952,
+            949,
+            970
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "②第1次光降解时，0-25min 内的反应速率为_mol/(L·min)(废水中RhB初始浓度c为100mg / L，RhB的摩尔质量为Mg /mol)",
+        "bbox": [
+            110,
+            42,
+            899,
+            86
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "19.(13 分)实验小组探究不同浓度CuCl₂溶液的电解反应。分别用石墨电极电解0.1mol/CuCl₂溶液和5mol/LCuCl₂Z溶液，记录实验现象如下表。",
+        "bbox": [
+            57,
+            102,
+            929,
+            145
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/cbee5bea0b1d5b588721e0efd3ebe289e9bbd03ad1a2398b0e0cf9f19e8b15e0.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>实验装置</td><td rowspan=1 colspan=1>实验编号及试剂</td><td rowspan=1 colspan=1>实验现象         vWW.</td></tr><tr><td rowspan=2 colspan=1>石墨               石晏考在线试剂</td><td rowspan=1 colspan=1>①0.1mol/CuCl₂溶液(蓝色)</td><td rowspan=1 colspan=1>阳极：产生有刺激性气味的气体阴极:电极上有红色固体析出</td></tr><tr><td rowspan=1 colspan=1>②5mol/LCuCl₂溶液(绿色)考在线</td><td rowspan=1 colspan=1>阳极:产生有刺激性气味的气体阴极：电极上有少量红色固体和白色固体析出，同时电极附近液体变为黑色</td></tr></table>",
+        "bbox": [
+            110,
+            158,
+            887,
+            335
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(1)经检验，阳极产生的气体能使湿润的淀粉 KI试纸变蓝。①中电解反应的化学方程式为 。",
+        "bbox": [
+            84,
+            337,
+            870,
+            354
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "I.探究②中产生白色固体的原因。WW  \n查阅资料:",
+        "bbox": [
+            84,
+            367,
+            337,
+            413
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "i.阴极附近的白色固体为CuCl,Ksp(CuC1)=1.2×10-；",
+        "bbox": [
+            82,
+            429,
+            489,
+            447
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "ii. Cu+在水溶液中单独存在时不稳定，容易发生反应：2Cu+(aq)—Cu(s) +Cu²+(aq)。",
+        "bbox": [
+            85,
+            467,
+            757,
+            483
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "结合资料分析CuCl产生的路径有如下两种可能:的盖",
+        "bbox": [
+            84,
+            500,
+            492,
+            517
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "2)路径1:阴极发生电极反应分两步，i._，i.Cu++e =Cu，同时伴随反应Cu++Cu¬=CuCl↓，生成白色沉淀。",
+        "bbox": [
+            84,
+            532,
+            927,
+            573
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(3)路径 2:阴极发生电极反应Cu++e=Cu，而后发生反应 a：_(写出离子方程式)，生成白色沉淀。同学们通过实验证明反应 a可以发生，其实验操作和现象是__。",
+        "bbox": [
+            84,
+            588,
+            932,
+            630
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "ⅡI.探究②中阴极区液体中黑色物质的成分。",
+        "bbox": [
+            84,
+            643,
+            411,
+            659
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "进一步查阅资料，提出以下猜想。",
+        "bbox": [
+            85,
+            674,
+            344,
+            689
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "猜想1.生成氢氧化铜，进而转化为极细小的氧化铜；",
+        "bbox": [
+            85,
+            703,
+            484,
+            720
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "猜想2.生成铜的速率快，形成黑色纳米铜；",
+        "bbox": [
+            85,
+            734,
+            415,
+            750
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "猜想 3.发生反应Cu²+ +Cu+4Cr +H₂O=—[Cu(π)Cu(I)Cl4(H₂O)I(棕黑色)。",
+        "bbox": [
+            85,
+            766,
+            692,
+            784
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(4)若猜想1成立，则阴极一定还存在的电极反应是 。",
+        "bbox": [
+            84,
+            801,
+            537,
+            816
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "取2mL 黑色液体于试管中，分别加入不同试剂，记录实验现象如下表。",
+        "bbox": [
+            85,
+            831,
+            631,
+            847
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/e29f1f42a602dce8f5e0abe9aa395f69459305e8a11078048ed1d4d2aab9bcec.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>实验编号</td><td rowspan=1 colspan=1>③</td><td rowspan=1 colspan=1>④</td><td rowspan=1 colspan=1>5</td></tr><tr><td rowspan=1 colspan=1>加入试剂</td><td rowspan=1 colspan=1>4mL浓HNO3</td><td rowspan=1 colspan=1>4mL浓 HC1</td><td rowspan=1 colspan=1>4mLH20</td></tr></table>",
+        "bbox": [
+            126,
+            860,
+            877,
+            927
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao)，获取更多试题资料及排名分析信息(5)甲同学根据实验③产生的现象得出结论:黑色液体中一定有纳米铜。乙同学认为甲同学的结论不合理，他做出判断的依据是 。 aka",
+        "bbox": [
+            75,
+            952,
+            946,
+            970
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "10 / 13 ",
+        "bbox": [
+            472,
+            938,
+            531,
+            951
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "ć ",
+        "bbox": [
+            60,
+            848,
+            126,
+            908
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/62e3e97b85c17f25e693fe19497f0e62fd7198322368b7d1eda4dc4e7e5bac25.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>实验现象</td><td>溶液变澄清，呈绿色，试管口有浅 红棕色气体生成</td><td>黑色液体颜色变深</td><td>溶液变澄清，呈绿 色，同时出现少量白 色沉淀</td></tr></table>",
+        "bbox": [
+            126,
+            41,
+            873,
+            121
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            122,
+            927,
+            162
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(6)由上述实验可得到的关于黑色物质成分的结论是 O",
+        "bbox": [
+            84,
+            175,
+            529,
+            193
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "11 / 13关注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            58,
+            936,
+            956,
+            970
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "北京高老在线 www.gkaozx.com ",
+        "bbox": [
+            542,
+            494,
+            963,
+            702
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "2021北京海淀高三二模化学",
+        "text_level": 1,
+        "bbox": [
+            314,
+            43,
+            684,
+            67
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "参考答案",
+        "text_level": 1,
+        "bbox": [
+            436,
+            91,
+            561,
+            116
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "第一部分 选择题",
+        "bbox": [
+            433,
+            136,
+            566,
+            153
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（每小题只有1个选项符合题意，共14个小题，每小题3分，共42分）",
+        "bbox": [
+            225,
+            164,
+            774,
+            179
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/6eb8bb34aa396f4d5eaf917f4c36eecc20fdacd378d8aa6542833ba71c0dff14.jpg",
+        "table_caption": [],
+        "table_footnote": [
+            "第二部分 非选择题（共58分）"
+        ],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>题号</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td></tr><tr><td rowspan=1 colspan=1>答案</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>D</td></tr><tr><td rowspan=1 colspan=1>题号</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>14</td></tr><tr><td rowspan=1 colspan=1>答案</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>B</td></tr></table>",
+        "bbox": [
+            102,
+            187,
+            836,
+            306
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "评阅非选择题时请注意：",
+        "bbox": [
+            85,
+            334,
+            270,
+            350
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "若无特别说明，每空2分。  \n文字表述题中其他答案合理也给分。  \n方程式中的产物漏写“↑”或“↓”不扣分；化学专用词汇若出现错别字为0分。",
+        "bbox": [
+            87,
+            359,
+            695,
+            425
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "15.（11分）",
+        "bbox": [
+            58,
+            434,
+            151,
+            449
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/a3176e2d03785a07c7182b71ce4c792133683e4519412aefd072929204f4fe45.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            152,
+            455,
+            213,
+            532
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(1)① ②NaOH溶液 （1分)",
+        "bbox": [
+            92,
+            530,
+            411,
+            545
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）① 8Fe3+ + CuS +4H2O=Cu2++8Fe2++SO2+8H+",
+        "bbox": [
+            95,
+            554,
+            534,
+            570
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "②02 ",
+        "bbox": [
+            90,
+            580,
+            136,
+            594
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(3) ①bc ②1: 1 ",
+        "bbox": [
+            92,
+            602,
+            257,
+            619
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "16.（9分）",
+        "bbox": [
+            58,
+            629,
+            141,
+            643
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）还原（1分）",
+        "bbox": [
+            94,
+            652,
+            226,
+            668
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）PbSO₄在溶液中存在PbSO4(s)—Pb2²+(aq) + SO2 (aq)，加入(NH4)2CO₃溶液，由于Ksp(PbCO₃)<Ksp(PbSO4)，CO3+Pb²+PbCO3↓，使c(Pb²+)减小，上述PbSO₄的溶解平衡正向移动，PbSO₄转化为 PbCO3",
+        "bbox": [
+            84,
+            677,
+            932,
+            713
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3) PbCO3+ 2H+Pb2+ + H₂O +CO2↑",
+        "bbox": [
+            94,
+            720,
+            405,
+            736
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(4）bc ",
+        "bbox": [
+            94,
+            745,
+            151,
+            759
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（5）c(H₂SiFb)增大，电解液中c(H+)增大；阴极发生副反应2H+2e-——H₂↑，影响Pb²+放电，使铅产率减小，槽电压增大",
+        "bbox": [
+            77,
+            769,
+            915,
+            803
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "17.（13分）",
+        "bbox": [
+            58,
+            813,
+            154,
+            827
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）碳碳双键（1分)",
+        "bbox": [
+            94,
+            837,
+            260,
+            852
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(2) (CH3)2CHCH2CH₂Br ",
+        "bbox": [
+            94,
+            862,
+            285,
+            877
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(3)2 CHCH-CH₂CH₂OH+O₂ Cu 2 CH3CH-CH₂-CHO +2 H₂0 CH3 △ CH3 ",
+        "bbox": [
+            94,
+            888,
+            759,
+            933
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "12 / 13 ",
+        "bbox": [
+            473,
+            938,
+            531,
+            951
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "关注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            65,
+            952,
+            949,
+            970
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/f99339e602966cc63becaf380f1d7d1333fc3f1157940a1b9bc57441f9d1f096.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            85,
+            40,
+            626,
+            91
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（4）加成反应",
+        "bbox": [
+            94,
+            99,
+            205,
+            115
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "0 北京 CH3 CH2COOH P2O5 CH3 CH2-C （5） CH—CH2CH CH—CH2CH CH3 CH2COOH CH3 CH 0   \n或 -COOH P205 + H2O   \n-COONH4 -COONH4 ",
+        "bbox": [
+            82,
+            124,
+            754,
+            375
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(7) b ",
+        "bbox": [
+            95,
+            384,
+            142,
+            398
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "18.（12分）",
+        "bbox": [
+            57,
+            407,
+            154,
+            423
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（1）先产生沉淀，继续滴加氨水，溶液变澄清 （2) 3Ag(NH3) + HPO2 + OH= 6NH3+Ag3PO4↓+H₂0 ",
+        "bbox": [
+            92,
+            431,
+            453,
+            448
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            94,
+            456,
+            534,
+            473
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（3）AgNO₃和Na₃PO₄溶液中c(Ag+)和 c(PO₄³)较大，沉淀反应速率快，不利于生成具有十八面体结构的Ag3PO4晶体 ▲",
+        "bbox": [
+            82,
+            481,
+            895,
+            516
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(4）2CO₂ +4HPO4—2CH3OH+3O₂ ",
+        "bbox": [
+            95,
+            530,
+            403,
+            548
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "可见光",
+        "bbox": [
+            215,
+            554,
+            260,
+            565
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（5)① abc 2 62500M",
+        "bbox": [
+            94,
+            567,
+            300,
+            589
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "19.（13分）",
+        "bbox": [
+            58,
+            595,
+            149,
+            609
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "电解",
+        "bbox": [
+            151,
+            611,
+            184,
+            623
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（1) CuCl Cu + Cl₂↑（2） Cu2+ + e−—Cu+（1分)",
+        "bbox": [
+            95,
+            623,
+            289,
+            636
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            644,
+            332,
+            659
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（3) Cu + Cu²+ + 2C12CuC1↓",
+        "bbox": [
+            95,
+            669,
+            352,
+            684
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在5 molL CuCl₂溶液中加入少量铜粉（或打磨过的铜片），观察到有白色固体生成",
+        "bbox": [
+            87,
+            693,
+            731,
+            709
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（4）2H₂O+2e−H₂↑+2OH",
+        "bbox": [
+            95,
+            718,
+            341,
+            733
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（5）若猜想3成立，其中+1价铜具有还原性，也可与硝酸反应产生类似的现象（6）黑色物质中一定含[Cu(I)Cu() Cl4(H₂O)]，可能含纳米铜粉",
+        "bbox": [
+            92,
+            741,
+            700,
+            759
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            766,
+            591,
+            783
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "13 / 13 ",
+        "bbox": [
+            472,
+            938,
+            531,
+            951
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "长注北京高考在线官方微信：北京高考资讯(ID:bj-gaokao），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            952,
+            949,
+            970
+        ],
+        "page_idx": 12
+    }
+]
