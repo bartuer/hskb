@@ -1,0 +1,2502 @@
+[
+    {
+        "type": "text",
+        "text": "2023 北京海淀高三一模",
+        "text_level": 1,
+        "bbox": [
+            341,
+            54,
+            658,
+            79
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "物 理",
+        "text_level": 1,
+        "bbox": [
+            435,
+            96,
+            563,
+            121
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共8页，100 分。考试时长 90 分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            85,
+            158,
+            912,
+            198
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            460,
+            206,
+            537,
+            222
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共 14 题，每题 3 分，共 42 分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            87,
+            230,
+            821,
+            247
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.下列现象中，揭示了光的粒子性的是",
+        "bbox": [
+            90,
+            254,
+            391,
+            271
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.光电效应 B.光的干涉C.光的偏振 D.光的衍射 ",
+        "bbox": [
+            92,
+            279,
+            712,
+            296
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.处于 $\\mathrm { \\tt n } { = } 4$ 能级的氢原子，向n=2能级跃迁时",
+        "bbox": [
+            87,
+            303,
+            443,
+            319
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.吸收光子，能量增加 B.吸收光子，能量减少 C.放出光子，能量增加 raok D.放出光子，能量减少 ",
+        "bbox": [
+            87,
+            328,
+            660,
+            368
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3. -定质量的理想气体的体积 V随热力学温度 T变化的情况如图所示。气体先后经历状态 A、B 和 C，下WV  \n列说 的是",
+        "bbox": [
+            85,
+            376,
+            910,
+            417
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/cd7d5d8cabfc7b6460b0889ea532b1a6d6e5b3293724ea0f87b3b10eafc62673.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            756,
+            405,
+            905,
+            494
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.从状态A到状态B，气体压强保持不变B.从状态A到状态B，气体内能保持不变C.从状态B到状态 C，气体对外做功D.从状态B到状态C，气体向外放热",
+        "bbox": [
+            85,
+            425,
+            415,
+            514
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4.波源 O 垂直于纸面做简谐运动，所激发的横波在均匀介质中沿纸面向四周传播。图甲为该简谐波在10s 时的俯视图，实线圆表示波峰，虚线圆表示波谷，相邻两个实线圆之间仅有1个虚线圆。该介质中某质点的振动图像如图乙所示，取垂直纸面向外为正方向。下列说法正确的是 <Z>",
+        "bbox": [
+            85,
+            521,
+            912,
+            587
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.该波的波速为 $1 5 \\mathrm { c m / s }$   \nB.图甲中质点P和Q的相位差为π  \nC.图甲中质点N在该时刻速度方向垂直纸面向外  \nD.图乙可能是质点N的振动图像",
+        "bbox": [
+            85,
+            595,
+            472,
+            684
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/927a1e49a7f425f8fc7d04c79476542179ab01c6053de47fd7b0f6484916c810.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            549,
+            587,
+            905,
+            688
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5.如图所示，水平面上有一上表面光滑的斜面体，一小物块沿其上表面匀减速上滑，此过程中斜面体始终保持静止，下列说法正确的是 77",
+        "bbox": [
+            78,
+            692,
+            909,
+            733
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            697,
+            714,
+            852,
+            775
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.斜面体受到地面的摩擦力水平向左 comC.斜面体对地面的压力小于斜面体与物块的重力之和D.斜面体对地面的压力等于斜面体与物块的重力之和",
+        "bbox": [
+            85,
+            740,
+            504,
+            829
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "6.如图所示，卫星沿圆形轨道Ι环绕地球运动。当其运动到M 点时采取了一次减速制动措施，进入椭圆轨道Ⅱ或Ⅲ。轨道I、Ⅱ和 Ⅲ均与地球赤道面共面。变更轨道后",
+        "bbox": [
+            84,
+            838,
+            700,
+            903
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/c09396e8478fd787b645d811650764c054302592443d549e78688c1f0fca483f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            712,
+            838,
+            910,
+            903
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页/共7页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2023.04 ",
+        "bbox": [
+            845,
+            136,
+            910,
+            151
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            73,
+            950,
+            964,
+            970
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.卫星沿轨道Ⅲ运动B.卫星经过M点时的速度小于 $7 . 9 \\mathrm { k m / s }$ C.卫星经过M点时的加速度变大D.卫星环绕地球运动的周期变大",
+        "bbox": [
+            85,
+            53,
+            396,
+            142
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "7. 如图所示，轻杆的一端固定在通过Ο 点的水平转轴上，另一端固定一小球，轻杆绕ο点在竖直平面内沿",
+        "bbox": [
+            78,
+            149,
+            907,
+            166
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/dada7d7e7c18b9b6e7aee4d2a46fa09214dc12e2a95d7301f4713ee81d359d42.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            768,
+            173,
+            909,
+            282
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.小球经过A点时，所受杆的作用力一定竖直向下B.小球经过B点时，所受杆的作用力沿着BO方向C.从A点到C点的过程，小球重力的功率保持不变D.从A点到C点的过程，杆对小球的作用力做负功",
+        "bbox": [
+            85,
+            222,
+            492,
+            312
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.如图所示，把一根柔软的铜制弹簧悬挂起来，使它的下端刚好跟槽中的水银接触，用导线连接弹簧上端作为接线端a, 一根导线浸在水银槽中作为另一个接线端 b，再将 a、b 端分别与一直流电源两极相连，发现弹簧开始竖直上下振动，电路交替通断。关于该实验.下列说法正确的是",
+        "bbox": [
+            82,
+            321,
+            914,
+            365
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            368,
+            684,
+            385
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/08fd82456d1d98103be05a28dd8761f40496185382e02594b21c10da1e8c7536.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            776,
+            369,
+            907,
+            479
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "通入电流时，弹簧各相邻线圈之间相互排斥C.增大电流，弹簧下端离开水银液面的最大高度一定变小D.用频率合适的交流电，也可使弹簧上下振动",
+        "bbox": [
+            85,
+            392,
+            536,
+            482
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.将水平放置的平行板电容器C、定值电阻 ${ \\mathrm { R } } _ { 0 }$ 、滑动变阻器R、电源E和开关S等元件组成如图所示电路，闭合 S 待稳定后，电容器两极板间的带电油滴 A 恰好保持静止。不考虑空气阻力和浮力，下列说法正确的是",
+        "bbox": [
+            82,
+            489,
+            909,
+            556
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/a88495999ff94c8fd9f4d845b1e7229b033b8f4ff554da4c0e7cf736cd29861f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            694,
+            533,
+            910,
+            620
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.当R接入电路中的阻值变大时，电容器将放电B.当R接入电路中的阻值变小时，油滴A将向下运动C.仅换用阻值更大的 $\\mathrm { R } _ { 0 }$ ，油滴A将向下运动D.仅换用阻值更小的 ${ \\mathrm { R } } _ { 0 }$ ，油滴A依旧可以保持悬浮状态",
+        "bbox": [
+            85,
+            563,
+            527,
+            652
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "10.一电子只在静电力作用下沿 $+ \\mathbf { x }$ 方向运动，其所在位置处的电势 $\\phi$ 随位置x变化的图线如图中抛物线所示，下列说法正确的是",
+        "bbox": [
+            85,
+            659,
+            749,
+            701
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/43b82280404e434c14ce415b1ac5fda5f949ad003701bcecdb9257f8f5712c32.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            761,
+            661,
+            905,
+            762
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. $\\mathbf { X } 1$ 与 ${ \\bf X } 3$ ，处的电场方向相同B.从 $\\mathbf { X } _ { 1 }$ 运动到 $\\mathbf { X } 2$ ，电场力对电子做正功C.电子在 $\\mathbf { X } _ { 1 }$ 处的速率小于在x3处的速率D.电子从 $\\mathbf { X } 2$ 运动到x3，加速度逐渐减小",
+        "bbox": [
+            85,
+            708,
+            405,
+            799
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "11.如图所示，轻弹簧下端连接一重物，用手托住重物并使弹簧处于压缩状态。然后手与重物一同缓慢下降，直至重物与手分离并保持静止。在此过程中，下列说法正确的是",
+        "bbox": [
+            80,
+            806,
+            919,
+            846
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.弹簧的弹性势能与物体的重力势能之和先减少再增加B.弹簧对重物做的功等于重物机械能的变化量",
+        "bbox": [
+            84,
+            853,
+            519,
+            896
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/f647a877d9b905473344b46ba78fe0852d933d1499e2a2e8fa7d8325b817ebb6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            820,
+            828,
+            892,
+            910
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页/共7页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            72,
+            950,
+            964,
+            970
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "C.重物对手的压力随下降的距离均匀变化D.手对重物做的功一定等于重物重力势能的变化量",
+        "bbox": [
+            85,
+            52,
+            485,
+            93
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12. 如图所示，空间中存在竖直向下、磁感应强度为B 的匀强磁场。边长为L 的正方形线框 abcd的总电阻为 R。除 ab 边为硬质金属杆外，其它边均为不可伸长的轻质金属细线，并且 cd 边保持不动，杆 ab的质量$\\mathbf { m }$ 气阻力。关于该过程，下列说法正确的是 WW",
+        "bbox": [
+            85,
+            102,
+            915,
+            190
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.a端电势始终低于b端电势  \nB.杆ab中电流的大小、方向均保持不变(id $\\frac { B ^ { 2 } L ^ { 3 } } { R }$   \nC.安培力对杆 ab 的冲量大小为  \nD.安培力对杆 ab 做的功为mg 2gL m",
+        "bbox": [
+            85,
+            198,
+            403,
+            326
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "13.只利用下列选项中的器材，不能测量出当地重力加速度的是",
+        "bbox": [
+            85,
+            340,
+            578,
+            355
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.1根长度已知的直杆、1个质量未知的小物块、1块停表B.1根长度已知的轻绳、2个质量已知的小物块、1个滑轮、1个铁架台C.1个发射初速度已知的抛射器、1个质量未知的抛射物、1把直尺D.1个质量已知的小物块、1根长度未知的轻绳、1把直尺、1块停表",
+        "bbox": [
+            85,
+            363,
+            638,
+            453
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/c333c420df0d7b6283e1ab791f343088fc559c6639f665f82c19e0ab0bb15b2f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            744,
+            187,
+            907,
+            298
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "14.2022年10月31日“梦天”实验舱成功发射，其上配置了世界领先的微重力超冷原子物理实验平台，利用太空中的微重力环境和冷却技术，可获得地面无法制备的超冷原子。  \n超冷原子是指温度接近 OK 状态下的原子（质量约 $1 0 ^ { - 2 7 } \\mathrm { k g } )$ ，其运动速度约为室温下原子速度（约 $5 0 0 \\mathrm { m } / \\Omega$ $5 \\times 1 0 ^ { - 5 }$   \n光的光子然后再向四周随机辐射光子，经过多次吸收和辐射后，原子的速度减小。同时施加磁场将原子束  \n从该区域中排除，进一步降低温度。取普朗克常量 $\\mathrm { h } { = } 6 . 6 3 \\times 1 0 ^ { - 3 4 } \\mathrm { J }$ •s。下列说法错误的是  \nA.太空中的微重力环境可使实验舱中的原子长时间处于悬浮状态，利于获得超冷原子  \nB.超冷原子的物质波波长约为 $1 0 ^ { - 5 } \\mathrm { m }$ 量级  \nC.原子减速是通过原子向四周随机辐射光子实现的  \nD.超冷原子的蒸发冷却的机制，与室温下水杯中的水蒸发冷却的机制类似",
+        "bbox": [
+            85,
+            461,
+            914,
+            624
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            631,
+            749,
+            720
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            460,
+            750,
+            536,
+            765
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "本部分共6题，共58分。",
+        "text_level": 1,
+        "bbox": [
+            89,
+            774,
+            284,
+            789
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "15.(8分) ",
+        "bbox": [
+            89,
+            799,
+            174,
+            814
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "物理实验一般都涉及实验目的、实验原理、实验仪器、实验方法、实验操作、数据分析等。",
+        "bbox": [
+            84,
+            822,
+            788,
+            839
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（1）某同学在做杨氏双缝干涉实验时，分别用波长 $\\lambda _ { \\mathrm { { \\scriptscriptstyle 1 } } }$ 和 $\\lambda _ { 2 }$ 的单色光，经同一干涉装置得到如图甲和乙所示的干涉条纹，可知λ $\\lambda _ { 2 }$ （选填 $^ { 6 6 } > ^ { 5 9 } \\ { } ^ { 6 6 } = { } ^ { 5 9 }$ 或 $^ \\bullet < ^ { \\prime \\prime }$ )。",
+        "bbox": [
+            84,
+            847,
+            912,
+            895
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页/共7页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            72,
+            950,
+            964,
+            969
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（2）图中A、B端之间电压恒为U，灯泡L的电阻恒为 $\\mathrm { R } _ { 1 }$ ，滑动变阻器R的最大阻值为 ${ \\tt R } _ { 2 }$ ，在保证安全的情况下，为使灯泡两端电压的变化范围尽量大，应选择 灯泡两端电压最大变化范围是 。 ",
+        "bbox": [
+            85,
+            52,
+            915,
+            118
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/90c525036cadf17ecbbbef473a481f0af4a7a02eb1cd7f7a9838f2a60ddd2946.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            203,
+            126,
+            805,
+            230
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（3）在探究两个互成角度的力的合成规律的实验中，橡皮条的一端连接轻质小圆环，另一端固定，通过  \n两个弹簧测力计共同拉动小圆环。小圆环受到拉力 $\\mathrm { F } _ { 1 }$ $\\mathrm { F } _ { 2 }$ 的共同作用静止于O点。撒去 $\\mathrm { F } _ { 1 }$ 、 $\\mathrm { F } _ { 2 }$ ，改用一个$\\mathrm { F } _ { 1 }$ $\\mathrm { F } _ { 2 }$ 同学的实验结果（选填  \n“甲”“乙”或“丙”。  \n9.0 .0 .0  \nFi=3.4N F2=2.6N \\$F{=3.0NF1=2.3NF=6.0N F2=3.0NFi=3.8NF=4.8N F=5.4N  \n3.0N 1.0N 1.0N  \n甲同学的实验结果 乙同学的实验结果 丙同学的实验结果",
+        "bbox": [
+            85,
+            236,
+            915,
+            350
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/644fea4b1465898c7f9b289c9a1d0a8306be605e063fd51701c349c2d9b82068.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            58,
+            368,
+            201,
+            464
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            278,
+            360,
+            721,
+            498
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（10分）",
+        "bbox": [
+            95,
+            506,
+            157,
+            521
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "某同学探究平抛运动的待点。",
+        "bbox": [
+            87,
+            530,
+            312,
+            546
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（1）用如图1所示装置探究平抛运动竖直分运动的待点。用小锤打击弹性金属片后，A球沿水平方向飞出，Z同时B球被松开并自由下落，比较两球的落地时间。",
+        "bbox": [
+            92,
+            554,
+            914,
+            595
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 关于该实验，下列说法正确的是 （选填选项前的字母）。",
+        "bbox": [
+            85,
+            602,
+            594,
+            620
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/f04eb206214a1b6f5d09439a1ed72ff1af989301f09acaefcfe4780770e92a36.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            784,
+            586,
+            910,
+            682
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.A.B两球应选用体积小、质量大的小球B.打击弹性金属片后两球需要落在同一水平面上C.比较两球落地时间必须要测量两球下落的高度",
+        "bbox": [
+            85,
+            627,
+            467,
+            693
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 多次改变A、B 两球释放的高度和小锤敲击弹性金属片的力度，发现每一次实验时都只会听到一下小球落地的声响，由此说明A 球竖直方向分运动为自由落体运动， 说明A球水平方向分运动为匀速直线运动。（选填“能”或“不能”）",
+        "bbox": [
+            84,
+            700,
+            909,
+            718
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            700,
+            715,
+            765
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（2）用如图2 所示装置研究平抛运动水平分运动的特点。将白纸和复写纸对齐重叠并固定在竖直硬板上。A球沿斜槽轨道PQ滑下后从斜槽末端 Q飞出，落在水平挡板 MN上。由于挡板靠近硬板一侧较低，钢球落在挡板上时，A球会在白痕迹点。",
+        "bbox": [
+            87,
+            772,
+            712,
+            887
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/46ddae5b4a82654139a047c08407c96eeb9db056fafd1b253f1de02fed50f98f.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            722,
+            726,
+            909,
+            891
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 下列操作中，必要的是_ （选填选项前的字母）。",
+        "bbox": [
+            87,
+            894,
+            524,
+            912
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页/共7页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            72,
+            950,
+            966,
+            970
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.通过调节使斜槽末段保持水平B.每次需要从不同位置静止释放A球C.通过调节使硬板保持竖直D.尽可能减小A球与斜槽之间的摩擦",
+        "bbox": [
+            85,
+            53,
+            383,
+            142
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 某同学用图 2 的实验装置得到的痕迹点如图 3 所示，其中一个偏差较大的点产生的原因，可能是该次实验 （选填选项前的字母）。 WW",
+        "bbox": [
+            85,
+            149,
+            764,
+            191
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A.A球释放的高度偏高B.A球释放的高度偏低C.A球没有被静止释放D.挡板MN未水平放置",
+        "bbox": [
+            85,
+            198,
+            273,
+            288
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/0c2234f2668951c51c7906ca2bcc6f533b8befb997a6635c23d3692ac4f64b9f.jpg",
+        "image_caption": [
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            773,
+            156,
+            907,
+            275
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3）某同学用平滑曲线连接这些痕迹点，得到图 4 所示A 球做平抛运动的轨迹。请利用该轨迹和（1）中得出的平抛运动竖直方向分运动的特点，说明怎样确定平抛运动水平分运动是匀速直线运动。",
+        "bbox": [
+            87,
+            296,
+            910,
+            337
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "17.（9分）",
+        "bbox": [
+            87,
+            344,
+            176,
+            360
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "图1 中过山车可抽象为图2所示模型：弧形轨道下端与半径为 R 的竖直圆轨道平滑相接，B 点和 C 点分别为圆轨道的最低点和最高点。质量为m的小球（可视为质点）从弧形轨道上距B点高4R的A点静止释放，先后经过B点和C 点，而后沿圆轨道滑下。忽略一切摩擦，已知重力加速度g。",
+        "bbox": [
+            85,
+            368,
+            910,
+            435
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）求小球通过B点时的速度大小 $\\mathbf { V } _ { \\mathrm { B } }$ 。",
+        "bbox": [
+            97,
+            441,
+            396,
+            457
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（2）求小球通过C点时，轨道对小球作用力的大小F和方向。",
+        "bbox": [
+            97,
+            466,
+            569,
+            482
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3）请分析比较小球通过B点和C点时加速度的大小关系。",
+        "bbox": [
+            94,
+            489,
+            556,
+            506
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/6a8bbd4ce4da467611b0ad47c5630d8fbfb2726787582d623d477eada5db3c27.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            90,
+            514,
+            206,
+            618
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/389d77287388a0eb797fb8a061544e8b739be98a7b698f520aad7c78338d38c9.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            247,
+            514,
+            442,
+            620
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "18.（9分）",
+        "bbox": [
+            87,
+            642,
+            176,
+            658
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "如图所示，一个电阻 ${ \\bf r } = 2 \\Omega$ 、匝数 $\\mathrm { N } { = } 1 0 0$ （图中只画了1匝）的圆形金属线圈与 $\\scriptstyle \\mathrm { R = } 8 \\ \\Omega$ 的定值电阻连成闭合回路，线圈所围面积 $\\mathrm { S } { = } 0 . \\ 2 \\mathrm { m } ^ { 2 }$ ，线圈处在垂直于线圈平面的匀强磁场中，取垂直线圈平面向里为磁场正方向，磁感应强度B随时间 t变化的关系为B=X0.4-0.2t）T。求",
+        "bbox": [
+            87,
+            665,
+            914,
+            732
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）通过电阻R的电流大小I和方向；",
+        "bbox": [
+            97,
+            739,
+            386,
+            755
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（2）4s内",
+        "bbox": [
+            95,
+            764,
+            173,
+            778
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "a.通过电阻R的电荷量q；",
+        "bbox": [
+            87,
+            788,
+            289,
+            803
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "b.电路中产生的焦耳热Q。",
+        "bbox": [
+            87,
+            812,
+            295,
+            827
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第5页/共7页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            950,
+            968,
+            969
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "× × × × × × X X ×B× \\$ × × × × × × × × ×0 × × × × × × × × × × × × × X X × × X ",
+        "bbox": [
+            89,
+            52,
+            341,
+            170
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "19.（10分）",
+        "bbox": [
+            87,
+            179,
+            184,
+            195
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "反冲是常见的现象。",
+        "bbox": [
+            87,
+            203,
+            240,
+            219
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）静止的铀核（ $^ { 2 3 8 } _ { 9 2 } \\mathrm { U }$ ）放出1个动能为E的未知粒子后，衰变为1个针核（ $^ { 2 3 4 } _ { \\ 9 0 } \\mathrm { T h }$ )。",
+        "bbox": [
+            90,
+            229,
+            773,
+            247
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "a.请写出上述衰变过程的核反应方程；",
+        "bbox": [
+            87,
+            258,
+            381,
+            274
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "b.求反冲的针核的动能 $E _ { k }$ 。（计算中可忽略质子和中子质量的差异，不考虑相对论效应）",
+        "bbox": [
+            84,
+            282,
+            773,
+            300
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（2）如图所示，用轻绳连接的滑块A和B（均可视为质点）静止在光滑水平面上，其间有一被轻绳束缚而处于压缩状态的轻质弹簧，包知滑块A的质量为m，弹簧的弹性势能为 $E _ { p }$ 。请证明：滑块 B 的质量 M越大，剪断轻绳，当弹赞恢复原长时，滑块 A获得的动能就越大。",
+        "bbox": [
+            87,
+            311,
+            915,
+            382
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "AB ",
+        "text_level": 1,
+        "bbox": [
+            110,
+            399,
+            213,
+            413
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（3）如图所示，以地心为参考系，质量为M 的卫星只在地球引力的作用下沿与赤道面共面的椭圆轨道运动。卫星的发动机短暂点火可使卫星变更轨道：将质量为的Δm的气体在极短时间内一次性向后喷出。假设无论发动机在什么位置短暂点火，点火后喷出气体相对点火后卫星的速度大小u 都相同。如果想使点火后卫星的动能尽可能大，请通过分析，指出最佳的点火位置。",
+        "bbox": [
+            85,
+            429,
+            914,
+            520
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/21799241b7b507ca5c92ee9f4de83a694361c2605158e2e841da079b9cd2a3fe.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            529,
+            324,
+            613
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "20.（12分）",
+        "bbox": [
+            87,
+            624,
+            184,
+            639
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "电容是物理学中重要的物理量。",
+        "bbox": [
+            87,
+            649,
+            329,
+            664
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "如图1 所示，空气中水平放置的平行板电容器 A 充满电后，仅改变电容器 A 两极板间的距离 d.电容器 A 的电容C 也随之变化。多次实验后，作出一条斜率为p的直线，如图2 所示。不考虑边缘效应。",
+        "bbox": [
+            87,
+            673,
+            912,
+            713
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/08c7d844ee793282dce80f5ca3de3534bad1d03d8052c06b1bdbfb7299255ef9.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            327,
+            719,
+            490,
+            799
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/bad9d938660fac21a623a6caa6ff21afbbf2ee39ae8f1212a34c0141a94e0af2.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            541,
+            721,
+            670,
+            800
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）回答下列问题",
+        "bbox": [
+            95,
+            826,
+            252,
+            841
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "a. 若开关保持断开状态，分析当板间距d变化时，两极板间电场强度的大小E如何变化。",
+        "bbox": [
+            78,
+            850,
+            769,
+            866
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "b.根据电场强度的定义、电场强度可叠加的性质，证明当电容器 A所带电荷量为今q时，下极板对上极板",
+        "bbox": [
+            77,
+            873,
+            907,
+            891
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "第6页/共7页",
+        "bbox": [
+            450,
+            983,
+            547,
+            997
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            73,
+            950,
+            966,
+            969
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "电场力的大小 $F = \\frac { q ^ { 2 } } { 2 p }$ (id O",
+        "bbox": [
+            89,
+            55,
+            273,
+            92
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "$\\mathbf { m }$ 某同学提出若用电压表（可视为理想表）读出上述电压，则可推知所加砝码的质量。因此，他准备将图4中该电压表表盘（示意图）上的电压值改换为相应的质量值。他已经完成了部分测量，请在图 4 的表盘上标上2V和 3Ⅴ对应的质量值，并给出一种扩大该静电天平量程的方法。",
+        "bbox": [
+            85,
+            102,
+            915,
+            167
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/4d9411bc9c7b56a4e9d341d0a50265bb67b1ff6ba841bffa772a21e890fae57b.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            247,
+            174,
+            405,
+            269
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/92f7117da23be4f678cbbc53584fbdce92e426c0a76873dd7b197ee2874b4ffb.jpg",
+        "image_caption": [
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            473,
+            177,
+            747,
+            267
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            291,
+            914,
+            356
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）如图 5所示，将电容器Å的下极板同定不动，上极板由一劲度系数为k的轻质绝缘弹簧悬挂住。当两极板均不带电时，极板间的距离为 do。保持两极板始终水平正对且不发生转动，当两极板间所加电压为 U时，讨论上极板平衡位置的个数Ν的情况。",
+        "bbox": [
+            85,
+            363,
+            912,
+            430
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/197c08e7288b4292be6a0711876a10eaea6813c22a1f16722821b932f4a53379.jpg",
+        "image_caption": [
+            "图5"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            726,
+            439,
+            910,
+            537
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            950,
+            968,
+            970
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第7页/共7页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "海淀区2022—2023学年第二学期期中练习参考答案及评分标准",
+        "text_level": 1,
+        "bbox": [
+            176,
+            93,
+            821,
+            114
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "高三物理",
+        "text_level": 1,
+        "bbox": [
+            426,
+            128,
+            551,
+            152
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "本试卷共 8页，100 分。考试时长 90 分钟。考生务必将答案答在答题卡上₃在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            147,
+            159,
+            850,
+            195
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            462,
+            198,
+            536,
+            212
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "本部分共14 题，每题3 分，共42 分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "text_level": 1,
+        "bbox": [
+            147,
+            214,
+            848,
+            244
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "table",
+        "img_path": "images/448c940b17f6ba53e1dbce72cdb46a426eb5a2b8bcfeab88d5e66ade29541be9.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>14</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>C</td></tr></table>",
+        "bbox": [
+            151,
+            246,
+            852,
+            286
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            460,
+            302,
+            536,
+            317
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "本部分共6题，共58分。",
+        "text_level": 1,
+        "bbox": [
+            183,
+            318,
+            379,
+            334
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "15.（1） 3",
+        "bbox": [
+            149,
+            336,
+            304,
+            388
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "16.（1）①AB;$\\textcircled{2}$ 能、不能；  \n- （2） $\\textcircled{1} \\mathrm { A C }$ ;$\\textcircled{2} \\mathrm { A C }$ ;",
+        "bbox": [
+            147,
+            392,
+            319,
+            462
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（3）如答图1所示，在所得到的平抛运动的轨迹上选取纵坐标满足 $y _ { \\scriptscriptstyle A } : y _ { \\scriptscriptstyle B } : y _ { \\scriptscriptstyle C } = 1 : 4 : 9$ 的3个点 $A , B , C ,$ 若其横坐标满足 $x _ { _ A } : x _ { _ B } : x _ { _ C } = 1 : 2 : 3$ ，则说明平抛运动水平方向分运动为匀速直线运动。",
+        "bbox": [
+            183,
+            464,
+            670,
+            536
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/b6c6412533214a2ae3e5b4bbe58d482877d0ed958d6fa25b5f0b89465d218cea.jpg",
+        "image_caption": [
+            "答图1 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            680,
+            380,
+            836,
+            514
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "17.（1）从 $A$ 到 $B$ 的过程中，根据动能定理，有",
+        "bbox": [
+            176,
+            539,
+            556,
+            556
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f456c1897d7fd7877b244ab2d42e94abd935983bb09081810c5fef48aec7cdde.jpg",
+        "text": "$$\nm g \\times 4 R = \\frac { 1 } { 2 } m v _ { B } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            560,
+            563,
+            588
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            245,
+            595,
+            284,
+            611
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9c3da0e2732f40d914b159dc2b461e1b7e028eafb2bc88c34a8e24ddac012db3.jpg",
+        "text": "$$\nv _ { { } _ { B } } = 2 \\sqrt { 2 g R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            620,
+            544,
+            639
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（2）从 $B$ 到 $C$ 的过程中，只有重力做功，因此小球和地球组成的系统机械能守恒，即",
+        "bbox": [
+            178,
+            650,
+            847,
+            667
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e99bdd006c249d686f8766db84b6218346b77fbf123b27c27328ba47848c4e34.jpg",
+        "text": "$$\n{ \\frac { 1 } { 2 } } m v _ { B } ^ { 2 } = m g \\times 2 R + { \\frac { 1 } { 2 } } m v _ { C } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            670,
+            613,
+            700
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "再根据牛顿运动定律，当小球通过 $C$ 点时，有",
+        "bbox": [
+            218,
+            706,
+            579,
+            722
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/92b06b21744f3a41648e858674a1d996b2465fe1a8513f78f2894f9e76674fd0.jpg",
+        "text": "$$\n\\stackrel { \\triangledown } { m { g } } _ { \\psi } + F = m \\frac { v _ { c } ^ { 2 } } { R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            727,
+            559,
+            760
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "联立上述二式，可得",
+        "bbox": [
+            218,
+            762,
+            381,
+            777
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/958a0ffea7d4b175ad3e2cce3409c26e3ebba821ccbb3ec1bab5e109d918148d.jpg",
+        "text": "$$\nF = 3 m g\n$$",
+        "text_format": "latex",
+        "bbox": [
+            467,
+            780,
+            531,
+            795
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "方向竖直向下。",
+        "bbox": [
+            220,
+            799,
+            336,
+            814
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（3）根据（2）可得，小球通过 $C$ 点时的速度大小 $v _ { C } = 2 \\sqrt { g R }$ 。设小球通过 $B$ 点和 $C$ 点- 的加速度分别为 $a _ { B }$ 和 $a _ { C }$ ，其大小等于向心加速度，根据向心加速度公式 $a = { \\frac { v ^ { 2 } } { R } }$ 以及 $v _ { B } > v _ { C }$ ，可知 $a _ { B } > a _ { C } ,$ 。（其他合理答案亦可给分）",
+        "bbox": [
+            184,
+            825,
+            852,
+            908
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级参考答案与评分标准（物理）第1页共3页",
+        "bbox": [
+            307,
+            914,
+            692,
+            928
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            73,
+            951,
+            966,
+            969
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "2023.04 ",
+        "bbox": [
+            722,
+            136,
+            784,
+            151
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "18．（1）由法拉第电磁感应定律，可得线圈中产生的感应电动势",
+        "bbox": [
+            147,
+            85,
+            647,
+            102
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/798a23b86671d9ad056775bd154a57343bdf73b9a3c269652d34f67b44c81ce1.jpg",
+        "text": "$$\nE = N S \\left| { \\frac { \\Delta B } { \\Delta t } } \\right| = 4 \\nabla\n$$",
+        "text_format": "latex",
+        "bbox": [
+            431,
+            105,
+            566,
+            137
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "再根据闭合电路欧姆定律，可得感应电流的大小",
+        "bbox": [
+            218,
+            141,
+            594,
+            158
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9a09b76a33116bb8f6614911507d4ff5826c5cfa0ae15475853351d388da1e33.jpg",
+        "text": "$$\nI = \\frac { E } { R + r } = 0 . 4 \\mathrm { A }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            161,
+            563,
+            191
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "根据楞次定律，可以判断通过电阻 $R$ 的电流方向为由 $^ { b }$ 到 $a$ 。",
+        "bbox": [
+            216,
+            197,
+            687,
+            214
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）a．根据电流定义，可得 $q = I \\cdot t = 1 . 6 { \\mathrm { C } }$ b．根据焦耳定律，可得 $Q = I ^ { 2 } \\left( R + r \\right) t = 6 . 4 \\mathbf { J }$ ",
+        "bbox": [
+            183,
+            215,
+            568,
+            259
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$^ { 2 3 8 } _ { 9 2 } \\mathrm { U }  _ { 9 0 } ^ { 2 3 4 } \\mathrm { T h } + _ { 2 } ^ { 4 } \\mathrm { H e }$ ",
+        "bbox": [
+            149,
+            279,
+            391,
+            297
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "b．设质子和中子的质量均为 $m$ 、衰变后氢核的速度为 $v _ { 1 }$ 、针核的速度为 $v _ { 2 }$ ，选氦核运动方向为正方向，根据动量守恒定律，有",
+        "bbox": [
+            216,
+            309,
+            848,
+            343
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ad24a3cfd8569377088c36139befe5de9d9569fd5a06dc30fb95b86a79a828b4.jpg",
+        "text": "$$\n4 m v _ { 1 } - 2 3 4 m v _ { 2 } = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            431,
+            346,
+            564,
+            361
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "可得",
+        "bbox": [
+            247,
+            365,
+            285,
+            380
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7e6494d0aeaeedb00a39a50aff4a13bf5ff1520ec0a9a5e2f52c218233f577ed.jpg",
+        "text": "$$\n{ v _ { } } _ { 2 } = \\frac { 2 } { 1 1 7 } v _ { 1 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            458,
+            385,
+            539,
+            416
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "又根据 $E = \\frac { 1 } { 2 } \\times 4 m v _ { 1 } ^ { 2 }$ ，可得",
+        "bbox": [
+            247,
+            423,
+            462,
+            450
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/389d44feccd2e9412890a189831d1fac26168ebb970ce2f55eeb47aeb902cafe.jpg",
+        "text": "$$\nE _ { \\mathrm { k } } = { \\frac { 1 } { 2 } } \\times 2 3 4 m v _ { \\mathrm { 2 } } ^ { 2 } = { \\frac { 2 } { 1 1 7 } } E\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            457,
+            598,
+            488
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）滑块 $A$ 和 $B$ 组成的系统动量守恒，设弹簧恢复原长时，滑块 $A$ 和 $B$ 的速度分别为$v _ { A }$ 和 $v _ { B }$ ，选滑块 $A$ 运动方向为正方向，根据动量守恒定律，有",
+        "bbox": [
+            183,
+            493,
+            850,
+            529
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bf483839481a0b3a93038e6fbb99c928e6649309c5d3b7f2aa155577e6532473.jpg",
+        "text": "$$\nm v _ { { \\scriptscriptstyle A } } - M v _ { { \\scriptscriptstyle B } } = 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            457,
+            531,
+            568,
+            546
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "又根据能量守恒定律，有",
+        "bbox": [
+            220,
+            549,
+            418,
+            565
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0052b5501003d78b5821b861672077a035a5627be25d6fa688e14e71be74876c.jpg",
+        "text": "$$\n{ \\frac { 1 } { 2 } } m v _ { { \\scriptscriptstyle A } } ^ { 2 } + { \\frac { 1 } { 2 } } M v _ { { \\scriptscriptstyle B } } ^ { 2 } = E _ { \\mathrm { p } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            428,
+            569,
+            594,
+            599
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "联立以上两式，可得",
+        "bbox": [
+            218,
+            605,
+            381,
+            621
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bdff0d546bbbb9cfa95b09ff7c113f23782052ce56527c05f0acf434e6b2c574.jpg",
+        "text": "$$\nE _ { \\mathrm { k } A } = { \\frac { 1 } { 2 } } m v _ { A } ^ { 2 } = { \\frac { 1 } { 1 + { \\frac { m } { M } } } } E _ { \\mathrm { p } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            627,
+            601,
+            674
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$m$ 和 $E _ { \\mathrm { p } }$ 均为定值，因此滑块 $B$ 的质量 $M$ 越大，滑块 $\\boldsymbol { A }$ 获得的动能 $E _ { \\mathrm { k } A }$ 就越大。",
+        "bbox": [
+            215,
+            680,
+            826,
+            696
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）卫星喷气的过程中，可认为卫星和喷出的气体所组成的系统动量守恒，设喷气前卫星沿椭圆轨道运动的速度为 $v _ { \\mathrm { 0 } }$ ，喷气后卫星的速度为 $v$ ，以喷气前卫星运动方向为正方向，根据动量守恒定律，有",
+        "bbox": [
+            184,
+            699,
+            852,
+            751
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/95e92d7379429509d315bb609320c7a2bc73d46f8d0149118e5fd92838ab6f6b.jpg",
+        "text": "$$\nM v _ { \\scriptscriptstyle 0 } = \\left( M - \\Delta m \\right) v + \\Delta m \\left( v - u \\right)\n$$",
+        "text_format": "latex",
+        "bbox": [
+            386,
+            762,
+            610,
+            780
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            216,
+            791,
+            258,
+            806
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cd47efc16becd0fadf0e7b5dab8d7713f4d4bbbf777e962a5e1d367ab74924c5.jpg",
+        "text": "$$\nv = \\frac { \\Delta m } { M } u + v _ { \\mathrm { 0 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            812,
+            552,
+            840
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "v 由上式可知，卫星在椭圆轨道上运动速度 $v _ { 0 }$ 大的地方喷气，喷气后卫星的动能 $E _ { k } = \\frac { 1 } { 2 } \\big ( M - \\Delta m \\big ) v ^ { 2 }$ 也就越大，因此卫星应该在其速率最大的近地点处点火喷气。",
+        "bbox": [
+            218,
+            846,
+            857,
+            896
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级参考答案与评分标准（物理）第2页共3页",
+        "bbox": [
+            307,
+            914,
+            690,
+            928
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            72,
+            950,
+            966,
+            969
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "20．（1）a．由图2中信息可得 $C = { \\frac { p } { d } }$ 。电容器充完电后与电源断开，其所带电荷量 $q$ 保持不变，根据电势差与电场强度的关系 $U = E d$ 、电容的定义 $C = { \\frac { q } { \\mathbf { r } \\mathbf { \\check { r } } } }$ $E = { \\frac { q } { p } }$ 即 $E$ 与 $d$ 无关，可知 $E$ 不变。 - ",
+        "bbox": [
+            146,
+            92,
+            850,
+            175
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "b．由于电容器上、下极板所带电荷量大小相等、电性相反，因此二者产生大小相等、方向相同的电场，设上、下极板产生的电场强度大小均为 $E ^ { \\prime }$ ，根据电场强度可以叠加的性质，有 $E = E ^ { \\prime } + E ^ { \\prime }$ ，结合 $^ \\mathrm { ~ ( ~ 1 ~ ) ~ a ~ }$ ，可得",
+        "bbox": [
+            218,
+            178,
+            852,
+            231
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/191c683bb828469e708ad26740ec1703bc3118588fd51f2918e3ab3ceafec4e3.jpg",
+        "text": "$$\nE ^ { \\prime } { = } \\frac { q } { 2 p }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            463,
+            237,
+            536,
+            268
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "因此下极板对上极板所产生的电场力",
+        "bbox": [
+            245,
+            271,
+            532,
+            287
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b92d353d2a670be7d9fcc4f0a5eecf932764b744adf1479cd851fc784b70a1e9.jpg",
+        "text": "$$\n\\widehat { F } = q E ^ { \\prime } = \\frac { q ^ { 2 } } { 2 p }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            290,
+            552,
+            324
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（2）天平重新平衡时，砝码所受重力与左侧极板所受下极板的电场力大小相等，即",
+        "bbox": [
+            183,
+            326,
+            825,
+            343
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/fe4535527aa70388064c0445ae99f23c84b55616cdd542d440fc9e6a817f3606.jpg",
+        "text": "$$\nm g = \\frac { q ^ { 2 } } { 2 p }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            353,
+            379,
+            391
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "其中 $q = C U = { \\frac { p U } { d } }$ ，代入得",
+        "bbox": [
+            220,
+            405,
+            442,
+            431
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/aef5e59b477d7880aeca2566b2e75dc280e82fc1085920e7b8c6791753afd420.jpg",
+        "text": "$$\nm = \\frac { p } { 2 g d ^ { 2 } } U ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            285,
+            442,
+            393,
+            472
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/111772d982d1bfe0e07fa0dc6410f9d1975c6e015aa2c6c45a169073e3b73b5d.jpg",
+        "image_caption": [
+            "答图2 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            350,
+            826,
+            449
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "上式表示 $m$ 与 $U ^ { 2 }$ 成正比，由 $5 \\mathrm { g }$ 与1V的对应关系可知 $m { = } 5 U ^ { 2 }$ ，因此应当在$\\textcircled{1}$ 处对应的质量值为 $2 0 \\mathrm { g }$ , $\\textcircled{2}$ 处对应的质量值为 $4 5 \\mathrm { g }$ ，如答图2 所示。换用更大量程的电压表、减小天平平衡时的板间距离等均可以扩大该静电天平的量程。",
+        "bbox": [
+            216,
+            475,
+            852,
+            529
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（3）当电容器两极板间加上电压 $U$ 时，设上极板所受弹簧弹力的变化量为 $\\Delta F _ { 1 }$ 、所受下极板的电场力为 $F _ { 2 }$ ，稳定时，根据牛顿运动定律有 ",
+        "bbox": [
+            181,
+            531,
+            848,
+            565
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7025ef2b8ce05054e538a9ba1005820a3312eddf949e664f9b7c0cb8af7cdb9d.jpg",
+        "text": "$$\n\\Delta F _ { 1 } = F _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            495,
+            569,
+            557,
+            585
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "根据胡克定律 $\\Delta F _ { 1 } = k \\left( d _ { 0 } - d \\right)$ 、（1）b结论 $F _ { 2 } = \\frac { q ^ { 2 } } { 2 p }$ ，代入 $\\textcircled{1}$ 式， 得",
+        "bbox": [
+            220,
+            589,
+            739,
+            620
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a7bdd3175d312bf89fd655daf63203221f62517c453b340507cc65633f5b621e.jpg",
+        "text": "$$\nk \\left( d _ { \\mathrm { 0 } } - d \\right) = \\frac { p U ^ { 2 } } { 2 d ^ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            477,
+            624,
+            608,
+            659
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "方程 $\\textcircled{2}$ 是关于 $d$ 的三次方程，可通过图像法确定其解的个数，如答图3 所示：在 $F { - } d$ 坐标系中分别作出方程 $\\textcircled{2}$ 左端 $\\Delta F _ { 1 } = k \\left( d _ { 0 } - d \\right)$ 的图像（图中直线 $b _ { 1 }$ i: $b _ { 2 }$ 和$b _ { 3 }$ ）和右端 $F _ { 2 } = \\frac { p U ^ { 2 } } { 2 d ^ { 2 } }$ 的图像（图中曲线 $a$ )，两个图像交点的个数反映了方程 $\\textcircled{2}$ 解的个数，即上极板平衡位置的个数 $N _ { \\mathfrak { c } }$ ",
+        "bbox": [
+            216,
+            661,
+            852,
+            770
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "直线 $b _ { 1 }$ 与曲线 $a$ 相交，有2个交点，表明方程 $\\textcircled{2}$ 有2个解，即上极板平衡位置的个数 $N { = } 2$ ;",
+        "bbox": [
+            216,
+            772,
+            640,
+            807
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "直线 $b _ { 2 }$ 与曲线 $a$ 相切，有1个交点，表明方程 $\\textcircled{2}$ 有1个解，即上极板平衡位置的个数 $N { = } 1$ ;",
+        "bbox": [
+            218,
+            809,
+            640,
+            844
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "直线 $b _ { 3 }$ 与曲线 $a$ 相离，没有交点，表明方程 $\\textcircled{2}$ 没有实数解，即上极板平衡位置的个数 $N { = } 0$ ;",
+        "bbox": [
+            218,
+            846,
+            640,
+            881
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "综上所述，上极板平衡位置的个数 $N { = } 0$ 、1、2。",
+        "bbox": [
+            252,
+            884,
+            628,
+            900
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/ffa317c3f8ed6d8b2d69f183d7866874bdf1450bdaeaa4eab016cf0cf47b7207.jpg",
+        "image_caption": [
+            "答图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            653,
+            782,
+            842,
+            896
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级参考答案与评分标准（物理）第3页共3页",
+        "bbox": [
+            305,
+            915,
+            692,
+            928
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：北京高考资讯(微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            950,
+            966,
+            969
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "关于我们",
+        "text_level": 1,
+        "bbox": [
+            147,
+            99,
+            260,
+            123
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线创办于 2014 年，隶属于北京太星网络科技有限公司，是北京地区极具影响力的中学升学服务平台。主营业务涵盖：北京新高考、高中生涯规划、志愿填报、强基计划、综合评价招生和学科竞赛等。",
+        "bbox": [
+            147,
+            146,
+            852,
+            239
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线旗下拥有网站门户、微信公众平台等全媒体矩阵生态平台。平台活跃用户40W+，网站年度流量数干万量级。用户群体立足于北京，辐射全国 31 省市。",
+        "bbox": [
+            149,
+            258,
+            850,
+            312
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线平台一直秉承“精益求精、专业严谨“的建设理念，不断探索“K12教育 $^ +$ 互联网 $^ +$ 大数据”的运营模式，尝试基于大数据理论为广大中学和家长提供新鲜的高考资讯、专业的高考政策解读、科学的升学规划等，为广大高校、中学和教科研单位提供“衔接和桥梁纽带”作用。",
+        "bbox": [
+            147,
+            331,
+            853,
+            461
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "平台自创办以来，为众多重点大学发现和推荐优秀生源，和北京近百所中学达成合作关系，累计举办线上线下升学公益讲座数百场，帮助数十万考生顺利通过考入理想大学，在家长、考生、中学和社会各界具有广泛的口碑影响力",
+        "bbox": [
+            147,
+            480,
+            852,
+            573
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "未来，北京高考在线平台将立足于北京新高考改革，基于对北京高考政策研究及北京高校资源优势，更好的服务全国高中家长和学生。",
+        "bbox": [
+            147,
+            590,
+            852,
+            646
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "微信搜一搜",
+        "text_level": 1,
+        "bbox": [
+            526,
+            683,
+            788,
+            724
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Q北京高考资讯",
+        "bbox": [
+            447,
+            749,
+            763,
+            784
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "专註北京高中升學",
+        "bbox": [
+            665,
+            42,
+            823,
+            60
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "官方微信公众号：bjgkzx官方网站：www.gaokzx.com",
+        "bbox": [
+            205,
+            916,
+            443,
+            956
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            189,
+            680,
+            339,
+            787
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            436,
+            680,
+            515,
+            725
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "咨询热线：010-57515980微信客服：gaokzx2018",
+        "bbox": [
+            615,
+            920,
+            838,
+            959
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "北京高考在线-www.gaokzx.com",
+        "bbox": [
+            151,
+            20,
+            428,
+            61
+        ],
+        "page_idx": 10
+    }
+]

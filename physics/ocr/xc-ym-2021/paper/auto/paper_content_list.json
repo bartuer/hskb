@@ -1,0 +1,2579 @@
+[
+    {
+        "type": "text",
+        "text": "2021 年北京市西城区高三一模物理考试试卷",
+        "text_level": 1,
+        "bbox": [
+            236,
+            59,
+            761,
+            84
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            443,
+            97,
+            554,
+            120
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共14 小题，每小题3 分，共 42 分。在每小题列出的四个选项中，选出最符合新题意要求的一项",
+        "text_level": 1,
+        "bbox": [
+            57,
+            134,
+            937,
+            193
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1．下列说法正确的是",
+        "bbox": [
+            58,
+            209,
+            287,
+            230
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．液体分子的无规则运动称为布朗运动学全科B.两分子间距离减小，分子间的引力和斥力都增大C．物体做加速运动，物体内分子的动能一定增大D．物体对外做功，物体内能一定减小",
+        "bbox": [
+            89,
+            246,
+            630,
+            380
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.以下现象能显著表现出光的波动性的是",
+        "bbox": [
+            57,
+            425,
+            499,
+            447
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．单色光经过杨氏双缝后在屏上得到明暗相间的图样 学全   \nB．紫外线照射锌板，使电子从锌板表面逸出 东   \nC．光在同—种均匀介质中沿直线传播   \nD.光经过三棱镜后发生偏折 科教 ",
+        "bbox": [
+            90,
+            462,
+            652,
+            596
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3．对于爱因斯坦提出的质能方程 $E = m c ^ { 2 }$ ，下列说法中不正确的是",
+        "bbox": [
+            55,
+            640,
+            751,
+            664
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. $E = m c ^ { 2 }$ 表明物体具有的能量与其质量成正比 中小学全科教月B．根据 $\\Delta E = \\Delta m c ^ { 2 }$ 可以计算核反应中释放的核能C.若 $m$ 表示核电站参与反应的铀 235 的质量，则E表示核反应释放的核能D．太阳辐射的能量主要来自太阳内部的核聚变反应，因此太阳的质量在不断减",
+        "bbox": [
+            89,
+            678,
+            910,
+            813
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            608,
+            49
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "1 ",
+        "bbox": [
+            492,
+            954,
+            504,
+            965
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4．用小球和轻弹簧组成弹簧振子，使其沿水平方向振动，振动图像如图所示，下列描述正确的是",
+        "bbox": [
+            55,
+            60,
+            615,
+            120
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. $1 { \\sim } 2 s$ 内，小球的速度逐渐减小，加速度逐渐增大新NB. $2 { \\sim } 3 s$ 內，弹簧的势能逐渐减小，弹簧弹力逐渐增大C. $t = 4 s$ 时，小球的动能达到最大值，弹簧的势能达到最小值D. $t = 5 s$ 时，弹簧弹力为正的最大值，小球的加速度为负的最大值",
+        "bbox": [
+            89,
+            135,
+            794,
+            269
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/4ca7d1fefacc5fbd8d402ce19a22180c723f3a7ff888e6b8e6b7dc8cbd1678b4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            673,
+            60,
+            882,
+            148
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5．2020年7月31日上午，北斗三号全球卫星导航系统正式开通，并为全球提供服务。北斗三号系统由24颗中圆地球轨遒卫星、3颗地球静止轨道卫星和3颗倾斜地球同学全科 步轨道卫星组成。其中，中圆地球轨道卫星距地面高度约为 $2 . 2 \\times 1 0 ^ { 4 } \\mathrm { k m }$ ，地球静止新东轨道卫星距地面高度约为 $3 . 6 \\times 1 0 ^ { 4 } \\mathrm { k m }$ ，它们都绕地球做近似的匀速圆周运动。则",
+        "bbox": [
+            52,
+            319,
+            941,
+            455
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．中圆地球轨道卫星的运行速度大于第一宇宙速度学全  \nB．地球静止轨道卫星的加速度大于 $9 . 8 \\mathrm { m } / s ^ { 2 }$ 新乐  \nC．中圆地球轨道卫星的周期大于地球静止轨道卫星的周期育  \nD．中圆地球轨道卫星的角速度大于地球静止轨道卫星的角速度",
+        "bbox": [
+            90,
+            468,
+            749,
+            602
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6．真空中静止的点电荷的电场线分布如图所示，A、B为同一条电场线上的两点。已知A点的场强为 $E _ { A }$ , $B$ 点的场强为 $E _ { B }$ ，A、 $B$ 两点之间距离为d，电荷量为 $+ q$ 的试探电荷在A点的电势能为 $E _ { P A }$ ，在 $B$ 点的电势能为 $E _ { P B }$ 。有关A、B两点的说法正确的是",
+        "bbox": [
+            53,
+            653,
+            931,
+            752
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．试探电荷在A点受静电力较小B．试探电荷在 $B$ 点具有的电势能较大$( \\frac { E _ { A } + E _ { B } } { 2 } ) d$ D．A、B两点的电势差等于EPA-EPB",
+        "bbox": [
+            90,
+            765,
+            480,
+            904
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/e930529350ef4ff2f67d583c134c245fd93f1216b38d2e9adb6f667e6e920684.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            662,
+            762,
+            857,
+            896
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            608,
+            49
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "2 ",
+        "bbox": [
+            492,
+            954,
+            504,
+            965
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "7．如图所示，理想变压器输入电压保持不变。若将滑动变阻器的滑动触头向下移利教育动，下列说法正确的是",
+        "bbox": [
+            55,
+            60,
+            900,
+            120
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．电表 $A _ { 1 }$ 、 $A _ { 2 }$ 的示数都增大 B．电表 $V _ { 1 }$ 、 $V _ { 2 }$ 的示数都不变 C．原线圈输入功率减小 D．电阻 $R _ { 0 }$ 消耗的电功率减小 ",
+        "bbox": [
+            90,
+            134,
+            398,
+            268
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/40752976408119f6f9bf1002ccba4db8b94d3b7388898a9ad551adc310033c08.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            563,
+            109,
+            889,
+            228
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "8．如图所示的U－I图像中，直线A为电源的路端电压与电流的关系，直线B、C分别  \n是电阻 $R _ { 1 }$ , $R _ { 2 }$ 的电压与电流的关系。若将这两个电阻分别直接与该电源连接成闭合电中小学全  \n路，则  \nA.两个电阻的电功率相等热育B. $R _ { 1 }$ 接在电源上时，电源的输出功率较大女小学生  \nD.两补情况下，时 C. 接在电源上时，电源内阻的热功率较大 电源中非靜电力做功的功率相等",
+        "bbox": [
+            55,
+            323,
+            936,
+            420
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            435,
+            606,
+            569
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/ff6904fd122dc44db5dccd99f4b45aa6e9de3ff9e123e233de6264bb1089b998.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            657,
+            404,
+            894,
+            541
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9．云室是借助过饱和水蒸气在离子上凝结来显示通过它的带电粒子径迹的装置。右图为一张云室中拍摄的照片。云室中加了垂直于纸面向里的磁场。图中 $a$ 、b、c、d、 $e$ 是从0点发出的一些正电子或负中小电子的径迹。有关 $a$ 、b、 $c$ 三条径迹以下判断正确的是",
+        "bbox": [
+            60,
+            620,
+            917,
+            644
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            658,
+            675,
+            756
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/92bd51a64c158861cd47eab5101505badc5bacd89cdb01ede39cd30dbdaeaffc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            700,
+            664,
+            907,
+            865
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.a、b、 $c$ 都是正电子的径迹B. $a$ 径迹对应的粒子动量最大C.c径迹对应的粒子动能最大D．c径迹对应的粒子运动时间最长",
+        "bbox": [
+            89,
+            771,
+            452,
+            903
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            608,
+            49
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "3 ",
+        "bbox": [
+            492,
+            954,
+            504,
+            965
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10．某同学用手机的加速度传感器测量了电梯运行过程中的加速度，得到了图 1 所示  \n的图线（规定竖直向上为正方向），为了简化问题研究，将图线简化为图2所示的图中小学  \n像。己知 $t = 0$ 时电梯处于静止状态，则以下判断正确的是  \nA. $t = 5 s$ 时电梯处於失重状态科教育  \nB. $8 \\sim 9 s$ 内电梯在做减速运动中小  \nC. 10\\~15s内电梯在上行  \nXDF.C  \nD.17\\~20s内电梯在下行",
+        "bbox": [
+            55,
+            60,
+            932,
+            156
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/04c8ce615b535ca744c5e0974c18b052327f14d0aa8d762e81107351096cae7f.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            90,
+            173,
+            448,
+            296
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/1157a2133ccd1c64afbb7c750630ba8d54d1487d4c621fc6f16826e0e40dd293.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            500,
+            175,
+            857,
+            299
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            338,
+            408,
+            473
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "11．某女子铅球运动员分别采用原地推铅球和滑步推铅球两种方式进行练习，右图为",
+        "bbox": [
+            60,
+            529,
+            929,
+            550
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "滑步推铅球过程示意图。她发现滑步推铅球比原地推铅球可增  \n加约2米的成绩。假设铅球沿斜向上方向被推出学直两种方式-  \n铅球出手时相对地面的位置和速度方向都相同，忽略空气阻  \n力，下列说法正确的是  \nA．两种方式推出的铅球在空中运动的时间可能相同中小可新乐  \nB．采用原地推铅球方式推出的铅球上升的高度更高  \nC．两种方式推出的铅球在空中运动到最高点时的速度都相同  \nD．滑步推铅球可以增加成绩，可能是因为延长了运动员对铅球的作用日",
+        "bbox": [
+            57,
+            564,
+            695,
+            699
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/33f32fcf434fcce63ab40020d989646c5e99064e69bdcf7e85d8ae3e85de33c4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            731,
+            583,
+            919,
+            695
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            714,
+            826,
+            848
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "4 ",
+        "bbox": [
+            494,
+            954,
+            504,
+            965
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "12．如图所示，赤道附近地区的几位同学在做“摇绳发电”实验：把一条长约 $2 0 \\mathrm { m }$ 的导线的两端连在一个灵敏电流计的摇动导线的AB段，另两位同学观察电流计的指针。下列说法正确的是",
+        "bbox": [
+            57,
+            60,
+            673,
+            230
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/b3224d6939d274a53647501c916e35e0ed5bd04ed52aabd6c11640d3858955ca.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            687,
+            60,
+            944,
+            204
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A．若摇绳同学沿南北方向站立，摇绳过程中观察到电流计指针偏转不明显，其:要原因是导线太短B．若摇绳同学沿东西方向站立，当导线运动到最高点时回路中的电流最小C.若摇绳同学沿东西方向站立，摇绳过程中回路中的电流方向始终不变新D．若摇绳同学沿东迎方向站立，换用更细的导线会使电流计指针偏转更明显",
+        "bbox": [
+            57,
+            246,
+            912,
+            417
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "13．如图1 所示，用重物牵引小车在水平面上由静止开始运动，小车后面连接纸带，打点计时器在纸带上打下一系列点。图2 为一次实验得到的纸带，A、B、C为打点计时器在纸带上打下的三个点。下列说法正确的是 -",
+        "bbox": [
+            55,
+            468,
+            932,
+            565
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/fdb0886a4bd3bf9bae17ca79d489c79042d90adb08d8d660966d7669d8814a76.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            62,
+            579,
+            400,
+            664
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/b38664154244a944f877d0b6957b99b92d2b8ba69d10bbdcf71529903437ce7d.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            60,
+            684,
+            697,
+            714
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A．图2 中的纸带的右端与小车相连B．A到B到和B到C两个过程中小车动能的变化量相等C．若将小车的质量加倍，则小车的加速度一定减为原来的新临",
+        "bbox": [
+            90,
+            746,
+            712,
+            882
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "5 ",
+        "bbox": [
+            492,
+            954,
+            504,
+            965
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "14．地球刚诞生时自转周期约是8小时，因为受到月球潮汐的影响，自转在持续减教育  \n速，现在地球自转周期是24小时。与此同时，在数年、数十年的时间内我由于地球板  \n块的运动、地壳的收缩、海洋、大气等一些复杂因素以及人类活动的影响，地球的自新CN  \n转周期会发生毫秒级别的微小波动。",
+        "bbox": [
+            55,
+            60,
+            937,
+            193
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "科学研究指出，若不考虑月球的影响，在地球的总质量不变的情况下，地球上的所有物质满足 $m _ { 1 } \\omega r _ { 1 } ^ { 2 } + m _ { 2 } \\omega r _ { 2 } ^ { 2 } + \\cdots + m _ { i } \\omega r _ { i } ^ { 2 } { = }$ 常量，其中 $m _ { 1 }$ , $m _ { 2 }$ (d:) :mi表示地球各部分的质量， $r _ { 1 } , ~ r _ { 2 } ^ { \\cdots \\cdots r _ { i } }$ 为地球各部分到地轴的距离， $\\omega$ 为地球自转的角速度，如图所示。",
+        "bbox": [
+            57,
+            208,
+            926,
+            342
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "根据以上信息，结合所学，考判断下列说法正确的是",
+        "bbox": [
+            55,
+            357,
+            581,
+            379
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A．月球潮汐的影响使地球自转的角速度变大  \n东卫  \nB.若地球自转变慢，地球赤道处的重力加速度会变小  \nC．若仅考虑A处的冰川融化，质心下降，荟使地球自转周期变小学全  \nD．若仅考虑B处板块向赤道漂移，会使地球自转周期变小",
+        "bbox": [
+            53,
+            394,
+            726,
+            529
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/573e5672465afd980639d9e1d6e037dcdd88c1b9b5915f6d882deebebfe51c35.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            719,
+            313,
+            907,
+            450
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            442,
+            556,
+            556,
+            580
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "本部分共58分",
+        "text_level": 1,
+        "bbox": [
+            58,
+            599,
+            215,
+            619
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "15．（9分）某同学通过实验测量一个电阻的阻值。",
+        "bbox": [
+            57,
+            634,
+            568,
+            656
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）他先用多用电表对该电阻进行了初步测量。他用电阻 $\\times 1$ 挡进行测量，指针位置如图1所示，则该电阻的阻值约为_ 2 新东京（2）在（1）的基础上，他想用电压表和电流表更精确的测量这个电阻的阻值。",
+        "bbox": [
+            58,
+            671,
+            616,
+            770
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/bf6cea139edbf368661ccabda0bf5f41fc24f4cf669ac06c406dd8e7db59d87e.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            648,
+            649,
+            917,
+            744
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            65,
+            783,
+            872,
+            806
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "他找来如下器材：",
+        "bbox": [
+            57,
+            821,
+            235,
+            841
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "电流表：量程 $0 { \\sim } 0 . 6 A$ ，内阻约0.1Ω；   \n电压表：量程 $0 { \\sim } 3 V$ ，内阻约3kΩ; ",
+        "bbox": [
+            57,
+            858,
+            426,
+            916
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "6 ",
+        "bbox": [
+            492,
+            954,
+            504,
+            965
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "滑动变阻器：最大阻值15.Ω，额定电流1.0A；",
+        "bbox": [
+            55,
+            60,
+            512,
+            83
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "电源：电动势3V，内阻约为0.52；",
+        "bbox": [
+            58,
+            98,
+            405,
+            118
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "开关一个，导线若干。",
+        "bbox": [
+            57,
+            135,
+            285,
+            155
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "为了减小实验误差，电流表和电压表的连接方法应该选用图2 中的 （选填“甲”或“乙”），采用这种方式的测量结果与真实值相比偏“小”)。如育 氏方",
+        "bbox": [
+            58,
+            172,
+            924,
+            266
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/ee23cc3258d55fbaec8c6a4f4cdc337e56dfa671d97860b092271ed10847ddc0.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            285,
+            285,
+            699,
+            361
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "他在相关实验手册中，看到图3 所示的两种滑动变阻器的连接方式，他选择了其中一种，经过实验他得到下表中的数据。",
+        "bbox": [
+            50,
+            394,
+            934,
+            453
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/0f37d8d089fdae481267f28b74a06eba9bc8b5d8a1ec3a2ce8a97a11f756f0f8.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            280,
+            456,
+            715,
+            581
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "table",
+        "img_path": "images/980704364223f95d9441fefa0353c3d187a4ffcba8577a3286899a5535821504.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>电压U/V</td><td rowspan=1 colspan=1>0.10</td><td rowspan=1 colspan=1>0.40</td><td rowspan=1 colspan=1>0.60</td><td rowspan=1 colspan=1>1.00</td><td rowspan=1 colspan=1>1.20</td><td rowspan=1 colspan=1>1.50</td><td rowspan=1 colspan=1>1.70</td><td rowspan=1 colspan=1>2.00</td></tr><tr><td rowspan=1 colspan=1>电流I/A</td><td rowspan=1 colspan=1>0.02</td><td rowspan=1 colspan=1>0.08</td><td rowspan=1 colspan=1>0.12</td><td rowspan=1 colspan=1>0.19</td><td rowspan=1 colspan=1>0.25</td><td rowspan=1 colspan=1>0.31</td><td rowspan=1 colspan=1>0.34</td><td rowspan=1 colspan=1>0.40</td></tr></table>",
+        "bbox": [
+            68,
+            656,
+            929,
+            714
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "由数据可知，他选择的滑动变阻器的连接方式是图3中的 （选填“甲”或“乙”)。你的判断依据是",
+        "bbox": [
+            60,
+            727,
+            892,
+            788
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "7 ",
+        "bbox": [
+            494,
+            953,
+            504,
+            965
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "16．（9分）",
+        "bbox": [
+            58,
+            61,
+            193,
+            82
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "用如图所示的装置，来完成“验证动量守恒定律”的实验。实验中使用的小球1和2半径相等，用天平测得质量分别为 $m _ { 1 }$ 、 $m _ { 2 }$ ，且 $m _ { 1 } > m _ { 2 }$ 。在木板上铺一张白纸，白纸上面铺放复写纸，记下重锤线所指的位置0。先不放小球2，使小球1从斜槽上某一点S由静止滚下，落到水平地面P点。再把小球2 静置于斜槽轨道末端，让小球1 仍从S处由静止滚下，小球1 和小球2碰撞后分別落在复写纸上，在白纸上留下各自落点的痕迹。",
+        "bbox": [
+            57,
+            97,
+            645,
+            268
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/045d1f510061add80535d14f2610cb5f09c22d363bdbe5747650971e2f2cdfb5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            657,
+            102,
+            934,
+            254
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            284,
+            937,
+            343
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（1）实验中，直接测定小球碰撞前后的速度是不容易的，可以通过测量小球做平抛运动的射程来解决这个问题。确定碰撞前后落点的位置 $P$ 、M、N，用刻度尺测量出水陈东平射程OP、OM、ON。",
+        "bbox": [
+            57,
+            357,
+            936,
+            453
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 本实验必须满足的条件是",
+        "bbox": [
+            57,
+            474,
+            477,
+            497
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A．斜槽轨道必须是光滑的 B．斜槽轨道末端必须是水平的 C．小球1每次必须从同一高度由静止释放 ",
+        "bbox": [
+            90,
+            517,
+            524,
+            626
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 若两球相碰前后的动量守恒，其表达式可表示为：$\\textcircled{3}$ ",
+        "bbox": [
+            55,
+            646,
+            932,
+            744
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（2）在上述实验中换用不同材质的小球，其它条件不变，可以改变小球的落点位置。下面三幅图中，可能正确的落点分布是 学全】",
+        "bbox": [
+            57,
+            758,
+            902,
+            819
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/f86c55a5656704598299e77e3c95e5c787ab2e80eb173b95886d213630c05d17.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            119,
+            834,
+            880,
+            927
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "8 ",
+        "bbox": [
+            492,
+            954,
+            505,
+            965
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "17.（9分）",
+        "bbox": [
+            58,
+            61,
+            181,
+            82
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "如图所示，垂直于纸面的匀强磁场磁感应强度为B。纸面内有一正方形均匀金属线框abcd，其边长为L，总电阻为R，ab边与磁场边界平行。线框在向右拉力作用下以速度新店v匀速进入磁场。从ab边刚进入磁场直至cd边刚要进入磁场的过程中，求：",
+        "bbox": [
+            55,
+            97,
+            944,
+            195
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1）金属线框中的感应电流I的大小和方向；",
+        "bbox": [
+            67,
+            209,
+            517,
+            230
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）金属线框产生的焦耳热 $Q$ ;",
+        "bbox": [
+            70,
+            247,
+            381,
+            268
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）安培力的冲量大小I安°",
+        "bbox": [
+            72,
+            281,
+            346,
+            305
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "× × × × × ×   \nd, ai B ×v× × × × × !× × × × × ×   \nC bi :× × × × × × ",
+        "bbox": [
+            653,
+            216,
+            926,
+            318
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            608,
+            49
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "9 ",
+        "bbox": [
+            492,
+            954,
+            504,
+            964
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "18.（9分）",
+        "bbox": [
+            58,
+            61,
+            186,
+            82
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "雪车是冬奥会的比赛项目之一，风驰电掣般的高速行驶是雪车的最大看点之一。北京  \n2022 年冬奥会雪车项目的比赛将在延庆赛区的国家雪车雪橇中心进行。学车比赛所用新IGFCN  \n赛道长1.5km左右，落差在 $1 0 0 \\mathrm { m }$ 至 $1 5 0 \\mathrm { m }$ 之间。比赛可以分为两个过程：过程1 中运动  \n员手推雪车沿斜向下的赛道奔跑获得初始速度，如图 1 所示；过程2 中运动员跳入车中小  \n体内，呈坐姿在弯曲的赛道上无动力滑行，如图2 所示。 新东方",
+        "bbox": [
+            55,
+            97,
+            946,
+            268
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/b71e224efcf6e54188c13c169b4510582114d507950dbf4e6c8397b9958e321c.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            99,
+            285,
+            379,
+            417
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/fcd71c036f699f1904d749341b80b37c836a9801222f9019e2a8783e44ffdc1a.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            405,
+            286,
+            726,
+            417
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/236d053f48b1d9dbbf6a53f7348490d327f9e4c86c8592ea94202e2e6cf4bc28.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            756,
+            300,
+            900,
+            372
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "设雪车的质量为 $m _ { 1 }$ ，运动员的总质量为 $m _ { 2 }$ $g$ 摩擦。",
+        "bbox": [
+            57,
+            450,
+            942,
+            508
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）过程1中运动员推车奔跑使雪车获得速度 $v _ { 0 }$ ，这一过程中赛道的落差为 $h$ ，求这一过程中运动员对雪车做的功W。 育",
+        "bbox": [
+            60,
+            524,
+            942,
+            583
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（2）过程2 中为了让运动员乘坐雪车能高速且安全地通过弯道，弯道处的赛道均向内侧倾斜。若雪车以速度v通过半径为r的一小段弯道，弯道落差可忽略。建立图 3 所示的模型，将运动员和雪车整体看作质点，求在弯道处赛道对雪车的支持力 $F _ { N }$ 的大小。",
+        "bbox": [
+            55,
+            599,
+            942,
+            696
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "10 ",
+        "bbox": [
+            490,
+            954,
+            509,
+            965
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "19.（10分）",
+        "bbox": [
+            58,
+            61,
+            198,
+            82
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "在研究物理学问题时，为了更好的揭示和理解物理现象背后的规律，我们需要对研究对象进行一定的概括和抽象，抓住主要矛盾、忽略次要因素，建构物理模型。谐振子模型是物理学中在研究振动问题时所涉及的一个重要模型。",
+        "bbox": [
+            55,
+            97,
+            942,
+            195
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）如图1 所示，在光滑水平面上两个物块A与 $B$ 由弹簧连接（弹簧与A、B不分开）+构成一个谐振子。初始时弹簧被压缩，同时释放A、 $B$ ，此后A的v=t图像如图 2 所示（规定向右为正方向）。己知 $m _ { A } = 0 . 1 \\mathrm { k g }$ , $m _ { B } = 0 . 2 \\mathrm { k g }$ ，弹簧质量不计。",
+        "bbox": [
+            57,
+            209,
+            939,
+            306
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "a．在图2中画出B物块的 $v - t$ 图像；",
+        "bbox": [
+            55,
+            322,
+            433,
+            342
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "b．求初始时弹簧的弹性势能 $E _ { p }$ ",
+        "bbox": [
+            57,
+            357,
+            393,
+            379
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/e6b6e080e540805454703f374db153011c2dcdf885aa12d763d5807cd35d33b3.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            198,
+            435,
+            389,
+            470
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/e65ac953382bb05bf173a3ebfe8749cb87a975423b65bade9c41c8774fef648b.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            529,
+            386,
+            801,
+            523
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（2）双原子分子中两原子在其平衡位置附近振动时，这云系统可近似看作谐振子，其运动规律与（1）的情境相似。己知，两原子之间的势能 $E _ { p }$ 随距离 $r$ 变化的规律如图4 所示，在 $r = r _ { 0 }$ 点附近 $E _ { p }$ 随 $r$ 变化的规律可近似写作 $\\begin{array} { r } { E _ { p } = E _ { p 0 } + \\frac { k } { 2 } ( r - r _ { 0 } ) ^ { 2 } } \\end{array}$ ，式中 $E _ { p 0 }$ 和 $k$ 均为常量。假设原子A固定不动，原子B振动的范围为 $r _ { 0 } - a \\le r \\le r _ { 0 } + a$ 改其中 $a$ 远小于全$r _ { 0 }$ ，请画出原子 $B$ 在上述区间振动过程中受力随距离 $r$ 变化的图线，井求出振动过程中这个双原子系统的动能的最大值。 新东京",
+        "bbox": [
+            53,
+            561,
+            946,
+            770
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/04c651c9ce34bbe5fdd81ce3ad71cb3179ca0ceb875f81cd3b5e673acf9b29cb.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            188,
+            813,
+            443,
+            859
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/5014f4bfabdae5314ec1628e6bf5e64b29ceba875e94d10a9041017396145f84.jpg",
+        "image_caption": [
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            522,
+            783,
+            805,
+            922
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "11 ",
+        "bbox": [
+            490,
+            954,
+            507,
+            965
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "20.（12分）",
+        "bbox": [
+            57,
+            61,
+            198,
+            82
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "利用霍尔效应制作的霍尔元件以及传感器，广泛应用于测量和自动控制等领域。",
+        "bbox": [
+            58,
+            97,
+            872,
+            120
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "1）如图1，将一半导体薄片垂直置于磁场B中，在薄片的两个侧面a、 $b$ 间通以电流I时，另外两侧c、 $f$ 间产生电势差，这一现象称为霍尔效应。其原因是薄片中能够自由移动的电荷受洛伦兹力的作用向一侧偏转和积累，于是在c、 $f$ 间产生霍尔电压 $U _ { H }$ 。",
+        "bbox": [
+            57,
+            135,
+            532,
+            268
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/4bde8efe998570e37315074252d48c1308aff4b666c2fd5b9b84f3f773cd2e72.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            547,
+            134,
+            922,
+            244
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            55,
+            284,
+            761,
+            305
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "已知半导体薄片的厚度为d，自由电荷的电荷量为 $q$ ，求薄片內单位体积中的自由电荷数n。 教育 新东方",
+        "bbox": [
+            55,
+            321,
+            942,
+            379
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）利用霍尔元件可以进行微小位移的测量。如图2所东門所示，将两块完全相同的磁体同极相对放置，在两磁体生育间的缝隙中放入图 1 所示的霍尔元件，当霍尔元件处于中间位置时，霍尔电压 $U _ { H }$ 为0，将该点作为位移的零点。当霍尔元件沿着 $x$ 轴方向移动时，则有霍尔电压输出。 -",
+        "bbox": [
+            53,
+            394,
+            613,
+            492
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/40ec1808ef0d409c3906a444f004d7ce2e6ed0e61b462603fa9df7aa0f6709a1.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            625,
+            414,
+            931,
+            469
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            57,
+            506,
+            942,
+            564
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "若该霍尔元件时电子导电的，在霍尔元件中仍通以由a向b的电流，那么如何由输出的霍尔电压判断霍尔元件由中间位置沿着x轴向哪个方向移动？请分析说明。",
+        "bbox": [
+            57,
+            580,
+            942,
+            639
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）自行车测速码表的主要工作传感器也是霍尔传感器。如图 3，霍尔元件固定在自行车前叉一侧，一块强磁铁固定在一根辐条上。当强磁铁经过霍尔元件时，使其产生电压脉冲。已知自行车在平直公路上匀速行驶，车轮与地面间无滑动，车轮边缘到车轴的距离为r。",
+        "bbox": [
+            55,
+            653,
+            944,
+            787
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/b3e3ab49f913157ac4c43443c02eb42ad2b95cb466e557f137fae185128686bd.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            235,
+            799,
+            757,
+            917
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "12 ",
+        "bbox": [
+            490,
+            954,
+            509,
+            965
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "a．若单位时间内霍尔元件检测到 $m$ 个脉冲，求自行车行驶的速度大小v。",
+        "bbox": [
+            53,
+            60,
+            798,
+            83
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "b．图4 中的两幅图哪个可以大致反映自行车正常行驶过程中车轮边缘一点相对地面的中小学运动轨迹？请说明理由。",
+        "bbox": [
+            53,
+            97,
+            942,
+            156
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/8897f4c116280ea05e6d0065157bbca265f6da612fa66f3be708a619b36c632a.jpg",
+        "image_caption": [
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            141,
+            166,
+            855,
+            233
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            608,
+            49
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "13 ",
+        "bbox": [
+            490,
+            954,
+            509,
+            965
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "2021年北京市西城区高三期中物理考试答案",
+        "text_level": 1,
+        "bbox": [
+            238,
+            59,
+            759,
+            83
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            443,
+            111,
+            554,
+            134
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "table",
+        "img_path": "images/2b0ccb9398a264b6f051fc62ae3edd49cb7fcc6b24b1799bc17df8ce4ae30f34.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>新乐5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>A</td></tr><tr><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>中 14</td></tr><tr><td rowspan=1 colspan=1>学全科育</td><td rowspan=1 colspan=1>学全科育C</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>新N</td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            57,
+            143,
+            941,
+            297
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            442,
+            317,
+            554,
+            341
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "15.【答案】（1）5Ω（2） $\\textcircled{1}$ 甲小 $\\textcircled{2}$ 乙 若采用甲图， $\\cdot$ 的电压的最小值约为U-小学全  \n$\\angle B A B = 9 0 ^ { \\circ }$ ；若采用乙图， $R _ { \\times }$ 的电压可以从0开始变化。表中的数据 $\\cdot$ 的最小  \n值是0.10V，所以一定是采用了乙图。",
+        "bbox": [
+            53,
+            355,
+            932,
+            463
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "16．【答案】（1） $\\textcircled{1}$ BC； $\\angle A ^ { 2 } = 9 0 ^ { \\circ }$ ; $\\textcircled{3}$ 小球做平抛运动高度相中小同，所以时间相同，根据 $\\cdot$ ，所以可以用射程代替速度；（2）B。",
+        "bbox": [
+            57,
+            481,
+            922,
+            542
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【解析】（1） $\\cdot$ 小球需要做平抛运动，且每次小球 1 的速度应该相同，故 BC 正确。",
+        "bbox": [
+            62,
+            556,
+            914,
+            577
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 把动量守恒式子中的速度替代成抛出距离，得到 $m _ { 1 } \\cdot O P = m _ { 1 } \\cdot O M + m _ { 2 } \\cdot O N$ 。",
+        "bbox": [
+            65,
+            592,
+            900,
+            615
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "$\\cdot$ 小球做平抛运动高度相同，所以时间相同，根据 $\\boldsymbol { x } = v _ { 0 } t$ ，所以可以用射程代替速「度。 蜥育",
+        "bbox": [
+            57,
+            630,
+            922,
+            687
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（2）根据动量守恒关系，从图中读出各点到 $O$ 点距离，代入式子中检验，满足关系的是Β选项。 新东京",
+        "bbox": [
+            58,
+            703,
+            939,
+            762
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "17．【答案】（1） $\\cdot$ 逆时针方向； $\\cdot$ ${ \\frac { B ^ { 2 } L ^ { 3 } } { R } } { \\mathrm { , } }$ (id:)",
+        "bbox": [
+            57,
+            775,
+            648,
+            807
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【解析】（1）根据右手定则，线框电流方向为逆时针方向，育  \nab边切割磁感线产生电动势",
+        "bbox": [
+            58,
+            815,
+            658,
+            875
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4468135d2dbd2309d091e17cb8401b052af26d6ba4d2c7a297bf5d111f6a4b18.jpg",
+        "text": "$$\nE = B L v\n$$",
+        "text_format": "latex",
+        "bbox": [
+            452,
+            891,
+            546,
+            910
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "代入闭合电路欧姆定律得 ",
+        "bbox": [
+            58,
+            927,
+            321,
+            947
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            608,
+            49
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "14 ",
+        "bbox": [
+            490,
+            954,
+            509,
+            965
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/86e6d55baa718aecb68991aed83f674117fa08ddf35b43fd6d2441c5612a7d18.jpg",
+        "text": "$$\nI = { \\frac { E } { R } } = { \\frac { B L v } { R } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            428,
+            58,
+            569,
+            103
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（2）运动时间",
+        "bbox": [
+            68,
+            117,
+            215,
+            136
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6cb4287a9ed9b64056ffb147d1e82071178d5a38c4d2baed19ead9a3aebaa22d.jpg",
+        "text": "$$\nt = { \\frac { L } { v } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            470,
+            152,
+            534,
+            195
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "代入焦耳定律得",
+        "bbox": [
+            58,
+            209,
+            226,
+            229
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/09509278446ee4f81bd117493d541257c706d5284317d6953d9f4c30485fdaa9.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            405,
+            246,
+            598,
+            288
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（3）安培力",
+        "bbox": [
+            68,
+            303,
+            191,
+            322
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/65988751a5baa1265f4fb77518d182891b263db7726e65c2474e71872828df74.jpg",
+        "text": "$$\nF = B I L = { \\frac { B ^ { 2 } L ^ { 2 } v } { R } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            338,
+            593,
+            381
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "代入冲量定义式得",
+        "bbox": [
+            58,
+            395,
+            250,
+            416
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "18.【答案】(1) ${ \\scriptstyle { \\frac { 1 } { 2 } } } m _ { 1 } v _ { 0 } ^ { 2 } - m _ { 1 } g h$ ",
+        "bbox": [
+            55,
+            494,
+            672,
+            527
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2f82afad064c90af908bae45e5af98ad84ea74ba695fcf208825c4568c8d15b2.jpg",
+        "text": "$$\n\\begin{array} { c } { { I _ { _ { ☉ } } = F t = \\displaystyle { \\frac { B ^ { 2 } L ^ { 3 } } { R } } } } \\\\ { { { } } } \\\\ { { m _ { 1 } g h ; ~ ( 2 ) ~ ( m _ { 1 } + m _ { 2 } ) \\displaystyle { \\sqrt { g ^ { 2 } + \\frac { v ^ { 4 } } { r ^ { 2 } } } } { \\circ } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            332,
+            430,
+            672,
+            532
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【解析】（1）运动员推车奔跑过程中对雪车用动能定理",
+        "bbox": [
+            63,
+            543,
+            628,
+            564
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b2aa1eee539db5bfde5dbf178556dc0df793fe6bdcd190c114bc52f7c8abf490.jpg",
+        "text": "$$\n\\sin \\frac { \\sqrt { 3 } } { 2 } = \\frac { \\sqrt { 3 } } { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            389,
+            579,
+            610,
+            621
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            57,
+            637,
+            107,
+            656
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/95b94002aacd3e78e34243705725b62c22fa78a018bad76677a958a0a77873d6.jpg",
+        "text": "$$\nW = \\frac { 1 } { 2 } m _ { 1 } v _ { 0 } ^ { 2 } - m _ { 1 } g h\n$$",
+        "text_format": "latex",
+        "bbox": [
+            391,
+            674,
+            608,
+            714
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（2）根据牛顿第二定律，转弯过程中运动员和雪车需要的向心力",
+        "bbox": [
+            63,
+            728,
+            734,
+            750
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0bb4257f1091fe4578ea394fc8e6e626d09a3edd2dca5ada8b821017dee69ca6.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            396,
+            765,
+            606,
+            808
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            34,
+            608,
+            49
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "15 ",
+        "bbox": [
+            490,
+            954,
+            509,
+            965
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "对运动员和雪车做受力分析，如图所示",
+        "bbox": [
+            57,
+            61,
+            462,
+            82
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "根据平行四边形定则可知",
+        "bbox": [
+            58,
+            98,
+            321,
+            118
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/15f944147955867484950574a26596ebfa903dba3ab517e3a452d2b50468bb56.jpg",
+        "text": "$$\nF _ { N } ^ { 2 } = ( m _ { 1 } + m _ { 2 } ) ^ { 2 } g ^ { 2 } + F _ { _ \\mathrm { | \\mathrm { H } } } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            240,
+            131,
+            504,
+            160
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "代入解得",
+        "bbox": [
+            58,
+            173,
+            156,
+            192
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5b78518be4190f5f19164228ac3dc0c7dff5c362b8ec7b8036cb4f58bddb86c3.jpg",
+        "text": "$$\nF _ { N } = ( m _ { 1 } + m _ { 2 } ) \\sqrt { g ^ { 2 } + \\frac { v ^ { 4 } } { r ^ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            238,
+            209,
+            510,
+            271
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "19.兰【答案】（1）a．图见解析；b．0.3J；（2） $\\cdot$ ",
+        "bbox": [
+            55,
+            278,
+            596,
+            304
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "【解析】（1）a．如图所示：",
+        "bbox": [
+            67,
+            323,
+            341,
+            343
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/e11a3a4835a669df3227e97658f9d36bd9a3fe66abbb8a05d77bd3604597758e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            351,
+            349,
+            645,
+            497
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "b．由图像可知，当 $u = 5 ^ { \\circ }$ 时，弹簧恢复到原长。",
+        "bbox": [
+            55,
+            508,
+            610,
+            530
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "根据动量守恒定律",
+        "bbox": [
+            58,
+            545,
+            250,
+            565
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "可得",
+        "bbox": [
+            58,
+            620,
+            107,
+            639
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6ed732f2e5a374e6a3767e8a8d036fbeb4ea5989c8bde07a6dbcd483374d5ee1.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            657,
+            559,
+            680
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "根据机械能守恒定律解得",
+        "bbox": [
+            58,
+            694,
+            321,
+            714
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0619f90e8d13e63e40719edf7c3ba9d86a753c4734fda7733e3574bfebd4a4ad.jpg",
+        "text": "$$\n= \\sqrt [ 5 ] { \\frac { 5 } { 6 } + 1 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            730,
+            653,
+            772
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（2）原子B振动过程中受力随距离变化的图线如图所示：",
+        "bbox": [
+            68,
+            787,
+            638,
+            808
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/2666ac889d25eee47214b391c2833c16e210f4100bfa44862f3622234c65fafe.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            704,
+            90,
+            889,
+            216
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            608,
+            49
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "16 ",
+        "bbox": [
+            490,
+            954,
+            509,
+            965
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/0c612e1da0628725f02ac5f286e9cb16ad186d1508463439c181331da284449a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            374,
+            58,
+            626,
+            211
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "由题可知，原子B处于 $\\cdot$ 处时，系统的动能为最大值 $E _ { k 1 }$ ，系统的势能为最小值 $\\cdot$ ",
+        "bbox": [
+            63,
+            227,
+            939,
+            249
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f014f608d8231780759fc59c27b49631227e9f9d346aeada68acf851e1e70224.jpg",
+        "text": "$$\nE _ { p 1 } = E _ { p 0 } + \\frac { k } { 2 } ( r _ { 1 } - r _ { 2 } ) ^ { 2 } = E _ { p 0 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            341,
+            263,
+            655,
+            306
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "原子B处于 $\\_$ 处时，系统的动能为0，系统的势能为最大值 $E _ { p 2 }$ ",
+        "bbox": [
+            55,
+            319,
+            774,
+            343
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7a1d929f4f2cb1f13c414df2ba99588810eb5ae2554dc5855f5c09b661cc9c07.jpg",
+        "text": "$$\nE _ { p 2 } = E _ { p 0 } + { \\frac { k } { 2 } } ( r _ { 2 } - r _ { 0 } ) ^ { 2 } = E _ { p 0 } + { \\frac { 1 } { 2 } } k a ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            356,
+            697,
+            399
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "根据能量守恒定律可得",
+        "bbox": [
+            60,
+            413,
+            297,
+            434
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/692fe917d0b2ee94ef8c70507e5ea3785c6e553d4fe52839d20cf71949ff1a5c.jpg",
+        "text": "$$\nE _ { p 1 } + E _ { k 1 } = E _ { p 2 } + 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            394,
+            451,
+            605,
+            474
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            57,
+            488,
+            109,
+            508
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d55428a0b264e3714beb0558b865597d4cbef29294d0f0bff3fbe0f58d09a6ea.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            525,
+            561,
+            565
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "20．【答案】（1) $\\frac { B I } { q d U _ { H } } ;$ （2）见解析；（3）a．2πmr；b.孝甲，理由见解析。",
+        "bbox": [
+            53,
+            573,
+            825,
+            605
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【解析】（1）设半导体薄片的c、 $\\scriptstyle ,$ 两侧面间距为L。",
+        "bbox": [
+            63,
+            614,
+            583,
+            634
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "当电场力与洛伦兹力平衡时",
+        "bbox": [
+            60,
+            655,
+            344,
+            675
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ca19a2596e847559f6cf8516da6592c74ce8424ecd8d3617e37040b2c4c54796.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            433,
+            690,
+            561,
+            733
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            57,
+            749,
+            107,
+            766
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f5675e8114604058c0d4dfcc6edc6f99f50f39e7a13bffdba0bd088ba805e315.jpg",
+        "text": "$$\nU _ { H } = B L v\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            785,
+            552,
+            807
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "由电流定义式",
+        "bbox": [
+            58,
+            821,
+            201,
+            841
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/928d33420634917fa0e4da9399c727decdc00a171633bdaa29c2da0a676aa49b.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            349,
+            858,
+            652,
+            900
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "联立解得",
+        "bbox": [
+            57,
+            915,
+            154,
+            934
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "17 ",
+        "bbox": [
+            490,
+            954,
+            507,
+            965
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4cc80621c020b3b72023a82c2da989fd08451dbbd300b97dbb00f374861e4e9a.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            443,
+            55,
+            556,
+            104
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "（2）由题意可知，两块磁体的中间位置合磁场的磁感应强度为0，中间位置右侧的区域合磁场的方向向左，中间位置左侧的区域合磁场的方向向右。当霍尔元件处于中间位置右侧，且通有由a向b方向的电流时，根据左手定则可判断，自由电子受洛伦兹力的方向指向f一侧，因此f侧积累负电荷， $\\cdot$ 侧积累正电荷，c侧电势高；当霍尔元件处于中间位置左侧，情况则刚好相反， $f$ 侧电势高。 新乐心因此，若输出的霍尔电压显示c侧电势高，说明霍尔元件向x轴正方向移动；若f侧电势高，说明霍尔元件向x轴负方向移动。",
+        "bbox": [
+            55,
+            115,
+            946,
+            361
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "（3）a．单位时间内检测到m个脉冲，则车轮转动的角速度",
+        "bbox": [
+            68,
+            376,
+            673,
+            398
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/31f759ec36b4df7468b7bc6b64302e5323388ecacea4c282c35242efa0e95f18.jpg",
+        "text": "$$\n\\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            414,
+            549,
+            435
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "线速度",
+        "text_level": 1,
+        "bbox": [
+            57,
+            451,
+            131,
+            470
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "b．甲图可以反映自行车正常行驶过程中车轮边缘一点相对地面的运动轨迹。",
+        "bbox": [
+            55,
+            524,
+            838,
+            545
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "在自行车正常行驶时，车轮边缘上的一点同时参与两个运动，一是以速度υ和自行车一起向前做直线运动，二是以线速度v绕车轴做圆周运动，因此车轮边缘上一点运动到最高点时相对地面的速度最大毫大小为2v，运动到最低点时相对地面的速度最小，为0。甲图中的轨迹形状为摆线，符合上述特点。而乙图中的轨迹的最低点的速度方向指向自行车行驶的反方向，不符合实际。 中小学全\\*",
+        "bbox": [
+            57,
+            562,
+            946,
+            732
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "北京新东方中小学全科教育出品",
+        "bbox": [
+            391,
+            35,
+            606,
+            49
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "18 ",
+        "bbox": [
+            490,
+            954,
+            509,
+            965
+        ],
+        "page_idx": 17
+    }
+]
