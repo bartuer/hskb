@@ -1,0 +1,266 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "研究发现，叶能够感受日照时间长短，使植株在特定季节开花。为探究日照时间长短影响开花的机制，科研人员用拟南芥进行了系列实优能对验。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "帕金森综合征（PD）是中老年人常见的中枢神经系统疾病。早发性PD优能仪件与遗传因素关系密切，一般发病年龄≤45岁"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "生物通过长期自然选择，形成的周期性生理节奏称为生物钟，Rubisco是光合作用过程中的一种关键酶，Rubisco活化酶（RCA）可以调节Rubisco活性。科研人员研究了水稻叶片中RCA基因在不同光-暗体系中的表达情况。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$^ { 1 , }$ 下列关于高中生物实验的表述，正确的是",
+   "choices": [
+    "$A _ { * }$ 鉴定还原糖与蛋白质所用试剂及操作相同",
+    "B.可以用平板划线法测定土壤中微生物数量",
+    "$\\mathbb { C } .$ 光合色素分离和花生子叶中脂肪鉴定均需显微观察",
+    "$\\mathbb { D } ,$ 测定亚硝酸盐含量需配制标准溶液显色后进行比色"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.叶绿体内绝大多数蛋白质由核基因编码，少数由叶绿体基因编码，其合成、加工与转运过程如右图所示。下列说法错误的是\n\n![](images/7b1b8ea4f4ef40885e42623b80175e22f9fc1a6ca2671f70fca6b6dbe966d47c.jpg)\n叶绿体基质",
+   "choices": [
+    "$\\mathrm { A } ,$ 甲、乙蛋白通过类似胞吞过程从细胞质进入叶绿体",
+    "B.甲蛋白可能和碳（暗）反应有关，乙蛋白可能和光反应有关",
+    "$\\mathrm { { C } . }$ 类囊体蛋白质由细胞质和叶绿体中的核糖体合成 优能中学教育",
+    "D.运至叶绿体不同部位的甲、乙蛋白都需经过加工"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.某研究小组观察运动对糖尿病大鼠部分生理指标的影响。糖尿病大鼠经过 $6 ^ { \\circ } 7$ 周运动训练后，测得数据如下。下列分析错误的是\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>样本数量（只）</td><td rowspan=1 colspan=1>体重增加(g/d)</td><td rowspan=1 colspan=1>血糖（mmo1/1.)</td><td rowspan=1 colspan=1>血胰岛素（Mu/L.)</td><td rowspan=1 colspan=1>骨骆肌细胞膜上胰岛素受体数量相对值</td></tr><tr><td rowspan=1 colspan=1>正常组</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>2.63</td><td rowspan=1 colspan=1>6.80</td><td rowspan=1 colspan=1>19.02</td><td rowspan=1 colspan=1>77.80</td></tr><tr><td rowspan=1 colspan=1>糖尿病非运动组</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>0.19</td><td rowspan=1 colspan=1>36.95</td><td rowspan=1 colspan=1>8.19</td><td rowspan=1 colspan=1>87.40</td></tr><tr><td rowspan=1 colspan=1>糖尿病运动组</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>0.78</td><td rowspan=1 colspan=1>26.35</td><td rowspan=1 colspan=1>9.49</td><td rowspan=1 colspan=1>9.60</td></tr></table>",
+   "choices": [
+    "A.患糖尿病可导致大鼠生长缓慢",
+    "运动训练能促进糖尿病大鼠生长 优能中学教育正常组相比，糖尿病非运动组大鼠吸收利用转化葡萄糖效率高",
+    "$\\mathbb { C } .$ 糖尿病非运动组鼠胰岛素受体数量增加与胰岛素含量降低有关",
+    "$\\mathbb { D } _ { * }$ 运动训练能促进糖尿病大鼠胰岛素的分泌，并显著降低血糖浓东方优播度"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$^ 4 \\cdot$ 被捕食者在开始逃逸之前，容许捕食者靠近到一定距离，称为“逃逸开始距离”（简称FID)。无铠甲及背刺的米诺鱼和长有铠甲及背刺的粘背鱼生活在同一区域。利用这两种小型鱼与其共同天敌黑鲈鱼在水族箱中进行实验，结果如下图，据此实验结果推测合理的是优能1对\n\n100米诺鱼（无甲、无肾期） 100粘育鱼(有饱甲、有育期）\n。 0 单数个体□三个个体组成的群体\n(cm)25 。 □0□ (cm)2503 体k(cm)\\$ A 5 6体长(cm)",
+   "choices": [
+    "A.群体活动的米诺鱼比单独活动时推迟了对捕食者的反应",
+    "(id: $\\mathrm { B } ,$ 粘背鱼体长以及是否进行群体活动与FID明显的关系",
+    "$\\mathrm { c . }$ 粘背鱼体长与FID有关，说明其体长越大运动能力越差",
+    "$\\mathbb { D } _ { * }$ 粘背鱼的FID相对较，与其有铠甲和背刺有一定差系1"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.为研究与植物生长相关的基因及其作用，科学家获得了基因 $\\mathrm { A } ,$ B、C失活的多种突变体，电泳分析各植株中蛋白m和蛋白 $\\mathbf { n }$ 的表达情况，结果如下图。据图分析错误的是\n\n![](images/5db231c777655fa12db3ff139b7c84c19632728d450a8aa9b5a9a589fa1dd704.jpg)",
+   "choices": [
+    "A.基因B和C分别控制蛋白m和n的合成",
+    "B.蛋白m和蛋白n对植株生长起抑制作用",
+    "C.基因C比基因B对植株生长的抑制更强",
+    "$\\mathbb { D } ,$ 基因A可能促进蛋白m和蛋白n的降解"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）太阳光照不仅为植物的同化作用提供 ，并且作为丘调节植物开花等生理过程。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "能量；信号",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）拟南芥有早开花和晚开花两个品种，利用这两个品种进行嫁接实验，并给予适合早开花品种拟南芥开花的光照条件，统计接穗从嫁接至开花所用时间。研究过程和结果如图1。\n\n![](images/381659cdd839324541a6ba6be0733accefd2b853683eb0d16075db040bee2e22.jpg)\n图1\n\n苯实验的实验处理包括 。根据实验结果推测，叶片感受适宜光刺激后，可能产生某种物质一“开花素”运输至茎顶端，开花，且作用效果与 有关。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "砧木上摘除（或保留）不同数目的叶片，将不同品种（早花、晚花）接穗嫁接到不同品种（早花、晚花）砧木上；促进：“开花素”含量（保留叶片数量）",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）已知mRNA可以通过输导组织长距离运输。研究发现，受适宜光照处理的叶片中constans（CO）基因mRNA含量升高。利用拟南芥进行如图2实验。\n\n![](images/b3a6fa02859b78eeb330d66efa9da67eaeef1072a40a093677a5ff50d106c629.jpg)\n图2\n\n![](images/5d407223b3ec03d45ea430425bfa73f8b66917b41de548d00943ee65576a367d.jpg)\n图3\n\n与非嫁接的C0突变休相比，接穗的开花时间平均提前24.天，说明开花，给合图3)",
+   "choices": [],
+   "passage": "p1",
+   "answer": "促进；不是",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4是种由热激处理启动的基因启动子。研究者将HSP+FT融合基因导入到拟南芥。仅热处理叶片后，检测叶片和茎顶端细胞转录产物mRNA，结果如图4。转入HSP+FT的植\n\n![](images/be192ad7ace3bb3909cc55c207c06174b7456db6de172d5fb716697eb00722d7.jpg)\n图4\n\n株提前三周开花。由此推测，FT影响开花的机制是， $\\mathrm { \\Delta C 0 }$ 选择两种植株，证明该推测。请简述你的实验设计思路及预期结果。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "FT基因在叶片中转录出mRNA，运输到茎顶端，促进开花（5）将C0突交体与野生型拟南芥给子适宜光照处理，检测叶片（茎顶端）中FT-mRNA的含量，预期结果：CO突变体的FT-mRNA含量低于野生型拟南芥，延迟开花优能对或不开花。",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图1为某早发性PD家系图。据图可以初步判断此病的遗传方式为方 。\n\n![](images/1c87693daf424cfd17d4809c1021b4e5811fb215ae30658beb01967ed55a9eba.jpg)\n图1\n\n![](images/9c76fee978b64ab67df923b8426eef83eff25918c37c3696be03ad2cdc31d366.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "常染色体隐性遗传病",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）已知Parkin基因编码Parkin蛋白，该基因有12个外显子（基因中可以表达的部分)，结构如图2所示。对上述家庭六黛求贡解NA测序分析发现，患者Parkin基因的外显等荐在序列异常，基因相koolear关区域用MwoⅠ酶处理局韩泳结果如图3（bp表示碱基对）。\n\n$\\textcircled{1}$ I和n电泳显示三个条带的片段长度分别为272bp，181bp，97bp，结果说明，与正常人相比，患者的Parkin基因的外显子7序列异常的具体改变为 ,从而导致 出现图3所示结果。\n\n![](images/174e20ba815f4a9c163acda3c031e5f5d7b70eb8d1ef9a684967b04fbf13325d.jpg)\n图3\n\n$\\textcircled{2}$ 据电泳图分析可知患者的Parkin基因组成为 （填“纯合”或“杂合”状态，其致病基因来自 ，该电泳结果不能将 $\\prod _ { z }$ 和 $\\textrm { I I } _ { 1 }$ 患病的遗传基础解释清楚。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 缺失6个碱基对（碱基对缺失）MwoⅠ酶切位点消失（无法被MwoI酶切）\n\n②杂合 1",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）研究者推测该家系的Parkin基因可能还存在其它外显子的改变，利用荧光定量PCR技术进行进一步的分析。在相同的PCR条件下，设计4对荧光引物，同时扩\n\n$\\textcircled{1}$ 结果显示，患者细胞中外显子4的含量为本人其他外显子的一半，说明患者Parkin基因的外显子 $4$ 有 $1 / 2$ 是突变的，此变异来自于亲代中的$\\textcircled{2}$ 外显 $^ { 7 }$ 的序列改变在此项检\n\n![](images/f8cc9a9d0f7c3d21f2dc1e74f342d641d637890f3743e4e9b3acd3baed3a9758.jpg)\n\n测中并没有显现，试分机原团 0$\\textcircled{3}$ 请合图1、3、4结果，解释 $\\mathrm { I I _ { 2 } }$ 患病的原因：",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 11\n\n$\\textcircled{2}$ 碱基密列的改变不在引物结合区（碱基序列改变不影响引物与模板的结合和PCR扩增过程）\n\n$\\textcircled{3}$ 患者个Parkin基因外显子7碱基对缺失（突变），另个Parkin基医外显子4突变",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(4)研究发现一些早发性PD患者的Parkin基因外显子11的某位点G被T替换，为研究该突变与早发性PD的发生是否有关，请写出调查研究思路： 。若调查结果为_ ,则表明该突变与早发性 $\\mathrm { P D }$ 的发生有关。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "早发PD患者外显子11条变的频率显著高于正常人群",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）Rubisco 催化 $\\mathrm { C 0 } _ { \\circ }$ 与 $\\mathrm { C _ { 5 } }$ 结合生成 ，该产物被光反应产生的 还原形成糖。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$C _ { 3 }$ （三碳化合物），[H]/NADPH（多答ATP不扣分）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)将生长在每天12h自然光照条件下的 $5$ 叶期水稻随机分成三组，实验组1连续黑暗处理两个昼夜（48小时）：实验组2连续光照处理两个昼夜；对照组的处理为： 。\n\n从开始处理每隔3h取样一次，24h后每4h取样一次共取优能对个时间点。定时剪取展开叶月液氮速冻， $8 0 ^ { \\circ } C$ 低温保新乐存，提取总RNA和酶蛋白备用",
+   "choices": [],
+   "passage": "p3",
+   "answer": "12h光照/12h黑暗处理两个昼夜（自然光照条件下处理两个昼优能夜新示方",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）运用分于杂交测定RCA的mRNA含量，结果如图1。\n\n![](images/55de064718a34b7e484dda74f651967f4eea4cf313fca8867a25b38453c80ee8.jpg)\n对照组\n\n![](images/47d5b90db653800f3ba14e1fe9042a3e8cd09ea6092c6290b895b36a16b388b7.jpg)\n图1\n\n![](images/40cf59129872f9c03c78e5f9f4726be7b553fe94505eea3ad0aa4744abdcf941.jpg)\n实验组2\n\n$\\textcircled{1}$ 杂交条带的深浅代表 。\n\n东方优播\n\n$\\textcircled{2}$ 实验结果显示：在三种处理下，RCA的RVA含量均有Looleark变化，但连续暗或连续光照处锤下，在第一个昼夜周期中RCA的NRNA 第二个周期。据此推测RCA基因的转录过程受到影响。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ (RCA）mRNA的含量\n\n$\\textcircled{2}$ 同期性（接近24小时的节奏），（明显）大于，生物钟和外界光照条件的共同（答遗传因素和光照条件只1分）",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）提取并测定RCA蛋白质的含量，结果如图2。\n\n![](images/d5428348511fd5de73fedcc0f67b99c389489acf213071e688f7034422841946.jpg)\n对照组\n\n![](images/2b9b73658df76ec545096eef9ab65d0fca7b2c1e64e6ea4fd640ecb0795816b0.jpg)\n\n![](images/98070e754fa62073f850cf635e1e99bb135eb0a5c0f94c55b93775f285821fbf.jpg)\n实验组2\n\n根据图2结果，研究者认为RCA基因的翻译过程主要受光照条件影响。请陈述做出此判断的理由 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "光照条件改变，RCA蛋白的含量周期性变化消失（或者具体描述：对照组RCA蛋白含量呈周期性变化，而实验组无周期",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）请写出研究植物生物钟在农业生产领域的意义：",
+   "choices": [],
+   "passage": "p3",
+   "answer": "通过改变外界条件，调整植物生物钟提高作物产量：对植物kooledn生物钟的研究对提高农焦物的车董具有重要意义。（合理给分）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  }
+ ]
+}

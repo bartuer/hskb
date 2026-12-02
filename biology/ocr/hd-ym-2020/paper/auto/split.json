@@ -1,0 +1,593 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "ι6．（10 分）德国景天可以生活在高温、干旱的环境中，科研人员对其进行了研究。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "17．（14分）科研人员得到黄体隐性突变体果蝇（M），M的体重比野生型（黑体）小。为研究是否可将黄体基因作为筛选体重性状的标记基因，进行图1所示杂交实验。\n\n![](images/a2c0fb737f85c65196cfc059e17898b22f4b41d5e9beea9c73c2ed49507c32a2.jpg)\n图1"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "18.（11分）吗啡是常用的镇痛剂，但长期使用会导致成瘾，科研人员对此进行研究。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "19.（14分）人类活动排放的 $\\mathsf { C O } _ { 2 }$ 引起海水中COz浓度上升、pH下降，导致“海洋酸化”。科研人员研究了海洋酸化对束毛藻的影响。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "# 20.（11分）\n\n# 基因与环境的“共舞”\n\n生物体的细胞中有一本生命之书——基因组。人的生命源于一个受精卵，初始的全能或多能细胞中的DNA，在转录因子的协同作用下被激活或抑制，让细胞走向不同的教育命运”科 最终在细胞中表达“一套特定组合”的基因新\n\n生命处于不断变化的环境中，亿万年的进化让生命之书中蕴藏了应对环境变化的强大潜力。细胞中基因的表达始于染色质的解螺旋，各种转录因子结合到DNA上，启动表达。研究发现，这些过程中都存在着调控，这种调控不改变 DNA序列，但会对基因进行修饰，从而引起基因表达的变化及表型改变，并且有的改变是可遗传的，即表观遗传。例如 DNA上结合一个甲基基团（甲基化)，能引起染色质结构、DNA构象的改变，从而改变基因表达。表观遗传提供了基因何时、何处、合成何种RNA及蛋白的中小学指令，从而更精确地控制着基因表达。 \\*乐方\n\n表观遗传是个体适应外界环境的机制，在环境变化时，生物可以通过重编程消除斗教原有的表观遗传标记，产生适应新环境的表观遗传标记，这样既适应了环境变化，也避免了DNA反复突变造成的染色体不稳定与遗传信息紊乱。新 东方\n\n表观遗传与人的发育和疾病密不可分。胚胎发育早期，建立与子宫内环境相适应的表观遗传修饰是胚胎发育过程的核心任务。母体的饮食、供氧、感染、吸烟等与后新如代的高血压、Ⅱ型糖尿病等疾病密切相关。表观遗传改变增加了患有特定疾病的风险，但人体可在相当程度上忍受这些改变而不发病，经历十几年或者几十年的持续压力，表观修饰的弹性被耗尽，细胞或者组织再也无法正常行使功能，从而产生疾病。\n\n现代生物进化理论认为生物进化是种群基因频率的改变，现代分子遗传学则认为涮基因型决定生物个体的表型。然而，表观遗传学的研究表明，遗传并不是那么简单，表观遗传对遗传观的冲击，也使进化观的讨论更加复杂。\n\n生命本质上是物质、能量和信息的统一体，基因与环境的“共舞”，才会奏响生命与环境相适应、协同进化的美妙“乐章”。 学全科教育"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "21．（10 分）自然界中的生物之间存在着复杂的相互关系，也伴随着有趣的生存策略。科研人员对噬菌体的入侵和扩散策略进行了研究。 数育"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1．核小体是染色质的结构单位，由一段长度为 $1 8 0 ^ { \\sim } 2 0 0 \\mathsf { b p }$ 的 DNA 缠绕在蛋白上构成。下列有关核小体的叙述，正确的是 新东方",
+   "choices": [
+    "A.组蛋白的基本单位是核苷酸",
+    "B．酵母菌细胞中存在核小体",
+    "C．普通光镜下可观察到核小体",
+    "D．核小体 DNA不含P元素"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2．下列有关细胞结构与功能的叙述，正确的是",
+   "choices": [
+    "A．液泡：含有大量色素，参与植物对光能的吸收",
+    "B．中心体：主要成分是磷脂，参与动物细胞的有丝分裂中小",
+    "c．细胞壁：含有纤维素和果胶，主要控制物质进出细胞",
+    "D．高尔基体：由单层膜构成，参与植物细胞壁的形成"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3．破骨细胞可吞噬并降解骨组织中的羟基磷灰石（HAP），HAP 在溶酶体中水解酶的作用下降解释放出 $\\mathsf { C a } ^ { 2 + }$ 等离子，从而促进骨组织的发育和重构。下列相关叙述，正确的是 以全科教育",
+   "choices": [
+    "酸骨壁细胞的吞噬过程依赖于细胞膜的流动性",
+    "B．吞噬过程消耗的能量全部由线粒体提供",
+    "C．溶酶体中降解 HAP 的酶最适 pH 为鹼性教育",
+    "D.HAP 降解后的产物不能被回收和再利用"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4．人的成熟红细胞经过几个阶段发育而来，各阶段细胞特征如下表。下列相关叙述中，不正确的是\n\n<table><tr><td rowspan=1 colspan=1>阶段</td><td rowspan=1 colspan=1>阶段1</td><td rowspan=1 colspan=1>阶段2  中小学</td><td rowspan=1 colspan=1>阶段3中小学</td><td rowspan=1 colspan=1>阶段4</td></tr><tr><td rowspan=1 colspan=1>细胞特征育</td><td rowspan=1 colspan=1>无血红蛋白，有较强的的分裂能力</td><td rowspan=1 colspan=1>核糖体丰富，开始合成血红蛋白，有分裂能力</td><td rowspan=1 colspan=1>核糖体等细胞器逐渐减少，分裂能细胞器，血红蛋白含辛东力逐渐减弱</td><td rowspan=1 colspan=1>无细胞核、核糖体等百逐渐减少，分裂能细胞器，血红蛋白含量高，无分裂能力</td></tr></table>",
+   "choices": [
+    "A．不同基因在细胞发育不同时期选择性地表达",
+    "B．分裂能力减弱、消失与其执行特定功能无关",
+    "学核糖体增多是大量合成血红蛋白所必需的",
+    "D．失去细胞核有利于细胞更好地进行物质运输"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5．紫罗兰单瓣花和重瓣花是一对相对性状，有一对基因B、决定。育种工作者利用野外发现的一株单瓣紫罗兰进行遗传实验，实验过程及结果如下图。据此做出的推测，合理的是 川数育 中\n\nP F $\\mathbf { F } _ { 2 }$ (id:)→单瓣紫罗兰( $50 \\%$ ) →单瓣紫罗兰( $5 0 \\%$ )单瓣紫罗兰 →重瓣紫罗兰( $5 0 \\%$ 、均不育）→重瓣紫罗兰( $5 0 \\%$ 、均不育）",
+   "choices": [
+    "A．重瓣对单瓣为显性性状",
+    "B．紫罗兰单瓣基因纯合致死",
+    "C．缺少B 基因的配子致死",
+    "D．含B基因的雄或雌配子不育"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6．真核细胞的 DNA 聚合酶和 RNA 聚合酶有很多相似之处。下列叙述正确的是",
+   "choices": [
+    "A．两者都只在细胞核内催化反应",
+    "B．两者都以脱氧核苷酸为底物",
+    "C．两者都以单链 DNA 为模板",
+    "D．两者都能催化氢键断裂反应"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7．AID 酶是一类胞嘧啶脱氧核苷酸脱氨酶，能引起碱基替换，机理如下图所示。下列叙述不正确的是\n\n![](images/ca8271f52fc57bd96b5c588ea5a3b77b5984e55dfc6f215771ce6ebdb61c45da.jpg)",
+   "choices": [
+    "A．两个子代DNA 均发生了碱基对替换",
+    "B·子代DNA再复制后会出现T-A 碱基对",
+    "C．两个子代 DNA 转录生成的RNA不同",
+    "D．两个子代 DNA 表达的蛋白可能不同"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8．人类依靠几百万个嗅觉受体神经元识别多种气味，每个嗅觉受体神经元中有几个百个气味分子受体基因。研究发现，Ι蛋白与气味分子受体基因附近的一段 DNA 序列结合，增强几百个基因中的一个基因表达，从而使该神经元细胞表达特定受体，只感应一种气味分子。下列相关叙述，不正确的是 全科教育",
+   "choices": [
+    "A.气味分子与嗅觉受体神经元上的受体结合，引起神经元产生兴奋",
+    "B．嗅觉受体神经元产生的兴奋通过传入神经传至下丘脑形成嗅觉",
+    "C．不同的嗅觉感受神经元的基因组成相同，mRNA 的种类不同",
+    "D.细胞中特定基因表达增强是实现细胞功能特异性的方式之下□"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9．下列关于血糖调节的叙述，正确的是",
+   "choices": [
+    "A．下丘脑能够通过分级调节控制胰岛素和胰高血糖素的分泌全科",
+    "B．肝脏的细胞膜上有肾上腺素、胰岛素和胰高血糖素的受体",
+    "C．肾上腺素与胰高血糖素都能促进组织细胞葡萄糖的氧化利用",
+    "D．胰岛素与脂肪细胞膜上的受体结合后促进葡萄糖合成糖原"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10．新型冠状病毒是带有包膜的 RNA病毒，它利用包膜上的刺突蛋白与宿主细胞的受体结合，完成侵染。在宿主细胞中I病毒RNA 通过复制产生子代遗传物质并作为翻译的模板。下列有关新型冠状病毒的叙述，不合理的是 全科教育",
+   "choices": [
+    "含新型冠状病毒 RNA 复制遵循碱基互补配对原则方",
+    "B．新型冠状病毒的清除需要通过细胞免疫过程",
+    "C．康复者产生的抗体可以与新型冠状病毒的 RNA 结合教育",
+    "D．抑制RNA复制的药物可以治疗新型冠状病毒肺炎"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11．某种线虫侵染拟南芥的根时，能够激活茉莉酸（JA）应激响应。以野生型与JA 响应缺失突变体拟南芥进行应激响应实验，结果如下表所示。以下有关推测中，不合理的是 新东京\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>细胞周期调控蛋白C的表达量</td><td rowspan=1 colspan=1>根生长速度</td><td rowspan=1 colspan=1>线虫卵数</td><td rowspan=1 colspan=1>线虫发育速度</td></tr><tr><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>较高</td><td rowspan=1 colspan=1>轻微减缓</td><td rowspan=1 colspan=1>较高</td><td rowspan=1 colspan=1>较快</td></tr><tr><td rowspan=1 colspan=1>突变体</td><td rowspan=1 colspan=1>较低</td><td rowspan=1 colspan=1>显著减缓</td><td rowspan=1 colspan=1>较低</td><td rowspan=1 colspan=1>较慢</td></tr></table>",
+   "choices": [
+    "李蛋自℃能促进拟南芥分生区细胞的分裂",
+    "B．JA能缓解线虫侵染导致的根生长受抑制",
+    "C．拟南芥的JA应激响应有利于线虫的繁殖全科",
+    "D．该线虫与拟南芥之间的种间关系是共生"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12．科研人员调查了某地不同林龄的松林中土壤有机碳含量及真菌的种类，结果如下新表所示。下列叙述不正确的是\n\n<table><tr><td rowspan=1 colspan=1>林龄（年）</td><td rowspan=1 colspan=1>土壤有机碳（g·kg^²)</td><td rowspan=1 colspan=1>土壤真菌群落丰富度</td></tr><tr><td rowspan=1 colspan=1>18</td><td rowspan=1 colspan=1>14.72</td><td rowspan=1 colspan=1>64</td></tr><tr><td rowspan=1 colspan=1>35</td><td rowspan=1 colspan=1>30.90</td><td rowspan=1 colspan=1>66</td></tr><tr><td rowspan=1 colspan=1>51</td><td rowspan=1 colspan=1>26.20</td><td rowspan=1 colspan=1>41</td></tr></table>",
+   "choices": [
+    "A．选取的三种松林的面积、温度等环境因素应相近小学全",
+    "B．土壤有机碳被真菌分解后为林木提供营养物质",
+    "C．松林中所有动物、植物和微生物构成了生物群落",
+    "D．松林生态系统经历时间越长真菌的多样性越高 七"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13．在利用葡萄进行酿酒的过程中，统计发酵罐中细菌及酵母菌的数量，结果如右图所示。据此分析，不正确的是\n\n![](images/62c9693d1ea14ee5679b800001e194882fa73cec0afc48034ff78dc3dcffbf31.jpg)",
+   "choices": [
+    "言酿酒初期发酵罐里应保留适量氧气",
+    "B．酒精是导致细菌数量降低的原因之一",
+    "C．整个发酵过程中发酵罐要始终密闭教育",
+    "D．可用血球计数板测定酵母菌的数量"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14．下列关于植物组织培养的叙述中，不正确的是",
+   "choices": [
+    "A．培养基中添加蔗糖可为植物细胞提供营养、调节渗透压乐P",
+    "B．离体的植物幼叶、芽尖亲花药等可作为组织培养的外植体",
+    "D．脱分化阶段一般不需要光照，再分化阶段需要弱光照射"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "15．科研人员利用农杆菌转化法将抗病毒蛋白基因C导入番木瓜，培育出转基因抗病番木瓜，Ti质粒如右图所示。 下列叙述，正确的是 F\n\n![](images/45ba51775646aad3d8d160f13b67b2cebf60c6fc06b1760b0a1655cf47e18825.jpg)\nTi质粒",
+   "choices": [
+    "A．农杆菌的拟核 DNA与番木瓜基因发生重组",
+    "B．构建重组质粒需要限制酶和 DNA 聚合酶中小学",
+    "D．转基因抗病番木瓜不具有卡那霉素抗性"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "1）植物适应不同环境有不同代谢途径，图₁为两类常见的碳固定模式。\n\n![](images/6fdb0d23bbe24fda1e696013de6c6d43ee17c435711ffad61b52b90832309ee5.jpg)\n图1\n\n据图分析，模式一和二在多种酶的催化作用下，将_ 转变成糖类。除此之外，模式一和模式二的整个光合作用过程还有许多共同点，请列举出其中的两点； 中小学全科家 新",
+   "choices": [],
+   "passage": "p1",
+   "answer": "CO2;\n\n都分解水产生氧气；暗（碳）反应都需要光反应提供ATP 和[H；都在叶绿体基质中进行暗（碳）反应；暗（碳）反应都包括 $\\cdot$ 的固定和还原过程；都可将光能转变成化学能储存。",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)F为确定德国景天的碳固定模式，研究人员将德国景天分为甲、乙两组，一次性浇足水后，甲组正常浇水，乙组停止浇水，每隔10天，测定叶片的胞间 $\\mathsf { C O } _ { 2 }$ 浓度和 PEP中小学羧化酶的活性，结果如图2。\n\n![](images/6cdc1d109a8d73e107670fdee5c344e133bccfe27d6dcbc846c6df80621e4ac1.jpg)\n图2\n\n据实验结果分析，德国景天的碳固定模式为 请从下列证据中，育 新东列出所有支持判断的证据 o\n\n$\\textcircled{1}$ 甲组的胞间 $\\mathsf { C O } _ { 2 }$ 浓度较高，且无明显变化$\\textcircled{2}$ 乙组胞间 $\\mathsf { C O } _ { 2 }$ 浓度明显降低，且低于实验初期全科学$\\textcircled{3}$ 甲组的 PEP 羧化酶活性较低，且无明显变化$\\textcircled{4}$ 乙组 PEP 羧化酶活性明显升高，且高于实验初期",
+   "choices": [],
+   "passage": "p1",
+   "answer": "模式一、模式二；①③、②④",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）综合上述研究，请对德国景天为何能适应高温、干旱作出解释：",
+   "choices": [],
+   "passage": "p1",
+   "answer": "夜间气孔打开，pEP羧化酶活性高，固定 $\\mathsf { C O } _ { 2 }$ 形成苹果酸，储存在液泡中；白天气孔关闭、减少水分散失，但苹果酸分解提供暗（碳）反应所需的二氧化碳，不影响光合作用。 全科教育",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）F₁雌蝇的表现型为 中小字 将 $\\mathsf { F } _ { 1 }$ 雌蝇与野生型雄蝇杂交，在全部 $\\mathsf { F } _ { 2 }$ 个体中，黑体：黄体的比例约为 。 $\\mathsf { F } _ { 2 }$ 雄蝇中Ⅱ号个体的×染色体上携带黄体基因片段，其原因是 。 兴全科教育",
+   "choices": [],
+   "passage": "p2",
+   "answer": "野生型或“黑体正常体重”）3:1\n\nF₁雌蝇的在形成配子时（或“减数分裂Ι时”）×染色体发生了交叉互换",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员选择 $\\mathsf { F } _ { 2 }$ 中的黄体雄蝇，进行图2 所示杂交实验。\n\n![](images/f2a68c316e50d5372144884f974da6d2e5a768dc8d37af935aced5756678a7e7.jpg)\n图2\n\n$\\textcircled{1}$ 与步骤 3 的黄体雄蝇相比，步骤 5 的黄体雄蝇的ⅹ染色体上，来自野生型果蝇的区段所占比例教育 （填“增大”或“减小”)。 新东京\n\n$\\textcircled{2}$ 科研人员从步骤1\\~21 所做的杂交和筛选工作，其目的是 教育\n\n$\\textcircled{3}$ 利用步骤 21得到的黄体雄蝇，培育纯合黄体雌蝇的杂交方案是： ，从而建立黄体果蝇品系（果蝇N）。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\cdot$ 增大\n\n$\\textcircled{2}$ 除黄体基因所在染色体片段外，使×染色体上其他片段以及其他常染色体均与东野生型果蝇一致\n\n$\\cdot$ 步骤21得到的黄体雄蝇与野生型雌蝇杂交，将子代雌蝇与该黄体雄蝇杂交，筛选子代中的黄体雌蝇（或“与步骤20的子代雌蝇杂交，选择子代黄体雌蝇”）",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "![](images/661219dc458b91c1d159e3b6e15e7e81a6e1ea7647d95cb0b25ec2af0b9037e4.jpg)\n图3\n\n（3）科研人员测定野生型、黄体果蝇M和N的体重，得到图3 所示结果。由实验结果推测_ 。 全科教育",
+   "choices": [],
+   "passage": "p2",
+   "answer": "控制体重的基因与黄体基因紧密连锁（不发生交叉互换）或为同一个基因",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4） 利用黄体基因作为标记基因，可在幼体阶段预测成年个体的体重，并辅助筛选。请在家禽或农作物的生产实践方面，举出一个利用性状标记辅助筛选的实例：",
+   "choices": [],
+   "passage": "p2",
+   "answer": "通过转特殊性状基因筛选雄性不育系；通过羽色判断雌、雄性别等（合理可得分）",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）如图1所示，吗啡与脑组织v区细胞膜上的受，沿轴突小学传导到突触小体，多巴胺以 方式释放到，引起N区神经元兴奋，经一系列传递科过程，最终引起强烈刺激和陶醉感。长期使用吗啡，\n\n![](images/0d940c8f843ba35af959ce11630f2b863b9df97b8faac57dce810802197984e0.jpg)\n图1\n\n会使 $\\vee$ 区细胞对吗啡刺激的依赖性增大，导致成瘾。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "兴奋（或“动作电位”、“神经冲动”) 胞吐中八突触间隙",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员构建转基因秀丽隐杆线虫作为该研究的模式生物，为使蛋白M在秀丽隐杆线虫神经细胞中特异性表达，科研人员需将蛋白M基因与 全科等调控序列进行重组，再将重组基因通过 法导入受精卵，获得转基因线虫（tgM）。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "线虫神经细胞特异表达基因的启动子（与终止子） 显微注射",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为了在tgM线虫中找到抑制吗啡作用的基因，科研人员进行图2所示筛选。\n\n![](images/43474ebbf4bbc16c7114e571fc471ac268d6173a8c699c8b74f1b088bf5a3038.jpg)\n图2\n\n$\\textcircled{1}$ 用EMS诱变剂处理tgM，诱导其发生 ，然后连续自交两代以获得 的中小学tgMor东$\\textcircled{2}$ 据图分析，最终在C 原因是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\cdot$ 基因突变 突变基因纯合\n\n②A：&育具有抑制吗啡作用基因的 tgM 能较快从大量吗啡处理中恢复（苏醒）并运动到其他区",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）研究发现，某些新型毒品的成瘾危害要远大于吗啡，让个体表现出难以中断、行为自制障碍、对药物的渴求、人际关系淡化、情绪失常等反应。有人说：“吸毒一口，掉入虎口”，为避免毒品成瘾，从行动上我们应当",
+   "choices": [],
+   "passage": "p3",
+   "answer": "珍爱生命、远离毒品；坚决不碰第一次；不结交有吸毒、贩毒行为的人；识别并防范诱骗 学全科教育 新东方",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）在海洋生态系统成分中，束毛藻属于，该成分在生态系统中的作用是_。束毛藻还是海洋中最主要的固氮藻类之一，它能将 ${ \\sf N } _ { 2 }$ 转化成NH3、NO2等，用于各成 两类大分子有机物，在生态系统 功能中发挥重要作用。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "生产者；将太阳能转变成化学能，储存在制造的有机物中；蛋白质和核酸；物质循环 学全科教育",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）国外学者证实， $C O _ { 2 }$ 浓度增加能促进束毛藻光合作用，有利于其生长。我国学者进行了四组实验，测定束毛藻的增长率，得到右图所示结果。\n\n![](images/53013240fb02e8acd0a68a6078144124477c4410739f2a7367b0011c803df604.jpg)\n\n$\\textcircled{1}$ 我国学者试图研究的问题是 新TN$\\textcircled{2}$ 实验中改变 $\\mathsf { C O } _ { 2 }$ 浓度时，pH 也会改变，请结合所学知识，写出控制H相对稳定的中小学思路：育 。 听方\n\n$\\textcircled{3}$ 该实验结果说明 O",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1} \\mathsf { C O } _ { 2 }$ 浓度升高和pH下降两个因素共同对束毛藻增长的影响（或“pH下降，导制致（海洋酸化’是否也影响束毛藻增长”) 育\n\n$\\cdot$ 分别使用 pH7.8 和 8.1 的缓冲溶液_（加入缓冲物质稳定 pH 变化)\n\n$\\cdot$ 浓度升高对束毛藻增长的促进作用小于海水 pH下降对其增长的抑制作用",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）束毛藻个体和海洋生态系统是两个不同层次的生命系统，请尝试从系统的角度，讨论海水中 $C O _ { 2 }$ 浓度升高对这两个系统的其他影响： 新东方",
+   "choices": [],
+   "passage": "p4",
+   "answer": "束毛藻个体：CO₂浓度升高，海水 pH 降低，影响膜蛋白的功能，影响系统的稳定性；海洋生态系统：束毛藻减少，以束毛藻为食的消费者减少，通过食物链影响其他生物的数量；海洋pH 降低，影响其他水生生物生存； 如育",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）近百年来，温室气体排放让整个地球有点“发烧”。为了人类社会的可持续发展，中应当从我做起减少碳排放，请写出一项低碳生活的具体实例：",
+   "choices": [],
+   "passage": "p4",
+   "answer": "使用节能灯；多使用公共交通；减少纸张等浪费；拒绝一次性筷子的使用；垃圾分类、回收利用等（合理可得分） 新东方",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "又（1）全能或多能细胞走向不同“命运”的过程称_ ，依据本文，这一过程是的结果。 育",
+   "choices": [],
+   "passage": "p5",
+   "answer": "细胞分化；³基因选择性表达和表观遗传共同作用",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）遗传学家提出中心法则，概括了自然界生物的遗传信息传递过程。请在方框内绘出已概括的中心法则图。 教育 新东京",
+   "choices": [],
+   "passage": "p5",
+   "answer": "如图：\n\nDNA(基因)转录 RNA- 翻译→蛋白质逆转录 ---",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）基因突变和基因重组不属于表观遗传，其原因是基因突变和基因重组 发生了改变。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "染色体的DNA序列",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）人们用“病来如山倒”形容疾病的发生比较突然。请结合文中内容，用30字内的一句话作为反驳这种观点的内容： “仝科教育",
+   "choices": [],
+   "passage": "p5",
+   "answer": "疾病是环境因素的持续作用下，表观修饰弹性被耗尽的结果。",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "20.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）在进化上，有一种观点叫做“获得性遗传”，认为“获得的变异可遗传给后代”。新从基因与环境关系角度，这种观点是否有科学依据？请结合本文阐述理由：",
+   "choices": [],
+   "passage": "p5",
+   "answer": "有，环境变化可引起基因的表观修饰，这种变异有可能遗传。\n\n（或“没有”，环境变化若未引起基因的表观修饰，这种变异不遗传）",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）噬菌体M能侵染枯草杆菌，二者之间的种间关系是 _。枯草杆菌有两种菌东万株，分别为噬菌体敏感性菌株S菌）和抗性菌株（R 菌）。噬菌体M在混杂的多种细上的受体蛋白T中小学结合。 新东方",
+   "choices": [],
+   "passage": "p6",
+   "answer": "寄生；细胞膜",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员配置培养基，分别在三个不同培养基中培养S 菌、R 菌和 $S + R$ 混合菌。除了水和无机盐外，培养基的营养成分中还应包括的两类物质是 中小学全科家 O",
+   "choices": [],
+   "passage": "p6",
+   "answer": "碳源（提供碳元素的物质）、氮源（提供氮元素的物质）",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）在上述三个培养基中，接入噬菌体 M，测定180min内枯草杆菌的数量变化，得到下图所示结果。该实验结果说明 。 と\n\n0.25S菌 R菌 $\\triangle \\bar { \\bf s } { + } \\bar { \\bf R }$ 混合菌0.200.150.100.05d 60 120 180时间(min）",
+   "choices": [],
+   "passage": "p6",
+   "answer": "与S菌混合导致R菌对噬菌体M的抗性降低（或“接近丧失”)",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）科研人员发现混合菌中的s 菌和R 菌之间有转运小泡。科研人员用荧光蛋白标记S 菌的受体蛋白T，将标记的S 菌与无标记的R 菌混合培养一段时间后，R 菌表面也出现了荧光标记。请对（3）中的结果做出进一步解释： 中",
+   "choices": [],
+   "passage": "p6",
+   "answer": "S 菌的受体蛋白T通过小泡转移到R菌，使R菌对噬菌体M 的抗性降低（或“使噬菌体M获得了对R菌的侵染能力”) 全科教育",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "21.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）噬菌体M对R菌的入侵，体现了噬菌体的一种生存策略。自然界中很多病毒也有各自的生存策略，这些策略的意义是增大宿主范围，有利于其_ 。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "繁衍",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  }
+ ]
+}

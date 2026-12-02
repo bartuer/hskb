@@ -1,0 +1,585 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "遗传毒性物质常存在于被化学物质污染的水体，可损伤生物的DNA，严重威胁人类健康。研究人员通过基因工程改造大肠杆菌，以期筛选对遗传毒性物质反应学灵敏的工程菌株，用于水质检测。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "为评估东北虎豹国家公园对东北虎和东北豹的承载能力，研究人员对其中的森林灌草层植物进行了调查。 新东方"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "水稻穗上的颖果可分为初级颖果和次级颖果（图1所示）。与初级颖果相比，次级颖果存在开花时期晚、营养积累差等特点。为研究两者差异产生的原因，研究人员进行了相关实验教育 新东方"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "造血干细胞（HSC）在骨髓中产生，可分化和发育为血细胞和免疫细胞。当受到某些细胞因子刺激后，骨髓中的 HSC 释放到外周血中，此过程称为 HSC 动员。收集外周血中的 HSC，可用于于细胞移植及血液疾病治疗。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "阅读以下材料，完成（1）～（4）题。\n\n叶绿体与细胞核双定位Y蛋白对于番茄抗低温的机制分析小番茄易受低温伤害，导致严重减产。我国科研人员从番茄低温诱导表达数据库中发现了Y基因，低温处理使其转录量升高。Y基因编码的Y蛋白是植物特有的 DNA结合蛋白，定位于叶绿体和细胞核。 $4 \\mathrm { { } ^ { \\circ } C }$ 低温处理后，Y基因过表达株系比野生型明显耐低温，而敲除丫基因的株系的低温耐受能力低于野生型。\n\n低温会导致活性氧（ROS）产生，而大量的ROS 会破坏植物细胞光合膜系统。电镜观察叶绿体超微结构发现，与野生型相比，低温处理后Y基因过表达株系的类囊体学全结构相对完整、叶绿体中淀粉粒数量少，而敲除Y基因的株系类囊体受损更严重且淀\n\n类囊体膜上的光合复合体PSII是光反应中吸收、传递并转化光能的重要场所，叶绿体基因编码的DI蛋白是PSI的核心蛋白，低温会被破坏DI蛋白。常温下Y基因过新乐表达株系中的D1蛋白含量与野生型相同，而低温处理下，野生型中D1蛋白含量下降，科教育Y基因过表达植株的D1蛋白含量基本保持稳定，从而保护了PSII。\n\nⅠ酶和A酶分别参与叶绿体中淀粉的合成与降解。在细胞核中，Y蛋白可通过与两者启动子结合，调控Ι酶和A酶基因的转录，降低低温下叶绿体中淀粉的积累。\n\nR酶由8个大亚基蛋白和8个小亚基蛋白组成，是 $\\mathrm { C O } _ { 2 }$ 固定过程中的限速酶，对低温胁迫尤为敏感。小亚基蛋白由S基因编码，S基因过表达植株与野生型相比，低温下全料R酶含量更高且耐低温能力更强。研究还发现，Y蛋白能够与S基因的启动子结合并增强其转录，从而在低温胁迫下维持R酶的含量。 と农业生产中，Y基因的发现及其调控机制的研究，为增强冷敏感作物的低温抗性提供了有效途径。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "科研人员在圆叶油菜（野生型）中新发现一株纯合花叶雄性不育株（植株丙），利用其雄性不育的特性进行育种实验。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.下列有关组成细胞的元素和化合物的叙述，正确的是",
+   "choices": [
+    "A．淀粉和糖原的单体都是核糖",
+    "B．蛋白质和核酸均含有CH、O、N科教育",
+    "C．脂肪是细胞内唯一的储能物质中小",
+    "D.RNA是部分原核生物的遗传物质"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2．木瓜蛋白酶可用于促进蛋白质水解，菠萝蛋白酶除此功能外，还具有消炎作用。下列相关分析不正确的是 科考",
+   "choices": [
+    "A．两者都可以在细胞外发挥催化作用",
+    "B.两者都具有专一性和高效性",
+    "C．两者在结构上存在差异，导致功能不完全相同",
+    "D．加热变性后均不能与双缩脲试剂发生紫色反应"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.下列关于核糖体的叙述，不正确的是",
+   "choices": [
+    "C.无生物膜包被的结构小学全存在于原核和真核细胞中"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4．最近我国一款新型冠状病毒灭活疫苗投入使用，预测该疫苗在人体内可引起的免疫反应有教育 新东方",
+   "choices": [
+    "A．促进浆细胞释增殖并放出淋巴因子",
+    "B．刺激吞噬细胞产生新型冠状病毒的抗体",
+    "C．机体所产抗体可直接裂解新型冠状病毒",
+    "D．机体产生针对新型冠状病毒的记忆细胞"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5．水生植物浮萍生长速度快、富含淀粉，在工业上可作为微生物发酵生产乙醇的原料。下列相关分析合理的是",
+   "choices": [
+    "A．发酵过程中淀粉水解为葡萄糖再被有氧分解",
+    "C．发酵产生的乙醇是由丙酮酸转化而来",
+    "D．发酵产生丙酮酸的过程不生成 ATP"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6．下列生物学实验叙述，正确的是",
+   "choices": [
+    "A．洋葱根尖经解离、漂洗、染色和制片，部分细胞中可观察到染色体",
+    "B．DNA粗提取过程中，加入 2moI/L 的NaCI 溶液以析出 DNA新",
+    "C．纸层析法分离叶绿体色素时，层析液需没过滤液细线",
+    "D．家庭制作果酒、果醋时，必须将发酵原料进行灭菌"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7．甲、乙为某雄性二倍体动物（基因型为AaBb）体内不同细胞处于不同分裂时期的示意图，染色体及基因分布如图所示。下列相关叙述不正确的是\n\n![](images/7140b664550481a976c2bb42a6ed1e2c0a623274ed4436dfcdc8f8f8ec780d22.jpg)",
+   "choices": [
+    "A．甲图所示细胞处于有丝分裂后期，有4个染色体组",
+    "B.甲图中 $\\textcircled{1} \\textcircled{2}$ 染色体上基因分布的原因是染色体发生了交叉互换科教图 新乐",
+    "乙图为次级精母细胞，可产生基因型为AB和 aB 两种精子",
+    "D．乙图中细胞为处于减数第二次分裂后期"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8．腓骨肌萎缩症（CMT）是一种神经系统疾病。对某CMT 患者进行了遗传学家系调查并绘制家族系谱图（如图所示）。基因检测发现，该患者（图中IV-3）的致病基因 PMP22东位于17号染色体，图中Ι-2 未携带致病基因。下列相关叙述正确的是\n\n![](images/1e2c75d07592880338015e6fe94bd5cc902c18e415824c1df8e88f6147a909b6.jpg)",
+   "choices": [
+    "A．CMT 的遗传方式属于常染色体显性遗传",
+    "B．该患者父亲携带致病的 PMP22 基因中小学",
+    "C.IV-3 与正常女性生育一个正常男孩的概率为1/8",
+    "D．在该家系中继续收集数据，据此获得人群CMT 的发病率"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9．视网膜神经节细胞（RGC）可把视觉信号从眼睛传向大脑。DNA甲基化是在相关酶的作用下将甲基选择性地添加到 DNA上。随年龄增长，DNA 甲基化水平升高，、使RGC中受损后不可恢复，视力下降。科学家将 OCT、SOX 和KLF三个基因导入成年小鼠的RGC，改变其DNA 甲基化水平，使受损后的 RGC 能长出新的轴突。下列相关分析不合理的是",
+   "choices": [
+    "A．在视觉形成的反射弧中 RGC 属于神经中枢",
+    "B．DNA 的甲基化水平会影响细胞中基因的表达学全",
+    "C.DNA甲基化不改变 DNA碱基对的排列顺序乐",
+    "D.自然状态下干细胞分化为RGC 的过程不可逆"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10．抑制素（INH）是一种主要由卵巢分泌的蛋白类激素，调节促性腺激素的合成和分泌。科研人员制备了INH 抗体并在大鼠发情期注射给大鼠，测定相关指标，结果如下表。下列分析不正确的是\n\n<table><tr><td rowspan=2 colspan=1>检测指标全科数育组别</td><td rowspan=1 colspan=2>促性腺激素（mIU/mL)</td><td rowspan=1 colspan=1>性激素(ng/mL)</td><td rowspan=2 colspan=1>卵泡质量1</td><td rowspan=2 colspan=1></td></tr><tr><td rowspan=1 colspan=1>促卵泡激素</td><td rowspan=1 colspan=1>促黃体素</td><td rowspan=1 colspan=1>孕酮</td></tr><tr><td rowspan=1 colspan=1>对照组</td><td rowspan=1 colspan=1>8.53</td><td rowspan=1 colspan=1>15.18</td><td rowspan=1 colspan=1>8.86</td><td rowspan=1 colspan=1>0.63</td><td rowspan=1 colspan=1>28.67</td></tr><tr><td rowspan=1 colspan=1>实验组</td><td rowspan=1 colspan=1>25.36</td><td rowspan=1 colspan=1>15.19</td><td rowspan=1 colspan=1>11.78</td><td rowspan=1 colspan=1>0.91</td><td rowspan=1 colspan=1>新35</td></tr></table>",
+   "choices": [
+    "A．INH 通过体液运输到靶器官，具有微量高效的特点中",
+    "B．由实验数据推测INH 可作用于垂体，进而促进卵泡发育新ICN",
+    "C．注射INH 抗体后，促卵泡激素及孕酮含量均上升",
+    "D．注射的INH 抗体可在机体内与抑制素结合，解除其作用"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11．某地区将低洼荒地通过引入水源改造成为湿地生态公园，改造后的湿地生态公园新东物种丰富度逐渐上升。右图是该公园生态系统食物网的一部分，下列分析正确的是\n\n猛禽肉食性鱼类\n蛙类杂食性鱼类草食性鱼类 滤食性鱼类\n昆虫 底栖动物类水草 浮游生物类",
+   "choices": [
+    "A．该公园生物群落的变化属于初生演替训品N",
+    "B．昆虫与杂食性鱼类之间只存在捕食关系",
+    "C．水草减少对草食性鱼类的影响强于其对杂食性鱼类的影响科教育",
+    "D.湿地生态公园的抵抗力稳定性低于原低洼荒地 新索"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12．自然条件下兰花杂交后代不易萌发。科研人员用四倍体品种绿宝石和二倍体品种春剑进行杂交，获得大量优质杂交兰，并对其进行染色体观察与计数，培育过程如下图。下列分析不正确的是\n\n春剑早 添加植物激素的(2xa) 杂交杂种胚 上 培增养县化 试管 →杂交$4 \\mathrm { x } { = } 8 0$ )cid:) 结构，可增殖分化）",
+   "choices": [
+    "A．调整培养基中植物激素的配比可影响原球茎的分裂与分化",
+    "B．从杂交兰组织中选择有丝分裂中期的细胞观察染色体并计数新I小CN",
+    "C．所得杂交兰植株的体细胞染色体数目为120 条"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13. 兴趣小组为探究植物生长调节剂萘乙酸（NAA）对绿豆芽生长的影响，选取长势相新同的绿豆芽，用不同浓度 NAA 溶液和清水分别进行处理。一段时间后，测量不定根数量和胚轴长度，计算 NAA 处理组减去清水组的差值，结果如图。下列相关分析不正确\n\n![](images/153019c86e2306c0d1b0ab1a7a611a6d422dc1ed2eabdb39e6280d2c054b4521.jpg)\nNAA溶液浓度（g/mL)",
+   "choices": [
+    "A.清水处理组作为该实验的对照组",
+    "B．由实验结果可知 NAA 的作用具有两重性",
+    "C. 101g/mLNAA抑制了不定根生根数量学全",
+    "D.10-⁶g/mL NAA处理组胚轴依然生长"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14．淡色库蚊是多种传染病的主要传播媒介，其对杀虫剂的抗药性由一对等位基因 A和a控制，科研人员对使用杀虫剂的四个地域的淡色库蚊种群进行基因型检测，结果如下表下列分析合理的是 新东方\n\n<table><tr><td rowspan=1 colspan=1>基因型地理种群        数量</td><td rowspan=1 colspan=1>检测总数</td><td rowspan=1 colspan=1>AA（敏感型）</td><td rowspan=1 colspan=1>Aa（敏感型）</td><td rowspan=1 colspan=1>aa（抗药型）</td></tr><tr><td rowspan=1 colspan=1>甲</td><td rowspan=1 colspan=1>85</td><td rowspan=1 colspan=1>39</td><td rowspan=1 colspan=1>16</td><td rowspan=1 colspan=1>30</td></tr><tr><td rowspan=1 colspan=1>乙</td><td rowspan=1 colspan=1>83</td><td rowspan=1 colspan=1>16</td><td rowspan=1 colspan=1>44</td><td rowspan=1 colspan=1>23</td></tr><tr><td rowspan=1 colspan=1>丙</td><td rowspan=1 colspan=1>87</td><td rowspan=1 colspan=1>55</td><td rowspan=1 colspan=1>26</td><td rowspan=1 colspan=1>6</td></tr><tr><td rowspan=1 colspan=1>丁</td><td rowspan=1 colspan=1>91</td><td rowspan=1 colspan=1>46</td><td rowspan=1 colspan=1>30</td><td rowspan=1 colspan=1>15</td></tr></table>",
+   "choices": [
+    "A.淡色库蚊四个地理种群的基因库没有差异",
+    "B．杀虫剂诱导淡色库蚊由敏感型突变为抗药型",
+    "C.a基因频率由大到小依次是甲>乙>丁>丙全",
+    "D．杀虫剂对四个地理种群的定向进化发挥一定作用"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "15.我国科学家利用基因编辑技术，获得到一只生物节律核心基因BMAL1 敲除的猕猴。取其成纤维细胞与去核的卵母细胞融合，发育形成的早期胚胎植入代孕雌猴，获得 5只克隆猴，用于研究节律机制。以下叙述不正确的是L",
+   "choices": [
+    "A．克隆猴基因组成差异小，作为实验动物便于研究",
+    "D．克隆猴的获得体现了动物体细胞的细胞核具有全能性"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）大肠杆菌DNA中存在可被遗传毒性物质激活的毒性响应启动子序列，将毒性响应启动子插入图 1 所示表达载体的Ρ区，获得基因工程改造的大肠杆菌。当改造后的大肠杆菌遇到遗传毒性物质时， 中识别并与启动子结合，驱动噬菌体裂解基因新临（SRR） _，表达产物可使大肠杆菌裂解。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "RNA聚合酶；转录",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究人员选取启动子 sul 准备与图1 表达载体连接。图2 显示了启动子 sul 内部存在的酶切位点，箭头表示转录方向。 所乐方\n\n![](images/920af6c24b8ce334529cff722031e79793140352e49ff8cc7a63873b5d7675bf.jpg)\n图1\n\n![](images/418ca164505ab4b197530e911ce6b1db8e86b749cb5fc26f5f0513c5e4f85cd4.jpg)\n图2\n\n$\\textcircled{1}$ 据图1、2信息，克隆启动子 sul时，在其A端和B 端应分别添加限制性內切酶的酶切位点，从而确保启动子 sul可与已被酶切的表达载体正确连接。\n\n$\\textcircled{2}$ 将重组表达载体导入大肠杆菌，置于含有 的选择培养基中进行筛选、鉴定及扩大培养，获得工程菌 sul。 学全",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ Xho I和 Sap I$\\cdot$ 氨苄青霉素",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究人员陆续克隆了其他4 种启动子（rec、imu、qnr、cda），分别连入表达载体，用同样的方法获得导入重组载体的工程菌，以筛选最灵敏的检测菌株。\n\n$\\textcircled{1}$ 将5 种工程菌和对照菌在LB 培养基中培养一段时间后，检测菌体密度，结果如图 3。图中结果显示 心教育 说明工程菌在自然生长状态下不会产生自裂解现象。\n\n$\\textcircled{2}$ 上述菌株在LB 培养基中生长 2h 时加入遗传毒性物质，检测结果如图 4。据图可知，东5种工程菌均启动了对遗传毒性物质的响应，应选择工程菌 作为最优检测菌株。\n\n![](images/c1da9094fcd4fdfc023521c935fe5e6809dd207a4269a12b2e09767e5cd22f89.jpg)\n图3\n\n![](images/d2a1e5b8aa6da86dae813e292519fcf9e543fd9bc9af0c3b5b5a8249a1e6ba59.jpg)\n图4",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1} 5$ 种工程菌菌体数量增长趋势与对照菌一致；$\\textcircled{2}$ 转入 rec 启动子的菌株",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（4）下列关于该工程菌的叙述，正确的包括",
+   "choices": [
+    "A．该工程菌可能用于检测土壤、蔬菜中的农药残留量乐",
+    "C．其表达产物可裂解大肠杆菌，检测后的剩余菌液可直接倒掉",
+    "D．为长期保存该工程菌，应加入一定浓度的甘油冻存于 $- 2 0 ^ { \\circ } C$"
+   ],
+   "passage": "p1",
+   "answer": "AD",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）东北虎、东北豹主要捕食马鹿、梅花鹿等大中型有蹄类动物，而这些动物主要以森林灌草层的植物为食。这些植食性动物属于该生态系统营养结构中的",
+   "choices": [],
+   "passage": "p2",
+   "answer": "第二营养级",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）灌草层是有蹄类动物取食的主要区域，该区域根据林木覆盖程度可分为郁闭林和开阔地两种主要地形。研究人员分别在这两种地形中植物的生物积累量（单位面积中生物的总量），结果如图。图中结果显示 _，其原因可能主要是由於开阔地文育 充足，利学全于植物生长和有机物的积累。\n\n![](images/5d3715c8d82698cdfc3a7d83b564e3a23671577b905511c49a5c3019f2a52f7e.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "随机;开阔地中各类植物的生物积累量均显著高于郁闭林；光照",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3）植物中元素的含量及比例会影响有蹄类动物的取食偏好及营养状况。含碳（C)量高的植物常含有大量不易被消化的 科教育 等多糖类分子，口感较差。氮（N）元素含量高的植物营养成分更高。下表为灌草层中上述四类植物元素含量的测定及分析结新乐乐果，据表中数据选择最适宜作为有蹄类动物食物的植物种类并解释原因 O\n\n<table><tr><td rowspan=1 colspan=1>元素含量植物种类蘇市</td><td rowspan=1 colspan=1>蘇市</td><td rowspan=1 colspan=1>含C量(%)</td><td rowspan=1 colspan=1>C/N值</td></tr><tr><td rowspan=1 colspan=1>嫩枝叶</td><td rowspan=1 colspan=1>2.41</td><td rowspan=1 colspan=1>45.36</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>禾莎草</td><td rowspan=1 colspan=1>2.05</td><td rowspan=1 colspan=1>42.50</td><td rowspan=1 colspan=1>22.05</td></tr><tr><td rowspan=1 colspan=1>杂类草</td><td rowspan=1 colspan=1>2.42新心</td><td rowspan=1 colspan=1>41.21</td><td rowspan=1 colspan=1>18.10</td></tr><tr><td rowspan=1 colspan=1>蕨类</td><td rowspan=1 colspan=1>2.43</td><td rowspan=1 colspan=1>44.00</td><td rowspan=1 colspan=1>19.78</td></tr></table>",
+   "choices": [],
+   "passage": "p2",
+   "answer": "纤维素；杂类草，杂草类含N量较高、含C量最低，C/N值最低，纤维素含量少口感好，且营养成分高",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）有蹄类动物能量消耗大，需要在较短时间内取食大量营养成分高的食物。综合上述结果，从取食地形及植物种类角度，推测有蹄类动物的最优取食策略是 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "在开阔地取食杂类草",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）在该生态系统中，东北虎、东北豹捕食有蹄类动物所同化的能量，其去向包括",
+   "choices": [],
+   "passage": "p2",
+   "answer": "用于自身生长、发育和繁殖等生命活动；呼吸作用以热能形式散失",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.6",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（6）评估东北虎豹国家公园对东北虎和东北豹的承载能力时，除上述调查外，还需要分析的影响因素有（至少写出两条） O",
+   "choices": [],
+   "passage": "p2",
+   "answer": "气候条件，人为干扰因素，有蹄类动物的种群密度、年龄组成",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）研究人员发现A基因与颖果发育有关，A基因缺失突变体的初级颖果与次级颖果发育一致。检测 A 基因缺失突变体与野生型水稻授粉后不同时间两种颖果中IAA 的含量，结果如图2所示。 今科教育\n\n![](images/2db3f66d33849bbe73f352b8aa87a58547085a0dd30fa499731b22a420c66ade.jpg)\n图1\n\n![](images/35bc25a1b4287bd45bfccb98b42127f5bbc92ace23b112dc77e2c5b8851c0b30.jpg)\n图2\n\n![](images/7dc8b28a555988bf9df973e7950c28f5d9d5482fef5df170278fc10b2abcb849.jpg)\n图3\n\n$\\textcircled{1}$ 据图2 可知，野生型水稻初级颖果与次级颖果发育存在差异的原因是比较野生型与A基因缺失突变体中两种颖果的IAA含量，推测A基因能 $\\textcircled{2}$ 研究人员检测了野生型中IAA合成酶基因（T基因）的转录量，结果如图3。综合图2、3结果，推测野生型中初级颖果发育优于次级颖果的原因是 _。进一步研究发现，A基因突变体中两种颖果的T基因转录量一致，且显著低于野生型，导致突变体的初级、次级颖果发育差异消失，推测A基因可 T基因的转录。+",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\cdot$ 初级颖果的IAA 含量高，次级颖果 IAA 含量低，且授粉后初级颖果的 IAA 含量显著增加；提高IAA含量； $\\cdot$ 授粉 3 天至5 天初级颖果中T基因转录量大于次级颖中小学果，IAA合成量多，发育早发育快；促进",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究显示，A基因编码的A蛋白可与F蛋白结合，F蛋白可与T基因启动子结合。研究人员将T基因启动子与β-葡萄糖苷酸酶基因（GUS 基因）连接构建表达载体，导入野生型水稻叶片制备的原生质体，加入反应底物，检测 GUS 酶活性，实验处理及结果如图4。结果说明 , 从而确保 IAA 的生物合成。\n\n![](images/e94dff46bf4d5d7725d599ff0969cbe4236a9b9e3e01af07f739e61024ccdac9.jpg)\n图4",
+   "choices": [],
+   "passage": "p3",
+   "answer": "A蛋白与F蛋白结合，解除了F蛋白对T基因转录的抑制",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）进一步研究发现，在野生型次级颖果中，当IAA含量达到一定水平，可解除A蛋新东力百与F 蛋白的结合，从而抑制IAA 合成，这种调节方式称为 调节。而在初级颖果中无此机制，因而初级、次级颖果发育出现差异。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "反馈",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图1表示HSC动员的机制。由图可知，粒细胞集落刺激因子（G-CSF）刺激骨髓中的伤害性感受神经元，促进神经纤维末梢中的 融合，释放神经肽（CGRP），CGRP作为一种_ 可作用于HSC_上的受体，促进HSC迁移至血管中。\n\n![](images/b1db457489b0fd3b9d878d3f70443ecfcc5e0145139e2d64e94ad4203f67f117.jpg)\n图1",
+   "choices": [],
+   "passage": "p4",
+   "answer": "突触小泡与突触前膜；细胞因子（信号分子、神经递质）；细胞膜",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2)研究人员用RTX药剂使小鼠的伤害性感受神经元失活，未处理的神经元为对照组，实验处理及检测结果如下表所示。\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=2>注射物质</td><td rowspan=1 colspan=1>CGRP 相对量</td><td rowspan=1 colspan=1>外周血中HSC 的相对量</td></tr><tr><td rowspan=1 colspan=1>RTX组</td><td rowspan=1 colspan=1>溶剂</td><td rowspan=3 colspan=1>V</td><td rowspan=1 colspan=1>I</td><td rowspan=1 colspan=1>3中小</td></tr><tr><td rowspan=1 colspan=1>RTX组育</td><td rowspan=1 colspan=1>CGRP</td><td rowspan=1 colspan=1>ⅡI</td><td rowspan=1 colspan=1>新京</td></tr><tr><td rowspan=1 colspan=1>对照组</td><td rowspan=1 colspan=1>溶剂</td><td rowspan=1 colspan=1>ⅢI</td><td rowspan=1 colspan=1>10</td></tr><tr><td rowspan=1 colspan=1>对照组</td><td rowspan=1 colspan=1>CGRP</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>IV</td><td rowspan=1 colspan=1>20</td></tr></table>\n\n表中实验结果支持了图1中的过程，请完善表格，V处注射 刺激小鼠，I～Ⅳ处数据依次为 （选填数字“0、6、15、6”）",
+   "choices": [],
+   "passage": "p4",
+   "answer": "G-CSF；0、6、6、15",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "『X3）R蛋白是HSC上受体的组分之一。为研究 HSC 动员对骨髓造血的影响，研究人员以野生型小鼠及敲除编码R 蛋白基因的小鼠为实验材料，实验处理及检测结果如图 2中小学和图3所示。\n\n![](images/2a33685f9ed81ca894ea76776b9fce186ba6f31e729391cb7a03ff051dd784a9.jpg)\n图2\n\n![](images/af6937a56c346b687e512c4fb46ad5599f82ab812dd3b08b173ea5476626c054.jpg)\n图3\n\n$\\textcircled{1}$ 图2 结果表明 R 蛋白是受体响应CGRP 信号所必须的，依据是\n\n$\\textcircled{2}$ 图3结果说明 O\n\n$\\textcircled{3}$ 综合图 2 和图 3 实验数据可知，G-CSF 刺激后，野生型小鼠体内 HSC 总量明显高于敲除组，推测原因是 。 新东方",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ 注射 G-CSF 后野生型的外周血中 HSC 的含量有明显增加，而敲除组的外周血中中小HSC 的含量在注射后增加量明显低于野生型。 新东方\n\n②R蛋白对骨髓中HSC 的存活和增殖分化无明显影响。\n\n$\\textcircled{3}$ G-CSF 刺激后，野生型小鼠体内伤害性感受神经元释放 CGRP，与 HSC 细胞膜上的R蛋白结合，促进骨髓中的HSC 增殖分化并释放到外周血中；而敲除组因缺少R蛋白，无法正常响应 CGRP信号，其外周血中的 HSC 含量会降低。",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）辣椒中富含辣椒素，辣椒素也可作用于伤害性感觉神经元。为探究其能否增强由G-CSF 刺激引起的造血干细胞动员，研究人员给野生型小鼠分别喂食含辣椒素的辛辣食1T物及普通食物，检测并比较两组小鼠体内 CGRP 的量。请补充完善上述实验方",
+   "choices": [],
+   "passage": "p4",
+   "answer": "应补充“将分别喂食辛辣食物及普通食物的小鼠，各组再随机均分为两组，对一组小鼠进行注射 G-CSF 刺激，另一组注射等量溶剂。并检测各组小鼠外周血中 HSC 的中小学含量。",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1 低温导致番茄细胞产生大量的 破坏叶绿体类囊体膜，影响光反应的进行，新为碳反应提供的 _减少，降低了植物光合速率。据文中信息，低温下Y基因过表达植株有利於光反应进行的直接原因有 1学全",
+   "choices": [],
+   "passage": "p5",
+   "answer": "ROS 中ATP和NADPH（或“[H]”）基因过表达植株叶绿体的类囊体结构相对完整；低温下Y基因过表达植株的 D1 蛋白含量稳定，从而保护了 PSII 全科教育",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究过程中为确定Y蛋白在低温胁迫下维持 D1蛋白含量稳定的作用机制，科研人员进行了如下实验\n\n<table><tr><td rowspan=1 colspan=1>实验材料</td><td rowspan=1 colspan=1>实验处理</td><td rowspan=1 colspan=1>检测指标</td><td rowspan=1 colspan=1>实验结果</td></tr><tr><td rowspan=2 colspan=1>Y基因过表达植株及野生型</td><td rowspan=1 colspan=1>施加硫酸链霉素（可抑制叶绿体编码基因翻译）后，低温处理</td><td rowspan=1 colspan=1>D1蛋白含量</td><td rowspan=1 colspan=1>Y基因过表达植株_I野生型</td></tr><tr><td rowspan=1 colspan=1>低温处理</td><td rowspan=1 colspan=1>与D1蛋白降解相关基因的转录量</td><td rowspan=1 colspan=1>Y基因过表达植株Ⅱ野生型</td></tr></table>\n\n结果说明在番茄中过量表达Y基因增加了D1蛋白的合成，而未减少 D1 蛋白降解。请在上述表格Ι、Ⅱ处将实验结果补充完整。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "D1蛋白含量基本等于1与D1 蛋白降解相关基因的转录量基本等于",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）叶绿体中的淀粉粒积累抑制光合作用。根据Y蛋白功能特点，结合文中信息，推测细胞核中的Y蛋白低温下减少叶绿体中淀粉积累的具体机制：中小学",
+   "choices": [],
+   "passage": "p5",
+   "answer": "细胞核中Y蛋白可与编码Ⅰ酶和A 酶基因的启动子结合，抑制编码I酶基因转录，促进编码A 酶的基因转录，导致Ⅰ酶减少、A 酶增加，从而使淀粉合成减少，分解增多，中小学降低叶绿体中淀粉的积累",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（4）R酶在 （场所）中催化 $\\mathsf { C O } _ { 2 }$ 与RuBP（ ${ \\mathsf C } _ { 5 }$ ）结合，生成2分子科教育如图为野生型、Y基因过表达及敲除植株，在 $4 \\mathrm { { } ^ { \\circ } C }$ 处理12 小时后在定光照强度下测中小定的净光合速率。下列相关分析合理的包括\n\n野生型-Y基因敲除植株 Y基因过表达植株\\$\\a\\$100 150 200 250 300 350胞内 $\\mathbf { C O } _ { 2 }$ 浓度（ $\\mathrm { \\mu \\mathrm { m o l } { \\cdot } m o l { \\cdot } l }$ (d:)",
+   "choices": [
+    "A．Y基因过表达植株的 $\\mathsf { C O } _ { 2 }$ 饱和点大於野生型 小学全科",
+    "育B．CO₂浓度在 100～200 μ mol·mol¹之间时，三组植株净光合速率随CO₂浓度的新尔组植增加而升高",
+    "$\\mathsf { C O } _ { 2 }$ ${ \\mathsf C } _ { 5 }$ D．CO₂浓度大于 250μ mol·mol¹时，限制野生型和 Y基因敲除植株凈光合速率增加的环境因素可能是光強",
+    "E．低温下Y基因过表达植株 R 酶的小亚基蛋白含量高，固定 $\\mathsf { C O } _ { 2 }$ 能力強於野生型"
+   ],
+   "passage": "p5",
+   "answer": "叶绿体基质 C3 ABDE",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）将圆叶和花叶植株进行杂交，正反交实验所得 $\\mathsf { F } _ { 1 }$ 均为介于圆叶与花叶之间的半花叶，判断控制圆叶的基因与控制花叶的基因间显隐性关系为_ o",
+   "choices": [],
+   "passage": "p6",
+   "answer": "不完全显性",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）纯合油菜优良品系甲和乙，均为圆叶雄性可育植株。油菜育性相关基因 $\\mathsf { M } / \\mathsf { m }$ 在9新IMCN号染色体上，R/r在7号染色体上。在R基因存在时，m基因纯合，可导致植株雄性不教育育。控制圆叶与花叶的基因位于10 号染色体上。科研人员利用甲、丙进行下图所示杂中小交实验。 と丘东方\n植株丙 植株甲\"-\n(mmRR） (MMrr ) 筛选基因型× × ⅡI →为MmRr的筛选基因型 半花叶植株 筛选基因型\n植株甲 Ⅲ\n(MMrr ) 植株甲 →为植 株甲 连线(MMrr ) (MMrr)\n\n$\\textcircled{1}$ 经过程Ⅰ产生的 $\\mathsf { F } _ { 1 }$ 均为半花叶，若 $\\mathsf { F } _ { 1 }$ 自交，则雄性不育株所占比例约为 ,经过程ⅡI产生的子代中，基因型为 MmRr 的半花叶植株所占比例约为_ O 中$\\textcircled{2}$ 过程Ⅱ所产生的半花叶子代中，可用 _技术将基因型为 MmRr 的植株筛选出中小学来，该技术所需原料及试剂包括_ 。 -\n\n$\\textcircled{3}$ 过程Ⅲ连续多代与植株甲杂交、筛选的目的是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ 3/16 1/8\n\n$\\cdot$ PCR 引物、DNA聚合酶、4种脱氧核苷酸（dNTP）、DNA模板$\\textcircled{3}$ 将花叶基因以外的遗传背景替换为植株甲的基因，使花叶基因与甲的优良性状基因整合在同一植株上，同时保留雄性不育的基因",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）纯合圆叶品系乙（MMrr）具有其他一些优良性状，请在上述杂交、筛选结果的基础上，设计育种方案，完成下列育种目标：获得兼具品系甲和乙优良性状的杂种一代植株，并能以叶形性状作为标记性状区分杂交种。\n\n请写出育种方案：\n\n![](images/36fcc064afa45549229f9f1624075285fa00040eb6ff53d03f89daace19f396c.jpg)",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\cdot$ 将筛选得到的基因型为MmRr的半花叶植株自交（或“与相同基因型个体杂交”），获得花叶植株\n\n$\\textcircled{2}$ 在花叶植株中，筛选得到基因型为mmRR（或“mmRr”）的花叶植株$\\textcircled{3}$ 将基因型为mmRR（或“mmRr”）的花叶植株与品系乙杂交，所有半花叶为杂交种",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}

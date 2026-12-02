@@ -1,0 +1,206 @@
+{
+ "paper": {
+  "minutes": 32,
+  "points": 64
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "科研人员以人膀胱癌细胞为材料，研究二甲双肌在抗膀胱癌过程中的作用。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "蚕豆病是一种单基因遗传病，其表现为红细胞中葡萄糖-6-磷酸脱氢酶（G6PD）缺乏，使红细胞的抗氧化能力下降."
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "研究人员对我国某海区生态系统的能量流动情况进行调查，得到下表所示的结果：\n\n<table><tr><td rowspan=1 colspan=1>营养级</td><td rowspan=1 colspan=1>未利用量(t.km^{.a^)</td><td rowspan=1 colspan=1>流向分解者的量(t.km².a)</td><td rowspan=1 colspan=1>呼吸量(t.km{.a^{)</td><td rowspan=1 colspan=1>同化量(t.km^{.a^{)</td></tr><tr><td rowspan=1 colspan=1>VI</td><td rowspan=1 colspan=1>0.109</td><td rowspan=1 colspan=1>0.044</td><td rowspan=1 colspan=1>0.099</td><td rowspan=1 colspan=1>0.252</td></tr><tr><td rowspan=1 colspan=1>V</td><td rowspan=1 colspan=1>0.167</td><td rowspan=1 colspan=1>0.438</td><td rowspan=1 colspan=1>1.139</td><td rowspan=1 colspan=1>1.996</td></tr><tr><td rowspan=1 colspan=1>V</td><td rowspan=1 colspan=1>1401</td><td rowspan=1 colspan=1>5.284</td><td rowspan=1 colspan=1>14.027</td><td rowspan=1 colspan=1>22.708</td></tr><tr><td rowspan=1 colspan=1>IIII</td><td rowspan=1 colspan=1>5.298</td><td rowspan=1 colspan=1>51.067</td><td rowspan=1 colspan=1>127.094</td><td rowspan=1 colspan=1>206.167</td></tr><tr><td rowspan=1 colspan=1>II</td><td rowspan=1 colspan=1>2.429</td><td rowspan=1 colspan=1>998.723</td><td rowspan=1 colspan=1>1885.231</td><td rowspan=1 colspan=1>3092.550</td></tr><tr><td rowspan=1 colspan=1>I</td><td rowspan=1 colspan=1>3227.684</td><td rowspan=1 colspan=1>3393.045</td><td rowspan=1 colspan=1>4003.303</td><td rowspan=1 colspan=1>13716.582</td></tr></table>"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "艾滋病病毒的基因组由两条相同的RNA组成。下列对该病毒的描述正确的是",
+   "choices": [
+    "A.可利用自身核糖体合成蛋白质外壳",
+    "B.通过主动运输的方式进入宿主细胞",
+    "C.其较强变异性给疫苗研制带来困难",
+    "D.用煮沸或高压蒸汽的方法难以灭活"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "肾脏受交感神经支配。肾交感神经受到低频率低强度的电剩激，可增加肾小管对Na、CI和水的重吸收，这种作用可被肾上腺素受体拮抗剂所阻断。下列说法正确的是",
+   "choices": [
+    "A.支配肾脏的交感神经末稍释放的递质是肾上腺素",
+    "B.电刺激使交感神经纤维的膜内电位由正变为负",
+    "C.肾交感神经属于反射弧的传入神经",
+    "D.肾小管对水的重吸收只受神经调节"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "乳腺上皮细胞在孕晚期数量增加，在停止哺乳后数量减少。当向体外培养乳腺组织的培养液中加入泌乳素时，乳腺组织合成的璐蛋白的量增加了20倍。测定乳腺组织中RNA的半衰期（半数RNA降解需要的时间），结果如下表。据此作出的推理不正确的是\n\n<table><tr><td rowspan=2 colspan=1>RNA种类</td><td rowspan=1 colspan=2>RNA半衰期(h)</td></tr><tr><td rowspan=1 colspan=1>无泌乳素刺激有泌乳素刺激</td><td rowspan=1 colspan=1>无泌乳素刺激有泌乳素刺激</td></tr><tr><td rowspan=1 colspan=1>rRNA</td><td rowspan=1 colspan=1>&gt;790</td><td rowspan=1 colspan=1>&gt;790</td></tr><tr><td rowspan=1 colspan=1>总mRNA</td><td rowspan=1 colspan=1>3.3</td><td rowspan=1 colspan=1>12.8</td></tr><tr><td rowspan=1 colspan=1>酪蛋白mRNA</td><td rowspan=1 colspan=1>1.1</td><td rowspan=1 colspan=1>28.5</td></tr></table>",
+   "choices": [
+    "A.乳腺上皮细胞的增殖能力在人体生命活动的不同阶段有所差异",
+    "B．mRNA半衰期较短，有利于细胞内蛋白质的种类和含量的调控",
+    "C.泌乳素通过提高蛋白基因的转录效率来促进细胞合成更多酪蛋白",
+    "D.用标记的酪蛋白基因作为探针进行分子杂交可检测酪蛋白mRNA"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在圣露西亚岛有两种植物靠一种蜂鸟传粉。一种植物的花蕊蜜管直而短，另一种则弯而深。雌鸟的长鸟喙适于在弯曲的长筒状花蕊蜜管中采密，雄鸟的短鸟喙适于在短小笔直的花蕊虚管中采盖。下列相关叙述不，正，确，的是",
+   "choices": [
+    "A.雌雄蜂鸟在不同植物上采蜜缓解了雌维蜂鸟间的种内斗争",
+    "B.两种植物花蕊蜜管形态的差异是因蜂鸟采蜜导致的变异",
+    "C.花蕊蜜管形态与鸟喙长度相适应是长期自然选择的结果",
+    "D.蜂鸟的性别比例和种群密度会影响两种植物的种群密度"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "紫色洋葱是生物学实验的常用材料，以下叙述不正确的是",
+   "choices": [
+    "A.观察质壁分离与复原，宜选取紫色外表皮细胞",
+    "B.观察有丝分裂，宜选取洋葱根尖分生区细胞",
+    "C.提取液泡中的紫色色素，可用清水作溶剂",
+    "D.粗提取DNA，可选用二苯胺试剂做溶剂"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)取等量人膀胱癌细胞，注射到先天性胸腺缺陷的裸鼠体内。7天后裸鼠均长出皮下肿瘤。将患有肿瘤的裸鼠随机分为两组，A组每天腹腔注射用生理盐水配制的二甲双孤溶液，B组注射等量的生理盐水，连续给药3周，每天检测并记录小鼠皮下肿瘤体积。\n\n①选用裸鼠作为人肿瘤细胞的受体，是因为裸鼠的_ 机能缺失，对来自异种动物的组织没有 _作用。\n\n②设置B组，是为了排除_ 对实验结果的影响。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "①细胞免疫免疫排斥\n②注射、注射液体的体积",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)以体外培养的253J和T24两种膀胱癌细胞为材料，分别用二甲双肌、抗癌药物TRALL、二甲双瓢联合TRAIL进行处理，24小时后测定癌细胞数量，计算成活率，实验结果如下图所示。\n\n平双IRALL甲双+TRAL\n\n![](images/4ca2baff9322e68ee44bc14ddf0706524bbbd285382b3ab056980d4f281cef88.jpg)\n图1253胞\n\n![](images/45a362839c09434ee94486907b3483bf699111736d5e5b4f5b1b06366dd74bd9.jpg)\n图2T241胞\n\n①各实验组中添加的二甲双肌浓度应_ （相同，不同）。用二甲双瓢处理后，253J膀胱癌细胞的存活率比对照组减少了 %.这说明二甲双肌对膀胱癌 细胞的增殖_\n\n②由图分析，两种癌细胞中，对TRAIL高度抵抗的是 ，判断依据是_\n\n③图1结果说明，联合用药比单独用药对253J细胞的增殖\n\n④根据药物对两种癌细胞的不同作用效果推测，二甲双狐对TRAIL抗癌起辅助作用的前提是_",
+   "choices": [],
+   "passage": "p1",
+   "answer": "①相同10有抑制作用\n②T24细胞图2中随TRAIL浓度的增加，T24细胞存活率基本不变，都接近100%\n③抑制作用更强\n④TRAIL对癌细胞的增殖有抑制作用",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)图1是某蚕豆病患者家族的遗传系谱图，据图1初步判断此病遗传方式为",
+   "choices": [],
+   "passage": "p2",
+   "answer": "常染色体隐性遗传",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)随后研究表明，控制合成G6PD的基因位于X染色体上，在人的基因组中存在GA、GB两种形式：突变基因g不能控制合成G6PD，对该家族部分个体进行基因检测的结果如图2所示，\n\n![](images/89340abd3fcd19e95c0354c3785cd60555137c06407c34ae0969b76b8a56e073.jpg)\n图1家族运传系谐图\n\n![](images/ac98d6773f26ffcc3bbfc988f5d9b83d95eb9ecdd690ccdce4c57f4bd496b002.jpg)\n图2该家族部分成员基因的电冰图谱\n\n$\\textcircled{1}$ 人类基因组中GA、GB、g互为_ _基因.\n\n②带有突变基因的个体平时不发病，但在食用新鲜蚕豆后1\\~2天内会出现溶血症状，说明带有突变基因个体的发病是 共同作用的结果.\n\n③I-7个体的基因型为_ ，其发病是因为_ 基因未正常表达，Ⅱ－7与ⅡI－8婚配所生子女有g基因的概率为",
+   "choices": [],
+   "passage": "p2",
+   "answer": "①等位基因与环境②XoXXaB\n③12",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$^ { ( 3 ) }$ 有人推测，ⅡI一7个体相关基因未正常表达，原因可能是该基因中的G、C碱基被添加甲基 $\\mathcal { C } \\mathbb { H } _ { \\mathbb { Z } }$ ，影响了RNA聚合酶对该基因的识别.\n\n$\\textcircled{1}$ 该基因不能被RNA聚合酶识别，会影响该基因的 过程。\n\n②限制酶HpaI酶和Msp1酶的识别碱基序列均为—CCGG—”，若DNA被添加甲基，MspI酶仍能切割DNA，而HpaI酶则不能．提取I1－7基因组DNA，用以上两种酶分别处理，然后运用PCR技术扩增上述未表达基因（含有“—CCGG—\"序列），若两组扩增产物 （相同，不相同），则支持上述推测.\n\n③在基因研究中，常需利用限制酶，限制酶的功能是_",
+   "choices": [],
+   "passage": "p2",
+   "answer": "①转录\n②不相同\n③识别特定序列的双链DNA片段，并使每一条链中特定位点的磷酸二酯键断开",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）比较表格中各营养级_ _的数值，可以验证生态系统能量流动 _的特点。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "同化量逐级递减",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）该海区输入的总能量是t $\\cdot \\mathbf { k m } ^ { - 2 } \\cdot \\mathbf { a } ^ { - 1 }$ ，其与总吸呼量的比值约为2，这说明该生态系统成熟比较 ，系统的稳定性较 _：如果停止捕捞等干扰，随着群落 的进行，该比值将逐渐趋近于1。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "13716.582低弱演替",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究人员将该海区某种大型底栖藻类切割成大小相同的小段，用两种不同的方法对其光合作用生产力进行了研究。\n\n①方法1： ${ { \\bf O } _ { 2 } }$ 法。将含有藻段的水样分别置于不透光的黑瓶和透光的白瓶中，测定初始溶氧量Wo后将两瓶置于水底，0.5h后再次测定溶氧量W=和Wa。这段时间藻段光合作用制造的氧气量为\n\n②方法2： $^ { * } \\mathrm { C }$ 法。将含有藻段的水样分别置于不透光的黑瓶和透光的白瓶中，瓶中加入一定量 $\\mathrm { \\Delta \\ t N a H ^ { * } C O _ { 3 } }$ ，在水底放置0.5h后，向水样中加1入80%的热乙醇以 。反复冲洗藻段除去附和的NaH ${ } ^ { \\mathrm { i } * } \\mathrm { C O } _ { 3 }$ ，然后分别测定黑瓶和白瓶中藻段的放射性强度C=和Ca，根据“C-C即可换算出这段时间藻段光合作用固定的 $\\mathrm { C O _ { 3 } }$ 量。C=代表的是 造成的放射性强度。\n\n$\\textcircled{3}$ O2法测得的藻段制造的O₂摩尔量大于同一时间C法测得的藻段固定的CO2摩尔量，不考虑测量误差，造成这种现象的原因可能是_ （从下列选项中选择代号填写）\n\na.水样中含有的微生物的呼吸作用干扰了O2法的测定结果\nb.藻段实验过程中生成的有机物除了糖类之外还可能有脂肪\nc.藻段在光下的呼吸作用速率大于在暗中的呼吸作用速率\nd.部分含 ${ } ^ { 4 } \\mathrm { C }$ 有机物已参与呼吸作用导致 ${ } ^ { 1 4 } \\mathrm { C }$ 法测得CO2固定值偏小",
+   "choices": [],
+   "passage": "p3",
+   "answer": "①WWa\n②终止光合作用藻段吸收但未固定的1CO2\n③b、d",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  }
+ ]
+}

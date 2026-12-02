@@ -1,0 +1,604 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "高原鼢鼠是青藏高原优势鼠种之气， 营地下生活，主要采食植物根系。它在挖掘过新乐程中向地表推出土丘，覆盖植物造成植物死亡。为更好地保护和利用高寒草甸，研究了高原鼢鼠对草甸的影响。 全科教育"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "在光合作用的研究中，植物光合产物产生器官被称作\"源\"，光合产物或营养物质卸出和储存部位被称作“库”。研究者对库源关系及其机理进行了研究。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "睡眠是动物界普遍存在的现象。腺苷是一种重要的促眠物质。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "阅读以下材料，回答（1）～（5）题\n\n# 生命的一种容错机制 遗传补偿效应\n\nCapn3a基因编码一种蛋白酶，对肝脏大小的调节起着关键作用。特异性抑制 capn3a 基因的翻译（基因敲低)，会导致斑马鱼的肝脏比正常斑马鱼小。而通过基因编辑使中小 capn3a基因突变失活（基因敲除）后，却发现斑马鱼的肝脏发育反而是正常的。斑马鱼的约 $80 \\%$ 的基因都存在类似现象，在拟南芥、小鼠、人类等生物中也普遍存在类似现象。 学全科考\n\n为解释这种现象，科学家提出“遗传补偿”的概念：基因在突变失活后，可以通过上0调其同源基因（由同一个基因演化而来，序列相似）的表达来弥补其功能。\n\n研究发现，并非所有的基因敲除都会激活遗传补偿效应，无义突变是激活遗传补偿-效应必要条件，其他类型的基因突变不能激活遗传补偿效应。无义突变基因转录形成的mRNA会携带提前终止密码，翻译出来的蛋白质往往功能减弱或丧失，甚至对细胞有负作用。真核细胞有一种质量监控体系（NMD）可识别并降解无义突变mRNA。无新义突变mRNA也可以与Upf3a蛋白结合，Upf3a可招募COMPASS复合体。无义突变mRNA 利用核酸序列同源性，将COMPASS 带到同源基因处，COMPASS将染色中体中的组蛋白H3 进行甲基化修饰，改变染色体的结构，从而促进同源基因的表达。\n\n小遗传补偿效应使突变个体得以正常发育和存活，这是生命的一种容错机制。遗传补偿效应分子机制的发现，不仅具有重要的理论意义，而且对于基因功能的研究以及遗传病的治疗提供了新的思路。育 新东方"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "为满足对SARS-CoV-2（新冠病毒）和 COVID-19（新冠肺炎）研究等方面的需要，我国中小学科学家制备了多种新冠肺炎模型小鼠。 方"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "牵牛花为虫媒、两性花，花色多样，有白色、红色、蓝紫色等。下图为其色素代谢途山径示意图。为探究牵牛花色的遗传与进化，研究者进行了调查和实验。\n\n![](images/3c2f6ecdbf2412f6511d0f8854380608c3a1c8361b1006ae6398165415b0dda6.jpg)\n\n注：A、B基因位于细胞核内，其等位基因a、b无相应功能。前体物质使花呈白色。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.伞藻细胞核的功能不包括",
+   "choices": [
+    "A．贮存遗传物质",
+    "B．翻译遗传信息",
+    "C．控制细胞代谢 全科中力",
+    "D.与核糖体形成有关"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2．细胞可通过蛋白酶体识别和水解需要降解的蛋白质，如错误折叠蛋白、变性蛋白和不再 需要的结构正常蛋白等，过程如下图。下列相关叙述错误的是教育\n\n多次8 酶、ATP 8 循环 蛋白底物泛素 蛋白酶体 肽段",
+   "choices": [
+    "A．蛋白酶体具有水解肽键的作用科教胃",
+    "B．泛素标记蛋白质便于蛋白酶体识别",
+    "C．抑制细胞呼吸不会影响该降解过程",
+    "D．该过程有利于细胞生命活动正常进行"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3．人成熟红细胞可应用于递送药物。将红细胞置于一定浓度的溶液（甲）中，使其膜上出现孔洞，药物通过孔洞进入细胞后再转移至等渗溶液中，膜表面孔洞闭合将药学全物包载在细胞内，再运送至靶细胞。下列相关叙述错误的是",
+   "choices": [
+    "A.包载入药物的方法利用了细胞膜的流动性竹育",
+    "B．甲溶液的渗透压应略低于红细胞的细胞内液学全",
+    "C．包载入的药物必须具有脂溶性的特点新东",
+    "D．在临床使用时要进行严格的血型匹配"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4．细胞凋亡时，内源性核酸酶被激活导致染色体 DNA 不同程度的断裂。用蓝藻产生的中毒素MC处理鲫鱼淋巴细胞，流式细胞仪检测结果如下图。检测时对细胞的处理会使断裂形成的小 DNA片段释放到细胞外）。下列对实验结果的分析错误的是\n\n8001 对照 800 MC处理600 400 400 600200 2000204060 0204060DNA相对含量 DNA相对含量",
+   "choices": [
+    "A．DNA相对含量在 ${ 2 0 ^ { \\sim } 4 0 }$ 间的细胞处于DNA 复制时期 学全科",
+    "B.MC抑制了淋巴细胞的 DNA 复制",
+    "C．MC可能诱导鲫鱼淋巴细胞发生凋亡",
+    "D．MC可能激活了内源性核酸酶的活性"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5．一些基因表达抑制剂的作用机制和靶细胞如下表所示。相关分析错误的是\n\n<table><tr><td rowspan=1 colspan=1>抑制剂</td><td rowspan=1 colspan=1>作用机制</td><td rowspan=1 colspan=1>靶细胞</td></tr><tr><td rowspan=1 colspan=1>四环素</td><td rowspan=1 colspan=1>阻断 tRNA 与核糖体结合</td><td rowspan=1 colspan=1>细菌</td></tr><tr><td rowspan=1 colspan=1>氯霉素</td><td rowspan=1 colspan=1>与核糖体结合</td><td rowspan=1 colspan=1>细菌</td></tr><tr><td rowspan=1 colspan=1>α-鹅膏菌素</td><td rowspan=1 colspan=1>与RNA 聚合酶结合</td><td rowspan=1 colspan=1>真核细胞</td></tr><tr><td rowspan=1 colspan=1>嘌呤霉素</td><td rowspan=1 colspan=1>tRNA类似物</td><td rowspan=1 colspan=1>细菌及真核细胞</td></tr></table>",
+   "choices": [
+    "A．上述抑制剂均适合做临床使用的抗生素",
+    "B．真核细胞与原核细胞核糖体结构可能有区别",
+    "C．基因工程中可用四环素抗性基因做标记基因 东方",
+    "D. ${ \\mathfrak { a } } ^ { }$ -鹅膏菌素和嘌呤霉素分別抑制基因的转录和翻译"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6．某种水绵 $\\mathsf { n } = \\mathsf { 1 2 }$ 可进行接合生殖：两条水绵相对的两个细胞连通，原生质体融合教育形成合子，合子的细胞核减数分裂产生4 个核，其中3个核退化，仅1 个发育，最后小学形成一条新的水绵。下列相关叙述正确的是",
+   "choices": [
+    "A．接合生殖属无性生殖，利于保持亲本性状",
+    "B．接合生殖过程会发生基因突变和基因重组",
+    "C．减数第一次分裂后期合子中染色体为48条",
+    "D．合子形成四个核的过程不需进行 DNA复制"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "果蝇杂交实验结果如下表所示，对实验结果的分析错误的是\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>亲代</td><td rowspan=1 colspan=1>F1</td></tr><tr><td rowspan=1 colspan=1>实验一</td><td rowspan=1 colspan=1>刚毛×截毛</td><td rowspan=1 colspan=1>刚毛：刚毛=1:1</td></tr><tr><td rowspan=1 colspan=1>实验二</td><td rowspan=1 colspan=1>截毛×刚毛</td><td rowspan=1 colspan=1>刚毛：截毛=1:1</td></tr><tr><td rowspan=1 colspan=1>实验三</td><td rowspan=1 colspan=1>截毛×刚毛</td><td rowspan=1 colspan=1>截毛：刚毛3=1:1</td></tr></table>",
+   "choices": [
+    "A．刚毛对截毛为显性性状",
+    "B．X染色体和Y染色体上均有控制刚毛/截毛的基因科教育",
+    "C．实验二和实验三中交本均为杂合子中小",
+    "D.实验三F1 的刚毛雄蝇中刚毛基因位于×染色体上"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8．以拟南芥叶片为材料进行实验，结果表明： ${ \\sf H } _ { 2 } { \\sf S }$ 在 ${ \\sf H } _ { 2 } { \\sf O } _ { 2 }$ 下游参与乙烯诱导的拟南芥气孔关闭过程。下图为部分实验结果（乙烯利溶液可释放出乙烯），乙组的实验材料、处理和检测指标应为 新东\n\n![](images/6f4d5bf4c80e1dfbfb3e098dc0468468517b59612953f2c7d3bd1a8301f1f1d0.jpg)",
+   "choices": [
+    "A．野生型， ${ \\sf H } _ { 2 } { \\sf S }$ 清除剂处理， ${ \\sf H } _ { 2 } { \\sf O } _ { 2 }$ 含量",
+    "B．野生型， ${ \\sf H } _ { 2 } { \\sf O } _ { 2 }$ 合成抑制剂处理， ${ \\sf H } _ { 2 } { \\sf S }$ 含量",
+    "${ \\sf H } _ { 2 } { \\sf O } _ { 2 }$",
+    "D. ${ \\sf H } _ { 2 } { \\sf S }$ 合成缺陷突变体，不处理， ${ \\sf H } _ { 2 } { \\sf O } _ { 2 }$ 含量"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9．人若被疯动物严重咬伤头、颈等部位，不仅需多次接种狂犬病疫苗，还需注射抗狂$\\angle B A E = 1 8 0 ^ { \\circ }$ 犬病血清。下列相关叙述错误的是",
+   "choices": [
+    "A．B 细胞的激活需要狂犬病毒和T细胞提供信号",
+    "B．多次接种可引起机体产生更强的特异性免疫应答学全",
+    "C．抗狂犬病血清中主要有效成分为抗狂犬病毒抗体",
+    "D.抗狂犬病血清的保护时间要比狂犬病疫苗持久"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10．饭后约1小时血糖浓度便开始下降，导致其下降的因素不包括",
+   "choices": [
+    "A．机体通过下丘脑-垂体-胰岛途径促进胰高血糖素分泌",
+    "B．细胞膜上葡萄糖转运蛋白增多促进葡萄糖进入细胞",
+    "丘脑通过相关神经促进胰岛B细胞分泌胰岛素 亲",
+    "D．胰岛素抑制非糖物质转化为葡萄糖"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11.化感作用指植物通过向外分泌化学物质对其他植物产生的影响。制备入侵植物薇甘菊及近邻种葛藤和鸡矢藤的叶水提液（供体），分别处理三种植物幼苗（受体），60天后测定植株干重并计算化感作用效应指数（ $\\mathsf { R } =$ 处理值/对照值-1)。相关叙述错误的是\n\nR」受体:薇甘菊（Mm）受体:葛藤（PI）受体：鸡矢藤（Ps)0.600.450.300.150 Mm PI Ps 供体-0.15 Mm PI Ps Mm PI Ps",
+   "choices": [
+    "A．化感作用存在於植物种间和种内",
+    "B．在薇甘菊种内存在化感促进作用 中",
+    "C．鸡矢藤对其他种生长均表现为抑制",
+    "D．化感作用影响植物群落的种类组成"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12．使用再生水作为补给水源，可解决水资源需求难题，但易引起水体富营养化。圆明园以多种沉水植物为主对富营养化水体进行修复，取得良好效果。相关叙述错误的是",
+   "choices": [
+    "A．从湖中心到湖岸分布着不同的植物，是群落水平结构的体现",
+    "B．N和P被沉水植物吸收后，可用于合成淀粉和蛋白质等物质",
+    "D．通过沉水植物修复水体，利于提高生态系统的自我调节能力"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13．将细胞毒素类药物与单克隆抗体结合形成抗体-药物偶联物（ADC)，可实现对肿瘤细胞的选择性杀伤，过程如下图。下列相关叙述错误的是\n\n![](images/cc660f6210e21629da7665768ab19f9191a8dd4f4db3cc0dae6776ffc69762a7.jpg)",
+   "choices": [
+    "A．体外培养单个浆细胞可持续大量获得单克隆抗体",
+    "B．ADC通过胞吞作用进入肿瘤细胞内",
+    "C．ADC在溶酶体中被裂解后释放出药物",
+    "D．选择性杀伤肿瘤细胞利用了单克隆抗体特异性强的特点"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14.下图为数字 PCR 技术的原理示意图，下列相关叙述错误的是\n\nXX 2 无荧光XX 稀释、分装 荧光PCR 有荧光XX 待分析PCR 每个反应单位中最多 检测荧光并计数，得出反应体系 含有1个DNA分子 靶分子起始拷贝数",
+   "choices": [
+    "A．PCR每一循环包括变性、复性（退火）和延伸三步",
+    "B．每个反应单位中都含有耐高温的 RNA 聚合酶",
+    "C．每个反应单位有无荧光取决于是否含有靶分子",
+    "D．数字 PCR 技术有利于提高病原体检测的灵敏度 中"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "15．下列有关生物学实验的叙述正确的是",
+   "choices": [
+    "A．低倍镜转换高倍镜时，为防止物镜触碰装片应先升高物镜",
+    "B．鉴定还原糖和蛋白质时，都需要水浴加热",
+    "C．向溶有 DNA 的 NaCI 溶液中加入冷酒精，可使 DNA 析出",
+    "D．分离大肠杆菌时，几次划线之间接种环均无需灼烧灭菌"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）根据鼢鼠土丘的分布密度，将样地分为轻度干扰、中度干扰和重度干扰三个水平，研究干扰强度对高寒草甸植物群落的影响，结果如下表。\n\n<table><tr><td rowspan=1 colspan=1>干扰水平</td><td rowspan=1 colspan=1>植物物种数</td><td rowspan=1 colspan=1>优势种</td><td rowspan=1 colspan=1>优势种生物量占植物 群落总生物量的比例</td></tr><tr><td rowspan=1 colspan=1>轻度干扰</td><td rowspan=1 colspan=1>21</td><td rowspan=1 colspan=1>早熟禾，细叶苔草，垂穗披碱草</td><td rowspan=1 colspan=1>60%</td></tr><tr><td rowspan=1 colspan=1>中度干扰</td><td rowspan=1 colspan=1>32</td><td rowspan=1 colspan=1>银莲花，甘肃嵩草，细叶苔草，垂穗披鹼草</td><td rowspan=1 colspan=1>45%</td></tr><tr><td rowspan=1 colspan=1>重度干扰</td><td rowspan=1 colspan=1>15</td><td rowspan=1 colspan=1>火绒草，甘肃嵩草，鹅绒委陵菜</td><td rowspan=1 colspan=1>50%</td></tr></table>\n\n$\\textcircled{1}$ 生物群落是指在相同时间聚集在一定区域中的 _的集合。\n\n$\\textcircled{2}$ 生物量是指在某一定时刻调查时单位面积上积存的有机物的量。取样调查各物种生 新东 物量时，需在每个干扰水平内 设置 $5 0 \\mathsf { c m } \\times 5 0 \\mathsf { c m }$ 的样方若干个。\n\n$\\textcircled{3}$ 上表结果表明，在 _干扰下植物群落的物种丰度最高。试分析在该水平干扰中小学望下植物群落的物种丰度最高的可能原因。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 各种生物种群 新东京 ②随机 $\\cdot$ 中度 鼢鼠的造丘活动使草地土壤的异质性增加，优势种的竞争受到了抑制，进而为不同类型的植物共存创造了条件，使群落的物种多样性增加。重度干扰时，鼢鼠的造丘活动 东 及取食对植被过度破坏，导致物种丰富度下降。在轻度干扰时，群落为少数优势种所统治，导致物种多样性也不高。 科教育",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）形成数月的土丘中氮、磷、钾等无机盐的含量显著高于周围环境，主要是因为被小O",
+   "choices": [],
+   "passage": "p1",
+   "answer": "微生物的分解作用",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（3）在高原鼢鼠形成的土丘上会发生规律性的演替，对此演替的叙述正确的有小学",
+   "choices": [
+    "多年生草本会逐渐取代一年生草本成为优势类群",
+    "B．一年生草本的活动促进了多年生草本的生存",
+    "C.该群落的演替进行到森林阶段才会终止",
+    "D．群落的稳定性随着演替的进行逐渐增高"
+   ],
+   "passage": "p1",
+   "answer": "ABD",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）大量研究表明，过度放牧导致的草甸退化促进了鼠类数量增加，鼠类的密度过大又加剧了草甸退化，这是我国青藏高原高寒草甸退化的主要原因。因此，高寒草甸生态系统保护和可持续利用的关键是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "适度放牧",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）去除部分桃树枝条上的果实，检测其对叶片光合速率等的影响，结果如下表。\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>凈光合速率(μmol·m^².s-1</td><td rowspan=1 colspan=1>叶片蔗糖含量叶片淀粉含(mg·g^²FW)</td><td rowspan=1 colspan=1>叶片蔗糖含量叶片淀粉含量</td><td rowspan=1 colspan=1>气孔导度(mmol·m^².s-1)</td></tr><tr><td rowspan=1 colspan=1>对照组（留果)</td><td rowspan=1 colspan=1>5.39</td><td rowspan=1 colspan=1>30.14</td><td rowspan=1 colspan=1>60.61</td><td rowspan=1 colspan=1>51.41</td></tr><tr><td rowspan=1 colspan=1>实验组（去果）</td><td rowspan=1 colspan=1>2.48</td><td rowspan=1 colspan=1>34.20</td><td rowspan=1 colspan=1>69.32</td><td rowspan=1 colspan=1>29.70</td></tr></table>\n\n据表推测:去果处理降低了 （选填“库\"或“源”）的大小，使叶片中_积累，进而抑制了光合速率。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "库 有机物",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）检测蔗糖对离体叶绿体光合速率的影响，结果如图1。图1中_浓度范围的实验数据支持以上推测，教售保 新东京\n\n![](images/14dcfdaa8d4eb3d9644c1284593a0b6872e545b7fead8b9be23777831eceda3b.jpg)\n图1",
+   "choices": [],
+   "passage": "p2",
+   "answer": "0.47-0.57mo|·L-1",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究发现，叶绿体中淀粉积累会导致 膜结构被破坏，进而直接影响光反应。保卫细胞中淀粉含量增加会降低气孔导度，使 进而抑制碳（暗）反应。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "类囊体 △CO₂供应减少",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）图2 为光合产物合成及向库运输过程示意图。\n\n![](images/3ae58a7ce3d909050d6fc5c9515bfe760b840e52d35b134364c7e59a5ffce083.jpg)\n图2\n\n$\\textcircled{1}$ 图2中A包括的物质有 O$\\textcircled{2}$ 综合以上信息，概述去果导致的蔗糖积累抑制叶片光合速率的机制（用文字和“→”表示）。 小学全科",
+   "choices": [],
+   "passage": "p2",
+   "answer": "①ATP、NADPH $\\cdot$ 蔗糖积累 丙糖磷酸积累→抑制碳反应淀粉积累→气孔导度下降 光合速率降低创教 破坏类囊体膜→抑制光反应",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图1为腺苷合成及转运示意图。由图1可知，储存在囊泡中的ATP 通过方式转运到胞外后，可被膜上的核酸磷酸酶分解，脱去_ 个磷酸产生腺苷。艺全\n\n![](images/9eb0a877bbda6c9475beee56b6a50182e6d8c0f9076bfdfd7691d9ac857c5d32.jpg)\n图1",
+   "choices": [],
+   "passage": "p3",
+   "answer": "胞吐 3",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2）为了提高特异性、高灵敏度的记录正常睡眠一觉醒周期中的基底前脑（BF）胞外腺苷水平的变化，研究者设计了一种腺苷传感器（图2），并使之表达在 BF 区细胞膜上。\n\n![](images/81d13865b5fbf388060ea991d1f7e21436e66f7e14ad5ac760081d215dfee718.jpg)\n图2\n\n$\\textcircled{1}$ 传感器的工作原理是 中小一 O$\\textcircled{2}$ 满足实验要求的传感器应具备的条件包括 o\n\nA．对腺苷具有高荧光响应，对ATP 等腺苷衍生物无反应小学\nB. 传感器的数量随着睡眠一觉醒周期而变化新IN\nC. 对正常睡眠一觉醒周期无明显影响\nD. 腺苷与传感器的结合是不可逆的",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 腺苷与受体结合改变受体空间结构，进而使绿色荧光蛋白构象改变并（在被激发后）发出荧光，因此可通过检测荧光强度来指示腺苷浓度。 新东京学全科 ②AC",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）用适宜刺激分别激活 BF 区胆碱能神经元和谷氨酸能神经元，检测结果表明：在睡眠调节中，小鼠主要依靠谷氨酸能神经元释放腺苷。为进一步检验该结论，研究者科分别去除小鼠 BF 区胆碱能神经元和谷氨酸能神经元。支持此结论的实验结果应是科教育 新东方",
+   "choices": [],
+   "passage": "p3",
+   "answer": "两实验组的腺苷浓度（荧光强度）均低于对照组，去除谷氨酸能神经元组浓度更低 へ科教育 新东方",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）研究发现，腺苷与觉醒神经元细胞膜上 ${ \\sf A } _ { 1 }$ 受体结合，可 （选填\"促进\"或\"抑制”）K+通道开放而抑制觉醒神经元的兴奋；腺苷还可以通过 ${ \\sf A } _ { 2 }$ 受体激活睡眠相关神经元来促进睡眠育 新东方",
+   "choices": [],
+   "passage": "p3",
+   "answer": "促进",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）基于以上信息，请提出改善失眠症患者睡眠的两项措施。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "利用AK 活性抑制剂来增加脑中腺苷浓度。 使用 A1激动剂抑制觉醒神经元。 使用A2 激动剂来激活睡眠相关神经元。（合理即可)",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）在核糖体上合成蛋白质的模板是 _。无义突变mRNA 通过 NMD 途源东径被降解。这对细胞的意义有",
+   "choices": [],
+   "passage": "p4",
+   "answer": "mRNA，减少了能量、物质的浪费以及可能存在的负作用",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）基因突变可能不会导致性状的改变：依据上述材料和所学知识分析，可能的原中小学坐因有_ _。（写出两点)。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "基因突变激活了遗传补偿效应；密码子的简并性；等等",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）研究者利用斑马鱼的 capn3a基因，通过实验证明了Upf3a 蛋白是激活遗传补偿效应的必需因子。实验组的处理是 中小学全科教 该实验的实验结果应是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "敲除 capn3a 基因使之发生无义突变，同时敲除 Upf3a 基因 同时敲除 capn3a基因和Upf3a基因组斑马鱼肝脏比空白对照组斑马鱼小，只敲 capn3a 基因组斑马鱼肝脏与空白对照组无差异",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4），某些无义突变基因编码的蛋白质功能减弱或丧失，但遗传补偿效应使得这种突变个体也得以保留，请分析其对进化的意义。 学全科教育",
+   "choices": [],
+   "passage": "p4",
+   "answer": "遗传补偿效应使无义突变得以保留，增加了基因多样性，为自然选择提供了原材ICN料（无义突变基因在未来的环境中，有可能成为有利变异，从而有利于生物进化）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5），有些遗传病是由于基因的碱基对替换使其编码蛋白的某一氨基酸变成另一种氨基酸，而非无义突变所致。请写出利用遗传补偿效应治疗此类遗传病的思路。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "在突变基因中创建提前终止密码来触发遗传补偿效应；引入含有提前终止密码的中小转基因来触发遗传补偿效应。（合理即可) 新东方",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）新冠病毒与人体细胞表面的血管紧张素转化酶2（hACE2）结合后，进入细胞引起新冠肺炎。由于鼠源 ACE2（mACE2）与hACE2 空间结构不同，使新冠病毒不易感染小鼠。构成mACE2与hACE2 的氨基酸的 _不同，都可能导致其空间结构不同。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "种类、数目、排列顺序",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "八（2）利用CRISPR/Cas9 技术将 hACE2 基因插入小鼠受精卵 mACE2基因中（图1），获得表达hACE2 的模型小鼠。\n\n![](images/e0f1e7f401ae6e7ef371b5f4a9d423e1112e4f9c404a356077c663790bd59d6e.jpg)\n图1\n\n$\\textcircled{1}$ IES 序列可在mRNA 内部介导核糖体与 mRNA 结合。为使 hACE2 基因和荧光蛋白基因（报告基因）在小鼠 mACE2 基因启动子驱动下共转录，且合成两种独立的蛋白，请选择外源序列应包含的组件并从上游到下游进行排序 。\n\nA．启动子 B．终止子科教育\nC.hACE2 的 cDNA D．荧光蛋白基因的 cDNA中小\nE．IRES序列$\\textcircled{2}$ 获得 $\\mathsf { F } _ { 0 }$ 代小鼠后，还需要通过 _检测目的基因是否导入。\n$\\textcircled{3}$ 模型小鼠机体中荧光的分布和強度可反映hACE2 基因 。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "①CED （B) $\\cdot$ 核酸分子杂交 $\\textcircled{3}$ 在机体中表达部位和強度",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）为寻找有效的抗原来研发新冠疫苗，用新冠病毒蛋白（S、N、 M、E）分别免疫全科小鼠，一段时间后提取免疫血清并注射给模型小鼠，而后用等量的新冠病毒感染模型小鼠，检测肺部组织中病毒含量，结果如图2。 と$\\textcircled{1}$ 应选择意蛋白来制备疫苗，依据是\n\n![](images/5ab1d7938186650c3c32d8b6c4acab9919360d8f82abeedb55efaf1ea35e8f6d.jpg)\n图2\n\n②从感染后1 天到 3 天，注射 s 免疫血清组小鼠病毒含量下降的原因可能有 。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1} \\mathrm { S }$ ；感染后1天和3 天，只有注射S 免疫血清组病毒含量明显低于对照组。 $\\textcircled{2}$ 模型小鼠的免疫系统清除一部分病毒，S 免疫血清中抗体与病毒 S 抗原结合抑制病毒侵染与增殖。 +小学全科",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）将白色和蓝紫色牵牛杂交， $\\mathsf { F } _ { 1 }$ 中红花植株与蓝紫花植株的比例为1:1，其中蓝紫色花中小学全科教育比亲本中蓝紫色花的颜色浅。\n\n$\\textcircled{1}$ 亲本的基因型为 O\n\n从分子水平解释 $\\mathsf { F } _ { 1 }$ 蓝紫色花比亲本蓝紫色花颜色浅的可能原因。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "①aabb、AABb $\\textcircled{2} \\mathsf { F } _ { 1 }$ 蓝紫色花基因型为AaBb，与蓝紫色亲本相比少1个A基因，使其花瓣细胞中A酶含量少于亲本，合成的天竺葵素也少于亲本，因此颜色要浅。 七",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）进一步研究发现，另一对等位基因D、d 也影响牵牛花的花色，dd表现为白色。新乐调查发现，某种群中a的基因频率为0．05，d的基因频率为0.4。试解释a和d基因频率差异的可能原因。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "虽然 aa 和 dd 均表现为白花，但基因具有多效性，a基因控制的其他性状可能不 利于 个体的生存和繁殖，使得 aa 植株被淘汰的概率远高于 dd 植株",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（3）调查传粉者对某牵牛种群的访问次数，结果如下表。\n\n<table><tr><td rowspan=2 colspan=1></td><td rowspan=2 colspan=1>种群中所占比例</td><td rowspan=2 colspan=1>传粉者访新问次数(次/花）</td><td rowspan=1 colspan=3>传粉者访问次数东方</td></tr><tr><td rowspan=1 colspan=1>中华蜜蜂</td><td rowspan=1 colspan=1>小豆长喙天蛾</td><td rowspan=1 colspan=1>其他昆</td></tr><tr><td rowspan=1 colspan=1>科自色花</td><td rowspan=1 colspan=1>25%</td><td rowspan=1 colspan=1>1.0</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>新</td><td rowspan=1 colspan=1>5</td></tr><tr><td rowspan=1 colspan=1>有色花（红、蓝紫）</td><td rowspan=1 colspan=1>75%</td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>30</td><td rowspan=1 colspan=1>148</td><td rowspan=1 colspan=1>15</td></tr></table>\n\n研究者得出结论：小豆长喙天蛾偏好访问有色花，而中华蜜蜂无花色偏好。得出结论中小学全的依据有_",
+   "choices": [
+    "A.每朵有色花平均被传粉者访问的次数是白色花的2 倍教育",
+    "B．中华蜜蜂访问白色花次数的比例与白色花在种群中所占比例一致",
+    "C．小豆长喙天蛾访问有色花次数的比例远大于种群中有色花所占比例新乐",
+    "D．小豆长喙天蛾访问有色花的次数是中华蜜蜂的5 倍 て"
+   ],
+   "passage": "p6",
+   "answer": "BC",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）为验证假设“传粉者的花色偏好会影响不同花色牵牛的繁殖”，设计了两个方案：方案一：捕捉一定数量小豆长喙天蛾，涂抹荧光粉后放归自然。一段时间后，统计粘有荧光粉的白色花和有色花数量。\n\n方案二：用无毒无味的蓝紫色（或红色）染料涂抹牵牛种群中50%的白花牵牛的花瓣，另外 $50 \\%$ 白花牵牛不做处理作为对照，一段时间后统计结实率。上述两种方案是否可以验证假设，请判断并说明理由。 划",
+   "choices": [],
+   "passage": "p6",
+   "answer": "方案一不能。小豆长喙天蛾对不同颜色花的访问次数，仅能反映其是否具有花色中小偏好，并不能证明传粉者的花色偏好对不同花色牵牛的繁殖一定产生影响。方案二可以。将白色花染成蓝紫色（或红色），保证了变量的单一性，结实率可作为繁殖的指标。在传粉者不变的情况下，若仅改变花色可影响植株结实率，则说明传粉者的花色偏好对不同花色牵牛的繁殖产生了影响。 新东方",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}

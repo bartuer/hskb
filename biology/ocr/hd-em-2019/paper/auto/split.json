@@ -1,0 +1,278 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "为研究焦虑症的机理，科研人员利用四组小鼠为材料进行实验。\n\n![](images/b834e22ff35a24135890380aeb50a7cf08d7ef35a7aa09eba986e93b43ee830c.jpg)\n图1"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "SNP是基因组水平上由单个核苷酸的变异引起的 DNA序列多态性。科研人员利用 SNP 对拟南芥抗盐突变体的抗盐基因进行定位。"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "光合能力是作物产量的重要决定因素。为研究水稻控制光合能力的基因，科研人员获得了一种植株高度和籽粒重量都明显下降的水稻突变体，并对其进行了相关实验。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1．下列各细胞结构与其功能对应不正确的是",
+   "choices": [
+    "A．细胞膜：控制物质进出细胞",
+    "B．核糖体：合成蛋白质的场所",
+    "C．线粒体：将丙酮酸彻底分解",
+    "D．溶酶体：加工并分泌蛋白质"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2．研究者得到 B基因突变、P基因突变和 B、P 基因双突变小鼠，持续在一定剂量紫外线照射条件下培养上述三组小鼠，一段时间后统计小鼠皮肤上黑色素瘤（一种皮肤癌）的数目，得到如图所示结果。下列相关叙述，不正确的是\n\n![](images/db30564b32a9bab1a26091050c0310d87577a7450cb98109abd012bfdc35fe5d.jpg)",
+   "choices": [
+    "A．皮肤上的黑色素瘤细胞增殖失去了控制",
+    "B．黑色素瘤的发生可能是紫外线损伤 DNA 所致",
+    "C．仅 P 基因突变会导致小鼠产生大量黑色素瘤",
+    "D．多基因突变效应叠加会增加黑色素瘤产生的数目"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3．花样滑冰运动员在冰面上进行比赛的过程中，身体正在发生的反应有",
+   "choices": [
+    "A．神经与肌肉协调配合完成高难度动作",
+    "B．寒冷直接刺激下丘脑产生兴奋",
+    "C．垂体合成并分泌抗利尿激素",
+    "D．血液中肾上腺素浓度持续降低"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4．橘小实蝇为害多种水果和蔬菜。在治理虫害时，农业技术员先使用性引诱剂诱杀雄性成虫，再释放不育雄性成虫，使其与田间雌虫交配，产下不能孵化的卵，最后引入它的天敌——寄生蜂，进一步消灭橘小实蝇。下列相关分析，正确的是",
+   "choices": [
+    "A．应使用标志重捕法估算橘小实蝇的种群密度",
+    "B．使用性引诱剂不会破坏橘小实蝇的性别比例",
+    "C．释放不育雄性成虫会降低橘小实蝇的出生率",
+    "D．引入的寄生蜂和橘小实绳形成互利共生关系"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5．为提高大豆对磷元素的吸收能力，研究人员利用农杆菌转化法将水稻的耐低磷基因OsPTF转移到大豆植株中。下图为重组 Ti质粒上T-DNA的序列结构示意图，下列相关叙述不正确的是\n\n![](images/1a6cda4b1e1503ccabd34594db5ecb770b480738745e98ae7ff67fafbd039dba.jpg)",
+   "choices": [
+    "A．以水稻 RNA为模板通过逆转录及 PCR扩增可获取大量OsPTF基因",
+    "B．RNA 聚合酶与启动子 1 识别并结合后，启动抗除草剂基因的转录",
+    "C．可通过含除草剂的选择培养基筛选含有目的基因的大豆愈伤组织",
+    "D．用 EcoRI、BamHI 双酶切重组 Ti 质粒后，经电泳分离至少得到两条带"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员推测，I基因与N基因有相似的功能。为验证该推测，科研人员用相同方法得到 I 基因敲除鼠（I-KO 鼠）和 N 基因、I 基因双敲除小鼠（NI-KO 鼠）。若推测正确，则 I-KO 鼠在图 1所示迷宫上的预期行为表现是 _。实验结果显示，I-KO鼠、NI-KO 鼠与 WT鼠的行为表现一致，这一实验结果与上述推测 （选填“相符”在优能能1对1或 不相符”），由此推测 I基因对小鼠产生焦虑情绪的作用是 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "更多在封闭区活动，较少进入开放臂基因缺失引起焦虑需要有I基因",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）研究发现，B 区和C 区是处理焦虑等情绪的两个关键脑区（如图 2）。科研人员将上述四种小鼠置于图1 所示迷宫上一段时间后，检测小鼠两个脑区中神经元的活跃度，得到图 3所示结果。\n\n![](images/7013826d1908ea9737f3678c678a0d52c9ae8d7065d3ad093e9f09c7a6734047.jpg)\n图2\n\n![](images/bce3b88bd8d52ae62439547e77a0556701b95cceafe1ed1d88b3c87353597558.jpg)\n图3\n\n$\\textcircled{1}$ 据图 2、图 3 可知，N-KO 鼠 __，C 区输出的抑制信号增强，导致出现焦虑行为。\n\n$\\textcircled{2}$ 请对实验结果进行分析，解释NI-KO 鼠与 WT鼠行为一致的原因 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\cdot$ B、C 两个脑区中的神经元活跃度增强\n\n$\\textcircled{2}$ 敲除 I基因降低C 区神经元活跃度，NI-KO 鼠 C区的神经元活跃度恢复正常，输出的抑制信号正常",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）科研人员再选取上述小鼠进行实验，进一步验证 I 基因的功能，图 4 为实验方案。\n\n![](images/6878e470c8936978e027a212dc134bd701c5c6e9b8733fc46d2ca6b6e16758e1.jpg)\n图4\n\n$\\textcircled{1}$ 请在上图中正确选择a、b、c 或物质d、e 填入Ⅰ\\~Ⅳ处。\n\n$\\textcircled{2}$ 预期 1 \\~ 4 组小鼠在高架十字迷宫实验中的运动轨迹依次为图5 中 。\n\n![](images/8a130ebced138b9f5c77bc4a99ff8793990bd5a85e587a6e970385b5ed7f4950.jpg)\n图5\n\n![](images/37697096635b99feae656bb10a4b0afb3272c0e63ff36275da4fd7e3b6fd88e4.jpg)",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1} \\mathrm { I }$ ．a Ⅱ．a Ⅲ．物质 e Ⅳ．物质 d $\\textcircled{2}$ 甲、甲、乙、甲",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）SNP 在拟南芥基因组中广泛存在，在不同 DNA 分子及同一 DNA 分子的不同部位存在大量 SNP 位点，某些 SNP 在个体间差异稳定，可作为 DNA 上特定位置的遗传。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "标记",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究者用化学诱变剂处理野生型拟南芥，处理后的拟南芥自交得到的子代中抗盐：不抗盐 $\\ O _ { \\cdot } = 1$ ：3，据此判断抗盐为 _性状。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "隐性",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为进一步得到除抗盐基因突变外，其他基因均与野生型相同的抗盐突变体（记为m），可采用下面的杂交育种方案。\n\n步骤一：抗盐突变体与野生型杂交；\n\n步骤二：\n\n步骤三：\n\n步骤四：多次重复步骤一\\~步骤三。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "得到的 F1 自交 筛选抗盐突变体",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）为确定抗盐基因在Ⅱ号还是Ⅲ号染色体上，研究者用抗盐突变体 m与另一野生型植株 B杂交，用分别位于两对染色体上的SNP1和 SNP2（见下图）进行基因定位。\n\n![](images/f4448d1af98fce1a307288cc4f17c6598fa84978a5da264884e3900beab164bd.jpg)\n\n$\\textcircled{1}$ 将 $\\mathbf { m }$ 和 B进行杂交，得到的 $\\mathrm { F } _ { 1 }$ 植株自交。将 F 植株所结种子播种于 的选择培养基上培养，得到 F 抗盐植株。\n\n$\\textcircled{2}$ 分别检测 $\\mathrm { F } _ { 2 }$ 抗盐植株个体的SNP1和SNP2，若全部个体的SNP1检测结果为 ，SNP2 检测结果 SNP2m和 SNP2B的比例约为 ，则抗盐基因在Ⅱ号染色体上，且与 SNP1m不发生交叉互换。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\cdot$ 含（一定浓度）盐 ②均为 SNP1m 1:1",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）研究者通过上述方法确定抗盐基因在某染色体上，为进一步精确定位基因位置，选择该染色体上 8 个不同的 SNP，得到与抗盐基因发生交叉互换的概率，如下表。据表判断，抗盐基因位于 _SNP 位置附近，作出判断所依据的原理是 。\n\n<table><tr><td rowspan=1 colspan=1>SNP的位置</td><td rowspan=1 colspan=1>-18</td><td rowspan=1 colspan=1>-14</td><td rowspan=1 colspan=1>-6</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>16</td><td rowspan=1 colspan=1>22</td></tr><tr><td rowspan=1 colspan=1>发生交叉互换的概率 (%)</td><td rowspan=1 colspan=1>22.22</td><td rowspan=1 colspan=1>11.11</td><td rowspan=1 colspan=1>1.39</td><td rowspan=1 colspan=1>4.17</td><td rowspan=1 colspan=1>(4.17:</td><td rowspan=1 colspan=1>5.56</td><td rowspan=1 colspan=1>8.33</td><td rowspan=1 colspan=1>5.56</td></tr></table>",
+   "choices": [],
+   "passage": "p2",
+   "answer": "-6 抗盐基因与 SNP 的距离越近，发生交叉互换的概率越小",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.6",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（6）结合本研究，请例举SNP在医学领域可能的应用前景 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "用于亲子鉴定、遗传病筛查等（合理即可）",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）叶绿体中的光合色素分布在类囊体膜上，能够 ____和利用光能。光反应阶段生成的 ATP 和[H]参与在 （场所）中进行的 $\\mathrm { C } _ { 3 _ { - } }$ _ 过程，该过程的产物可以在一系列酶的作用下转化为蔗糖和淀粉。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "吸收 叶绿体基质 还原",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员用电镜观察野生型和突变体水稻的叶绿体，结果如下图所示。与野生型相比，突变体的叶绿体出现了两方面的明显变化： $\\textcircled{1}$ ； $\\textcircled{2}$ 。此实验从 水平分析了突变体光合产量变化的原因。\n\n![](images/bb589c1248ac188827daba4209375976cbc656b04b3d532221f5f88fa98e0ca3.jpg)",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 类囊体结构散乱$\\cdot$ 淀粉粒数量减少细胞",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）半乳糖脂是类囊体膜的主要脂质成分，对于维持类囊体结构具有重要作用，酶G参与其合成过程。测序发现，该突变体的酶G 基因出现异常。科研人员测定了野生型、突变体和转入酶 G 基因的突变体中的半乳糖脂和叶绿素含量，结果如下表所示。\n\n<table><tr><td rowspan=1 colspan=1>新东方</td><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>突变体</td><td rowspan=1 colspan=1>转入酶 G 基因的突变体</td></tr><tr><td rowspan=1 colspan=1>半乳糖脂相对值</td><td rowspan=1 colspan=1>34</td><td rowspan=1 colspan=1>26</td><td rowspan=1 colspan=1>33</td></tr><tr><td rowspan=1 colspan=1>叶绿素含量相对值</td><td rowspan=1 colspan=1>3.24</td><td rowspan=1 colspan=1>2.53</td><td rowspan=1 colspan=1>3.41</td></tr></table>\n\n对比三种拟南芥的测定结果可知， __。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "突变体的半乳糖脂和叶绿素含量均低于野生型，转入酶 G基因后两者含量恢复",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）综合上述研究，请解释在相同光照条件下，突变体产量下降的原因 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "酶G 基因异常，半乳糖脂和叶绿素含量降低，影响类囊体结构，进而影响光反应，导致暗（碳）反应合成的蔗糖和淀粉减少",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）若要利用酶 G 基因培育高产水稻，一种可能的思路是：将酶 G 基因转入（选填“野生型”或“突变体”）水稻，检测 _是否提高。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "野生型 产量（或“光合速率”）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  }
+ ]
+}

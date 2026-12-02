@@ -1,0 +1,789 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "26",
+   "text": "葡萄糖是细胞的主要能源物质，其跨膜运输方式是研究热点。\n\n小厨腔面蛋白 Na(140nM)Na （20mM)小题上 东蛋白G Na^-K聚Na°"
+  },
+  {
+   "pid": "p2",
+   "title": "27",
+   "text": "（7分）为研究真核细胞成熟mRNA分子上第一位核苷酸的结构修饰对其结构稳定性的影响，科研人员进行了探索。"
+  },
+  {
+   "pid": "p3",
+   "title": "28",
+   "text": "（8分）抗生素耐药性是微生物的一种自然进化过程。现在我们使用的抗生素大多来自于放线菌（一种与细菌细胞结构类似的原核生物），研究发现，病原细菌的耐药基因往往是通过图1所示机理获得的。\n\n![](images/6e956dcd1a667a46c0d24fa428027de53687578c731daa7d18ee2efe1de32d00.jpg)\n图1"
+  },
+  {
+   "pid": "p4",
+   "title": "29",
+   "text": "（8分）为研究水杨酸（SA）对拟南芥种子萌发时下胚轴生长的影响，科研人员进行实验。"
+  },
+  {
+   "pid": "p5",
+   "title": "30",
+   "text": "（11分）神经细胞的活动有两个重要的指标：第一个是细胞膜电位的变化，第二个是细胞内钙离子浓度变化。科研人员希望通过光来检测和控制神经细胞的活动。"
+  },
+  {
+   "pid": "p6",
+   "title": "31",
+   "text": "（7分）树线是指直立树木分布的海拔上限，如图1所示。生态学者研究了全球变暖环境下树线之上植被厚度对树线上升幅度的影响，结果如图2所示。\n\n![](images/f4455cd5aac4134c1000fd3121310415cb14440b5781244761f98d6748358129.jpg)\n图1\n\n![](images/a1b881c4d234fec8cae0b7ffd846eaa2c0e5cc2dbbc31444d021cb19fadbdb6a.jpg)\n图2"
+  },
+  {
+   "pid": "p7",
+   "title": "32",
+   "text": "（10分）研究人员发现了一种新的亮红眼突变型果蝇，为探究亮红眼基因突变体的形成机制，设计了一系列实验。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "真核细胞中，下列物质与其合成场所对应有误的是（）",
+   "choices": [
+    "A.淀粉一叶绿体",
+    "B.磷脂一内质网",
+    "C.tRNA—细胞核",
+    "D.抗体一高尔基体"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列生命活动中不需要ATP提供能量的是（）",
+   "choices": [
+    "A.淀粉酶催化淀粉水解为麦芽糖",
+    "B.吞噬细胞吞噬病原体的过程",
+    "C.细胞中由氨基酸合成新的肽链",
+    "D.叶绿体基质中三碳化合物的还原"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在人体生长发育过程中，通常不会发生（）",
+   "choices": [
+    "A.通过细胞分裂增加细胞数目",
+    "B.通过细胞分化增加细胞种类",
+    "C.通过细胞凋亡实现细胞数量调控",
+    "D.通过细胞衰老实现个体衰老"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "鳟鱼的眼色和体色分别由两对等位基因控制。以红眼黄体鳞鱼和黑眼黑体鳟鱼为亲本，进行正交和反交，实验结果相同，如右图所示。下列叙述正确的是（）\n\nP 红眼黄体×黑眼黑体↓\nF, 黑眼黄体\nF₂黑眼黄体 红眼黄体黑眼黑体9 : 3 : 4",
+   "choices": [
+    "A.鳞鱼眼色性状中红色为显性性状",
+    "B.亲本中黑眼黑体鳟鱼为隐性纯合子",
+    "${ \\mathsf { C } } . { \\mathsf { F } } _ { 2 }$ 黑眼黑体中纯合子的比例是1/4",
+    "$\\mathtt { D . F } _ { 2 }$ 中黑眼黄体尊鱼有四种基因型"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 1,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "有丝分裂过程中，不会发生的是（）",
+   "choices": [
+    "A.基因自由组合",
+    "B.基因突变",
+    "C.染色体结构变异",
+    "D.染色体数目变异"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "右图为反射弧结构示意图，A\\~E表示反射弧中的结构 $\\textcircled{1}$ 、 $\\textcircled{2}$ 表示刺激位点。下列有关叙述不正确的是（）\n\n![](images/116c115e60fd093908cd8c62ac4d11e303249ca8c397c28775e03fa42a88a5c0.jpg)",
+   "choices": [
+    "A.B将兴奋向神经（反射）中枢传递",
+    "B.在神经肌肉接点处和C处均存在突触",
+    "C.刺激 $\\textcircled{2}$ 处可以在A处检测到电位变化",
+    "D.刺激 $\\textcircled{1}$ 处引起E收缩的过程不是反射"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 1,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将小鼠B细胞注入家兔体内，产生免疫反应后，家兔血清能使小鼠T细胞凝集成细胞集团。而未经免疫的家兔血清不能使小鼠T细胞凝集成团。T细胞凝集现象的出现是因为（）",
+   "choices": [
+    "A.小鼠B细胞诱导家免产生细胞免疫",
+    "B.小鼠T细胞诱导家免产生体液免疫",
+    "C.小鼠B细胞和小鼠T细胞有相同抗原",
+    "D.小鼠T细胞和家兔T细胞有相同抗原"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细颗粒物（PM2.5）可影响免疫系统功能，下表相关推论不正确的是（）\n\n<table><tr><td>选项</td><td>对长期吸入高浓度PM2.5的 研究结果</td><td>推论</td></tr><tr><td>A</td><td>损害呼吸道粘膜</td><td>影响非特异性免疫</td></tr><tr><td>B</td><td>改变T细胞数目</td><td>影响特异性免疫</td></tr><tr><td>C</td><td>刺激B细胞增殖分化</td><td>影响细胞免疫</td></tr><tr><td>D</td><td>导致抗体水平升高</td><td>影响体液免疫</td></tr></table>",
+   "choices": [],
+   "passage": null,
+   "answer": "C",
+   "score": 1,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于种群、群落和生态系统的叙述，正确的是（）",
+   "choices": [
+    "A.种群中的个体是生物进化的基本单位",
+    "B.群落由多个不同种群及无机环境组成",
+    "C.群落是各物种适应环境和彼此相互适应的产物",
+    "D.生态系统依靠正反馈调节机制实现系统的稳态"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于家庭中制作果酒、果醋、泡菜过程中的叙述，正确的是",
+   "choices": [
+    "A.都需要严格的灭菌",
+    "B.都需要接种相应微生物",
+    "C.都在无氧条件下进行",
+    "D.都利用异养微生物发酵"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列与DNA相关实验的叙述中，不正确的是（）",
+   "choices": [
+    "A.利用不同物质在NaCI中溶解度的差异粗提取DNA",
+    "B.利用甲基绿-吡罗红（派克宁）染液鉴定DNA",
+    "C.利用密度梯度离心分离含 ${ } ^ { 1 4 } \\mathsf { N }$ 与 $^ { 1 5 } N$ 的DNA",
+    "D.利用琼脂糖凝胶电泳分离不同长度的DNA"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细胞内的磷酸果糖激酶（酶P）催化下列反应：果糖-6-磷酸+ATP果糖-1,6-二磷酸+ADP，这是细胞有氧呼吸第一阶段的重要反应。右图为高、低两种ATP浓度下酶P与果糖-6-磷酸浓度的关系。下列叙述不正确的是（）\n\n低ATP浓度高ATP浓度果增6-磷酸浓度",
+   "choices": [
+    "A.细胞内酶P催化的反应发生在细胞质基质中",
+    "B.一定范围内，果糖-6-磷酸浓度与酶P 活性呈正相关",
+    "C.低ATP浓度在一定程度上抑制了酶P 的活性",
+    "D.酶P活性受到有氧呼吸产物ATP的反 馈调节"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "小麦黄化（失绿）是高等植物基因突变导致叶绿素含量下降的现象。科研人员发现某突变型水稻叶片的叶绿素含量约为野生型的一半，但固定CO2的酶活性显著高于野生型。右图所示两条曲线分别为两种类型水稻在不同光照强度下的CO2吸收速率。\n\n下列叙述不正确的是（）",
+   "choices": [
+    "A.曲线A和B与纵坐标轴的交点相同代表呼吸速率相同",
+    "B.曲线B表示突变型水稻，其光饱和点对应的光照强度较低 0",
+    "C.在P点处突变型和野生型水稻的真（总）光合速率一定相同 东方",
+    "D.低于P点时，限制突变型小麦光合速率的主要环境因素是强度 方狂线\n\n光用度"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "分裂间期依次分为 $_ { 6 \\nu }$ S和G2期，研究者将处于不同时期的细胞进行融合，实验如下图所示。其中灰色的部分是细胞核，黑点代表中心体。下列推测不合理的是（）\n\n![](images/73e5ae404e2d830dac6c52a961d68dd19a89b991c7043bee3236a8feeb246863.jpg)",
+   "choices": [
+    "A.中心体的复制始于 $\\mathsf { G } _ { 1 }$ 期，在 $G _ { 2 }$ 期复制完毕",
+    "B.中心体和DNA的复制可能同时进行",
+    "C.S期细胞中存在使 $\\mathsf { G } _ { \\lambda }$ 期细胞核进入S期的物质",
+    "D.引发中心体复制的物质持续存在到 $\\mathsf { G } _ { 2 }$ 期"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某初级精母细胞在发生减数分裂时，两对同源染色体发生特殊的联会现象（如下图，字母为染色体区段的标号，数字为染色体的标号），减数第一次分裂后期四条染色体随机两两分离，遗传信息不丢失的配子才成活。以下分析不正确的是（）\n\n![](images/ccb76af27efc0608bcfc3e5d7a3b99a6c3540b08cdf38065990388b7e314f4f7.jpg)",
+   "choices": [
+    "A.可利用光镜观察这种特殊联会现象",
+    "B $\\textcircled{2}$ 、 $\\textcircled{4}$ 发了染色体结构变异",
+    "C.图中四条染色体共有4种分离方式",
+    "D.含 $\\textcircled{1}$ 、 $\\textcircled{3}$ 或 $\\textcircled{2}$ 、 $\\textcircled{4}$ 的配子可以成活"
+   ],
+   "passage": null,
+   "answer": "c",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "右图为中心法则示意图，相关叙述正确的是（）\n\n白质",
+   "choices": [
+    "A.①②③发生在细胞核和线粒体中",
+    "B $\\textcircled{1}$ ④的碱基配对方式完全相同",
+    "C.细胞中的tRNA通过 $\\textcircled{4}$ 过程复制",
+    "D $\\textcircled{5}$ 在逆转录酶的催化作用下完成"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图表示某家族甲、乙两种遗传病的系谱图。已知甲病属于伴X染色体遗传，Ⅱ-5不携带乙病的致病基因，下列有关叙述不正确的是\n\n![](images/0ccce434a27f277956b68defbd7f5d0682b490dcc838b8decb9b73914a4dfaaf.jpg)",
+   "choices": [
+    "A.乙病为伴X染色体隐性遗传病",
+    "B.Ⅱ-4个体的基因型只有一种",
+    "C.Ⅲ-9患两种病的原因是Ⅱ-4形成卵细胞时发生了交叉互换",
+    "D.Ⅲ-11与正常男性婚配，后代患病概率是1/8"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18",
+   "section": "choice",
+   "type": "choice",
+   "stem": "瑞特综合征是由于X染色体上的MECP2基因突变导致的遗传病，患者神经系统异常，运动控制能力丧失。研究表明，MECP2基因突变的小鼠神经元细胞中与运动有关的基因信息是正常的，但无法正常表达，突变小鼠表现为活动能力极弱。当研究者开启了突变小鼠体内MECP2基因的表达后，小鼠的活动能力迅速恢复正常。下列与之相关的叙述中，不正确的是（）",
+   "choices": [
+    "A.MECP2基因的表达产物能够调节其他基因的表达",
+    "B.瑞特综合征患者的基因改变属于可遗传变异",
+    "C.MECP2基因突变小鼠的神经发育不良导致其运动能力减弱",
+    "D.瑞特综合征患者的肝脏细胞中也存在MECP2突变基因"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19",
+   "section": "choice",
+   "type": "choice",
+   "stem": "穿梭育种是近年来小麦育种采用的新模式。农业科学家将一个地区的品种与国内国际其他地区的品种进行杂交，然后通过在两个地区间不断地反复交替穿梭种植、选择、鉴定，最终选育出多种抗病高产的小麦新品种。下列关于穿梭育种的叙述不正确的是（）",
+   "choices": [
+    "A.自然选择方向不同使各地区的小麦基因库存在差异",
+    "B.穿梭育种培育的新品种可适应两个地区的环境条件",
+    "C.穿梭育种充分地利用了小麦的遗传多样性",
+    "D.穿梭育种利用的主要原理是染色体变异"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20",
+   "section": "choice",
+   "type": "choice",
+   "stem": "右图为人体生长激素分泌的调节示意图。细胞a分泌的激素对生长激素的分泌具有促进作用，而细胞b分泌的激素对生长激素的分泌具有抑制作用。下列叙述中不正确的是（）\n\n产下丘脑\n细胞b 细胞\n血管 方价 垂体 生长激素\n胸腺 软骨脂肪",
+   "choices": [
+    "A.下丘脑通过血液联系影响生长激素的分泌",
+    "B.细胞a与细胞b分泌的激素有拮抗作",
+    "C.生长激素可与多种靶细胞结合发挥作用",
+    "D.生长激素可作用于胸腺，促进B细胞分化"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关植物激素应用的叙述，正确的是（）",
+   "choices": [
+    "A.诱导愈伤组织生根时，需要提高培养基中细胞分裂素比例",
+    "B.用生长素类似物处理未授粉的番茄花蕾，可得到无籽番茄",
+    "C.用脱落酸处理马铃薯块茎，可促进其生芽",
+    "D.用赤霉素处理未成熟的香蕉，可促其成熟"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "22",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某同学将一定量的某种动物的提取液（A）注射到实验小鼠体内，注射若干天后，未见小鼠出现明显的异常表现。将小鼠分成两组，一组注射少量的A，小鼠很快发生了呼吸困难等症状；另一组注射生理盐水，未见小鼠有异常表现。对实验小鼠在第二次注射A后的表现，下列解释合理的是（）",
+   "choices": [
+    "A.提取液中含有胰岛素，导致小鼠血糖浓度降低",
+    "B.提取液中含有乙酰胆碱，使小鼠骨骼肌活动减弱",
+    "C.提取液中含有过敏原，引起小鼠发生了过敏反应",
+    "D.提取液中含有呼吸抑制剂，可快速作用于小鼠呼吸系统"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "23",
+   "section": "choice",
+   "type": "choice",
+   "stem": "欧洲兔曾被无意携入澳洲大草原，对袋鼠等本地生物造成极大威胁，人类采用过引入狐狸和黏液瘤病毒等手段进行防治，结果如右图所示。下列推断不正确的是（）\n\n![](images/cf58fd4d18eec00f914a8ee629dc7d5b73deafba09ee396b7ae2f7aeb78d8169.jpg)",
+   "choices": [
+    "A.a年之前欧洲兔种群数量迅速增长的原因是缺少天敌",
+    "B.狐狸防治免子效果不好的原因是狐狸可能喜欢捕食袋鼠",
+    "C.黏液瘤病毒使欧洲兔致命，对袋鼠影响并不大的原因是病毒的专性寄生",
+    "D.c年后欧洲兔种群数量回升的原因是病毒诱导其发生抗性变异"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "24",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为某人工鱼塘食物网及其能量传递示意图（图中数字为能量数值，单位是 $\\mathsf { J } \\cdot \\mathsf { m } ^ { - 2 } \\cdot \\mathsf { a } ^ { - 1 } ) _ { \\ast }$ 下列叙述正确的是（）\n\n浮游动物 840 出蚊幼虫可用的大阳辐射3190浮游植物 780 3780 8404200 摇蚊幼虫12604200 1483 126",
+   "choices": [
+    "A.该食物网中最高营养级为第六营养级",
+    "B.该食物网中第一到第二营养级的能量传递效率为25%",
+    "C.太阳鱼呼吸作用消耗的能量为1357J·m^2a",
+    "D.该食物网中的能量在不同营养级之间循环流动"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "25",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关生物技术应用的叙述，不正确的是（）",
+   "choices": [
+    "A.利用植物组织培养技术培育花药获得单倍体植株",
+    "B.利用转基因技术把正常基因导入病人细胞进行基因治疗",
+    "C.将α一抗胰蛋白酶基因转入乳腺细胞培育乳汁中含有该酶的转基因羊",
+    "D.将愈伤组织细胞进行诱变处理并筛选得到抗盐碱的烟草新品种"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "26.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1）如图所示，小肠上细胞利用细胞内外Na\\*浓度差，通过 蛋白S吸收葡萄糖。细胞内较低的Na\\*浓度需要膜上的Na-K+泵消耗_ 来维持。据此分析，小肠上皮细胞吸收葡萄糖的方式属于 。在基膜侧，小肠上皮细胞利用蛋白G将吸收的葡萄糖分子通过 方式运出，再通过血液循环运输到全身组织细胞。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "转运（或“载体”）：ATP；主动转运（或\"主动运输”）：易化（协助）扩散",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "26.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）人体依靠_ 调节维持正常血糖浓度，参与调节的激素有胰岛素、 当血糖高于正常值时，在胰岛素的调节作用下，肝细胞、骨骼肌细胞、脂肪细胞等细胞摄取、_，从而使血糖降低。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "神经-体液；胰高血糖素、肾上腺素：利用和转化葡萄糖",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "26.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）研究表明，胰岛素的靶细胞主要通过细胞膜上的GLUT4来摄取葡萄糖，胰岛素与靶细胞膜上的受体结合，调控GLUT4的储存囊泡与细胞膜融合。大部分Ⅱ型糖尿病患者的组织细胞对胰岛素的敏感性降低，称为胰岛素抵抗。请结合上述研究，从两个不同角度解释胰岛素抵抗出现的原因 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "胰岛素受体异常导致胰岛素信号不能正常传递：胰岛素与受体结合后，细胞内信号传递过程异常：胰岛素靶细胞GLUT4储存囊泡转运至细胞膜受阻；胰岛素抗体与胰岛素结合，使胰岛素不能与其受体正常结合：胰岛素的拮抗激素增多，降低胰岛素的作用注：正确写出以上任意一点，可得1分，共2分。或从其他两个不同角度解释，合理即可得分。",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "27.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1)mRNA是 过程的模板，其结构修饰会影响它的半衰期。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "翻译",
+   "score": null,
+   "q_points": 7,
+   "figure": false
+  },
+  {
+   "q": "27.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "![](images/bbbaad5e077b03e32066cd8ae596e32b30ed7203d2a44e21d0e14f8c0b984bb6.jpg)\n注：表示RNA上第2位\\~第位核苷酸\n图1\n\n（2）正常情况下，成熟mRNA分子5'端的修饰结构如图1所示。由图可知，成熟mRNA分子第一位核苷酸的全称是 ,它被进行了碱基A甲基化（ $m ^ { 6 } A$ ）和核糖甲基化 $( \\mathsf { A } _ { m }$ 以及5端加 _的修饰。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "腺嘌呤核糖核苷酸：mGpp（或m2Gppp）",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "27.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究者分别将有 $m ^ { \\gamma } G .$ 无 $m ^ { \\prime } G$ 的mRNA导入细胞，检测到有 $m ^ { \\prime } G$ 组的mRNA半衰期为无 $m ^ { \\prime } G$ 组的2.3倍，这说明_",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$m ^ { \\prime } G$ 能延缓mRNA的降解",
+   "score": null,
+   "q_points": 7,
+   "figure": false
+  },
+  {
+   "q": "27.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）为研究 $\\mathsf { m } ^ { 6 } \\mathsf { A }$ 和 $\\mathsf { A } _ { m }$ 对结构稳定性的影响，研究者用特定的酶水解四种不同修饰的mRNA分子，检测游离的 $m ^ { 7 } G D P$ 量，结果如\n\n![](images/541a8ad23706e6c6d32ff55aad185a53f44ca191c1d48ca6d1b5b95617a9d3d5.jpg)\n图2。\n\n$\\textcircled{1}$ 本实验中，对照组是 组。\n$\\textcircled{2}$ 由图1可知，水解酶的作用部位是_ 号磷酸之间化学键：由图2可知， 修饰对mRNA结构稳定性的作用最强。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ mGpppmA.….②和Ⅲ：仅\\$mA\\$",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "28.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）病原细菌通过接合方式将自己质粒上的一段DNA序列a转移到放线菌细胞中，放线菌的抗生素耐药基因“跳跃\"至病原细菌的DNA序列上，与病原细菌的DNA发生 _，形成b。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "DNA（基因）重组",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "28.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）放线菌裂解死亡后，b会释放到环境中。病原细菌从周围环境中吸收b，这一过程称为细菌的",
+   "choices": [],
+   "passage": "p3",
+   "answer": "转化",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "28.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）病原细菌将吸收的b整合到自己的 _上，从而获得抗生素耐药性。序列a在耐药基因转移过程中所起的作用是_",
+   "choices": [],
+   "passage": "p3",
+   "answer": "拟核：基因载体",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "28.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）病原细菌产生抗生素耐药性的主要机理如图2所示。据图可知，病原细菌产生耐药性的途径有\n\n![](images/771a8bed6de4d5a30064f1ea534b477d4483931e08b0e6c15c742b65a319cd0f.jpg)\n图2",
+   "choices": [],
+   "passage": "p3",
+   "answer": "通过（特异性或多重耐药）外排泵将抗生素排出细胞外，降低胞内抗生素浓度而表现出抗性：通过对抗生素靶位点的修饰，使抗生素无法与之结合而表现出抗性：通过抗生素失活酶使抗生素降解，失去功能。",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "28.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）研究发现，由于抗生素的大量生产和滥用，导致人类肠道中病原细菌的耐药性不断增强，从进化的角度分析细菌耐药性增强的原因是 0",
+   "choices": [],
+   "passage": "p3",
+   "answer": "抗生素对病原细菌的选择作用，导致病原细菌中耐药基因频率增大",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "28.6",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（6）由于抗生素在医疗以及养殖业中的大量使用，导致环境中出现了大量抗性污染热点区，抗性基因可以通过多种直接或间接的传播途径最终进入水体和土壤。请你提出一项对应抗生素耐药性蔓延的措施",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 管理或减少抗生素的生产、使用及向自然环境排放； $\\textcircled{2}$ 监测医院、养殖场等周围环境中细菌的抗生素耐药性： $\\textcircled{3}$ 研制新型替代药物： $\\textcircled{4}$ 加强抗生素耐药性相关的基础与应用研究，消除和缓解耐药性发生和传播： $\\textcircled{5}$ 加强科普宣传，提高公众的认识，减少抗生素滥用。注：正确写出以上任意一点，可得1分。其他措施合理，也可得分。",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）SA是一种植物激素，是对种子萌发、细胞生长等生命活动起 作用的信息分子。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "调节",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "![](images/f61b587d68976c302e21d8f6f97f1dd2d7447ed5881c679f309c4350f08dc467.jpg)\n图1\n\n（2）拟南芥种子破土而出后，下胚轴会向光弯曲，有利于叶片进行 作用。将野生型拟南芥种子分别播种在SA浓度为0和200μmolL²的培养基上培养2天，然后在单侧光下继续培养2天，测定两组幼苗向光弯曲的角度，得到图1所示结果。据图分析，SA 拟南芥下胚轴的向光弯曲生长。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "光合：抑制",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为研究向光生长的原因，研究者将绿色荧光蛋白基因与生长素响应启动子连接，转入拟南芥中，观察拟南芥幼苗在单侧光照下的向光弯曲情况，得到图2所示结果。\n\n![](images/b57599b9dea737b187f6d892b9b5a6d6e8dfc34ef2a3010cbb9e5951d800242a.jpg)\n\n$\\textcircled{1}$ 在本研究中，绿色荧光蛋白基因的作用是 0\n$\\textcircled{2}$ 在对照组中，单侧光照射会使生长素 下胚轴背光侧的细胞_ 速率快于向光侧，幼苗弯曲生长。\n$\\textcircled{3}$ 生长素运输抑制剂处理组，观察不到_ ，说明下胚轴的向光生长与生长素的运输有关。\n④SA处理组的结果表明，SA能够_ 0",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ 显示生长素的分布（或“报告基因\"）： $\\textcircled{2}$ 在下胚轴的背光侧积累；伸长： $\\textcircled{3}$ 背光侧长素的积累和下胚轴向光弯曲生长； $\\textcircled{4}$ 抑制生长素的横向运输，从而抑制下胚轴向光弯曲生长",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）膜电位变化是神经细胞活动最基本的信号，当膜电位变化时，细胞膜上镶嵌的许多蛋白质分子都会改变形状，这类随膜电位改变形状的蛋白分子叫电压敏感蛋白。科研人员将电压敏感蛋白A的基因与绿色荧光蛋白（GFP）基因连接，构建融合基因。将融合基因通过_ _法导入小鼠受精卵细胞中。转入融合基因的小鼠神经细胞受到刺激发生兴奋时，膜电位发生的变化是 。膜电位变化引起蛋白A的形状改变，引起GFP的改变，发光特性也随之改变（如右图），从而可以观察到膜电位变化。\n\n![](images/dd176feefd96384132a9676ec86886cc4e4366f6577369436cb8956bebb589a4.jpg)",
+   "choices": [],
+   "passage": "p5",
+   "answer": "显微注射：由外正内负到外负内正：空间结构",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）静息时，神经细胞膜上的Ca²通道处于关闭状态，当兴奋沿轴突传递到__时，细胞膜上的Ca2\\*通道打开，Ca2进入细胞与钙调蛋白结合，使钙调蛋白结构发生改变，进而引起 _向突触前膜的定向移动，释放 –。若希望通过绿色荧光来观察神经细胞内 ${ \\mathsf { C a } } ^ { 2 * }$ 含量的变化，请你写出实验设计方案",
+   "choices": [],
+   "passage": "p5",
+   "answer": "突触小体：突触小泡：神经递质：构建钙调蛋白基因与荧光蛋白基因的融合基因，转入小鼠受精卵细胞，观察并比较鼠神经细胞兴奋前后细胞内荧光强度的变化",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）为通过光来控制神经细胞的活动，科研人员分离出光敏通道蛋白C。当蛋白C吸收光子后，阳离子通道打开，Na\\*内流导致神经细胞 —。随后，科研人员将蛋白C基因表达在果蝇与翅相连的胸肌细胞上，一种可以观察到光能否控制神经细胞活动的方法是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "兴奋：切断果蝇头部和身体的神经联系，把光打到果蝇身体上，观察果蝇翅膀是否扇动",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）生态学者可以采用_ _法调查不同样地内的植被类型，从而确定树线的上升幅度。树线之上的植被主要为灌丛或草甸，树线之下为森林，这种空间结构属于群落的 _结构。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "样方：垂直",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）树线上升过程中，群落发生了__演替，演替过程中输入该生态系统的总能量_ 。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "次生：增加",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）图2说明， 。树线之上植被厚度大时，形成一道又宽又厚的“封锁墙”，树木的种子落地于此便遭到“封杀\"，导致树线 。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "树线上升与树线之上植被厚度呈负相关：相对静止",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）该研究表明，全球气候变暖使树线位置上升，但树线上升幅度受到种间 关系的调控。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "竞争",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "32.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）亮红眼突变型果蝇与野生型果蝇进行 实验后，F1均为野生型，F2野生型与亮红眼表现型比为3:1，亮红眼果蝇雌雄个体数相当，说明亮红眼是一种位于 染色体上的突变。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "正交与反交：常：隐",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "32.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）红眼突变型果蝇还有朱红眼、朱砂眼和猩红眼等类型，朱红眼（a）、朱砂眼（b）和猩红眼（d）三个基因分别位于2号、X和3号染色体上，为探究亮红眼突变基因（用字母E或e表示）与上述三种基因的关系，以四种突变型果蝇为亲本进行杂交实验，结果如下表所示。\n\n<table><tr><td rowspan=2 colspan=1>杂交后代</td><td rowspan=1 colspan=1>亮红眼×朱红眼？</td><td rowspan=1 colspan=1>朱红眼？</td><td rowspan=1 colspan=1>亮红眼</td><td rowspan=1 colspan=1>朱砂眼？</td><td rowspan=1 colspan=2>亮红眼×红眼？</td></tr><tr><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>突变型</td><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>突变型</td><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>突变型</td></tr><tr><td rowspan=1 colspan=1>F_</td><td rowspan=1 colspan=1>578:662</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>778</td><td rowspan=1 colspan=1>633</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1148:1109</td></tr><tr><td rowspan=1 colspan=1>F,</td><td rowspan=1 colspan=1>1163:1189</td><td rowspan=1 colspan=1>903:922</td><td rowspan=1 colspan=1>758:799</td><td rowspan=1 colspan=1>1108:1099</td><td></td><td></td></tr></table>\n\n$\\textcircled{1}$ 亮红眼与朱红眼果蝇杂交， $F _ { 2 }$ 性状分离比接近于9:7，可知控制亮红眼与朱红眼的基因位于 对同源染色体上，遵循定律。\n\n②亮红眼与朱砂眼果蝇杂交， $\\mathsf { F } _ { 1 }$ 雄果蝇的基因型为 。\n\n$\\textcircled{3}$ 亮红眼与猩红眼果蝇杂交， $\\mathsf { F } _ { 1 }$ 、F2果蝇中没有出现野生型，则可以推测亮红眼基因与猩红眼基因的关系是",
+   "choices": [],
+   "passage": "p7",
+   "answer": "$\\textcircled{1}$ 2：自由组合： $\\textcircled{2}$ EexY;$\\textcircled{3}$ 等位基因",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "32.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3)果蝇的黑檀体基因是3号染色体上的隐性基因，减数分裂时，雄果蝇染色体不发生交叉互换，雌果蝇发生。为确定亮红眼基因位于3号染色体上，用纯合的亮红眼果蝇与纯合的黑檀体果蝇杂交产生F1，再将_ ，若实验结果为_ (id $^ { - 1 : 1 }$ ，说明亮红眼基因位于3号染色体上。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "F作为父本进行测交：亮红眼：檀体：",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "32.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）果蝇的眼色与色素合成细胞产生的眼黄素有关，眼黄素由色氨酸经过酶促反应合成。研究发现亮红眼果蝇眼睛中眼黄素显著偏低，而色氨酸酶促反应途径没有受到影响。由此推测，亮红眼基因与色氨酸 有关。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "进入色素合成细胞",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  }
+ ]
+}

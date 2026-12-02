@@ -1,0 +1,254 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "寨卡病毒在商美流行，该地区也是登革热病毒流行区域。为研究寨卡病毒流行与登革热病毒的关系，科研人员进行子实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "DNA序列D能在基因A表达的转移酶作用下，从序列D所在染色体的某个位置转移到其他位置，或随机转移到其他染色体上。科研人员利用这一原理来构建稳定遗传的大豆突变体库。"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "一些哺乳动物在入冬前要大量进食，这些食物可在体内转变为脂肪。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "向新鲜的苹果汁中接种酵母菌，一般不用于",
+   "choices": [
+    "A.探究制作果酒的条件",
+    "B.验证酵母菌呼吸方式",
+    "C.观察原核细胞的结构",
+    "D.研究种群数量的变化"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "百合花(2n=24)花粉母细胞减数第一次分裂形成的两个子细胞中各含12条染色体。下列关于上述过程及子细胞的叙述,不正确的是",
+   "choices": [
+    "A.染色体未复制就均分到子细胞中",
+    "B.同源染色体分离,染色体数减半",
+    "C.着丝粒未分离,染色单体未分开",
+    "D.两个细胞中各含有一个染色体组"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在双子叶植物的种子萌发过程中，幼苗顶端形成“弯钩”结构研究发现，弯钩的形成是由于尖端一侧的生长素浓度过高，抑制生长。研究者探究SA(水杨酸)和ACC(乙烯前体对弯钩形成的影响，结果如下图所示。下列相关叙述不主确的是\n\n![](images/d421e1ff46f186a3fddaf4a80a03ec6d62f39d802789de7a7d9b746ca3a78964.jpg)",
+   "choices": [
+    "A.弯钩形成体现了生长素作用的两重性",
+    "B.ACC可能影响生长素在弯钩内外侧的分布",
+    "C.SA和ACC对弯钩形成具有协同作用",
+    "D.弯钩可减轻幼苗出土时土壤对幼苗的损伤"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "蛞既取食牧草A也取食牧草B。为研究牧草间的竞争和蛞蝓的捕食对牧草A存活的影响，生态学家在牧场内选择多个样方进行实验，实验处理及结果如下图所示。据此作出的分析，合理的是\n\n![](images/f3dd79306603d6b33ed68a2a1cca489422ee393b90ef2c9bf4135db9703b0c6b.jpg)",
+   "choices": [
+    "A.该牧场的群落仅包括牧章A、B和：三种生物",
+    "B.应选取牧草生长状况差异较大的不同样方进行实验",
+    "C没有蛞蝓捕食条件下，竞争对牧草A存活影响显著",
+    "D.去除样方中的牧草B减少了蛞蝓对牧草A的取食"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究者使用稳定同位素 $^ { 1 8 } \\mathsf { O }$ 标记水和碳酸盐/碳酸氢盐中的氧，加入三组小球藻培养液中记录反应起始时水和碳酸盐/碳酸氢盐中${ } ^ { 1 8 } 0$ 的比例，光照一段时间后，分别检测小球藻释放的氧气中 $^ { 1 8 } 0$ 的比例实验结果如下表所示。下列相关叙述，不正确的是\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>水中“0的比例(%)</td><td rowspan=1 colspan=1>HCO;和CO中0的比例（%）</td><td rowspan=1 colspan=1>反应时间(min)</td><td rowspan=1 colspan=1>择放的0中0的比例（%）</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0.85</td><td rowspan=1 colspan=1>0.41</td><td rowspan=1 colspan=1>45</td><td rowspan=1 colspan=1>0.84</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>0.85</td><td rowspan=1 colspan=1>0.55</td><td rowspan=1 colspan=1>110</td><td rowspan=1 colspan=1>0.85</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>0.85</td><td rowspan=1 colspan=1>0.61</td><td rowspan=1 colspan=1>225</td><td rowspan=1 colspan=1>0.85</td></tr></table>",
+   "choices": [
+    "A.小球藻光合作用所需 $C \\mathsf { C } _ { 2 }$ 可由HCO₃和 $\\mathsf { C O } _ { 3 } { } ^ { 2 }$ 提供",
+    "B.HCO₃和CO₃2中 $^ { 1 8 } \\mathrm { O }$ 的比例不同导致放氧速率不同",
+    "C.释放的 $\\ O _ { 2 }$ 中 $^ { 1 8 } 0$ 的比例不受光合作用反应时间影响",
+    "D.释放的 $\\mathrm { O } _ { 2 }$ 和水中 $^ { 1 8 } \\mathrm { O }$ 的比例接近，推测氧气来自于水"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)病毒感染人体后，会引起 产生特异性抗体，与病毒结合，阻止病毒 _宿主细胞。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "浆细胞；吸附并侵染",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)登革热病毒与寨卡病毒结构相似。为探究登革热病毒抗体是否可以特异性结合寨卡病毒，科研人员用血清与病毒进行抗原-抗体杂交实验，实验处理及结果如下图所示。\n\n0-组：登热康复者血湾+赛卡码毒一组：正常人血+票卡病毒a0 110 0 10 10 1010血清稀释度\n\n![](images/0cf91c98f97fbd4a2724097923a74b5bdd5d451df13556b3889c3ed051fc3e97.jpg)\n\n$\\textcircled{1}$ 请阐述b组和c组在本实验中的作用。b组：排除_ 对实验结果的影响c组： 的参照。nrn\n\n$\\textcircled{2}$ 与对照组分别比较9实验组抗原-抗体反应强度可得出 的奢论。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "①无关抗体(血清中其它抗体）：抗原-抗体阳性反应结果； $\\textcircled{2}$ 明显高于b组，与c组接近；登革热康复者的血清抗体能够与寨卡病毒结合",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3）科研人员假设：人感染过登革热病毒后，体内存留的登革热病毒抗体与寨卡病毒结合，结合了病毒的抗体与宿主细胞表面蛋白结合，从而帮助寨卡病毒进入宿主细胞，即存在抗体依赖性增强(简称ADE)。为验证该假设，有人利用下列备选材料设计了实验方案。\n\n备选材料：正常人血清，登革热康复者血清，寒卡病毒，登革热病毒，细胞系U(不发生ADE时，对寨卡病毒的感染率很低)，细胞系W(不发生ADE时，对寨卡病毒的感染率很高)。\n\n实验方案：\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>实验处理</td><td rowspan=1 colspan=1>预期结果</td></tr><tr><td rowspan=1 colspan=1>实验组</td><td rowspan=1 colspan=1>将登革热康复者血清与寨卡病毒共同温育一段时间后，加入到维胞系W的培养体系中</td><td rowspan=2 colspan=1>分别检测实验组和对照组细胞系对寨卡病毒的感染率</td></tr><tr><td rowspan=1 colspan=1>对照组</td><td rowspan=1 colspan=1>将登革热康复者血清与寨卡病毒共同温育一段时间后，加入到细胞系U的培养体系中</td></tr></table>\n\n$\\textcircled{1}$ 请指出本实验方案存在的缺陷： 。\n\n$\\textcircled{2}$ 请改进本实验方案(写出实验组和对照组处理)： 0",
+   "choices": [],
+   "passage": "p1",
+   "answer": "①实验组细胞系选用不合理：对照组血清选用不合理（且对照组不足）：\n\n$\\textcircled{2}$ 实验组：将登革热康复者血清与寨卡病毒共同温育一段时间后，加入到细胞系U的培养体系中学等司\n\n对照组1：将正常人血清与寨卡病毒共同温育一段时间后，加入到细胞系日的培养体系中\n\n对照组2：将正常人血清与寨卡病毒共同温育一段时间后，加入到细胞系 $W$ 的培养体系中",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）科研人员分别将字列D和基因A作为 ,插入含卡那霉素抗性基因的T-DNA上，利用农杆菌转化植物，筛选得到转D植株和转A植株。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "目的基因",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）将得到的转D植株或转A植株自交，若某植株所结种子中具有卡那霉素抗性的占 则判断该植株为T-DNA单拷贝插入。继续种植具每去那霉素抗性的种子，长成植株后进行自交，若某植株所结种字 可获得纯合的转D植株或转A植株",
+   "choices": [],
+   "passage": "p2",
+   "answer": "3/4：全部具有卡那霉素抗性",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "3）科研人员将纯合的转D植株与转A植株杂交，并根据转入两种植株中的DNA序列的差异，用PCR方法确定杂交是否成功，结果如下图所示。\n\n![](images/114c1bd9fe60ffdfba972258a879349e3be751d4425445baf4ca019d1319671e.jpg)\n\n1：纯合的转D植株\n2:纯合的转A植株\n3-11:不同杂交组的F植株\n\n据图可知，F1植株编号为 的杂交组是杂交功的，分析其他杂交组杂交不成功的原因是_新。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "3～5、7～9、11；作为母本的花在去雄前就已经完成了自花受粉",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)对杂交成功的所有51植株进行序列D检测，发现其位置均没有发生转移，推测序D的转移只发生在 _(填“体细胞”或配子中，按照这种推测，如果让杂交成功的F1植株自交，理论上F2植株中序列D发生了位置转移的最多可占 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "配子；7/16",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(5)序列D随机转移会导致被插入基因发生突变，从而可以在F2植株中筛选得到多种突变体。让F2植株自交，应在F3中筛选出序列D和基因A为 的植株用作构建突变体库，原因是这种植株 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "没有基因A且序列D纯合；没有基因A不会发生新的序列D位置转移，序列D纯合使突变性状能稳定遗传",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)脂肪是细胞内良好的ole物质，在脂肪细胞中以大小不一的脂滴存在，可推测包裹脂滴的是外被蛋白和 _单分子",
+   "choices": [],
+   "passage": "p3",
+   "answer": "储能；磷脂",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)科研人员在哺乳动物体内发现了细胞内含有量线粒体的棕脂肪组织，其线粒体内膜含有U蛋白，使得 $H ^ { + }$ 可以通过U蛋白回流至线粒体基质，减少线粒体内膜上ATP的合成。因此，棕色脂肪细胞被激活时，线粒体有氧呼吸释放的能量中_ _能所占比例明显增大。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "热",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)科研人员对冬眠动物在寒冷环境中棕色脂肪组织的变化进行了实验研究，结果如下图所示。\n\n体涩 冬眼状态 清醒状态 冬眠状态 清醒状态 环境温度\n冬眠状态 清醒状态 冬眠状态 清醒状态 0\n1 冬眼状态 清醒状态 冬眠状态 清醒状态 0\n\n据上述结果分析，寒冷环境诱导棕色脂肪细胞数量 ,动物由冬眠状态转为清醒状态时， 迅速升高， 量迅速增加，使体温迅速恢复到正常水平。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "增加；棕色脂肪细胞活性；产热",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(4)机体内，棕色脂肪细胞间含有丰富的交感神经末样您师经兴奋后分泌的去甲肾上腺素能提高代谢率科研人员用大鼠进行实验研究，结果如下图所示ar0\n\n注射去甲 注射去甲肾上腺景 肾上腺素骨警肌不自主战果符耗的能量棕色登肪消判的能量基础代谢能量消耗－持续察冷刺激 时间（周）\n\n结果表明，随寒冷刺激的持续时间延长，机体维持体温恒定所需能量来源的变化是： _。寒冷刺激后注射去甲肾上腺素诱导的机体产热显著强于寒冷刺激前，请你提出一种可能的作用机制解释此现象：",
+   "choices": [],
+   "passage": "p3",
+   "answer": "由骨骼肌战栗供能为主逐渐转变为消耗棕色脂肪供能为主；棕色脂肪细胞是去甲肾上腺素的靶细胞，寒冷刺激前，动物体内棕色脂肪含量有限，寒冷刺激使棕色脂肪细胞的数量增加，寒冷刺激后再注射去甲肾上腺素的效果明显(或寒冷刺激使棕色脂肪细胞对去甲肾上腺素的敏感性增加：寒冷刺激使棕色脂肪细胞去甲肾上腺素受体增加或活性增强）。",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  }
+ ]
+}

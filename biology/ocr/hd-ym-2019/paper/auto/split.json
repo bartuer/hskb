@@ -1,0 +1,266 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "为探究 IAA（生长素）对番茄子房发育成果实的调节，科研人员做了系列实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "在拟南芥种子发育过程中，由受精极核（相当于含有一套精子染色体和两套卵细胞染色体）发育的胚乳到一定时期会被子叶完全吸收。在拟南芥种子萌发过程中，子叶的功能是为胚发育成幼苗提供营养。"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "高脂饮食会引起肥胖，威胁机体健康，但肥胖个体常常难以控制食欲。研究发现高脂饮食引发的肥胖与体内瘦素有关，科研人员对此展开了研究。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.以下对生命现象的解释，正确的是",
+   "choices": [
+    "A.酸奶袋膨胀是由于乳酸菌无氧呼吸会产生大量气体",
+    "B.病人体重下降是由于同化作用大于异化作用",
+    "C.暗处生长的植物新生叶黄化是由于叶绿素合成受阻",
+    "D.植被地面以上垂直分层是由于土壤的盐碱度有差异"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.某种细菌（Z）能依赖其细胞膜上的 $\\mathsf { H } ^ { + }$ 载体将胞内的 $\\mathsf { H } ^ { + }$ 排出，该过程需要消耗 ATP。研究者得到该细菌 $\\mathsf { H } ^ { + }$ 载体结构改变的一种突变体（T），并比较了 Z、T 分别纯培养时细菌数量和培养液 pH 的变化规律，结果如图所示。下列相关分析中不正确的是\n\n![](images/e9a9e995ff9f702df221dd5f20459999cd5c08c7b089d2842ad2ab2fc2d46777.jpg)",
+   "choices": [
+    "A.T 菌群呈 S 型增长，培养约 20 小时后达到 K 值",
+    "B.T 细菌可能是 $\\mathsf { H } ^ { + }$ 载体转运功能降低的一种突变体",
+    "C.Z 细菌将胞内 $\\mathsf { H } ^ { + }$ 排到胞外的过程属于主动运输",
+    "D.Z 细菌生长的培养液最适 pH 一定小于 4.0"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.研究发现，癌细胞能够分泌 F 蛋白，F 蛋白与 T 细胞表面的 L 蛋白结合后，抑制 T 细胞活化。下列相关叙述不正确的是",
+   "choices": [
+    "A.提高体内 L 蛋白基因表达量能预防肿瘤发生",
+    "B.阻断 F 蛋白与 L 蛋白结合可恢复 T 细胞的活性",
+    "C.T 细胞增殖分化成的效应 T 细胞可裂解癌细胞",
+    "D.L 蛋白的单克隆抗体可能作为肿瘤治疗的药物"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.从自然界中的生物体内分离得到的天然酶，在工业生产环境中催化效率往往较低。科研人员通过下图所示的流程改造天然酶，以改进酶的功能。对这一改造过程的分析，不合理的是\n\n![](images/25d22f79f22d57f8dabdf8718bcc2f576627f5ecd55fa25a8bd6b15a66f92b62.jpg)",
+   "choices": [
+    "A. $\\textcircled{1}$ 过程产生的基因突变是随机的",
+    "B. $\\textcircled{2}$ 过程中受体菌应处理为感受态",
+    "C. $\\textcircled{3}$ 过程筛选突变酶依赖于抗生素",
+    "D.多次重复循环导致酶的定向进化"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.下列为达成实验目的而进行的相应实验操作，不正确的是",
+   "choices": [
+    "A.观察花生子叶细胞中的脂肪颗粒 用苏丹Ⅲ染色后，再用酒精洗去浮色",
+    "B.除去粗提 DNA中的蛋白质杂质 将析出物置于二苯胺试剂中并加热",
+    "C.观察洋葱根尖分生区细胞有丝分裂 依次进行解离、漂洗、染色、制片",
+    "D.诱导外植体脱分化为愈伤组织 在 MS 培养基中添加所需植物激素"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1） 科研人员将处于花蕾期的番茄花分成 4 组进行实验，处理及结果见下表。\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>1组</td><td rowspan=1 colspan=1>2组</td><td rowspan=1 colspan=1>3组</td><td rowspan=1 colspan=1>优4组</td></tr><tr><td rowspan=2 colspan=1>实验处理新东京</td><td rowspan=1 colspan=1>授粉</td><td rowspan=1 colspan=3>新东未授粉中学教育</td></tr><tr><td rowspan=1 colspan=1>LAGU不涂抹IAA</td><td rowspan=1 colspan=1>不涂抹IAA</td><td rowspan=1 colspan=1>在子房上涂抹 IAA</td><td rowspan=1 colspan=1>在花柄上涂抹 IAA</td></tr><tr><td rowspan=1 colspan=1>果实平均重量(g)</td><td rowspan=1 colspan=1>4.1</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>5.3</td><td rowspan=1 colspan=1>0</td></tr></table>\n\n$\\textcircled{1} 1$ 组番茄花发育成果实，其子房生长所需的生长素主要来自于发育着的\n\n$\\textcircled{2}$ 比较 2、3 组实验结果，表明 O$\\textcircled{3}$ 依据 3、4 组实验结果，推测 IAA 不能",
+   "choices": [],
+   "passage": "p1",
+   "answer": "（1） $\\cdot$ 种子 $\\textcircled{2}$ 子房发育成果实需要 IAA $\\textcircled{3}$ 从花柄运输到子房",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2） 根据上述推测，科研人员认为芽产生的生长素并不用于调节子房发育成果实。为此，科研人员建立了图 1 所示的研究模型。请利用该模型，完成验证该推测的实验方案并预期效果。\n\n![](images/be454361912ceea5aa8cc1d342e5bd502f0be46f71e532dc7cde5977a581ed0e.jpg)\n图1\n\n<table><tr><td rowspan=1 colspan=1>新乐2</td><td rowspan=1 colspan=2>实验处理</td><td rowspan=1 colspan=4>放射性检测结果比较</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>3H-IAA</td><td rowspan=1 colspan=1>NPA</td><td rowspan=1 colspan=1>a段</td><td rowspan=1 colspan=1>b段</td><td rowspan=1 colspan=1>c段</td><td rowspan=1 colspan=1>d段</td></tr><tr><td rowspan=1 colspan=1>1组</td><td rowspan=1 colspan=1>施加</td><td rowspan=1 colspan=1>施加</td><td rowspan=2 colspan=1></td><td rowspan=2 colspan=1></td><td rowspan=2 colspan=1></td><td rowspan=2 colspan=1>|组&lt;Il组</td></tr><tr><td rowspan=1 colspan=1>Ⅱ组</td><td rowspan=1 colspan=1>?</td><td rowspan=1 colspan=1>?</td></tr></table>\n\n注：NPA 为生长素运输阻断剂。\n\n$\\textcircled{1}$ 表中 I 组应在图 1 的 （选填“1”、“2”或“3”）处施加 $^ { 3 } { \\mathsf { H } } { \\mathsf { - } } { \\mathsf { I } } { \\mathsf { A } } { \\mathsf { A } }$ ，在（选填“1”、“2”或“3”）处施加 NPA。\n\n$\\textcircled{2}$ 表中 II 组“？”处的处理从左到右依次应为 。\n\n$\\textcircled{3}$ 请在表中填写 a、b、c 段的预期结果。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "①\n$\\cdot$ 施加、不施加\n$\\cdot$ 段：Ⅰ组>Ⅱ组 b 段：Ⅰ组<Ⅱ组 c 段：Ⅰ组=Ⅱ组",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3） 为进一步研究 IAA 对果实发育的调节作用，科研人员将处于花蕾期的番茄花分成 4 组，实验处理及各组所结果实平均重量如图 2 所示（图中 $^ { 6 6 } + { } ^ { , 9 }$ 表示在花柄处施加 NPA，“ -”表示未进行该处理）。\n\n![](images/0fc686b8a367b28875f39f45fd404684d26e1b9c331c3f4e684f2d694675f69d.jpg)\n图2\n\n据图 2 分析，授粉后在花柄处施加 NPA 导致番茄不能结实的原因是: o",
+   "choices": [],
+   "passage": "p1",
+   "answer": "授粉后，发育的种子和子房均产生生长素，由于 NPA 阻断生长素由花柄运出，导致子房生长素浓度过高，抑制果实发育",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）在果业生产中，有人质疑生长素类似物的使用会导致儿童性早熟。请你结合激素调节相关知识，撰写一段文字，向公众进行科学解释。（60 字内）。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "激素需要与靶细胞膜上的受体结合发挥作用，生长素是植物激素，在人体细胞膜上没有生长素及其类似物的受体，不会引起儿童性早熟",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）M 基因具有抑制胚乳发育的作用。研究者利用 法将 T-DNA 插入到拟南芥的 M 基因中，使 M 基因功能丧失（记为 m），导致胚乳发育过度，而使种子败育。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "农杆菌转化",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）M 基因具有 ${ \\mathsf { M } } ^ { \\mathsf { D } }$ 、 $M ^ { \\mathsf { R } }$ 两种等位基因，为研究 M 基因的遗传规律，研究者用不同基因型的拟南芥进行杂交实验（如下表）。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>实验一</td><td rowspan=1 colspan=1>实验二</td><td rowspan=1 colspan=1>实验三</td><td rowspan=1 colspan=1>实验四</td></tr><tr><td rowspan=1 colspan=1>母本</td><td rowspan=1 colspan=1>M&#x27;MD</td><td rowspan=1 colspan=1>MRMR</td><td rowspan=1 colspan=1>M&#x27;MD</td><td rowspan=1 colspan=1>Mm</td></tr><tr><td rowspan=1 colspan=1>父本</td><td rowspan=1 colspan=1>MRMR</td><td rowspan=1 colspan=1>M&#x27;MD</td><td rowspan=1 colspan=1>M°m</td><td rowspan=1 colspan=1>M&#x27;MD</td></tr><tr><td rowspan=1 colspan=1>所结种子的育性</td><td rowspan=1 colspan=1>可育</td><td rowspan=1 colspan=1>可育新东方</td><td rowspan=1 colspan=1>可育新东方</td><td rowspan=1 colspan=1>1/2可育优非1对11/2败育</td></tr></table>\n\n表中的正反交实验有 _____。分析实验一和实验二，可得出的结论是 ${ \\sf M } ^ { \\sf D }$ 和 $M ^ { \\mathsf { R } }$ 不影响________。依据实验三和四的结果推测，来自__ （选填“母本”或“父本”）的 M 基因不表达。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "一和二、三和四 种子育性 父本",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为进一步用杂交实验验证上述推测，将实验三的 $\\mathsf { F } _ { 1 }$ 植株全部进行自交。若推测成立， $\\mathsf { F } _ { 1 }$ 植株所结种子中能发育成植株的占_____。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "3/4",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）为从分子水平再次验证上述推测，研究者对实验一和实验二中所结种子的 M 基因的转录水平进行鉴定，结果如图 1。\n\n![](images/b893b1977c368f79fb25b27bc2b84dd84b8a00f1391b50de17f49be94ac87619.jpg)\n图1\n\n$\\textcircled{1}$ 鉴定杂交实验结果时，分别提取种子中胚和胚乳的总 RNA，通过 _获得cDNA，进行 PCR 扩增后电泳。结果表明 o\n\n$\\textcircled{2}$ 进行上述实验后，研究者提取 ${ \\mathsf { M } } ^ { \\mathsf { D } } { \\mathsf { M } } ^ { \\mathsf { D } }$ 和 ${ \\mathsf { M } } ^ { \\mathsf { R } } { \\mathsf { M } } ^ { \\mathsf { R } }$ 植株的总 RNA，按不同比例进行混合，按同样方法获得电泳结果，如图 2。\n\n![](images/48997d52b237b20d69a2e719d53c60841475c03a055c087db3e2478c57de5c38.jpg)\n图2\n\n依据图 2 中 _，说明由图 1 结果得出的结论是可信的。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 逆转录 M 基因在胚细胞中均可转录，来自父本的 M 基因在胚乳细胞中不转录\n\n$\\cdot$ 只有某一基因的 mRNA 比例为零时，扩增结果为一条带",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "30.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）根据上述研究，拟南芥的 M 基因具有独特的遗传规律。请从胚乳的染色体组成角度，分析这种遗传规律对种子发育的生物学意义 o",
+   "choices": [],
+   "passage": "p2",
+   "answer": "M 基因抑制胚乳发育，来自父本的 M 基因不表达，使三倍体的胚乳不会因 M 基因表达过量而导致胚乳无法发育",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "( 1 ) 瘦素是一种具有抑制食欲、减轻体重等功能的蛋白质类激素。瘦素由脂肪细胞的_合成， 加工和分泌，通过 传送的方式运输至下丘脑，并与下丘脑神经细胞膜上的 结合产生饱腹信号，抑制食欲。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "核糖体 内质网、高尔基体 体液 （瘦素）受体",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "( 2 ) 研究发现，高脂饮食使下丘脑细胞产生的饱腹信号减弱，因而难以抑制食欲。蛋白酶 P 是下丘脑中影响瘦素信号作用的一种关键蛋白。科研人员将野生型小鼠分为两组，一组饲喂高脂饮食，一组饲喂正常饮食。一段时间后，测定下丘脑神经组织中蛋白酶 P 的含量，结果如图 1 所示。由实验结果可知，高脂饮食导致\n\n![](images/7b229ef5ebc6e7be9c10cf0020157fb2dc9ed0c5068098c87f7bbb9fab4610c6.jpg)\n图1",
+   "choices": [],
+   "passage": "p3",
+   "answer": "小鼠下丘脑神经组织中蛋白酶 P 含量增加",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "( 3 ) 科研人员根据上述实验结果，提出关于蛋白酶 P 影响瘦素信号作用的两种假说，机制如图 2 所示。\n\n![](images/3ec9a7820d6c0c2c559f6b24e56d05038ac66311e50e25e7c16d5f66a32cff1a.jpg)\n\n为验证上述假说，科研人员用不同饮食饲喂三组小鼠，一段时间后，用抗原－抗体杂交技术测定了三组小鼠细胞膜上瘦素受体的含量，在保证电泳上样量一致的情况下，结果如图 3 所示。\n\n![](images/2d7cc7fe48d38d65f1f861e4f9fcc9289f4c100e6841db0c283e8cbd1d83553a.jpg)\n图3\n\n$\\textcircled{1}$ 该实验结果可作为支持假说 _的证据之一，判断依据是___$\\textcircled{2}$ 为使实验结果更加严谨，还应进一步测定________ o",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 二 Ⅲ组瘦素受体表达量低于Ⅱ组，而Ⅰ组瘦素受体表达量高于Ⅱ组$\\textcircled{2}$ （血液中的）瘦素含量",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "( 4 ) 结合以上研究，针对高脂饮食导致的肥胖，请提出冶疗思路并分析可能存在的风险_ o",
+   "choices": [],
+   "passage": "p3",
+   "answer": "治疗思路：开发能够降低蛋白酶 P 功能的药物；开发蛋白酶P 抑制剂可能风险：新药物的副作用；抑制蛋白酶 P 的功能，可能影响蛋白酶 P 的其他生理功能",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  }
+ ]
+}

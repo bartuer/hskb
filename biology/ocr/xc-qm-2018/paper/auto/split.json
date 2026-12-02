@@ -1,0 +1,619 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "21",
+   "text": "21.（10分）增施CO2是提高温室植物产量的主要措施之一。但有人发现，随着增施CO2时间的延长，植物光合作用逐渐减弱。为探究其原因，研究者以黄瓜为材料进行实验，结果如下图。\n\n![](images/304be370ead3d4a413f2a122312816846591bf0df15055641ba4372a081cc07e.jpg)\n图1\n\n![](images/a34634cc70c15f2f28ddd2aa278bf3a0394341be807a455bcf43803c4ed11215.jpg)\n图2\n\n![](images/8fb27aa916a4830b9fd9ae73406feb1bd44d5d32a26f9a75550ee832361c929d.jpg)\n图3"
+  },
+  {
+   "pid": "p2",
+   "title": "22",
+   "text": "22.（11分）气孔是由两个保卫细胞围成的空腔，主要分布在植物叶片表皮。脱落酸（ABA）可通过特定的信号转导途径调节气孔的开放程度，机制如下图。已知细胞质基质中Ca²的浓度在20-200nmol/L之间，液泡中及细胞外Ca²的浓度通常高达1mmol/L。\n\n（注：每个保卫细胞同时存在“ROS”途径和“ ${ | \\mathsf { P } _ { 3 } }$ ，CADPR”途径）\n\n![](images/a2b88d93be6cca7302189997cfbf0f83407de9b66ce2c778f29aaa729a577bae.jpg)"
+  },
+  {
+   "pid": "p3",
+   "title": "23",
+   "text": "23.苏云金芽孢杆菌的CryIAC基因编码一种蛋白质，该蛋白可杀死鳞翅目昆虫。研究者将CryIAC基因转入玉米中，并对玉米抗性进行鉴定和遗传分析。"
+  },
+  {
+   "pid": "p4",
+   "title": "24",
+   "text": "24.杂交子代在生长、成活、繁殖能力等方面优于双亲的现象称为杂种优势。研究者以两性花植物—大豆为材料进行实验，探究其杂种优势的分子机理。"
+  },
+  {
+   "pid": "p5",
+   "title": "25",
+   "text": "25.打破昼夜节律会提高肠道中某些微生物数量。为研究肠道微生物与肥胖之间的关系，科学家利用正常小鼠（N3）和N3基因敲除小鼠（N3）进行了相关研究。"
+  },
+  {
+   "pid": "p6",
+   "title": "26",
+   "text": "26.池塘水中生活着多种浮游动植物，其中大型泽是常见杂食浮游动物，具有较强的摄食能力，可用于控制水体中藻类的过度增长。为探究大型泽对藻类的影响，某实验室进行了以下相关实验。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.下列有关生物分子或结构的骨架，叙述错误的是",
+   "choices": [
+    "A.碳链构成生物大分子的基本骨架",
+    "B.磷脂双分子层是细胞膜的基本架",
+    "C.碱基对排列在内侧构成DNA分子骨架",
+    "D.微管和微丝等蛋白质纤维构成细胞骨架"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.无活性胰蛋白酶原在人小肠肠腔内被激活成胰蛋白酶的过程如下图所示。下列叙述错误的是\n\n![](images/3fcb4dff8229e0330566b3aa76ea9e57a2394c4a6feca7651cd6e435db323575.jpg)",
+   "choices": [
+    "A.无活性胰蛋白酶原的合成场所为核糖体",
+    "B胰蛋白酶原的激活过程发生在人体的内环境中",
+    "C.水解酶破坏了胰蛋白酶原的部分肽键等化学键",
+    "D.水解过程改变了胰蛋白酶原的结构和功能"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.下图为细胞内某些蛋白质的加工、分拣和运输过程，M6P受体与溶酶体水解酶的定位有关，下列叙述错误的是\n\n![](images/7d8de9cb6a09eb393634d75d256555487af15279f4468fb94b4bb7ed2c376366.jpg)",
+   "choices": [
+    "A.分泌蛋白、膜蛋白、溶酶体水解酶需要高尔基体的分拣和运输",
+    "B. M6P受体基因发生突变，会导致溶酶体水解酶在内质网内积累 气优播",
+    "C. 溶酶体的形成体现了生物膜系统在结构及功能上调统一",
+    "D.若水解酶磷酸化过程受阻，可能会导致细胞内吞物质的蓄积"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.细菌紫膜质是一种膜蛋白，ATP合成酶能将H'势能转化为ATP中的化学能。科学家分别将细菌紫膜质和ATP合成酶重组到脂质体（一种由磷脂双分子层组成的人工膜）上，在光照条件下，观察到如下图所示的结果。下列叙述错误的是\n\n![](images/1dd0943cb68a81e4acf57d3596b75e8d634c14be6291b88510f9b2f57cf3cb9c.jpg)",
+   "choices": [
+    "A.甲图中H跨膜运输的方式是主动运输",
+    "AP合成酶不能将光能直接转化为ATP中的化学能",
+    "ATP合成酶既具有催化作用也具有运输作用",
+    "D.破坏跨膜H'浓度梯度对ATP的合成无影响"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.下图为酶促反应曲线，Km表示反应速率为 $1 / 2 V _ { m o x }$ 时的底物浓度。竞争性抑制剂与底物结构相似，可与底物竞争性结合酶的活性部位；非竞争性抑制剂可与酶的非活性部位不可逆性结合，从而使酶的活性部位功能丧失。下列分析错误的是\n\n![](images/2d7ce7f917ac090e3b7563a8725de3d118a564ad55667b5a6761d3ff96ae7e9f.jpg)",
+   "choices": [
+    "A.Km值越大，酶与底物亲和力越高",
+    "B.加入竞争性抑制剂，Km值增大",
+    "C.加入非竞争性抑制剂， $\\mathsf { V } _ { \\mathsf { m a x } }$ 降低",
+    "D.非竞争性抑制剂破坏酶的空间结构"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6.下图为胚胎细胞形成多种类型细胞的过程示意图。 下列叙述错误的是 新东力\n\n![](images/62b925d595728ace84804cad179ef60c3f0b31128b19744674e2fefb84b42874.jpg)",
+   "choices": [
+    "A.在生物体内M细胞一般不会回到B细胞时的状态",
+    "B.调节蛋白的不同组合诱导了不同类型细胞的分化过程",
+    "C.细胞中基因的选择性表达可受调节蛋白的影响",
+    "D.G与H之间的遗传物质组成的差异一定小于G与K"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7.抑制玉米植株颜色的基因G（紫色）和g（绿色）位于6号染色体上。经X射线照射的纯种紫株玉米与绿株玉米杂交，F₁出现极少数绿株。为确定绿株的出现是由于G基因突变还是G基因所在的染色体片段缺失造成的，可行的研究方法是",
+   "choices": [
+    "A.用该绿株与纯合紫株杂交，观察统计子代的表现型及比例",
+    "B.用该绿株与杂合紫株杂交，观察统计子代的表现型及比例",
+    "C.选择该绿株减数第一次分裂前期细胞，对染色体观察分析",
+    "D.提前该绿株的DNA，根据PCR能否扩增出g基因进行判断"
+   ],
+   "passage": null,
+   "answer": "C东方优播",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8.相对野生型红眼果蝇而言，白眼、朱红眼、樱桃色眼均为隐性突变性状，基因均位于×染体上。为判断三种影响眼的突变是否为染色体同一位点的基因突变，实验过程和结果如下。下列叙述正确的是\n\n实验一：白眼早蝇×樱桃色眼蝇→樱桃色眼早蝇：白眼δ蝇=1:1\n实验二：白眼早蝇 $\\times$ 朱红眼蝇→红眼早蝇：白眼6蝇=1:1",
+   "choices": [
+    "A.白眼与樱桃色眼是同一基因的不同突变",
+    "B.由实验一可知樱桃色眼对白眼为隐性",
+    "C.控制四种眼色的基因互为等位基因",
+    "D.眼色基因遗传遵循基因自由组合定衡"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9.1958年，Meselson和Stahl用稳定同位素和氯化饱密度梯度离心方法研究大肠杆菌DNA的曼制直先将大肠杆菌放入以 $^ { 1 5 } N H _ { 5 } C l$ 为唯一氮源的培养液中培养多代，然后转入以 $N H _ { 4 } C l$ 为唯一氮源的培养液中培养。提取不同代数大肠杆菌的DNA，进行密度梯度离心，结果如右图所示（0世代时，DNA条带的平均密度是1.724，4.1世代时，较深的DNA条带的平均密度是1.710）。下列分析错误的是\n\n![](images/7c47080ce27d10859d6aee40608c942a790a7eab7a024591044fd90882566fcb.jpg)",
+   "choices": [
+    "A.该实验证明了DNA的复制是半保留复制",
+    "B.条带密度越来越小的原因是 $^ { 1 5 } \\mathsf { N }$ 在逐渐衰变",
+    "C.1.0世代时，DNA条带的平均密度是1.717",
+    "D.4.1世代时，两个DNA条带的含量比值大于7：1"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10.中心法则揭示了遗传信息传递与表达的过程。结合下图分析，叙述错误的是\n\n![](images/4d86cb921688d05e5d1caf6ae2d1129b47b617c8019000e43ac4207a586f4638.jpg)",
+   "choices": [
+    "A.大肠杆菌b过程可发生在拟核区和细胞质中",
+    "B.HIV遗传信息的流向包括d、a、b、c路径",
+    "C.b、e过程的原料均为核糖核苷酸",
+    "D.c过程中不发生碱基互补配对"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11.下列有关变异的叙述，错误的是",
+   "choices": [
+    "A.非同源染色体上的非等位基因之间可发生基因重组",
+    "B.相对于DNA病毒，RNA病毒更容易发生基因突变",
+    "C染色体结构变异均可导致基因的种类和数目发生改变",
+    "D.有丝分裂和减数分裂过程中均可发生染色体数目变异"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12.植物化学性防卫与植食性动物之间的协同进化过程如下表所示。\n\n相关分析错误的是\n\n<table><tr><td rowspan=1 colspan=1>次</td><td rowspan=1 colspan=1>植物反应</td><td rowspan=1 colspan=1>动物反应</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>毒素1合成与积累</td><td rowspan=1 colspan=1>所有物种回避</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>毒素1继续合成</td><td rowspan=1 colspan=1>少数物种适应，大多数物种回避</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>在有限的捕食压力下存活</td><td rowspan=1 colspan=1>毒素1成为适应物种的觅食诱食剂                        4881</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>大多数物种适应，引起觅食压力</td></tr><tr><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>毒素2合成与积累</td><td rowspan=1 colspan=1>所有物种回避</td></tr><tr><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>优前2</td><td rowspan=1 colspan=1>继续合成毒素1和毒素少数物种适应，大多数物种回避</td></tr></table>",
+   "choices": [
+    "A动物的取食诱导植物产生了合成毒素的性状",
+    "B.植物的区域分布对植食性动物的分布有影响",
+    "C.适应毒素的动物种群的基因库一定发生了改变",
+    "D.合成更有效的新型毒素是植物进化的方向之一"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13.下列有关实验中酒精的作用，叙述错误的是",
+   "choices": [
+    "A.鉴定脂肪实验中，使用酒精是为了改变细胞膜的通透性",
+    "B.光合色素提取实验过程中，酒精的作用是溶解色素",
+    "C.DNA的粗提取过程中，冷酒精的作用是析出DNA",
+    "D.微生物实验室培养中，常用酒精对操作者双手消毒"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14.将豌豆幼苗去除顶芽，然后涂抹生长素（IAA），一段时间后检测植株赤霉素（GA）含量，结果如图所示。据此不能推测出\n\n![](images/4bf9607d368779c2cbcc8ad1c12573d5c7416892d9b00d3a6ffc2f0abfe6bdfe.jpg)",
+   "choices": [
+    "A.豌豆顶芽可能合成一定量IAA",
+    "B.IAA能恢复去顶对GA的影响",
+    "C.IAA可能促进了赤霉素的合成",
+    "D.IAA与GA之间具有协同作用"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "15.采指血时，人会感觉疼痛但不缩手。在此过程中不会发生",
+   "choices": [
+    "A.兴奋在神经纤维上单向传导",
+    "B.突触后膜上的受体结合递质",
+    "C.低级中枢受大脑皮层控制",
+    "D.参与该过程的神经元均兴奋"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "16.去甲肾上腺素既是肾上腺分泌的激素，也是某些神经元分泌的神 经递质。这种递质可与突触后膜受体结合，引发突触后神经元兴 奋，也可与突触前膜受体结合，抑制去甲肾上腺素的分泌。下列叙 述错误的是 优能1对材",
+   "choices": [
+    "A.神经元分泌的去甲肾上腺素参与兴奋在细胞间的传递",
+    "B.肾上腺分泌的去甲肾上腺素通过传出神经运输到全身各处",
+    "C.去甲肾上腺素抑制神经元继续分泌去甲肾上腺素属于反馈调"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17",
+   "section": "choice",
+   "type": "choice",
+   "stem": "17.研究者以北美东部25个不同大小的湖泊为调查对象，统计生态系统最大营养级位置（食物网中食物链长度的平均值）及生态系统单位体积的生产力（同化有机物量），结果如图所示。据此分析，正确的是\n\n5.55中型潮的小湖泊A30 101 10生产力(L",
+   "choices": [
+    "A.湖泊体积越大，单位体积生产力越高",
+    "B.食物链的长短与生态系统的大小无关",
+    "C.较高单位体积生产力支持更多营养级",
+    "D.最大营养级位置主要取决于湖泊体积"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18",
+   "section": "choice",
+   "type": "choice",
+   "stem": "18.下图表示某草原在围栏封育与自由放牧下植被地上生物量（在某一调查时刻植被的干物质量）的动态变化，下列说法错误的是\n\n□围栏内围栏外 20122013 2014 2015年份",
+   "choices": [
+    "A.围栏内外地上生物量在2015年差异显著",
+    "B.当年输入生态系统的总能量既是生物量",
+    "C.围栏封育更利于植被的生长和有机物积累",
+    "D.过度放牧会降低生态系统的自动调节能力"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19",
+   "section": "choice",
+   "type": "choice",
+   "stem": "19.利用人胰岛B细胞构建CDNA文库，然后通过核酸分子杂交技术从中筛选目的基因，筛选过程如下图所示。下列说法错误的是\n\n![](images/9fa7485ea32e41c49abbd51a2e6507b34e73996f55219039e837928b73019fa6.jpg)",
+   "choices": [
+    "A.CDNA文库的构建需要用到逆转录酶",
+    "B.图中的菌落是通过稀释涂布法获得的",
+    "C.核酸分子杂交的原理是碱基互补配对",
+    "D.从该文库中可筛选到以胰高血糖素基因"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20",
+   "section": "choice",
+   "type": "choice",
+   "stem": "20.通过植物组织培养可获得完整幼苗。下列对此过程的叙述，正确的是 优能中",
+   "choices": [
+    "A.花粉不含完整的基因组，不能培养成单倍体植株",
+    "B.选择植物幼嫩的部分作外植体，更易诱导脱分化",
+    "C.植物组织培养过程中可发生基因突变和基因重组",
+    "D.植物组织培养过程中不需添加有机碳源但需要光照"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1) $C O _ { 2 }$ 进入叶绿体，被位于_ 的Rubisco酶催化，与化合物结合而被固定。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "（1）叶绿体基质Cs新东",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）由图可知，常温 $+ C O _ { 2 }$ 处理组在超过29天后，净光合速率开始下降，直至低于常温处理组。此阶段亲常温 $+ C O _ { 2 }$ 组淀粉含量与光合速率的变化趋势_据此推测光合速率下降可能是由于淀粉积累过多。叶绿体中淀粉的积累一方面会导致 膜结构被破坏而影响光反应。另一方面有限的氮素营养被优先分配到淀粉的分解代谢中，因此造成光合作用所需的 等含氮化合物合成不足，进而抑制了光合作用。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "（2）相反类囊体薄膜 酶、叶绿素",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）由图可知，在增施CO₂情况下，适当升高温度可以 光合作用速率。有人认为，这是由于升高温度促进了淀粉分解为可溶性糖，减弱了淀粉大量积累对光合作用的抑制。图中支持该假设的证据是 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "(3)提高（促进） 高温 $+ \\mathbb { C O } _ { 2 }$ 组的淀粉含量低于常温+ $\\mathrm { C O _ { 2 } }$ 组；但可溶性糖含量高于常温 $+ \\mathbb { C } \\mathbb { O } _ { 2 }$ 组",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "22.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）由图可知，ABA与ABA受体结合后，可通过ROS、 $| { \\mathsf { P } } _ { 3 }$ 等信号途径激活 上的Ca²通道，使Ca²以 方式转运到细胞质基质中。细胞质基质中Ca²浓度的增加，促进了K'及CI流出细胞，使保卫细胞的渗透压降低，保卫细胞 （填“吸水”或“失水”)，气孔关闭。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（1）保卫细胞膜和液泡膜协助护散失水",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "22.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）有人推测，ABA受体有胞内受体和细胞膜上受体两种，为探究ABA受体位置，研究者进行了下列实验，请完善实验方案。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>实验一</td><td rowspan=1 colspan=1>实验东门</td></tr><tr><td rowspan=1 colspan=1>步骤一</td><td rowspan=1 colspan=1>培养叶片下表皮组织</td><td rowspan=1 colspan=1>培养叶片下表皮组织</td></tr><tr><td rowspan=1 colspan=1>步骤二</td><td rowspan=1 colspan=1>向培养液中添加同板</td><td rowspan=1 colspan=1>向保卫细胞内直接注射足以引起气孔关闭的一定浓度ABA</td></tr><tr><td rowspan=1 colspan=1>步骤</td><td rowspan=1 colspan=1>检测</td><td rowspan=1 colspan=1>检测气孔开放程度</td></tr><tr><td rowspan=1 colspan=1>实验结果</td><td rowspan=1 colspan=1>细胞膜表面放射性明显强于细胞内，气孔关闭</td><td rowspan=1 colspan=1>气孔不关闭</td></tr></table>",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（2盖保细胞的放射性分布情况及气孔开放程度",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "22.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）据实验一、二推测ABA受体只位于细胞膜上，但有人认为直接注入细胞的ABA可能被降解，导致气孔不关闭。因此设计了两种防降解的“笼化ABA”，光解性“笼化ABA”能在紫外光作用下释放有活性的ABA，非光解性“笼化ABA”则不能。\n\n<table><tr><td colspan=\"1\" rowspan=\"1\">实验三</td><td colspan=\"1\" rowspan=\"1\">1组</td><td colspan=\"1\" rowspan=\"1\">1组</td></tr><tr><td colspan=\"1\" rowspan=\"1\">步骤一</td><td colspan=\"2\" rowspan=\"1\">培养叶片下表皮组织</td></tr><tr><td colspan=\"1\" rowspan=\"1\">步骤二</td><td colspan=\"1\" rowspan=\"1\">将i    显微注射入保卫细胞内</td><td colspan=\"1\" rowspan=\"1\">将       显微注射入保卫细胞内</td></tr><tr><td colspan=\"1\" rowspan=\"1\">步骤三</td><td colspan=\"2\" rowspan=\"1\">用iīi        照射保卫细胞30s</td></tr><tr><td colspan=\"1\" rowspan=\"1\">步骤四</td><td colspan=\"2\" rowspan=\"1\">检测气孔开放程度</td></tr><tr><td colspan=\"1\" rowspan=\"1\">实验结果</td><td colspan=\"1\" rowspan=\"1\">气孔关闭</td><td colspan=\"1\" rowspan=\"1\">气孔不关闭</td></tr></table>\n\n综合实验一、二、三结果表明，ABA受体位于",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（3）光解性“笼化ABA” 非光解性“笼化ABA” 适度紫外光保卫细胞内和细胞膜上",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "22.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）植物在应答ABA反应时能产生一类磷脂-S1P（如图所示）。为检验“S1P通过G蛋白起作用”的假设，用ABA处理拟南芥G蛋白缺失突变体保卫细胞，检测气孔开放程度的变化。请评价该实验方案并加以完善和修订 0 H能1对1",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（4）实验设计不完善，缺少对照组。\n\n应当补充对照组：\n\n$\\textcircled{1}$ 用ABA处理野生型保卫细胞（G蛋白完整有活性脸测孔开 放程度的变化。 iaarn 新东市\n\n$\\textcircled{2}$ 用ABA处理导入G蛋白基因并正常表达的突变体保卫细胞，检新东竹测气孔开放程度的变化。",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "23.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）将从苏云金芽孢杆菌细胞内获取的CryIAC基因与质粒结合构建 ，然后用_ 法导入普通玉米中，获得T。代植株。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "（1）基因表达载体农科菌转化",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "23.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）对不同株系植株进行PCR检测，结果如下图。1号为检测结果。将 接种（施放）于不同株系植株，以 占叶片总面积的百分率作为抗虫能力参数，筛选抗虫的阳性植株。\n\nMP123 45 67 8 9\n\nM：标准DNA片段 P:重组质粒\n\n![](images/d02fd8c45e3d6214c93ca144645bdbded0603abc465e8e72ea9bd25cd110fb09.jpg)\n\n1:?\n\n2-9.To代不同株系",
+   "choices": [],
+   "passage": "p3",
+   "answer": "(2)普通玉米 鳞翅目昆虫 残叶面积",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "23.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3。代4号植株表现为非抗虫，但PCR检测结果为 可能的原因是 （选填选项前的符号）。\n\na.CrylAC基因突变 b.CryIAC基因所在染色体片段缺失c.CryIAC基因表达效率太低 d.CrylAC基因未导入",
+   "choices": [],
+   "passage": "p3",
+   "answer": "（3）含有CryIAC基因（阳性） C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "23.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）将T。代2号植株与普通玉米杂交获得T₁代，对T代进行抗虫鉴定，结果发现抗虫玉米与非抗虫玉米的比值约为3:1。推测导入的CryIAC基因位于 上，其遗传遵循 定律。 东玉米自交，子代的性状及分离比为",
+   "choices": [],
+   "passage": "p3",
+   "answer": "（4）两对同源染色体 基因自由组合抗虫：非抗虫=15：1",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "24.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）以甲、乙品系作为亲本进行杂交实验获得 $\\mathsf { F } _ { 1 }$ ，分别测定亲代和F₁代茎粗、一株粒重、脂肪、蛋白质的含量，结果如下表1。\n\n表1亲代及F代相关数据\n\n<table><tr><td rowspan=1 colspan=1>品系指标</td><td rowspan=1 colspan=1>甲</td><td rowspan=1 colspan=1>℃</td><td rowspan=1 colspan=1>98×29F1</td><td rowspan=1 colspan=1>9×23F1</td></tr><tr><td rowspan=1 colspan=1>签租（mm）</td><td rowspan=1 colspan=1>7.9</td><td rowspan=1 colspan=1>7.4</td><td rowspan=1 colspan=1>12.5</td><td rowspan=1 colspan=1>13.5</td></tr><tr><td rowspan=1 colspan=1>一林粒重(g)</td><td rowspan=1 colspan=1>19.1</td><td rowspan=1 colspan=1>13.4</td><td rowspan=1 colspan=1>50.2</td><td rowspan=1 colspan=1>58.4</td></tr><tr><td rowspan=1 colspan=1>脂肪(%)</td><td rowspan=1 colspan=1>19.4</td><td rowspan=1 colspan=1>21.9</td><td rowspan=1 colspan=1>20.6</td><td rowspan=1 colspan=1>20.8</td></tr><tr><td rowspan=1 colspan=1>蛋白质(%)</td><td rowspan=1 colspan=1>36.5</td><td rowspan=1 colspan=1>34.5</td><td rowspan=1 colspan=1>36.8</td><td rowspan=1 colspan=1>37.0</td></tr></table>\n\n结果表明，杂交子代F₁在 等方面表现出了杂种优势。相同两种品系的大豆正反交所得子代相关性状不一致，推测可能与 中的遗传物质调控有关。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "（1）茎粗、一株粒重 细胞质",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "24.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）进一步研究大豆杂种优势的分子机理，发现在大豆基因组DNA上存在着很多的5′-CCGG-3′位点，其中的胞嘧啶在DNA甲基转移酶的催化下发生甲基化后转变成5-甲基胞嘧啶。细胞中存在两种甲基化模式，如下图所示。\n\nCH3 CH3CCGG.半甲基化CCGG全甲基化，CCGG--GGCC. -GGCC .GGCC.CH3大豆某些基因启动子上存在的5′-CCGG-3′位点被甲基化，会引起基因与 酶相互作用方式的改变，通过影响转录过程而影响生物的 （填“基因型”或“性状”），去甲基化则诱导了基因的重新活化。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "(2) RNA聚合 性状",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "24.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）基因甲基化模式可采用限制酶切割和电泳技术检测。限制酶优能HpaII和MspⅠ作用特性如下表2。\n\n表2：Hpall和Mspl的作用特性\n\n<table><tr><td rowspan=1 colspan=1>5&#x27;-CCGG-3甲基化模式字</td><td rowspan=1 colspan=1>Hpall</td><td rowspan=1 colspan=1>Mspl</td></tr><tr><td rowspan=1 colspan=1>未甲基化</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1>新半甲基化</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>-</td></tr><tr><td rowspan=1 colspan=1>全甲基化</td><td rowspan=1 colspan=1>-</td><td rowspan=1 colspan=1>+</td></tr></table>\n\n$\\textcircled{1}$ 同序列的DNA同一位点经过HpaII和MspI两种酶的识别切割，切割出的片段 （填“相同”或“不同”或“不一定相同”)。通过比较两种酶对DNA的切割结果进而可以初步判断$\\textcircled{2}$ 两种酶分别对甲、乙两亲本及F₂代基因组DNA进行酶切封特定的 ，利用PCR技术对酶切产物进行扩，析扩增产物特异性条带，统计5′-CCGG3位点的甲基化情况，结果如下表3。\n\n表3：来代及F代5CCGG：3位点的甲基化统计结果\n\n<table><tr><td rowspan=1 colspan=1>品系</td><td rowspan=1 colspan=1>总甲基化位点数(%)</td><td rowspan=1 colspan=1>年甲基化位点数（%）</td><td rowspan=1 colspan=1>全甲基化位点数(9%)</td></tr><tr><td rowspan=1 colspan=1>甲</td><td rowspan=1 colspan=1>769（56.92%）</td><td rowspan=1 colspan=1>330 (24.43%)</td><td rowspan=1 colspan=1>439 (32.49%%）</td></tr><tr><td rowspan=1 colspan=1>乙</td><td rowspan=1 colspan=1>722（58.89%)</td><td rowspan=1 colspan=1>281（22.92%）</td><td rowspan=1 colspan=1>441 (35.97%)</td></tr><tr><td rowspan=1 colspan=1>xZF1</td><td rowspan=1 colspan=1>603(48.86%)</td><td rowspan=1 colspan=1>255(20.66%)</td><td rowspan=1 colspan=1>348(28.20%)</td></tr><tr><td rowspan=1 colspan=1>99xt8F1</td><td rowspan=1 colspan=1>611 (48.23%)</td><td rowspan=1 colspan=1>264 （20.84%）</td><td rowspan=1 colspan=1>347 (27.39%)</td></tr></table>\n\n表3中所列数据说明正反交的杂种 $\\mathsf { F } _ { 1 }$ 代均出现了 的现象，从而使相关基因的活性 ，使F1出现杂种优势。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "(3） $\\textcircled{1}$ 不一定相同 基因的甲基化程度$\\textcircled{2}$ 引物 基因的甲基化程度减弱 部分恢复",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "25.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）用高脂肪食物饲喂小鼠10周后，测量小鼠体脂含量百分比及N3基因表达量，结果如图1、图2。\n\n![](images/792db43565b4ae48ccb9c4e9bf926ba6dd748cd5fc79d0c37dad2b64070cea43.jpg)\n\n给 $\\textcircled{3}$ 、 $\\textcircled{4}$ 组小鼠饲喂抗生素的目的是 。 小鼠小肠上皮细胞中N3基因表达N3蛋白，推测N3蛋白能够 小肠上皮细胞对脂质的摄取及储存。综合分析图1、图2结果推测0",
+   "choices": [],
+   "passage": "p5",
+   "answer": "（1）抑制肠道微生物的生长 促进 肠道微生物有利于N3基因的表达，进而增加小肠上组织对脂质的摄取及储存，导致体脂分优能1X比升高 r方",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "25.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）Rev蛋白是N3基因的转录调控因子。科学家检测了24h（0-12h有光、12h-24h黑暗）正常小鼠与无菌小鼠3因和Rev基因表达水平的节律变化，结果如图3。基于天量实验研究，绘制出肠道微生物影响脂代谢的分子机制图，如图4。\n\n![](images/fd7950c317b8ebc43cda35df463467d71e4cfcecb916e27c850c1f3e53bf254d.jpg)\n\n![](images/f315b4eafe6efb00d52f2680fcd67667167969ad4d243a725fab8b05bc91597c.jpg)\n84\n\n$\\textcircled{1}$ 根据图3结果分析，Rev蛋白 N3基因的表达。\n\n$\\textcircled{2}$ 结合图4分析，肠道微生物作为 被免疫细胞识别，并呈递给_ 淋巴细胞，促使该淋巴细胞释放淋巴因子IL-22。IL-22与小肠上皮细胞膜上的 _结合，激活STAT3，从而_ ,进而使N3基因的表达增加。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "(2) $\\textcircled{1}$ 抑制 $\\textcircled{2}$ 抗原中变体抑制Rev基因表达",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "25.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）打破昼夜节律（如熬夜）还可能导致激素分泌紊乱，如胰岛素的分泌增加。请从胰岛素生理作用的角度解释其分泌增加引发肥胖的原因",
+   "choices": [],
+   "passage": "p5",
+   "answer": "（3）胰岛素分泌增加，促进血液中的葡萄糖向非糖物质（如脂质）转化，进而导致肥胖",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "26.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）多次采集池塘水，混匀后分别装入透明塑料桶中，将塑料桶随机分成5组（C0-C4组）向桶中加入大型泽，使其密度依次为0只儿、5只A15只儿、25只/L、50只/L。将水桶置于适宜光照下，每关计数一次，统计每组水样中藻类植物细胞密度，实验结果如图1。\n\n![](images/a7df3aa463a8998c7b5b8c4569efddf941083f3177b4cd86c7e205bd64556747.jpg)\n\n$\\textcircled{1}$ 实验水样中的所有生物看作微型 _，输入其中的总能量是新厅\n\n$\\textcircled{2}$ 将透明桶置于适宜光照下的目的是 0$\\textcircled{3}$ 第4天到第7天期间，C0、C1、C2组藻类植物细胞数量下降的原因可能有 （选填选项前的符号）\n\na.水体无机盐得不到及时补充 b.有害代谢产物积累c.浮游动物摄食量大于藻类增殖量",
+   "choices": [],
+   "passage": "p6",
+   "answer": "（1) $\\textcircled{1}$ 群落：水样中生者固定的太阳能。\n\n亲话水样中的藻类植物细胞能够进行光合作用，避免光照不足对藻类细胞数量的影响③ab",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "26.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究者还统计了各组水体中小型浮游动物的密度变化，结果如下图2所示。大型泽与小型浮游动物的种间关系是 __。据此分析\n\nC4组对藻类抑制效果反而不如C3组的原因是 。\n\n![](images/a068cb27ff008bc625006489f2306f6d734a364be69467c7de2434397cf738e3.jpg)",
+   "choices": [],
+   "passage": "p6",
+   "answer": "（2）竞争和捕食：大量大型泽捕食中小型浮游动物，且和中小型浮游动物竞争食物和空间，使中小型浮游动物数量下降，导致其对藻类摄食减少。 东方优播",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "26.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）由上述实验可知，饲养大型泽可用于 ，但需考虑大型泽的投放 等问题。 保能1对1",
+   "choices": [],
+   "passage": "p6",
+   "answer": "（3）控制藻类过度生长：数量和时长",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}

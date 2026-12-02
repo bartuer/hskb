@@ -1,0 +1,319 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "炎症反应通常会引起局部组织疼痛。科研人员对枸杞多糖(LBP)相关药效开展了研究。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "科研人员研究 E 基因和 F 基因对拟南芥主根生长的影响。"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "香蕉果实发育初期，果肉细胞积累大量的淀粉。成熟时，果皮由绿变黄，果肉逐渐变软。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.细胞膜的功能与膜蛋白密切相关，下列不属于膜蛋白功能的是",
+   "choices": [
+    "A.细胞识别",
+    "B.组成染色体",
+    "C.催化化学反应",
+    "D.控制物质进出细胞"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.科学家将编辑基因的分子工具构建到靶向侵染心肌细胞的病毒中，通过尾部静脉注射到成年小鼠体内，成功编辑线粒体 DNA。该研究让耳聋、癫痫、肌无力等线粒体遗传病迎来治愈的希望。下列说法错误的是",
+   "choices": [
+    "A.线粒体基因的遗传遵循分离定律和自由组合定律",
+    "B.线粒体 DNA 的突变可能会导致能量代谢障碍",
+    "C.侵染心肌细胞的病毒在该研究中作为载体起作用",
+    "D.该项研究中雌性小鼠后代心脏功能仍然未能改善"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.科学家设想，如果能在糖尿病患者体内植入正常分泌胰岛素的细胞，患者可以免去每天注射胰岛素的麻烦。科学家将细胞封闭在藻酸盐凝胶（褐藻细胞壁提取物）保护膜中，制成“胶囊”植入患者体内，患者血糖浓度恢复正常。下列说法错误．．的是",
+   "choices": [
+    "A.直接移植外源细胞会引起免疫排斥",
+    "B.包在保护膜中的应为胰岛 B（β）细胞",
+    "C.内环境的营养物质应能透过保护膜",
+    "D.该保护膜的结构应为磷脂双分子层"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.下列关于生物实验材料的叙述错误．．的是",
+   "choices": [
+    "A.大蒜根尖可用于观察细胞有丝分裂",
+    "B.鸡血细胞可用于 DNA 粗提取",
+    "C.醋酸杆菌可用于泡菜的制作",
+    "D.酵母菌可用于研究细胞呼吸方式"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.稻飞虱以刺吸水稻的汁液为生，成虫有短翅型和长翅型两种，长翅利于稻飞虱在水稻发育晚期迁移到适宜生存的环境。研究人员在含糖量不同的封闭环境中饲养稻飞虱若虫（幼虫），探究种群密度对成虫翅形比例的影响，结果如下图。下列说法错．误．的是",
+   "choices": [
+    "A.水稻和稻飞虱共同组成生物群落",
+    "B.稻飞虱属于生态系统中的消费者",
+    "C.稻飞虱种群在高糖、高密度情况下迁移能力提高",
+    "D.水稻与稻飞虱在相互选择中共同（协同）进化"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）机体局部组织损伤可激活 系统引发炎症反应。某些细胞释放的炎症因子使相关神经元更易产生_ ___，并传至_ _产生痛觉。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "免疫 兴奋 大脑皮层",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）福尔马林(FM)是常用致痛剂，致痛表现集中在时相Ⅰ (注射后 $0 \\sim 5$ 分钟，直接刺激局部神经末梢引起)和时相Ⅱ (注射后 $1 5 { \\sim } 2 5$ 分钟，引起炎症因子释放而增加对疼痛的敏感性)。将若干小鼠随机分为三组，处理如下表。记录各组小鼠因疼痛发生的缩足行为，结果如图 1。\n\n<table><tr><td rowspan=1 colspan=1>分组</td><td rowspan=1 colspan=1>0〜7天连续灌胃</td><td rowspan=1 colspan=1>第7天灌胃实验后右后足底皮下注射</td></tr><tr><td rowspan=1 colspan=1>甲</td><td rowspan=1 colspan=1>适量 LBP</td><td rowspan=1 colspan=1>适量1%FM  北育</td></tr><tr><td rowspan=1 colspan=1>乙</td><td rowspan=1 colspan=1>等量生理盐水</td><td rowspan=1 colspan=1>等量1%FM孕片OLLOUCATIO</td></tr><tr><td rowspan=1 colspan=1>丙</td><td rowspan=1 colspan=1>等量生理盐水</td><td rowspan=1 colspan=1>等量生理盐水</td></tr></table>\n\n![](images/e4510f192bc9f313b5f6d284a6ba608e99c1612c6a5476cd17bd121cca80758b.jpg)\n图1\n\n比较_ 两组结果可知 FM 能引起疼痛。与乙组实验结果相比，甲组 由此推测 LBP 对 FM 致痛存在 作用， 且该作用可能只通过影响 FM 所致的炎症反应来实现。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "乙和丙 缩足行为在时相Ⅰ与乙组无明显差异，在时相Ⅱ明显减弱（缩足时长明显缩短）， 抑制（缓解）",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）炎症因子 IL-6 使 $\\mathsf { C a } ^ { 2 + }$ 通道（TRPV1）通透性增强，引起痛觉，其分子机制如图 2 所示。\n\n![](images/16fc155adf43444c32c7211f9f9c9e1466e5640ecec56150608771fc7962ca8d.jpg)\n图2\n\n![](images/d7e70fc9e799be0d080f99e4d903a06aeb516ba12f936b4515737c282159694a.jpg)\n图3\n\n据图概括 IL-6 通过 PI3K 发挥作用的两个途径_ _。细胞膜上的 TRPV1 通透性增强后， $\\mathsf { C a } ^ { 2 + }$ 内流增加，可 神经元的兴奋性。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "促进 TRPV1 蛋白合成（翻译）；促进含有 TRPV1 蛋白的囊泡和细胞膜融合（胞吐），提高（增强）",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）为验证 LBP 通过抑制 IL-6 的释放发挥药效，将离体神经元和能释放 IL-6 的胶质细胞共同培养。对照组和 LBP 组均用辣椒素(TRPV1 的激活剂)处理，检测神经元内 $\\mathsf { C a } ^ { 2 + }$ 信号变化，结果如图 3。该实验不足以验证假设，请阐述理由并加以完善，预期结果: o",
+   "choices": [],
+   "passage": "p1",
+   "answer": "理由：该实验结果显示，对照组在加入辣椒素后胞内 $\\mathsf { C a } ^ { 2 + }$ 明显增加，LBP 组几乎无变化，仅能说明 LBP 可降低（抑制）TRPV1 的功能。（或答出信号通路多个环节可能引起胞内 $\\mathsf { C a } ^ { 2 + }$ 明显增加，无法证明是抑制 IL-6 的释放）\n\n完善：补充检测两组培养液中 IL-6 的含量预期：LBP 组（实验组）IL-6 的含量明显低于对照组",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）基于上述系列研究，请为镇痛药物的开发提供两种思路: o",
+   "choices": [],
+   "passage": "p1",
+   "answer": "降低 IL-6 或信号通路中物质含量（制备 IL-6 等炎症因子的抗体/信号通路分子的抗体）\n\n抑制 TRPV1 蛋白的合成或活性 $\\mathsf { C a } ^ { 2 + }$ 拮抗剂……（合理即可）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）拟南芥是生命科学研究的模式生物，2000 年底已经完成全部基因测序，基因测序需要构建拟南芥的 文库，理由是_ _________ 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "基因组（基因） 基因组文库理论上含有该生物的全部基因",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）利用 T-DNA 转化拟南芥，PCR 筛选 E 基因突变隐性纯合子（甲），原理及结果如图1。\n\n![](images/ca1df3c0dc0bd6e8f09075e97a57d560df122e8a68f8af7bcc7221d6a02d8a2c.jpg)\n图1\n\n![](images/7304cddfc19bc8388d7b35a5b5ecad885fcbf9fd3b1b189d9c81c0f205878c5c.jpg)\n\n据图分析，植株_ ______分别为野生型纯合子和 E 基因突变隐性纯合子。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "1 3",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）同样用上述方法筛选出 F 基因突变隐性纯合子（乙）。将甲和乙杂交， $\\mathsf { F } _ { 1 }$ 的表现型为_ （填“野生型”或“突变型”）。 $\\mathsf { F } _ { 1 }$ 自交，若 $\\mathsf { F } _ { 2 }$ 中突变型的比例约为 1/2，说明 E 基因和 F 基因在染色体上的位置关系是 _， $\\mathsf { F } _ { 2 }$ 中出现少量双突变体最可能的原因是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "野生型 位于一对同源染色体上F1减数分裂过程中，E（e）基因和 F（f）基因所在染色体发生交叉互换，形成同时含有 e 和 f 的配子（交叉互换产生同时含有 E、F 突变基因的重组型配子）",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）科研人员利用三种拟南芥研究 F 基因与主根长度的关系，结果如图 2 所示。据此推测 F 基因\n\n![](images/c7e3e11b061410916aee0a7d81ced2d0946679e09070328ebbd18d542f81e47f.jpg)\n图2\n\n图3",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（表达产物）抑制主根的生长",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）将绿色荧光蛋白（GFP）基因和 F 基因融合，构建表达载体，获得转基因拟南芥，荧光鉴定结果如图 3，该结果不足以确定 F 蛋白位于细胞膜上。继续用高浓度蔗糖溶液处理液泡较小的转基因成熟荧光细胞，使其发生 _，若观察到_，可证明 F 蛋白在细胞膜上。同时还需要补充一组优能1对1作为对照。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "质壁分离 只有细胞膜部位有绿色荧光（荧光区域或面积逐渐缩小）将含 GFP 基因的质粒导入拟南芥（其他处理同实验组）",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.6",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（6）双分子荧光互补技术可研究细胞内蛋白质之间是否相互作用。将黄色荧光蛋白基因（YFP）分为 2 段（YFPN 与 YFPC ），分别与已知抗原基因和该抗原的抗体基因融合构建表达载体，将两种载体同时导入拟南芥细胞，在 515nm 激发光下可发出黄色荧光。\n\n$\\textcircled{1}$ 转基因拟南芥细胞能发出黄色荧光的原因是： 会使 YFPN 与 YFPC 蛋白相互靠近。\n\n$\\textcircled{2}$ 研究者推测 E 蛋白和 F 蛋白在细胞内形成二聚体后发挥作用。为验证该假设，请参照上述技术写出实验组的设计思路： o",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 抗原抗体的特异性结合$\\cdot$ E 基因和 F 基因分别与 YFPN及 YFPC基因融合，分别构建表达载体。将 2 个重组表达载体同时导入拟南芥细胞，在 515nm 激发光下观察是否可发出黄色荧光",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）香蕉的果皮和叶肉细胞以 _为原料 经_____作用制造糖类，再_ _到果肉中转化形成淀粉。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\cdot$ 和 $\\cdot$ 光合 运输（转移）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）香蕉果实成熟过程中乙烯含量增加，果肉逐渐变甜，试解释果肉变甜的原因o",
+   "choices": [],
+   "passage": "p3",
+   "answer": "乙烯促进淀粉水解（转化）为可溶性糖（葡萄糖/单糖）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）测定香蕉成熟过程中淀粉水解酶 D 和乙烯响应蛋白 H 表达量，结果如图 1 。\n\n![](images/328f054850a5e773045d7e733031a9a6a381bad1f689722e75d4b70c7c8acf95.jpg)\n\n由图可知，D 蛋白和 H 蛋白含量随时间的变化趋势均为 _，乙烯的作用是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "先增大再减小 使 H、D 蛋白含量高峰提前",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）为研究乙烯对 D 基因和 H 基因表达的调控机制。构建 4 种表达载体，分别导入香蕉细胞获得转基因植株。将各组香蕉果实分别贮存在有或无乙烯环境中，果肉横切显色结果如下表。(组成型启动子在所有细胞中保持持续活性。GUS 基因的表达产物能使无色底物显现蓝色)\n\n<table><tr><td rowspan=2 colspan=1>分组</td><td rowspan=2 colspan=1>表达载体类型</td><td rowspan=1 colspan=2>显色结果</td></tr><tr><td rowspan=1 colspan=1>有乙烯</td><td rowspan=1 colspan=1>无乙烯</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>组成型启动子+GUS 基因</td><td rowspan=1 colspan=1>蓝色</td><td rowspan=1 colspan=1>蓝色</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>无功能启动子+GUS 基因</td><td rowspan=1 colspan=1>无色</td><td rowspan=1 colspan=1>无色</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>D 基因启动子+GUS 基因</td><td rowspan=1 colspan=1>蓝色新乐</td><td rowspan=1 colspan=1>优无色cs</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>教H基因启动子+GUS基因UCANG</td><td rowspan=1 colspan=1>XDF.C蓝色</td><td rowspan=1 colspan=1>无色</td></tr></table>\n\n设置 1、2 组作为 _，实验结果表明 o",
+   "choices": [],
+   "passage": "p3",
+   "answer": "对照 乙烯促进了 D 基因和 H 基因的转录（表达）",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）为探究 H 基因与 D 基因的关系，科学家筛选获得重组酵母细胞，其操作步骤如下。\n\n$\\textcircled{1}$ 先将载体 1 导入亮氨酸缺陷酵母细胞。 因无转录因子因)无法表达，可通过 筛选出重组酵母。\n\n![](images/66ec6e48984842a149c95d237e1e3a91a53f57d4bbc12f833a23ba603c545037.jpg)\n图2\n\n$\\textcircled{2}$ 再将载体 2 导入 $\\textcircled{1}$ 步骤获得的重组酵母，接种到选择培养基上，筛选获得如图 2 所示重组酵母细胞。培养基上出现菌落说明 H 基因的表达产物是 D 基因的转录因子。关于该选择培养基的配方正确是",
+   "choices": [
+    "A．加亮氨酸和 AbA",
+    "B．不加亮氨酸，加 AbA",
+    "C．不加亮氨酸和 AbA",
+    "D．加亮氨酸，不加 AbA"
+   ],
+   "passage": "p3",
+   "answer": "$\\cdot$ PCR 或 DNA 分子杂交技术 $\\cdot$ B",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.6",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(6)综合上述实验结果，乙烯调控香蕉果实成熟过程中果肉变甜的具体路径为。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "乙烯促进 H 基因表达，合成的 H 蛋白促进了 D 基因表达，合成的淀粉水解酶增加，催化果肉中的淀粉转化为可溶性糖",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  }
+ ]
+}

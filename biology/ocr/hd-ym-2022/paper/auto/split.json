@@ -1,0 +1,588 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "为研究机械压力在豌豆幼苗出土时对上胚轴生长的影响，科研人员完成下列实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "海洋细菌B可裂解DMSP(海水中的一种含硫有机物）产生生物毒性物质丙烯酸，用以抵御纤毛虫 （一种单细胞动物）等捕食者，研究人员对此开展研究。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "科研人员对哺乳动物如何调控苦味和甜味觉感知进行了研究。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答（1）－（4）题\n\n人体的组成细胞数量巨大、种类多样。细胞内部和细胞之间存在着复杂的信息交流，近年来，外泌体在细胞通讯方面的作用引起广泛关注。\n\n外泌体是由细胞释放的，直径为 $5 0 \\sim 1 5 0 \\mathrm { n m }$ 的囊泡结构，内部包含多种物质，如脂质、蛋白质、mRNA以及非编码 RNA 等，它广泛存在于体液中，正常细胞和癌细胞都可以分泌，外泌体的形成过程主要包括质膜内陷和细胞多囊体的形成，细胞内多囊体与细胞膜融合后，以囊泡形式释放到细胞外，如图ǐ。而后，以图2所示的多种方式介导细胞间信息交流，好似一种“分子运输车”。 wW.\n\n![](images/92f397e375f2eef0bac6b06a0b784fe801e0a52aa092a0d7102024e1c87e09b6.jpg)\n图1\n图2\n\n研究表明，癌细胞分必的外泌体数量远多于正常细胞。它可调节肿瘤的内环境，以促进肿瘤的发生发展、侵袭传移和免疫逃逸等。因此，外泌体的内含物常作为生物标志物来诊断肿瘤的发生。人们可以利用电子显微镜，抗原-抗体杂交等对外泌体中的物质进行鉴定。\n\n外泌体可用于装载药物。传统方法装载效率低，严重限制了外泌体的应用。我国科学家发明新技术，让待装载的药物和外泌体一同通过直径仅 $1 3 0 \\mathrm { n m }$ 的“纳来管道”通过该管道时，外泌体的生物膜受到机械挤压力和流体侧向剪切力的“双重作用”，会短暂出现“纳米孔”（ENP），药物通过ENP进入外泌体内；挤压消失后，外泌体的生物膜迅速恢复完整状态，即可完成快速，无损伤的外泌体药物装载。ENP 装载药物的效率远高于传统装载方法。 a\n\n外泌体在体内散为“满天星”，希望合理的开发和利用能将其与药物聚为“一团火”，造福人类。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "肠道微生物对宿主健康具有重要影响，但目前缺乏对特定菌株进行基因编辑的有效手段。科研人员尝试使用M13噬菌体作为载体，对大肠杆菌进行基因编辑。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "稻瘟病菌侵染可导致水稻患稻瘟病，水稻细胞通过合成过氧化氢，启动“免疫”反应，抵抗稻瘟病菌。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于噬菌体、大肠杆菌和酵母菌共同特征的叙述，不正确的是（）",
+   "choices": [
+    "A．都能发生基因突变",
+    "B．都能进行细胞呼吸",
+    "C.遗传物质都是DNA",
+    "D.组成成分都含蛋白质"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "氰化物（CN）对线粒体具有毒害作用，下图显示其对细胞膜电位的影响。下列相关分析，合理的是gka （） -\n\n![](images/9cbad0d36227fbd1afbd78073e58e4f4a2411ebfeaf6e39c16c6fbf82244ec23.jpg)",
+   "choices": [
+    "A．线粒体产生ATP维持细胞膜电位",
+    "B．CN-对线粒体的损伤是不可逆的",
+    "C．CN-会导致细胞膜产生动作电位",
+    "D．CN-导致线粒体的外膜产生ATP"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "开发生物燃料替代化石燃料，可实现节能减排。下图为生物燃料生产装置示意图，据图分析合理的是（） W\n\n![](images/0f9aae15ab5c286dff40113dd51b1da1f9c7cf9ef042e76bf5749fd116e740a5.jpg)",
+   "choices": [
+    "A．光照时，微藻产生ADP和NADP-供给暗反应",
+    "B.图中 $\\textcircled{1}$ 为 $\\mathrm { C O } _ { 2 }$ 外源添加可增加产物生成量",
+    "C. 图中 $\\textcircled{2}$ 为暗反应阶段产生的酒精等有机物质",
+    "D.该体系产油量的高低不受温度和pH等影响"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "拉布拉多猎犬毛色分为黑色，巧克力色和米白色，受两对等位基因控制。将纯合黑色犬与米白色犬杂交，$\\mathrm { F } _ { 1 }$ $\\mathrm { F } _ { 1 }$ $\\mathrm { E } _ { 2 }$ $= 9 : 3 : 4$ 正确的是（）",
+   "choices": [
+    "A．米白色相对于黑色为显性",
+    "B. $\\mathrm { F } _ { 2 }$ 米白色犬有3种基因型",
+    "C. $\\mathrm { F } _ { 2 }$ 巧克力色犬相互交配。后代米白色犬比例为1/16",
+    "D．F₂米白色犬相互交配，后代可能发生性状分离"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "栽培品种香蕉染色体组成为AAA（字母代表染色体组） ，易患黄叶病。野生蕉染色体组成为BB，含有纯合的抗黄叶病基因。经过杂交、筛选，获得染色体组成为 AAB 的抗黄叶病香蕉新品种。下列有关叙述，不正确的是（）",
+   "choices": [
+    "A．栽培品种高度不育 411",
+    "B．新品种含有三个染色体组 zx.com",
+    "C．新品种细胞中无同源染色体",
+    "D．栽培品种减数分裂时联会紊乱"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "利用植物材料观察有丝分裂和减数分裂过程。下列相关叙述，不合理的是（）",
+   "choices": [
+    "A．均可选用洋葱根尖作为材料",
+    "B．均可观察到间期细胞比例高",
+    "C.均需借助显微镜进行观察",
+    "D．均需对染色体进行染色处理"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "关于性激素在胚胎生殖系统发育中的作用有两种假说。\n\n假说 ：发育出雄性器官需要来自睾丸提供的激素信号，该信号缺失，胚胎发育出雌性器官；假说二：发育出雌性器官需要来自卵巢提供的激素信号，该信号缺失，胚胎发育出雄性器官。为验证哪种假说成立，科研人员设计实验：在家兔胚胎生殖系统分化之前，通过手术摘除即将发育为卵巢或睾丸的组织。幼兔出生后，观察其性案色体组成及外生殖器的表现，实验结果如下表。下列相关分析，合理的是\n\n<table><tr><td rowspan=2 colspan=1>性染色体组成</td><td rowspan=1 colspan=2>外生殖器表现             R</td></tr><tr><td rowspan=1 colspan=1>未做手术</td><td rowspan=1 colspan=1>手术后</td></tr><tr><td rowspan=1 colspan=1>XY</td><td rowspan=1 colspan=1>雄性</td><td rowspan=1 colspan=1>雌性</td></tr><tr><td rowspan=1 colspan=1>XX</td><td rowspan=1 colspan=1>雌性</td><td rowspan=1 colspan=1>雌性</td></tr></table>",
+   "choices": [
+    "A．本实验未设置对照组",
+    "B．实验结果支持假说二",
+    "C．本实验自变量控制遵循加法原理",
+    "D．性激素并未改变性染色体的组成"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "机体对同一生理过程可能存在相反的调节，犹如汽车的油门和刹车，以使机体对外界刺激作出更精确的应，更好地适应环境的变化，下列生理调节过程，不属于此类的是（）",
+   "choices": [
+    "A．促甲状腺激素释放激素与甲状腺激素作用于垂体促甲腺激素的分泌",
+    "B．兴奋性递质与抑制性递质作用于突触后膜的电位变化",
+    "C.交感神经与副交感神经作用于心脏跳动",
+    "D.胰高血糖素与肾上腺素作用于肝糖原分解"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2022 年北京冬奥会兴奋剂检测中，首次使用干血点（DBS）技术，DBS 采样时，将运动员的一滴指尖血滴在滤纸上，待其自然风干两三个小时即可制成待测样品，下列相关叙述，不正确的是（）",
+   "choices": [
+    "A．神经递质类兴奋剂在违规使用者体内，作用于突触前膜",
+    "B．DBS风干脱水可抑制微生物分解作用，提高样品的稳定性",
+    "C.DBS风干可使样品中的兴奋剂浓缩，利于提高检测灵敏度",
+    "D．严禁滥用兴奋剂，能更好地维护公平竞争的奥林匹克精神"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "近年来，北京市人口数量变化如下图。下列相关叙述，不正确的是（\n\n2500 2000 20 15 www 常住人口\n1500 国 常住外来人口\n1000 率 … 常0\n0 -5\n2000200420082012 20162020时间（年）",
+   "choices": [
+    "A．常住人口大体呈现先增长后下降的趋势",
+    "B. 常住外来人口的变化只受到迁出率影响",
+    "C ，该数据通过人口普查获得，属于调查法",
+    "人口数量少，不意味着个人生态足迹小"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "林德曼对雪松湖各营养级之间的能量传递效率进行了统计，结果发现：生产者固定的太阳能只相当于该湖区人射光能的 $0 . 1 \\%$ 左右，食草动物同化的能量约占生产者的 $1 3 . 3 \\%$ ，而次级消费者同化的能量只约占食草动物的 $2 2 . 3 \\%$ ，下列相关叙述，不正确的是（）",
+   "choices": [
+    "A．生产者主要是绿色植物，通过光合作用固定太阳能",
+    "B．食草动物属于初级消费者，可加快生态系统能量流动",
+    "C．次级消费者呼吸消耗和粪便排出等原因导致其同化量仅占食草动物的 $2 2 . 3 \\%$",
+    "D．物质是上述能量流动过程的载体，能量流动又驱动了物质在生态系统中循环"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "全球变暖会引起海水酸化，某研究性学习小组同学利用生活中的废旧物品制做下图模拟装置。下列相关叙述，不合理的是（）\n\n![](images/6dbfadaa263b16eb5b8cb7caf1e6d806a00e1b4eda72fde15f658b6bd2c37b63.jpg)",
+   "choices": [
+    "A. 该装置可探究海水酸化对轮藻生长的影响",
+    "B．该装置可模拟过量 $\\mathrm { C O } _ { 2 }$ 排入水生生态系统",
+    "C．海水酸化不只会影响藻类等生产者的数量",
+    "D．碳在生物群落内部的主要传递形式为 $\\mathrm { C O } _ { 2 }$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "啤酒发酵依赖于发醇工程，产品质检可应用“电子舌”，电子舌可根据不同滋味信号传感器呈现的响应值对啤酒风味进行评价，结果如下图。下列相关叙述，不正确的是（） 酸味 m\n\n咸味 苦味 Ozx.co L1 丰富度一 涩味 L2 □ L3 鲜味 后苦味 后涩味",
+   "choices": [
+    "A．啤酒主要经酵母菌和乳酸菌发酵制成",
+    "B．发酵原料应含有糖类作为发醇菌种的碳源",
+    "C.发酵液L1和L2口味相似，而L3涩味较强",
+    "D．菌种选育可依赖于突变筛选或转基因技术等"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员在制备原生质体时，有时会使用蜗牛消化道提取液来降解植物细胞的细胞壁，下列相关叙述，合理的是（）",
+   "choices": [
+    "A．原生质体无法再生出细胞壁",
+    "B．提取液中含有纤维素酶等蛋白质",
+    "C．提取液含胰蛋白酶使原生质体分散",
+    "D．制备原生质体时最好选用低渗溶液"
+   ],
+   "passage": null,
+   "answer": "Ba",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "围绕常态化疫情防控和公共卫生体系建设，国家卫健委提出一系列措施，其中不包括（）",
+   "choices": [
+    "加强机场和口岸等处的疫情检测",
+    "B．鼓励\"互联网”挂号和网络就医",
+    "C．要求所有人员一律要接种疫苗",
+    "D．倡导保持一米的安全社交距离"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在植物生长过程中， 等环境因素参与调节植物的生长。对出土的豌豆幼苗而言，机械压力具有重要影响。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "光、温度和重力",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "科研人员将若干豌豆幼苗分为实验组和对照组，实验组施加机械压力，对照组不施加（如图1），测定幼苗的乙烯产生量，实验结果如图2。\n\n![](images/84b16c6a60a92036a8368ee15c8721d21e5570ea225efafcb40e20264c9ef503.jpg)\n图1\n\n![](images/2b2af8302a74a58e42dc7dc78f49c6910c7264cb84c43305bbad8d829b137203.jpg)\n图2\n\n请结合图1，解释图2 两条曲线异同的原因",
+   "choices": [],
+   "passage": "p1",
+   "answer": "两组幼苗生长均未触及或刚触及机械压力位置时，乙烯产生量无明显差异；20 天后，实验组幼苗生长触及机械压力位置时，乙烯产生量明显增加，对照组没有机械压力，几乎无乙烯产生",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员进一步实验，给豌豆幼苗施加机械压力（分别覆盖厚度为 $6 0 \\mathrm { m m }$ $9 0 \\mathrm { m m }$ 、 $1 2 0 \\mathrm { m m }$ 的玻璃珠)或施用不同浓度乙烯处理（单位为ppm），得到图3 所示结果。\n\n![](images/54e2c7ffe8d30a7c36be73d2aa9748fca70d2838f8d94c023ad8f8c7dab9a49a.jpg)\n图3\n\n$\\textcircled{1}$ 由实验结果分析， 可导致豌豆上胚轴缩短变粗。\n\n$\\textcircled{2}$ 综合上述结果，科研人员推测机械压力导致豌豆上胚轴缩短变粗依赖于乙烯，论证依据是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 机械压力和乙烯\n\n$\\textcircled{2}$ 机械压力导致乙烯产生量增加、上胚轴缩短变粗；单独施用乙烯时，也可导致上胚轴缩短变粗",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "由此可见，植物生长发育的调控是由_ 共同完成的。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "激素调节和环境因素调节",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "从生态系统组成成分划分，纤毛虫属于",
+   "choices": [],
+   "passage": "p2",
+   "answer": "消费者",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究发现。海洋细菌B的菌体表面存在一种可裂解 DMSP 的酶 DL。研究人员将野生型 B 菌株和敲除DL基因的缺陷型 b菌珠进行荧光标记，然后分别与纤毛虫共同培养，一段时间后，可观察到纤毛虫细细胞内的食物泡形成情况，结果如图1、图2。\n\n![](images/05d5d0ee89f44b6c59cbcd2fbdfdd16283a49ba42b574c2fc6fb23f739d2db8b.jpg)\n图1\n\n无DMSP 有DMSP纤毛虫边缘轮廓\n野生型\nB菌株食物泡gka\n缺陷型菌株WV注：白线表示10m图2\n\n$\\textcircled{1}$ 据图1可知，纤毛虫的种群数量变化呈现 形增长，据图1中1-IV组实验结果推测，有DMSP时，野生型B菌体存活率 缺陷型b菌\n\n$\\textcircled{2}$ 在 1-IV组实验中，Ⅱ组纤毛虫种群的K值更小。综合分析上述值息，请将下列选项排序，以解释出现该现象的原因（）\n\nA．纤毛虫可获得的食物资源减少 B野生型B菌株合成酶DLC．丙烯酸抑制纤毛虫取食B 菌株 D．酶DL．裂解DMSP产生丙烯酸野生型B 菌株含有控制酶DL合成的基因上述现象。\n\n$\\textcircled{3}$ 图2中支持 $\\textcircled{2}$ 所作解释的证据是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "① 'S' 高于(d $\\textcircled{2}$ BDCA$\\textcircled{3}$ 与野生型B 菌株共培养时，有DMSP 条件下纤毛虫体内带荧光标记的食物泡少于无 DMSP；与缺陷型b 菌株共培养时，无此差异▲",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "![](images/a7d965b6fd38c3de3f5182da5a9577657ac0c51d3e4177900b10fbf8008d7415.jpg)\n图3\n\n已知不含酶 DL 的海洋细菌 A 也是纤毛虫的食物，为继续探究细菌 B 抵御纤毛虫捕食的机制，科研人员将野生型细菌 B、缺陷型细菌 b 分别与细菌A按一定比例混合，再与纤毛虫共同培养。一段时间后，统计培为S1细菌b数量为 $\\mathbf { S } _ { 2 }$ ）据图推测。野生型细菌B在含细菌A数量 细菌A数量来降低被捕食几率。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "捕食偏好",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "综上所述。从群落或生态系统中任选这一个层次，阐明化学信息的调节作用 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "化学信息能够调节海洋细菌A 和B 的比例关系，进而影响海洋生物的种间关系／化学信息的动态调节，有利于维持生态系统的平衡与稳定",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "给小鼠吸食不同口味的液体，并记录小鼠的舔舐次数，如图1。\n\n![](images/75538f8380b89311e6401fd1a1123a9e2f9875788cda85809e07e6e1f414c27c.jpg)\n图1\n\n$\\textcircled{1}$ 单独喂食甜味剂或苦味剂时，特定的味觉分子会刺激味蕾产生 传递到 的特定中枢形成味觉，进而通过脑干r区特定神经元调控舔舐行为。\n\n$\\textcircled{2}$ 与I，Ⅱ组相比较，Ⅱ组小鼠的舔舐次数 ，推测苦味对于甜味可能具有一定的抑制作用",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 兴奋/神经冲动 大脑皮层$\\textcircled{2}$ 显著低于I组，与Ⅲ组相近",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "为进一步探究苦味对于甜味的抑制效应及其调控机制， 科学家对小鼠进行饲喂和刺激特定脑区（如图2）。检测位于脑干r区的S神经元和C神经元的膜电位变化，处理及结果见表。\n\n![](images/6369c62c32062389324abf719c9dec5717ec57bfa6775e5890cd9b0c888eac48.jpg)\n图2\n\n<table><tr><td rowspan=2 colspan=1>组别</td><td rowspan=2 colspan=1></td><td rowspan=1 colspan=2>刺激特定脑区</td><td rowspan=1 colspan=2>神经元兴奋程度</td></tr><tr><td rowspan=1 colspan=1>苦味中枢</td><td rowspan=1 colspan=1>X区</td><td rowspan=1 colspan=1>S神经元</td><td rowspan=1 colspan=1>C神经元</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=3 colspan=1>饲喂甜味剂</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>-</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>刺激</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>刺激</td><td rowspan=1 colspan=1>-</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=3 colspan=1>饲喂苦味剂</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>刺激</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>++</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>不刺激</td><td rowspan=1 colspan=1>刺激</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>-</td></tr></table>\n\n注： $^ +$ 表示兴奋， $^ { + + }$ 表示兴奋增强，-表示不兴奋\n\n$\\textcircled{1}$ 比较1组和4组的实验结果，说明脑干r区的S和C神经元分别对 作出响应。\n\n$\\textcircled{2}$ 分析1、2、3组，可得出的结论是\n\n$\\textcircled{3}$ 科研人员注射抑制剂制苦味中枢至X区的神经传递，重复（1）中实验，结果为Ⅱ组接近I组结果，显著高于Ⅲ组，说明_ 。 -",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 苦味、甜味$\\textcircled{2}$ 苦味中枢可引起S 神经元兴奋但X区无此效应，苦味中枢和X区均可抑制 C神经元兴奋$\\textcircled{3}$ 苦味中枢通过X区抑制C神经元兴奋/苦味中枢通过X区抑制甜味",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "综合上述实验结果，可以建立苦味中枢对脑干r区的反馈调节机制。请使用箭头“ $ ^ { \\bullet }$ '连接具有调节关系的区域或神经元，并在箭头上标记 $\\cdot _ { + } , \\cdot _ { }$ （表示促进）或“”（表示抑制） 完善答题纸上的机制图。\n\n![](images/44e822bd20bfe1649fb7e16014b0cf012968449837fe3860c9c58726572a93d1.jpg)\n图3",
+   "choices": [],
+   "passage": "p3",
+   "answer": "（见右图）",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "甜味通常表明该物质可以食用、具有高能量，而苦味则代表该物质可能有性。从进化与适应的角度分析， 动物形成苦味对甜味存在抑制的调节机制、其意义是： 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "甜味中掺入苦味物质时，苦味抑制甜味，使动物减少舔舐（远离苦味物质），从而使动物避免摄入潜在有毒物质，有利于生存和繁衍",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "细胞内多囊体具有双层膜结构，动物细胞中里有双层膜的结构还有_ Wv",
+   "choices": [],
+   "passage": "p4",
+   "answer": "线粒体、细胞核",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "ENP的产生和恢复过程依赖生物膜具有 性。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "流动",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "癌细胞外泌体发挥的作用可能",
+   "choices": [
+    "A与癌细胞表面的受体结合，进行信息传递",
+    "B．调节癌细胞的内环境，促进癌细胞的分裂",
+    "C．在癌细胞间形成胞间连丝，实现物质交换",
+    "D．改变癌细胞表面抗原，使其逃过免疫监视"
+   ],
+   "passage": "p4",
+   "answer": "ABD",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "文中介绍的ENP相关应用体现了“新技术研发”与生物学研究的关系是：",
+   "choices": [],
+   "passage": "p4",
+   "answer": "生物学研究推动新技术的研发",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "M13 噬菌体与T2 噬菌体相似、能够侵染大肠杆菌，其蛋白质外壳留在菌体外，头部的 注入菌体内，指导子代噬菌体的复制增殖与T2 噬菌体不同。被 M13 噬菌体侵染的大肠杆菌不发生裂解。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "DNA",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员将绿色荧光蛋白基因特异性序列（sgfp）、Cas 酶基因与利用特定方法得到的Mi3 噬菌体的环状DNA进行重组，构建重组基因编辑质粒 $. p C G )$ 、如图1。 Z\n\n注：\n\n![](images/cb26e5d36d875ca4d4728f396a387bace067d0aae47f24b0cfded214f51aee2a.jpg)\n图1\n\nOri一复製原点\n$C m ^ { r }$ 一羧苄青霉素抗性基因\nCas —基因编辑酶的基因\nsgfp -绿色荧光蛋白基因特定序列\n\n$\\textcircled{1}$ 构建PCG需要用到的工具酶有__。\n\n$\\textcircled{2}$ 以 PCG的绿色荧光蛋白基因特异性序列（sgfp）经 过程形成的 RNA，会靶向结合绿色荧光蛋白基因，从而使 Cas 酶能够切割绿色荧光蛋白基因。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ 限制酶和 DNA 连接酶 $\\textcircled{2}$ 转录",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员将绿色荧光蛋白基因和红色荧光蛋白基因导入大肠杆菌，获得 GS 菌株。先用添加 GS 菌株的饲料喂养小鼠，一段时间后，将小鼠分为实验组和对照组。其中，实验组小鼠用添加含 的M13噬菌体和的 饲料喂养，以筛选获得肠道微生物被基因编辑的小鼠。本实验对照组使用的质粒应当包括图1中的\n\nA. $C m ^ { + }$ B. sgfp C. Ori D. Cas",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$p C G$ 羧苄青霉素 ACD",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "为确认 M13 噬菌体作为载体对大肠杆菌进行基因编辑的可行性和特异性，科研人员检测肠道微生物的变化，结果如图2.\n\n![](images/cc71eef6803fd8090ff67acd276ea4ca59ffca297b63d3a8cd563a01110ef22f.jpg)\n图3-2\n\n$\\textcircled{1}$ 图2 中，标号为 a、c 的区城分代表含有红色荧光的微生物和无荧光的微生物，b 区图 3-2 域代表含有荧光的微生物。a2\n\n$\\textcircled{2}$ 图 3-1为实验组第0天小鼠肠道微生物的荧光情况。请在答题纸的图 3-2 中标注该组小鼠第 14 天时肠道微生物的荧光区域编号。N天小\n\n$\\textcircled{3}$ 图2表明，实验中 M13 噬菌体能",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ 红、绿叠加色-$\\textcircled{2}$ （见右图）$\\textcircled{3}$ 成功地特异性敲除绿色荧光蛋白基因",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员将纯合稻瘟病抗性突变体M与表现型为易感病的野生型（WT）植株杂交，F₁均表现为易感病， $\\mathrm { F } _ { 1 }$ 自交， $\\mathrm { F } _ { 2 }$ 性基因控制. 的表现型及比例为易感病：抗性 $\\Longrightarrow 3 { : } 1$ 。据此可初步判断，突变体M的抗性性状由 老在线",
+   "choices": [],
+   "passage": "p6",
+   "answer": "隐",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "对WT和抗性突变体M的 $R$ 基因进行测序分析，结果如图1据图1 可知，与WT中 $R$ 基因序列相比，抗性突变体 M的 $R$ 基因发生了 缺失。该突变基因控制合成的蛋白质中，氨基酸 发生改变，导致该蛋白质空间结构改变，生理功能丧失。\n\n![](images/8d8a9aabc4111bf7423095dac48323a4ab169ee41e8000b4dc91780fba590419.jpg)\n图1",
+   "choices": [],
+   "passage": "p6",
+   "answer": "G//C碱基对、数目和排列顺序",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "WT和突变体M均无A基因。科研人员将A基因导人WT中（ $A$ 基因与 $R$ 基因不在同一染色体上），筛选得到纯合植株Ν，表现为抗稻瘟病。\n\n$\\textcircled{1}$ 将植株N与突变体M杂交， $\\mathrm { F } _ { 1 }$ 均表现为抗性， $\\mathrm { F } _ { 1 }$ 自交，若 $\\mathrm { F } _ { 2 }$ 的表现型及比例 ，为则支持“A基因抑制 $R$ 基因的表达”的推测。\n\n$\\textcircled{2}$ 利用现代生物技术可验证上述推测成立，下表为供选的材料、处理和预期结果。\n\n<table><tr><td rowspan=3 colspan=1>水稻植株材料</td><td rowspan=1 colspan=1>a</td><td rowspan=1 colspan=1>WT</td></tr><tr><td rowspan=1 colspan=1>b</td><td rowspan=1 colspan=1>突变体M</td></tr><tr><td rowspan=1 colspan=1>c</td><td rowspan=1 colspan=1>植株N</td></tr><tr><td rowspan=4 colspan=1>对材料的处理</td><td rowspan=1 colspan=1>d</td><td rowspan=1 colspan=1>转入R基因</td></tr><tr><td rowspan=1 colspan=1>e</td><td rowspan=1 colspan=1>敲除R基因</td></tr><tr><td rowspan=1 colspan=1>f</td><td rowspan=1 colspan=1>转人A基因</td></tr><tr><td rowspan=1 colspan=1>g</td><td rowspan=1 colspan=1>敲除A基因京</td></tr><tr><td rowspan=2 colspan=1>预期结果</td><td rowspan=1 colspan=1>h</td><td rowspan=1 colspan=1>R因表达</td></tr><tr><td rowspan=1 colspan=1>i</td><td rowspan=1 colspan=1>R基因不表达</td></tr></table>\n\n现有两个不同方案，方案一实验组为 bfi，方案二实验组为 cgh。请评价哪一方案更为合理，并阐述理由：。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ 抗病易感病 $= 1 3 : 3$\n\n$\\textcircled{2}$ 方案二更合理；方案二中植株 N具有正常 $R$ 基因，敲除 $A$ 基因后能检测 $R$ 基因表达情况，可验证$A$ 基因是否抑制 $R$ 基因；方案一中突变体M的 $R$ 基因发生突变，无法表达正常R蛋白，不适合作为实验材料",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究表明，稻瘟病菌侵染WT 过程中，正常R蛋白促进过氧化氢酶催化过氧化氢分解，导致植株感病，综合上述研究。完善稻瘟病菌侵染后，WT突变体Μ或植株N中，细胞内发生的“免疫”反应过程图。请在三种植株中任选一种植株，从A基因、R基因和过氧化氢三个角度分析。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "（三种植株中任选一种植株作答即可）\n\nWT植株:\n\n没有 $A$ 基因 $\\to R$ 基因正常表达R 蛋白 促进过氧化氢酶催化过氧化氢分解，故过氧化氢不积累\n\n突变体M:\n\n没有 $A$ 基因 $\\to R$ 基因碱基对缺失，表达异常R蛋白 无法促进过氧化氢酶催化过氧化氢分解，导致过gka氧化氢积累\n\n植株N:\n\n有 $A$ 基因 ${  } A$ 基因抑制 $R$ 基因， $R$ 基因不能正常表达R蛋白→无法促进过氧化氢酶催化过氧化氢分解，导致过氧化氢积累",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}

@@ -1,0 +1,775 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "26",
+   "text": "结肠干细胞异常增殖会引发结肠癌，过度肥胖增加结肠癌的发病风险。\n\n![](images/57539b44ea40696c1c55761023533f7dc9b13db16fbfb0bc254ba76c2986770b.jpg)"
+  },
+  {
+   "pid": "p2",
+   "title": "27",
+   "text": "研究发现，拟南芥的 H 基因突变体在 $2 2 ^ { \\circ } \\mathrm { C }$ 下生长与野生型无差別，而 $3 0 \\mathrm { ^ { \\circ } C }$ 下生长则叶片呈白色。科研人员对此进行研究。"
+  },
+  {
+   "pid": "p3",
+   "title": "28",
+   "text": "![](images/53bc8d4ec4cd0d1b6eef8224f2fd73e60b4b58fd108a8ef9d52e0fbc2765025b.jpg)\n\n科研人员得到 4 种浅红眼的果蝇突变体 A、B、C 和 D，将它们分別与野生型果蝇进行杂交实验，结果如下表所示（ $^ { \\dprime 6 6 } + ^ { \\dprime 9 }$ 表示红眼，“m”表示浅红眼）。\n\n<table><tr><td rowspan=3 colspan=1>组别</td><td rowspan=1 colspan=2>亲本果蝇</td><td rowspan=1 colspan=2>F₁果蝇的表现型</td><td rowspan=1 colspan=4>IF2果蝇的表现型及数量</td></tr><tr><td rowspan=2 colspan=1>雌性新田方</td><td rowspan=2 colspan=1>雄性</td><td rowspan=2 colspan=1>化雌性子雄性CANSECONDARYSCHC</td><td rowspan=2 colspan=1>化雌性子雄性</td><td rowspan=1 colspan=2>雌性</td><td rowspan=1 colspan=2>雄性</td></tr><tr><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>m</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>m</td></tr><tr><td rowspan=1 colspan=1>和</td><td rowspan=1 colspan=1>DFAN</td><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>762</td><td rowspan=1 colspan=1>242</td><td rowspan=1 colspan=1>757</td><td rowspan=1 colspan=1>239</td></tr><tr><td rowspan=1 colspan=1>II</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>312</td><td rowspan=1 colspan=1>101</td><td rowspan=1 colspan=1>301</td><td rowspan=1 colspan=1>105</td></tr><tr><td rowspan=1 colspan=1>ⅢI</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>m</td><td rowspan=1 colspan=1>114</td><td rowspan=1 colspan=1>104</td><td rowspan=1 colspan=1>111</td><td rowspan=1 colspan=1>102</td></tr><tr><td rowspan=1 colspan=1>IV</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>m</td><td rowspan=1 colspan=1>160</td><td rowspan=1 colspan=1>151</td><td rowspan=1 colspan=1>155</td><td rowspan=1 colspan=1>149</td></tr></table>"
+  },
+  {
+   "pid": "p4",
+   "title": "29",
+   "text": "神经病理性疼痛是由于脊髓的SG区发生功能障碍所导致，科研人员对其发病机理进行了研究。\n\n![](images/40da51e490a7f3833995fee3dbe281830accaceea6ed238fbf737eb62ffd2417.jpg)\n图1"
+  },
+  {
+   "pid": "p5",
+   "title": "30",
+   "text": "科研人员对猫叫综合征患者进行家系分析和染色体检查，结果如图 1 和图 2。\n\n![](images/71a052ed57164e76f3c8680cec1adcd418d776739372e9235e7945ef4d2dc51e.jpg)\n图1\n图2"
+  },
+  {
+   "pid": "p6",
+   "title": "31",
+   "text": "为研究生长素（IAA）调控植物根生长的机制，研究人员进行了系列实验。"
+  },
+  {
+   "pid": "p7",
+   "title": "32",
+   "text": "多种多样的植物在生态系统中发挥的功能各不相同，构成不同的功能群。同一功能群中的植物则具有相似的结构或功能。为研究生态系统的植物功能群对空心莲子草入侵的影响，科研人员进行了生态学实验。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.下列关于细胞膜的叙述，不正确 ．．．的是",
+   "choices": [
+    "A．以脂双层为基本支架",
+    "B．膜内、外表面均镶有载体蛋白",
+    "C．是一种选择透过性膜",
+    "D．糖蛋白与细胞间黏着性有关"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.下列关于细胞结构与其功能相适应特征的叙述中，不正确的是",
+   "choices": [
+    "A．蛋白质合成旺盛的细胞中核糖体较多",
+    "B．代谢强度不同的细胞中线粒体数目有差异",
+    "C．合成胰蛋白酶的胰岛细胞中内质网发达",
+    "D．携带氧气的哺乳动物成熟红细胞没有细胞核"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.下列有关生物学实验的叙述，正确的是",
+   "choices": [
+    "A．研磨叶片时，应加入 $\\mathrm { S i O } _ { 2 }$ 以防止色素被破坏",
+    "B．制作果酒时，应将葡萄汁液装满整个发酵装置",
+    "C．调查土壤小动物的丰富度应采用标志重捕法",
+    "D．测定大肠杆菌的活菌数目时可采用稀释涂布法"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.下列能说明某细胞已经发生分化的是",
+   "choices": [
+    "A．进行 ATP 的合成",
+    "B ．存在多种mRNA",
+    "C．存在纤维蛋白原基因",
+    "D．存在血红蛋白"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.用花药离体培养方法培育出草莓单倍体植株，该植株进行减数分裂时，观察到四分体时期染色体均两两配对，据此现象可推知产生花药的草莓是",
+   "choices": [
+    "A．二倍体",
+    "B．三倍体",
+    "C．四倍体",
+    "D．六倍体"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6.鸡羽毛的颜色受两对等位基因控制，芦花羽基因 B对全色羽基因b色体上基因 T 的存在是 B 或 b 表现的前提，tt 为白色羽。一只芦花羽雄鸡与一只全色羽雌鸡交配，子代中出现了芦花羽、全色羽和白色羽鸡，则两个亲本的基因型为",
+   "choices": [
+    "A．TtZBZb×TtZbW",
+    "B．TTZBZb×TtZbW",
+    "C．TtZBZB×TtZbW",
+    "D．TtZBZb×TTZbW"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7.为临床检测肿瘤坏死因子（TNF-α ），利用“噬菌体展示技术”获得 TNF-α 抗体，需要将 TNF-α 抗体的基因片段插入到噬菌体基因组中，经过筛选得到能正确表达 TNF-α 抗体的噬菌体，进行大量扩增。下列相关叙述不正确的是",
+   "choices": [
+    "A．将TNF-α 抗体的基因片段与噬菌体 DNA重组需用限制酶和 DNA 连接酶",
+    "B．在细菌体内噬菌体以自身氨基酸为原料合成 TNF-α 抗体",
+    "C．TNF-α 抗体随子代噬菌体的重新组装而展示在噬菌体表面",
+    "D．噬菌体通过侵染细菌繁殖，增殖速度快，更容易快速获得抗"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8.下列有关种群的叙述，不正确 的是",
+   "choices": [
+    "A．种群密度是种群最基本的数量特征",
+    "B．种群增长呈\"S\" 型曲线是资源与空间限制的结果",
+    "C．没有自然选择时种群的基因频率不会发生改变",
+    "D．年龄组成可预测种群数量变化趋势"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9.某陆地生态系统中，除分解者外仅有甲、乙、丙、丁、戊 5 个种群。每个种群只处于 个营养级。一年内各种群同化的能量相对值如下表。以下相关分析不正确的是\n\n<table><tr><td rowspan=1 colspan=1>种群</td><td rowspan=1 colspan=1>甲</td><td rowspan=1 colspan=1>乙</td><td rowspan=1 colspan=1>丙</td><td rowspan=1 colspan=1>丁</td><td rowspan=1 colspan=1>戊</td></tr><tr><td rowspan=1 colspan=1>能量相对值</td><td rowspan=1 colspan=1>3.56</td><td rowspan=1 colspan=1>12.80</td><td rowspan=1 colspan=1>10.30</td><td rowspan=1 colspan=1>0.48</td><td rowspan=1 colspan=1>226.50</td></tr></table>",
+   "choices": [
+    "A．甲、乙、丙、丁都属于该生态系统中的消费者",
+    "B．输入该生态系统的总能量为 226.50 与戊的呼吸消耗量之和",
+    "C．第二营养级与第三营养级之间的能量传递效率约为 $1 5 . 4 \\%$",
+    "D．该生态系统中的能量最终以热能形式散失到环境中"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 1,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10.有些细菌可以分解原油，从而消除由于原油泄漏造成的土壤污染。某同学从受原油污染的土壤中，筛选出能高效降解原油的菌株。下列相关操作不正确 ．．．的是",
+   "choices": [
+    "A．将灭菌后的土壤样品稀释液接种于以原油为唯一碳源的固体培养基初筛菌种",
+    "B．纯化菌种时，可用平板划线法或稀释涂布平板法分离得到单新乐中菌落",
+    "C．通过比较纯化得到的菌种的原油降解效率以获得降解能力强的菌株",
+    "D．可通过基因组测序方法对筛选得到的菌株进行分子鉴定"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 1,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11.在相同培养条件下，研究者测定了野生型拟南芥和气孔发育不良的突变体在不同光强下的 $\\mathrm { C O } _ { 2 }$ 吸收速率，结果如图所示。下列相关叙述不正确 ．．．的是\n\n![](images/d888d5c2068e838e6aeebc40b423b3ba3c0178a43f822cc37df0ef7c685c4bea.jpg)",
+   "choices": [
+    "A．无光照时突变体呼吸速率与野生型基本相同",
+    "野生型和突变体均在光强为 P 时开始进行光合作用",
+    "C．光强在 750～1250μ mol $\\mathfrak { m } ^ { - 2 } \\mathfrak { s } ^ { - 1 }$ 范围内，单位时间内突变体有机物的积累量小于野生型",
+    "D．光强为 Q 时，二者光合速率的差异可能是由于突变体的气孔小于野生型"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12.某品系油菜种子的颜色由一对等位基因 A/a 控制，并受另一对等位基因 R/r 影响。用结黑色种子植株（甲）、结黄色种子植株（乙和丙）进行如下实验。\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>亲代</td><td rowspan=1 colspan=1>F1表现型</td><td rowspan=1 colspan=1>F1自交所得F2的表现型及比例</td></tr><tr><td rowspan=1 colspan=1>实验一</td><td rowspan=1 colspan=1>甲×乙</td><td rowspan=1 colspan=1>全为结黑色种子植株</td><td rowspan=1 colspan=1>结黑色种子植株：结黄色种子植株=3:1</td></tr><tr><td rowspan=1 colspan=1>实验二</td><td rowspan=1 colspan=1>乙×丙</td><td rowspan=1 colspan=1>全为结黄色种子植株</td><td rowspan=1 colspan=1>结黑色种子植株：结黄色种子植株=3:13</td></tr></table>\n\n下列相关叙述不正确 ．．．的是",
+   "choices": [
+    "A．种子颜色性状中黑色对黄色为显性",
+    "B．甲、乙、丙均为纯合子",
+    "C．实验二中丙的基因型为 AARR",
+    "D．实验二的 $\\mathrm { F } _ { 2 }$ 中结黄色种子植株的基因型有 5 种"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13.研究人员在小鼠群体中筛选到一个脊柱弯曲的突变体，且该突变只出现在雌鼠中。将任意一只脊柱弯曲的雌鼠与脊柱正常的野生型雄鼠杂交，所得后代表现型及比例均为 1/3 脊柱弯曲的雌鼠、1/3 脊柱正常的雌鼠和1/3脊柱正常的雄鼠。以下推测正确的是",
+   "choices": [
+    "A．脊柱弯曲性状是由隐性基因控制的",
+    "B．导致脊柱弯曲的基因位于常染色体",
+    "C．脊柱弯曲的雌鼠均为杂合子",
+    "D．导致脊柱弯曲的基因位于 Y 染色体"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14.将紫花、长花粉粒（PPLL）与红花、圆花粉粒（ppll）的香豌豆杂优能中交得到F1。F1自交所得 $\\mathrm { F } _ { 2 }$ 的表现型及比例为：紫长（4831）、紫圆（390）、红长（393）、红圆（4783）。下列对 $\\mathrm { F } _ { 1 }$ 产生配子过程的分析，不正确的是",
+   "choices": [
+    "A．P 与 p、L 与 l 可以随同源染色体的分开而分离",
+    "B．P 与 L、p 与 l 可随同一条染色体传递到配子中",
+    "C．P 与 l、p 与 L 因非同源染色体自由组合而重组",
+    "D．P 与 l、p 与 L 因同源染色体间交叉互换而重组"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "15.果蝇的性别与育性如表所示。用白眼雌果蝇 （XrXr）和红眼雄果蝇眼雌蝇和一个红眼雄蝇（红眼对白眼为显性）。对这种例外的分析，最合理的是\n\n<table><tr><td rowspan=1 colspan=1>性染色体组成</td><td rowspan=1 colspan=1>性别及育性价</td></tr><tr><td rowspan=1 colspan=1>XXXX学教育优能中MOOLEDUCATIOI</td><td rowspan=1 colspan=1>利可育</td></tr><tr><td rowspan=1 colspan=1>6UCANSECONDARTGXY   XYY</td><td rowspan=1 colspan=1>3  可育</td></tr><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>?  不育</td></tr><tr><td rowspan=1 colspan=1>XXX  Y  YY</td><td rowspan=1 colspan=1>胚胎期死亡</td></tr></table>",
+   "choices": [
+    "A．亲代红眼雄蝇产生配子时发生了基因突变",
+    "B．亲代白眼雌蝇产生配子时发生了基因突变",
+    "C．亲代红眼雄蝇产生配子时 X 与 Y 染色体不分离",
+    "D．亲代白眼雌蝇产生配子时两个 X 染色体不分离"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "16.某种蛾易被蝙蝠捕食，千百万年之后，一部分蛾感受到蝙蝠的超声波时，便会运用复杂的飞行模式，逃脱危险，其身体也发生了一些改变。蛾的变化也影响蝙蝠回声定位系统与捕食策略的改进。当变化后的蛾与祖先蛾人工交配后，产出的受精卵不具有生命力。下列相关叙述不正确 ．．．的是",
+   "choices": [
+    "A．变化后的蛾与祖先蛾存在生殖隔离",
+    "B．蛾复杂飞行模式的形成是自然选择的结果",
+    "C．蛾与蝙蝠间发生了协同（共同）进化",
+    "D．祖先蛾种群的基因频率未发生改变"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17",
+   "section": "choice",
+   "type": "choice",
+   "stem": "17.为在酵母中高效表达丝状真菌编码的植酸酶，通过基因改造，将精氨酸的密码子由原来 CGG改变为酵母偏爱的AGA，由此发生的变化不包括 ．．．",
+   "choices": [
+    "A．植酸酶基因的遗传信息发生改变",
+    "B．酵母中植酸酶 mRNA 序列改变",
+    "C．配对的反密码子变为 UCU",
+    "D．植酸酶氨基酸序列改变"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18",
+   "section": "choice",
+   "type": "choice",
+   "stem": "18.芦笋是雌雄异株植物，雄株性染色体为 XY，雌株为 XX；其幼茎可食用，雄株产量高。以下为两种培育雄株的技术路线。有关叙述正确的是\n\n![](images/b4a0b41572c4869c9ef916909ac90de294115dd0a64f799854118addcedd82c2.jpg)",
+   "choices": [
+    "A．提高生长素与细胞分裂素的比例促进芽生长",
+    "B．幼苗甲、乙和丙的形成均经过脱分化和再分化过程",
+    "C XY XX",
+    "D．雄株甲和雄株丁的培育过程中均发生了基因重组"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19",
+   "section": "choice",
+   "type": "choice",
+   "stem": "19.胰岛素可使骨骼肌细胞膜上葡萄糖转运载体（GLUT4）的数量增加，GLUT4 转运葡萄糖的过程不消耗 ATP。下列相关分析不正确 ．．．的是",
+   "choices": [
+    "A．胰岛素以胞吐方式从胰岛 B 细胞释放到细胞外",
+    "B．葡萄糖通过主动运输进入骨骼肌细胞内",
+    "C．GLUT4 的数量增加可促进葡萄糖进入骨骼肌细胞",
+    "D．GLUT4 基因突变使其功能丧失可导致高血糖"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20",
+   "section": "choice",
+   "type": "choice",
+   "stem": "20.春天日照逐渐延长时，鸟类大多进入繁殖季节。光调节鸟类繁殖活动的图解如下。\n\n![](images/e0dcd3d34c9744a4f8f1d6ae3fa3c1860b83e1d3db6336a09587455c5d9e8e9a.jpg)\n\n下列相关分析不正确 ．．．的是",
+   "choices": [
+    "A．鸟类的繁殖活动通过机体的神经—体液调节完成",
+    "B．A、B 分别代表促性腺激素释放激素和促性腺激素",
+    "C．B 作用的靶细胞只有性腺",
+    "D．C 可通过反馈作用调节激素 A 和 B 的分泌"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21",
+   "section": "choice",
+   "type": "choice",
+   "stem": "21.下列关于特异性免疫的叙述，正确的是",
+   "choices": [
+    "A．效应T细胞是在胸腺中由造血干细胞分裂分化产生优能十版",
+    "B．T细胞既参与细胞免疫过程又参与体液免疫过程",
+    "C．健康人的 T 细胞直接移植给肿瘤患者会提高患者的免疫力",
+    "D．记忆细胞再次受到特定抗原刺激时，能迅速合成并分泌大量抗体"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "22",
+   "section": "choice",
+   "type": "choice",
+   "stem": "22.诺如病毒是寄生于肠道细胞中的一种 RNA病毒，感染此病毒可使机体出现呕吐、腹泻等症状，甚至导致脱水。下列相关叙述正确的是",
+   "choices": [
+    "A．利用吡罗红染液染色，可以鉴别肠道细胞是否被诺如病毒感和乐染",
+    "B．特定的抗体与诺如病毒结合可使其失去致病能力",
+    "C．病毒侵入机体后，能被内环境中的效应 T细胞和浆细胞特异性识别",
+    "D．患者严重脱水后，经下丘脑合成由垂体释放的抗利尿激素将"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "23",
+   "section": "choice",
+   "type": "choice",
+   "stem": "23.下列有关植物激素的说法，正确的是",
+   "choices": [
+    "A．植物激素的作用特点都具有两重性",
+    "B．植物激素在幼嫩组织中均进行极性运输",
+    "C．植物生长发育和适应环境是多种激素共同调节的结果",
+    "D．乙烯只存在于繁殖器官中，其主要作用是促进果实成熟"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "24",
+   "section": "choice",
+   "type": "choice",
+   "stem": "24.千岛湖中的主要鱼类及食性如下：银鱼主要以浮游动物为食；鲢鱼和鳙鱼主要以藻类和浮游动物为食；鲤、鯝和华鳊为食碎屑鱼类；鳡鱼等为凶猛的肉食性鱼类。研究人员于 2000 年在千岛湖实施保水渔业，即大规模放养人们日常食用的鲢鱼和鳙鱼，并且大力捕杀鳡鱼。调查1999、2000 年主要鱼类的生物积累量（单位面积中生物的总量）如右图所示。下列相关分析不正确的是\n\n![](images/50acd8c50033224abcd3a2e1e022daa251dd4be60edd6fad67b236dc7457f705.jpg)",
+   "choices": [
+    "A．大量放养的鲢、鳙增加了第一和第二营养级的生物积累量，减少了能量损失",
+    "B．银鱼生物积累量大幅度下降，可能是由于实施保水渔业加剧了银鱼与鲢、鳙之间的竞争",
+    "C．食碎屑鱼类的增长有利于千岛湖生态系统的物质循环和水质的净化作用",
+    "D．实施保水渔业，定期适度捕捞鲢、鳙，可增加经济效益"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "25",
+   "section": "choice",
+   "type": "choice",
+   "stem": "25．蚯蚓富含金属硫蛋白（MT）等重金属结合蛋白，能选择性吸收优能对什土壤中的镉。利用基因工程技术将蚯蚓 MT 基因转入烟草，流程如图所示，下列相关叙述不正确 的是\n\n![](images/fe3a8c79ac721dda89ecf41cb71afca5884103af4f52be09e8277e4786b35def.jpg)",
+   "choices": [
+    "A．过程 $\\textcircled{1}$ 需使用逆转录酶",
+    "B．过程 $\\textcircled{2}$ 需使用解旋酶和 PCR技术获取目的基因",
+    "C．过程 $\\textcircled{3}$ 使用的感受态细胞可用 $\\mathrm { C a C l } _ { 2 }$ 溶液制备",
+    "D．过程 $\\textcircled{4}$ 可利用 DNA 分子杂交鉴定目的基因是否已导入受体细胞"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "26.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）结肠干细胞通过细胞增殖和 _，实现肠道细胞的持续更新。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "分化",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "26.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）W 蛋白(一种信号分子)调控结肠干细胞增殖的机理如下图所示。\n\n![](images/69d240d957b9c212c57f6ebd98a42fc94d87144f2cc2884f4f6ace5310f178cd.jpg)\n\n$\\textcircled{1}$ 据图可知，无 W 蛋白时，细胞质中的 A 蛋白与β -cat 蛋白结合，使β -cat 蛋白在蛋白激酶作用下被 _，导致β -cat 蛋白降解，T 基因无法转录，不利于结肠干细胞增殖。\n\n$\\textcircled{2}$ 过度肥胖会使 W 蛋白过度表达，大量 W 蛋白与结肠干细胞膜上的结合，抑制蛋白激酶的作用，使β -cat 蛋白经进入细胞核,激活 T 基因转录，最终导致结肠干细胞_，形成癌细胞。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\cdot$ 磷酸化②（W 蛋白）受体；核孔；无限增殖（增殖失去控制）",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "26.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（3）A蛋白的合成受 A基因控制。据图分析，A基因和T基因在结肠癌发生过程中分别属于 _基因。",
+   "choices": [
+    "A．原癌、原癌.",
+    "B．原癌、抑癌",
+    "C．抑癌、抑癌",
+    "D．抑癌、原癌"
+   ],
+   "passage": "p1",
+   "answer": "d",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "26.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）有人认为，维生素D通过上图所示机制有效缓解高脂饮食导致的结肠癌的发生。为此，研究者用 饮食分别饲喂三组野生型小鼠,一段时间后从分子水平和个体水平分别测定各组小鼠优能仪对开_，从而证实上述假设。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "低脂、高脂、高脂+维生素DT 基因的表达量（细胞核内的β -cat 蛋白量）、结肠癌的发病率（肿瘤体积）",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "27.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1） $3 0 \\mathrm { ^ \\circ C }$ 时，叶片呈白色的原因是叶绿体发育异常，合成受阻所致。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "光合色素",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "27.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）测序发现，突变体的 H 基因发生了如图 1 所示的突变，导致 H蛋白异常。科研人员提取野生型和突变体的叶片蛋白，用抗原-抗体杂交方法检测 H 蛋白，结果如图 2 所示。\n\n![](images/a9060a2b8a18888c224850a27e63605c79380cac62d2bad74455658464a11fb2.jpg)\n图1\n\n![](images/2c03d6bc45c244e6310cbcc5dda0c90a183b14106774c42689142c0637892b34.jpg)\n图2\n\n$\\textcircled{1}$ 对比图 1 中野生型和突变体的内含子序列，可知突变体的 H基因发生的碱基对改变是 _，这导致 mRNA 増加了 100多个碱基，推测其原因是 o\n\n$\\textcircled{2}$ 据图 2 分析，在蛋白质水平上，突变体的改变是 ___",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ G-C 变为 A-T ；（内含子中碱基对改变导致）剪切位点改变，内含子转录出来的序列（或“部分序列”）未被剪切掉 $\\textcircled{2}$ 无H蛋白（或“H蛋白空间结构改变”）",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "27.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）科研人员用特定抗体检测 H蛋白在叶绿体内的分布，结果如图3 所示。\n\n$\\textcircled{1}$ 图 3 中的叶绿体蛋白、叶绿体基质蛋白和类囊体蛋白，应提取自（填“野生型”或“H基因突变体”）植株叶片。图中各泳道的蛋白上样量均保持一致。\n\n![](images/9c3e8e58d7b142d71363be4f83e79597289da3007e82c36c70d98be197230f42.jpg)\n图3\n\n$\\textcircled{2}$ 下列有关该实验设计的叙述，正确的是 _____________。\n\na．D1 蛋白抗体和 RbcL 蛋白抗体的杂交结果表明叶绿体基质蛋白和类囊体蛋白充分分离\nb．D1 蛋白抗体和 RbcL蛋白抗体的杂交结果可作为 H蛋白抗体与抗原阳性反应的对照\n\nc．H 蛋白抗体杂交结果中 1、2、3 泳道条带大小差异主要是操作误差造成的\n\n$\\textcircled{3}$ 依据实验结果可以得出的结论是 o",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 野生型\n\n![](images/00df1c9db7fe62397c9579c8407e21682673835791fa6b504046b9f2c36e4030.jpg)\n\n$\\cdot$ H 蛋白主要分布于类囊体上",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "27.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）H蛋白是一种热应激蛋白（温度升高时表达），调控叶绿体基因编码的 RNA 聚合酶的活性。据此推测，H 基因突变体在 $3 0 \\mathrm { { ^ \\circ C } }$ 时叶子呈白色的可能原因是 ____________",
+   "choices": [],
+   "passage": "p2",
+   "answer": "H基因突变导致 H蛋白 $3 0 ^ { \\circ } C$ 时不表达（H蛋白失活），叶绿体中RNA 聚合酶活性降低，影响类囊体上光合色素合成相关基因转录，使光合色素合成受阻",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "28.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）据表分析，4 种突变体均是单基因的 性突变果蝇。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "隐",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "28.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）突变位点在常染色体上的突变体有 _，判断理由是对应的杂交实验中 F1 和 F2 果蝇的眼色表现 o",
+   "choices": [],
+   "passage": "p3",
+   "answer": "A和B；均与性别无关",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "28.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）突变位点一定在相同染色体上的突变体是判断理由是 _，表明它们的突变位点都在染色体上。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "C和D；Ⅲ、Ⅳ组杂交结果， $\\cdot$ 雌果蝇的眼色总是与父本相同，$\\mathrm { F _ { 1 } }$ 雄果蝇的眼色则总与母本相同 ；X",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "28.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）为探究不同浅红眼突变基因位点之间的关系，科研人员以不同突变体为材料进行了系列杂交实验。\n\n$\\textcircled{1}$ 先进行“ $\\boldsymbol { \\mathcal { \\ell } } \\boldsymbol { \\mathbf { A } } \\times \\boldsymbol { \\mathbf { \\ell } } \\boldsymbol { \\mathbf { \\hat { \\ell } } } \\boldsymbol { \\mathbf { B } } ^ { \\prime }$ ”杂交，发现在 F1 果蝇中，所有个体均表现为浅红眼，由此得出的结论是_______ o\n\n$\\textcircled{2}$ 又进行“♀B×♂C”杂交，发现 F1 果蝇全部表现为红眼。再让F1 雌雄果蝇相互交配，发现在 F2 果蝇中红眼个体与浅红眼个体数量的比值约为 9：7。由此判断，在 F2 雌性果蝇中红眼个体的比例为优能对比_，在 F2 雄性果蝇中红眼个体的比例为 o\n\n$\\textcircled{3}$ 再进行“♀C×♂D”杂交，发现 F1 中雌性果绳全部表现为红眼，而雄性个体全部表现为浅红眼。再让 F1 雌雄果蝇相互交配，发现在F2 果蝇中，雌性个体有 1/2表现为红眼，而雄性个体只有 $1 \\%$ 表现为红眼。由此判断，F1 雌性果蝇在减数分裂形成卵细胞时，约有_的初级卵母细胞在这两个眼色基因位点之间发生了 1 次交换。 _%",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\cdot$ 、B两种突变体的浅红眼突变基因位点相同\n\n②3/4；3/8\n③4",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）据图 1 可知，患者感受器受到刺激后，兴奋沿传导，传至位于 SG 的神经纤维末梢，引起储存在 _内的谷氨酸（一种兴奋性递质）释放。谷氨酸引起突触后神经元细胞膜电位发生的改变是 _。突触后神经元受到刺激后，经一系列神经传递过程，最终在 _产生痛觉。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "传入神经； 突触小泡；外正内负变为外负内正；大脑皮层",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）SG 区神经纤维末梢上分布有离子通道 N（见图 1），该通道与神经病理性疼痛密切相关。科研人员利用通道 N 抑制剂处理 SG 区神经元，给予突触前神经元一定的电刺激，测定突触后膜的电信号变化，得到图 2 所示结果。\n\n![](images/ccbb9e26ca7625bc961bde4bc48b416190eeb9177b9808f3ffbc9c1e9723c029.jpg)\n图2\n\n据图2 可知，抑制剂处理导致突触后神经元的电信号幅度无明显变化，但 ，推测通道 N 开放，会引起突触前神经元_，导致 SG 区对伤害性刺激的反应增强，出现痛觉敏感。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "突触后膜的电信号频率降低；谷氨酸释放量增加",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）SG 区的神经元包括兴奋性神经元与抑制性神经元两大类。为进一步研究谷氨酸所作用的神经元类型，科研人员用绿色荧光蛋白标记了抑制性神经元，用通道 N 激活剂处理小鼠的 SG 区神经元，在突触前神经元施加刺激，分别检测有绿色荧光和无荧光的神经元细胞膜的电信号变化。若 _，则可判断谷氨酸作用对象为兴奋性神经元。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "带绿色荧光的神经元电信号频率和幅度均无明显变化，不带绿色荧光的神经元电信号频率显著增加",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）依据本研究，开发减缓神经病理性疼痛药物的思路是o",
+   "choices": [],
+   "passage": "p4",
+   "answer": "开发抑制通道 N 活性的药剂（合理即可得分）",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）据图 2 分析，Ⅲ1和Ⅲ3的 5 号染色体发生了染色体结构变异中的 _，导致其上的基因 o",
+   "choices": [],
+   "passage": "p5",
+   "answer": "缺失；数目减少",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）Ⅰ1、Ⅱ2、Ⅱ5 染色体异常的原因是：5 号染色体 DNA 发生_后与 8 号染色体 DNA 错误连接。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "断裂",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3） $\\operatorname { I I } _ { 5 }$ 的初级卵母细胞在减数第 次分裂前期，5号和8 号两对同优能中学源染色体出现图3所示的 现象（图中 $\\textcircled{1} \\sim \\textcircled{4}$ 为染色体编号）。若减数第一次分裂后期四条染色体随机两两分离（不考虑交叉互换），Ⅱ5 会形成 种类型的卵细胞，其中含有编号为染色体的配子是正常配子。\n\n![](images/5999246e01ea27206aa9946fd362ec7f6b0b1be6f9aef533a11755e17d4e4162.jpg)\n图3",
+   "choices": [],
+   "passage": "p5",
+   "answer": "联会；6； $\\cdot$",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）若Ⅱ5 和Ⅱ6 想生一个健康的孩子，请提出可行的建议：",
+   "choices": [],
+   "passage": "p5",
+   "answer": "进行染色体筛查，对染色体异常胎儿选择性流产（或“通过试管婴儿技术选择染色体正常的胚胎进行移植”）（合理即给分）",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）IAA 可在植物顶芽内合成，并_ _到根部，调控植物根生长。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "运输",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究者推测在细胞内，IAA 通过赤霉素（GA）调控根的生长，为证实上述推测，研究者进行了如下实验。\n\n以拟南芥 （填“GA 合成缺陷型”或“GA 不敏感型”）突变体为实验材料进行图 1 所示处理，测定初生根长度。图中结果表明IAA 能够 _拟南芥初生根的生长。去除顶芽后，突变体对赤霉新乐店素的反应 o\n\n![](images/36bac43d1b4119754e8d2c8073382ab0f6878c2c574931438be3d6126cf2fe32.jpg)\n图1\n\nRGA 是一种具有抑制生长作用的蛋白质，该蛋白的降解可受 GA调控。研究者向上述突变体中导入绿色荧光蛋白(GFP)基因与 RGA 基因的融合基因，在荧光显微镜下观察转基因拟南芥幼苗的根尖中GFP-RGA 融合蛋白的表达情况，结果如图 2 所示。用 GA 处理前，各组根细胞均出现了绿色荧光，说明无 GA 时， _。实验结果表明_ o\n\n![](images/5f7efb566882cb80a4a294e6dd58cae91141d5dc5b2ae1de2594d7a8b8737217.jpg)",
+   "choices": [],
+   "passage": "p6",
+   "answer": "①GA合成缺陷型；促进；减弱②IAA不引起RGA蛋白降解；IAA能够通过GA降解RGA",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）综合上述实验，推测顶芽合成的生长素调节根生长的作用机理是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "顶芽合成的IAA运输到根部，通过GA降解RGA蛋白，从而解除RGA蛋白对根生长的抑制作用。",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "32.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）空心莲子草是外来物种，引入后由于在本地物种中缺乏的制约，因而得以迅速繁殖。空心莲子草与本地植物之间为_ 关系，导致本地植物的生存受到影响，生物多样性降低，导致生态系统的 稳定性下降，威胁生态安全。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "天敌；竞争；抵抗力",
+   "score": null,
+   "q_points": 7,
+   "figure": false
+  },
+  {
+   "q": "32.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员将一个圆形样地划分为A区、B区和C1\\~C5 区，除A区外，其余区域大小相同。各区种植情况如图 1 所示，其中 C3\\~C5区中植物功能群数目相同但物种数目分别为 4、8、16 种。第 3、7 和13 天测定 B、C 区空心莲子草入侵状况，得到图 2 所示结果。\n\n![](images/8dd1a3a0b0ab35e6d88f6fccbed29d2f0f59511bf48f9e591c85903537b4e925.jpg)\n图1\n图2\n\n科研人员种植顺序应为 a．A 区和 C 区同时种植b．先种植A区，一段时间后再种植C区c．先种植 C 区，一段时间后再种植 A 区$\\textcircled{2}$ 据图 2 分析，C 区空心莲子草入侵程度均低于 B 区，说明 o$\\textcircled{3}$ 分析 C1\\~C5 区的数据，可得出的结论是 o",
+   "choices": [],
+   "passage": "p7",
+   "answer": "$\\cdot$ c\n\n$\\textcircled{2}$ 本地植物的竞争能减缓空心莲子草入侵\n\n$\\textcircled{3}$ 植物功能群丰富的群落不易被入侵；植物功能群数目相同而物种数目不同，则被入侵程度没有显著差异",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  }
+ ]
+}
