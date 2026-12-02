@@ -1,0 +1,2193 @@
+[
+    {
+        "type": "text",
+        "text": "2025 北京海淀高三一模",
+        "text_level": 1,
+        "bbox": [
+            341,
+            54,
+            658,
+            79
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "数 学",
+        "text_level": 1,
+        "bbox": [
+            435,
+            96,
+            563,
+            121
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共6页，150分。考试时长120 分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。 WW.",
+        "bbox": [
+            85,
+            156,
+            912,
+            198
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分(选择题共40分)",
+        "text_level": 1,
+        "bbox": [
+            364,
+            206,
+            630,
+            228
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "一、选择题共 10 小题，每小题 4 分，共40 分。在每小题列出的四个选项中，选出符合题目要求的一项。",
+        "text_level": 1,
+        "bbox": [
+            77,
+            237,
+            895,
+            255
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(1)已知集合 $U = \\left\\{ x | { \\big | } x { \\big | } > 1 \\right\\}$ , $A = \\left\\{ x \\mid x \\geq 2 \\right\\}$ ，则 $\\complement _ { U } A =$ ",
+        "bbox": [
+            87,
+            265,
+            499,
+            286
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(A)(−∞, 2) $\\mathbf { ( B ) } \\bigl ( - \\infty , - 1 \\bigr ) \\bigcup \\bigl ( 1 , 2 \\bigr ]$ (c) $\\left( - \\infty , 2 \\right]$ Φ)(-∞0,+1)U(1,2) ",
+        "bbox": [
+            85,
+            297,
+            470,
+            351
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(2)在复平面内，复数 $z = i ^ { 2 } + \\mathcal { i } ^ { 3 }$ 对应的点的坐标为 ",
+        "bbox": [
+            87,
+            359,
+            478,
+            375
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(A) (1,1 Ww (B)(1, −1) $( - 1 , 1 )$ (D)(−1, −1) ",
+        "bbox": [
+            85,
+            385,
+            430,
+            436
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(3)函数 $f ( x ) = a ^ { 2 x - 1 } + 1 ( a > 0 )$ 的图象一定经过点",
+        "bbox": [
+            87,
+            445,
+            477,
+            462
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(A) $\\textstyle \\left( { \\frac { 1 } { 2 } } , 2 \\right)$ (B) $\\scriptstyle \\left( { \\frac { 1 } { 2 } } , 1 \\right)$ ",
+        "bbox": [
+            87,
+            468,
+            413,
+            494
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(4)已知直线 $y = a x + b$ 经过圆 $x ^ { 2 } + y ^ { 2 } + 2 x = 0$ 的圆心，则 $a ^ { 2 } + b$ 的最小值为 ",
+        "bbox": [
+            85,
+            530,
+            678,
+            548
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(A)-1 $\\mathrm { ( B ) } - { \\textstyle { \\frac { 1 } { 4 } } }$   \n(C)0 (D)1 ",
+        "bbox": [
+            85,
+            556,
+            394,
+            601
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(5)已知四个数 $\\begin{array} { r } { a = \\frac { \\mathrm { l g 2 + l g 5 } } { 2 } , b = \\sqrt { \\mathrm { l g 2 \\cdot l g 5 } } , c = \\mathrm { l g 2 } , d = \\mathrm { l g 5 } , } \\end{array}$ 其中最小的是",
+        "bbox": [
+            87,
+            606,
+            631,
+            630
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(A)a (B)b (C)c $( \\mathrm { D } ) \\mathrm { d }$ ",
+        "bbox": [
+            87,
+            637,
+            374,
+            675
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(6)已知抛物线C： $y ^ { 2 } = 2 p x ( p > 0 )$ 的焦点为F，点 $M \\left( { \\textstyle \\frac { 3 } { 2 } } , y _ { 0 } \\right)$ 在C上 $\\lvert \\mathrm { M F } \\rvert { = } 2$ 则 $( \\mid y _ { 0 } \\mid =$ ",
+        "bbox": [
+            84,
+            681,
+            742,
+            705
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3157b1222f038be8f56c2bc8f9ac2b3d63eca4e4f571007babfc9dbb5a89012a.jpg",
+        "text": "$$\n( \\mathtt { B } ) \\sqrt { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            334,
+            709,
+            388,
+            728
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$( \\mathsf { C } ) \\sqrt { 3 }$ ",
+        "bbox": [
+            89,
+            736,
+            139,
+            752
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(D)2 ",
+        "bbox": [
+            334,
+            737,
+            373,
+            751
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(7)已知 ${ \\bf A } _ { 4 }$ 纸的长宽比约为√2:1.现将一张A4纸卷成一个圆柱的侧面(无重叠部分).当该圆柱的高等于 ${ \\bf A } _ { 4 }$ 纸的$\\mathrm { V } _ { 1 } ;$ $S _ { 1 }$ $A _ { 4 }$ $\\mathrm { V } _ { 2 }$ 为 $\\mathbf { S } _ { 2 }$ ·则 W",
+        "bbox": [
+            85,
+            759,
+            915,
+            824
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6a0e67aab402779c74b25881a3967b7d8d4451956135f8efd08953be8d46d1de.jpg",
+        "text": "$$\n\\begin{array} { l } { { ( \\mathrm { A } ) V _ { 1 } = V _ { 2 } , S _ { 1 } = S _ { 2 } \\qquad } } \\\\ { { ( \\mathrm { C } ) V _ { 1 } = V _ { 2 } , S _ { 1 } \\not = S _ { 2 } \\qquad } } \\end{array} \\qquad \\begin{array} { l } { { ( \\mathrm { B } ) V _ { 1 } \\not = V _ { 2 } , S _ { 1 } = S _ { 2 } } } \\\\ { { ( \\mathrm { D } ) V _ { 1 } \\not = V _ { 2 } , S _ { 1 } \\not = S _ { 2 } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            87,
+            829,
+            485,
+            873
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "(8)己知 $\\left\\{ a _ { n } \\right\\}$ 是公差为d的等差数列， $\\{ b _ { n } \\}$ 是公比为 $\\mathsf { q }$ 的等比数列.若 $0 { < } { \\bf q } { < } 1$ 则 $\" \\{ a _ { n } - b _ { n } \\}$ 是递增数列”是“d≥0” ",
+        "bbox": [
+            82,
+            878,
+            915,
+            897
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息",
+        "bbox": [
+            80,
+            941,
+            951,
+            959
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页/共5页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "12025.04 ",
+        "bbox": [
+            847,
+            135,
+            910,
+            151
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "的",
+        "bbox": [
+            87,
+            53,
+            109,
+            67
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(A)充分而不必要条件 (B)必要而不充分条件(C)充分必要条件 (D)既不充分也不必要条件",
+        "bbox": [
+            85,
+            77,
+            541,
+            118
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(9)已知函数 $y = { \\sqrt { 3 } } \\sin ( \\omega x + \\varphi ) ( \\omega > 0 )$ 的部分图象如图所示.若A，B，C，D四点在同一个圆上，则 $\\mathfrak { o } \\mathfrak { = }$ ",
+        "bbox": [
+            87,
+            127,
+            900,
+            145
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/6821fb29b6248711b35f879b0c9511bd0b0590584f199481f53c9c48f517c0cb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            90,
+            155,
+            300,
+            291
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(A)1 $( \\mathbf { C } ) \\pi$ ",
+        "bbox": [
+            85,
+            302,
+            381,
+            349
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(10)对于无穷数列 $\\left\\{ a _ { n } \\right\\}$ 和正整数 $k \\left( k \\geq 2 \\right)$ ,若存在 $n _ { 1 } , n _ { 2 } , . . . . . , n _ { k }$ 满足 $n _ { 1 } < n _ { 2 } < \\cdots < n _ { k }$ 且 ${ \\frac { a _ { n _ { 1 } } } { n _ { 1 } } } = { \\frac { a _ { n _ { 2 } } } { n _ { 2 } } } = \\cdots =$ ${ \\frac { a _ { n _ { k } } } { n _ { k } } } ,$ 则称数列 $\\left\\{ a _ { n } \\right\\}$ 具有性质 $P _ { k }$ .下列选项中错误的是",
+        "bbox": [
+            85,
+            357,
+            912,
+            409
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(A)若 ${ a } _ { n } = { n } ^ { 2 }$ 则数列 $\\left\\{ a _ { n } \\right\\}$ 不具有性质 $P _ { 2 }$ ",
+        "bbox": [
+            87,
+            420,
+            405,
+            441
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(B)若 $a _ { n } = n - 1 + \\cos ( n \\pi )$ 则数列 $\\left\\{ a _ { n } \\right\\}$ 具有性质 $P _ { 2 0 2 5 }$ ",
+        "bbox": [
+            87,
+            453,
+            502,
+            473
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(C)存在数列 $\\left\\{ a _ { n } \\right\\}$ 和 $\\{ b _ { n } \\}$ ,使得 $\\left\\{ a _ { n } \\right\\}$ 和 $\\{ b _ { n } \\}$ 均不具有性质 $P _ { 2 }$ 且 $\\{ a _ { n } + b _ { n } \\}$ 具有性质 $P _ { 2 0 2 5 }$ ",
+        "bbox": [
+            85,
+            483,
+            741,
+            505
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(D)若数列 $\\left\\{ a _ { n } \\right\\}$ 和 $\\{ b _ { n } \\}$ 均具有性质 $P _ { 2 0 2 5 }$ ,则 $\\{ a _ { n } + b _ { n } \\}$ 具有性质 $P _ { 2 0 2 5 }$ ",
+        "bbox": [
+            87,
+            517,
+            594,
+            536
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "第二部分(非选择题共 110分)",
+        "text_level": 1,
+        "bbox": [
+            349,
+            546,
+            650,
+            568
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "二、填空题共5小题，每小题5分，共25分。",
+        "text_level": 1,
+        "bbox": [
+            87,
+            577,
+            445,
+            595
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(11)已知 $( x - 2 ) ^ { 4 } = a _ { 4 } x ^ { 4 } + a _ { 3 } x ^ { 3 } + a _ { 2 } x ^ { 2 } + a _ { 1 } x + a _ { 0 } ,$ 则 $a _ { 4 } + a _ { 3 } =$ (12)已知双曲线2 $\\begin{array} { r } { \\dot { \\bar { u } } _ { a ^ { 2 } } ^ { 2 } - \\frac { x ^ { 2 } } { b ^ { 2 } } = 1 } \\end{array}$ 的一条渐近线的方程为 $\\scriptstyle { \\mathbf { y } } = 2 { \\mathbf { x } }$ ，则该双曲线的离心率为 w(13)已知向量 $a = \\left( 2 , 0 \\right) , \\left| b \\right| = 1$ ,则 $\\left| a + b \\right|$ 的最大值为 ; $a + b$ 与 $a$ 的夹角的取值范围是",
+        "bbox": [
+            84,
+            602,
+            709,
+            620
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            629,
+            806,
+            652
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            659,
+            910,
+            708
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$\\displaystyle \\int 2 - x ^ { 2 } , x \\leq 1 ,$ (14)已知函数f (x)= $\\hat { a } > 0$ 且 $\\textstyle a \\neq 1 _ { , }$ ).若 $f \\left( x \\right)$ 的值域为 $( - \\infty , 2 ]$ 则 $a$ 的一个取值为10ga ax+3),x；若 $f ( x )$ 的值域为R，则 $a$ 的取值范围是",
+        "bbox": [
+            85,
+            714,
+            914,
+            802
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "(15)如图所示，某游乐场有一款游乐设施，该设施由转轮 A 和转轮 B 组成，B 的圆心固定在转轮A 上的点Q处，某个座椅固定在转轮 B 上的点 M 处.A 的半径为 10 米，B 的半径为 5 米，A 的圆心 P 距离地面竖直高度为 20 米.游乐设施运行过程中，A 与 B 分别绕各自的圆心逆时针方向匀速旋转，A 旋转一周用时 $\\pi$ 分钟，B 旋转一周用时 $\\frac { \\pi } { 2 }$ 分钟.当 Q在 Ρ 正下方且 M在 Q 正下方时，开始计时，设在第t分钟 $\\mathbf { M }$ 距离地面的竖直高度为h(t)米.给出下列四个结论：",
+        "bbox": [
+            85,
+            813,
+            914,
+            879
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息.",
+        "bbox": [
+            84,
+            941,
+            952,
+            959
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页/共5页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            58,
+            677,
+            114
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0b9c64b084d8beb5dc88270ffbd6de8d2ab1326ff87ab686f05e55191e86f7bb.jpg",
+        "text": "$$\n\\textcircled { 1 } h \\left( \\frac { \\pi } { 4 } \\right) = 2 5 ;\n$$",
+        "text_format": "latex",
+        "bbox": [
+            85,
+            121,
+            200,
+            149
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2} h \\textcircled { t }$ 最大值是35;",
+        "bbox": [
+            89,
+            156,
+            252,
+            175
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3} \\textcircled{1}$ 在竖直方向上的速度大小低于40 米/分钟；",
+        "bbox": [
+            89,
+            186,
+            450,
+            203
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "转轮A 京义线 转轮B h(t) Da ",
+        "bbox": [
+            695,
+            55,
+            910,
+            192
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{4}$ 存在 $t _ { 0 } \\in ( 0 , \\pi )$ 使得 $t = t _ { 0 }$ 时M 到P 的距离等于 15 米.其中所有正确结论的序号为",
+        "bbox": [
+            89,
+            212,
+            857,
+            230
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "三、解答题共6 小题，共85 分。解答应写出文字说明，演算步骤或证明过程。",
+        "text_level": 1,
+        "bbox": [
+            89,
+            240,
+            695,
+            258
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(16)(本小题13分) ",
+        "bbox": [
+            87,
+            265,
+            230,
+            281
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "如图，五面体ABCDEF中，四边形ABCD是正方形.",
+        "bbox": [
+            87,
+            288,
+            490,
+            305
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(I)求证:EF ∥CB; ",
+        "bbox": [
+            87,
+            313,
+            206,
+            330
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(I)若平面ABCD⊥平面ABF,AB=AF- − EF=1,BF=√2, 2 求直线DE与平面BCEF所成角的大小. ",
+        "bbox": [
+            85,
+            342,
+            492,
+            399
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/ebaae861cd5bc27a27b5ed729d93ea26fbf98f42b15e9406416ec72a84f6bb4f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            68,
+            407,
+            233,
+            518
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(17)(本小题 13分)",
+        "bbox": [
+            87,
+            569,
+            230,
+            586
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "在△ABC中，已知 $2 a s i n A = 3 \\sqrt { 3 } ( 1 - \\mathrm { c o s } 2 A ) , b = 2 \\sqrt { 6 } .$ ",
+        "bbox": [
+            87,
+            594,
+            507,
+            611
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(1)求 $\\mathrm { s i n } B$ 的值； wwv  \n(I)若 $\\angle B$ 为锐角，再从条件 $\\textcircled{1}$ 、条件 $\\textcircled{2}$ 和条件 $\\textcircled{3}$ 这三个条件中选择一个作为已知，使△ ABC存在且唯一，求△ABC的面积.  \n条件 $\\textcircled{1} : \\textcircled { < } 5$   \n条件 条件 $\\textcircled{2}$ $\\textcircled{3}$ : : $\\cos A = { \\frac { \\sqrt { 6 } } { 3 } }$ $a s \\mathrm { i n } A = \\sqrt { 3 }$ ; 老在线  \n注：如果选择的条件不符合要求，第(i)问得 0 分；如果选择多个符合要求的条件分别解答，按第一个解答",
+        "bbox": [
+            82,
+            617,
+            909,
+            795
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "计分. - の a ",
+        "bbox": [
+            84,
+            772,
+            915,
+            813
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息.",
+        "bbox": [
+            82,
+            941,
+            952,
+            959
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页/共5页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "(18)(本小题14分) ",
+        "bbox": [
+            87,
+            53,
+            230,
+            68
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "某工厂有一组型号相同的设备，在日常维护中发现部分设备有发热的情况，经过查阅历史数据，发现设备是否发热与设备状态(完好或损坏)有较强的相关性，从发热和未发热情况的数据中各自随机抽取 1000 条数据，整理如下图所示：",
+        "bbox": [
+            87,
+            77,
+            912,
+            142
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/c4c6cd27472477f3d573667798288690f64526ccb972f4363d5e0c9b74c25109.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>出现发热情况时设备状态的频数 300 □完好 损坏 700</td><td>未出现发热情况时设备状态的频数 WWW 400 口完好 600 口损坏</td></tr></table>",
+        "bbox": [
+            226,
+            154,
+            771,
+            260
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "日常维护时，对单台设备有三种可能的操作：保留观察、停机更换或检查维修，对单台设备的不同状态，这三种操作给工厂带来的经济损失如下(单位：千元)：",
+        "bbox": [
+            89,
+            268,
+            899,
+            310
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/727a70fb45484e5036163e428bdbfd5fe92b48f0f91a964d924b2ef428c8e4fb.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>操作</td><td rowspan=1 colspan=1>保留观察</td><td rowspan=1 colspan=1>停机更换</td><td rowspan=1 colspan=1>检查维修</td></tr><tr><td rowspan=1 colspan=1>完好</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>5</td></tr><tr><td rowspan=1 colspan=1>损坏</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>7</td></tr></table>",
+        "bbox": [
+            245,
+            317,
+            751,
+            441
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "假设用频率估计概率，且各设备之间的状态相互独立.",
+        "bbox": [
+            87,
+            441,
+            502,
+            457
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(T)已知某设备未出现发热情况，试估计该设备损坏的概率；",
+        "bbox": [
+            87,
+            464,
+            537,
+            481
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(I)该工厂现有2 台设备出现发热情况，准备对这 2 台设备都进行检查维修.记检查维修这 2 台设备给工厂带来的总经济损失为X千元，求X的分布列和数学期望EX； 🙌(IⅢ)该工厂的某车间现有2 台设备，维护时发现其中一台出现发热情况，另一台未出现发热情况.下面有种维护这2台设备的操作方案：",
+        "bbox": [
+            80,
+            488,
+            912,
+            531
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            537,
+            910,
+            579
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "table",
+        "img_path": "images/64a19f2081556b4a6abcbc3f4e1ccd7c39ecf5b09a3abec3d7cf0bd8222f925b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>发热情况操作方案编号</td><td rowspan=1 colspan=1>发热</td><td rowspan=1 colspan=1>-未发热</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>检查维修</td><td rowspan=1 colspan=1>保留观察</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>停机更换</td><td rowspan=1 colspan=1>检查维修</td></tr><tr><td rowspan=1 colspan=1>③</td><td rowspan=1 colspan=1>停机更换</td><td rowspan=1 colspan=1>保留观察</td></tr></table>",
+        "bbox": [
+            310,
+            586,
+            687,
+            734
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "直接写出使得工厂总经济损失的期望最小的方案的编号.",
+        "bbox": [
+            87,
+            734,
+            519,
+            751
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页/共5页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(19)(本小题15分) ",
+        "bbox": [
+            87,
+            53,
+            230,
+            70
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "已知椭圆W： $\\begin{array} { r } { \\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > b > 0 ) , \\mathbb { A } } \\end{array}$ , $\\mathrm { B }$ 分别是W的左、右顶点，C是 W 的上顶点.△ABC的面积为且I $A C \\mid = { \\sqrt { 5 } }$ ",
+        "bbox": [
+            87,
+            77,
+            902,
+            126
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(1)求椭圆W的方程及长轴长；",
+        "bbox": [
+            87,
+            133,
+            317,
+            151
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(Ⅲ)已知点 $M \\left( 2 , 1 \\right)$ ,点 $P$ 在直线 $A C$ 上,设直线 $P M$ 与 $x$ 轴交于点 $E$ 直线 $B P$ 与直线EC交于点Q，判断点 $\\mathcal { Q }$ www是否在椭圆 $W$ 上，并说明理由.",
+        "bbox": [
+            85,
+            160,
+            912,
+            206
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(20)(本小题15分) ",
+        "bbox": [
+            87,
+            279,
+            230,
+            294
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "已知函数 $f ( x ) = - \\mathrm { s i n } x + k x .$ ",
+        "bbox": [
+            89,
+            304,
+            309,
+            319
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(1)若曲线 $y = f \\left( x \\right)$ 在点 $\\iiint \\left( 0 \\right) \\cdot d \\left( 0 \\right) \\Biggr ]$ 处的切线为 $\\begin{array} { r } { y = - \\frac { 3 } { 2 } x , } \\end{array}$ 求 $k$ 的值；",
+        "bbox": [
+            87,
+            328,
+            598,
+            350
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(II)若 $f ( x )$ 为 $R$ 上的单调函数，求 $k$ 的取值范围；",
+        "bbox": [
+            87,
+            361,
+            470,
+            380
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(I)若函数 $\\begin{array} { r } { g ( x ) = \\frac { k } { 6 } x ^ { 3 } + x + \\mathrm { s i n } x , } \\end{array}$ 求证： $k$ 可以取无数个值，使得每一个 $k$ 的取值 $g \\left( x \\right)$ 都恰有三个不同的零点.",
+        "bbox": [
+            77,
+            393,
+            915,
+            439
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(21)(本小题15分) ",
+        "bbox": [
+            87,
+            533,
+            230,
+            550
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$n \\geq 2 ,$ bi $: a _ { 1 } , a _ { 2 } , \\cdots , a _ { n } ,$ $T$ $T$ $A$ an, ana. $A _ { 0 } : a _ { 1 } , a _ { 2 } , \\cdots , a _ { n }$ $a _ { i } \\in \\{ - 1 , 1 \\} ( i = 1 , 2 , \\cdots , n )$ $A _ { k + 1 } = T ( A _ { k } )$ ",
+        "bbox": [
+            87,
+            558,
+            914,
+            607
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(1)若 $A _ { 0 } { : - } 1 , 1 , 1$ 写出数列 $\\textstyle | A _ { 1 } , A _ { 2 } \\quad$ ; ",
+        "bbox": [
+            87,
+            617,
+            327,
+            633
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(II)若 $n$ 为奇数且 $A _ { 0 }$ 不是常数列，求证：对任意正整数 $k$ , $A _ { k }$ 都不是常数列；",
+        "bbox": [
+            85,
+            643,
+            673,
+            659
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(I)求证：当且仅当 $n = 2 ^ { m } ( m \\in N ^ { * } )$ 时，对任意 $A _ { 0 }$ 都存在正整数 $k$ ，使得 $\\cdot A _ { k }$ 为常数列.",
+        "bbox": [
+            82,
+            670,
+            749,
+            688
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            82,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第5页/共5页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "海淀区 2024—2025 学年第二学期期中练习",
+        "text_level": 1,
+        "bbox": [
+            247,
+            141,
+            749,
+            162
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "高三数学参考答案",
+        "text_level": 1,
+        "bbox": [
+            389,
+            204,
+            610,
+            227
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "一、选择题（共10小题，每小题4分，共40分)",
+        "text_level": 1,
+        "bbox": [
+            139,
+            239,
+            524,
+            256
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）D （2）D （3）A （4）B （5）C（6）C （7）B （8）D （9）D （10）D",
+        "bbox": [
+            174,
+            266,
+            862,
+            310
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "二、填空题（共5小题，每小题5分，共25分)",
+        "text_level": 1,
+        "bbox": [
+            137,
+            319,
+            515,
+            337
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "1-7 gaokz （12） $\\frac { \\sqrt { 5 } } { 2 }$ （13）3， $[ 0 , \\frac { \\pi } { 6 } ]$ ",
+        "bbox": [
+            174,
+            342,
+            631,
+            376
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（14) (答案不唯一，只需满足 $0 < a < 1 \\ )$ , $[ 2 , + \\infty )$ （15） $\\textcircled{1} \\textcircled{3}$ ",
+        "bbox": [
+            176,
+            385,
+            734,
+            412
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "三、解答题（共6小题，共85分）",
+        "text_level": 1,
+        "bbox": [
+            141,
+            420,
+            408,
+            438
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（16）（本小题13分）",
+        "bbox": [
+            147,
+            448,
+            314,
+            464
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "解：（I）由四边形ABCD是正方形，可得 $B C / / A D$ 又因为 $B C \\neq$ 平面 $A D E F$ , $A D \\subset$ 平面 $A D E F$ ,所以 $B C / /$ 平面 $A D E F$ .又因为 $B C \\subset$ 平面 $B C E F$ ，平面BCEF∩平面 $A D E F = E F$ ,所以 $B C / / E F$ .",
+        "bbox": [
+            139,
+            472,
+            655,
+            602
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（ⅡI）由四边形ABCD是正方形，可得 $A D \\perp A B$ .又因为平面 $A B C D \\perp$ 平面 $A B F$ ,所以 $A D \\perp$ 平面 $A B F$ .所以 $A D \\perp A F$ .$\\triangle A B F$ $A B = A F = 1 , B F = { \\sqrt { 2 } }$ ,所以 $A B ^ { 2 } + A F ^ { 2 } = B F ^ { 2 }$ -由勾股定理逆定理得AB⊥AF如图，建立空间直角坐标系 $A - x y z$ ,由已知可得A(0,0,0)，D(1,0,0)， $F ( 0 , 1 , 0 )$ ,",
+        "bbox": [
+            149,
+            615,
+            541,
+            844
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/fc29c0cc4e09fd0c9c9f2567a96ed26cb30e2bf5a6ca1a8e8f852bc4297115e5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            601,
+            687,
+            848,
+            856
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "2025.04 ",
+        "bbox": [
+            788,
+            175,
+            858,
+            192
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第1页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "$E ( 2 , 1 , 0 ) , B ( 0 , 0 , 1 ) , C ( 1 , 0 , 1 ) .$   \n所以， $\\overrightarrow { D E } = \\left( 1 , 1 , 0 \\right)$ , $\\overrightarrow { B C } = ( 1 , 0 , 0 )$ , $\\overrightarrow { B F } = ( 0 , 1 , - 1 )$   \n设平面BCEF的一个法向量为 $\\pmb { n } = ( x , y , z )$ ，则 $\\left\\{ \\begin{array} { l l } { \\overrightarrow { B C } \\cdot \\pmb { n } = 0 , } \\\\ { \\overrightarrow { B F } \\cdot \\pmb { n } = 0 , } \\end{array} \\right.$   \n所以 $\\left\\{ { \\begin{array} { l } { x = 0 , } \\\\ { y - z = 0 . } \\end{array} } \\right.$ 取 $y = 1$ 得x=0， $z = 1$ .$\\pmb { n = } ( 0 , 1 , 1 )$ $D F$ $\\theta$   \n则 $\\sin \\theta = \\mid \\cos < \\overrightarrow { D E } , \\boldsymbol { n } > \\mid = \\left| \\frac { \\overrightarrow { D E } \\cdot \\boldsymbol { n } } { \\mid \\overrightarrow { D E } \\mid \\cdot \\mid \\boldsymbol { n } / \\mid } \\right| = \\frac { 1 } { 2 } \\cos \\left. \\overrightarrow { D E } , \\boldsymbol { n } \\right. = \\frac { \\overrightarrow { D E } \\cdot \\boldsymbol { n } } { \\mid \\overrightarrow { D E } \\mid \\cdot \\mid \\boldsymbol { n } / } = \\frac { 1 } { 2 } .$   \n-  \n又因为 $\\theta$ 为锐角，所以 $\\theta = \\frac { \\pi } { 6 }$ ",
+        "bbox": [
+            191,
+            141,
+            709,
+            467
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（17）（本小题14分）",
+        "bbox": [
+            147,
+            475,
+            312,
+            492
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "解：（I）因为 $\\cos 2 A = 1 - 2 \\sin ^ { 2 } A$ ,故由 $2 a \\sin A = 3 { \\sqrt { 3 } } ( 1 - \\cos 2 A )$ 可得 $2 a \\sin A = 6 { \\sqrt { 3 } } \\sin ^ { 2 } A$ ,因为A∈(0,π)，sinA>0，所以α ${ \\frac { a } { \\sin A } } = 3 { \\sqrt { 3 } }$ ,在△ABC中，由正弦定理 ${ \\frac { a } { \\sin A } } = { \\frac { b } { \\sin B } }$ ，所以 $\\frac { b } { \\sin B } = 3 { \\sqrt { 3 } }$ 因为 $b = 2 { \\sqrt { 6 } }$ ，所以 $\\sin B = { \\frac { 2 { \\sqrt { 6 } } } { 3 { \\sqrt { 3 } } } } = { \\frac { 2 { \\sqrt { 2 } } } { 3 } }$ -",
+        "bbox": [
+            139,
+            498,
+            638,
+            671
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（ⅡI）选条件 $\\textcircled{2}$ 解答如下：因为cos $A = \\frac { \\sqrt { 6 } } { 3 }$ $A \\in ( 0 , \\pi )$ 所以 $\\mathrm { i n } A = { \\sqrt { 1 - \\cos ^ { 2 } A } } = { \\frac { \\sqrt { 3 } } { 3 } } ,$ 又因为 因为 $\\sin B = { \\frac { 2 { \\sqrt { 2 } } } { 3 } }$ B为锐角，所以coB=1-s³B=$\\sin C = \\sin ( A + B ) = \\sin A \\cos B + \\cos A \\sin B = { \\frac { \\sqrt { 3 } } { 3 } } \\times { \\frac { 1 } { 3 } } + { \\frac { \\sqrt { 6 } } { 3 } } \\times { \\frac { 2 { \\sqrt { 2 } } } { 3 } } = { \\frac { 5 { \\sqrt { 3 } } } { 9 } } ,$ ",
+        "bbox": [
+            151,
+            682,
+            761,
+            829
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第2页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            956,
+            959
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "所以",
+        "bbox": [
+            78,
+            804,
+            220,
+            898
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "在△ABC中，由正弦定理 ${ \\frac { a } { \\sin A } } = { \\frac { b } { \\sin B } } = { \\frac { c } { \\sin C } } = 3 { \\sqrt { 3 } }$ ,所以 $c = 3 { \\sqrt { 3 } } \\sin C = 5$ （或者 $a = 3$ )d:)  \n又因为s $\\mathrm { i n } A = \\frac { \\sqrt { 3 } } { 3 } , b = 2 \\sqrt { 6 }$   \n所以△ABC 的面积 $S = \\frac { 1 } { 2 } b c \\sin A = \\frac { 1 } { 2 } \\times 2 \\sqrt { 6 } \\times 5 \\times \\frac { \\sqrt { 3 } } { 3 } = 5 \\sqrt { 2 }$ ",
+        "bbox": [
+            191,
+            137,
+            638,
+            281
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "选条件 $\\textcircled{3}$ 解答如下：",
+        "bbox": [
+            193,
+            302,
+            346,
+            318
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "由（I）， $\\frac { a } { \\sin A } = 3 \\sqrt { 3 }$ 且asin $A = { \\sqrt { 3 } }$ ,  \n解得 $a = 3 , \\sin A = { \\frac { \\sqrt { 3 } } { 3 } }$ $a = 3 < 2 { \\sqrt { 6 } } = b$ $A < B < \\frac { \\pi } { 2 }$   \n所以cos $A > 0$ $> 0 \\ , \\cos A = { \\sqrt { 1 - \\sin ^ { 2 } A } } = { \\frac { \\sqrt { 6 } } { 3 } } ,$   \n因为 $\\sin B = { \\frac { 2 { \\sqrt { 2 } } } { 3 } }$ (id $\\angle B$ 为锐角，所以 $\\cos B > 0$ , $\\cos B = { \\sqrt { 1 - \\sin ^ { 2 } B } } = { \\frac { 1 } { 3 } }$ (id:)  \n又因为 $A + B + C = \\pi$ ，所以  \n$\\sin C = \\sin ( A + B ) = \\sin A \\cos B + \\cos A \\sin B = { \\frac { \\sqrt { 3 } } { 3 } } \\times { \\frac { 1 } { 3 } } + { \\frac { \\sqrt { 6 } } { 3 } } \\times { \\frac { 2 { \\sqrt { 2 } } } { 3 } } = { \\frac { 5 { \\sqrt { 3 } } } { 9 } } ,$   \n所以△ABC 的面积 $S = \\frac { 1 } { 2 } a b \\sin C = \\frac { 1 } { 2 } \\times 3 \\times 2 \\sqrt { 6 } \\times \\frac { 5 \\sqrt { 3 } } { 9 } = 5 \\sqrt { 2 }$ ",
+        "bbox": [
+            188,
+            325,
+            741,
+            595
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（18）（本小题13分）",
+        "bbox": [
+            147,
+            598,
+            314,
+            614
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）设“一台设备未出现发热情况时该设备损坏”为事件 $A$ 由图可得 $P ( A ) = { \\frac { 4 0 0 } { 4 0 0 + 6 0 0 } } = { \\frac { 2 } { 5 } }$ ",
+        "bbox": [
+            139,
+            624,
+            690,
+            695
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ） $X$ 的取值范围为{10,12,14}",
+        "bbox": [
+            149,
+            720,
+            426,
+            739
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "依题意，用频率估计概率，一台设备出现发热情况下损坏的概率为 $\\frac { 7 } { 1 0 }$ (cid:)",
+        "bbox": [
+            194,
+            768,
+            768,
+            804
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第3页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            956,
+            959
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cdc00bf2449e097ed14ea3a31dc553a94e3545d24261482ccfaae810720ce045.jpg",
+        "text": "$$\nP ( X = 1 0 ) = \\frac { 3 } { 1 0 } \\times \\frac { 3 } { 1 0 } = \\frac { 9 } { 1 0 0 } ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            198,
+            143,
+            421,
+            180
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f9e96fc32bfdd4a4c6abb6366ad42ae6621ec0b9f93bd93309b13abc8ea3c1bb.jpg",
+        "text": "$$\nP ( X = 1 2 ) = 2 \\times \\frac { 3 } { 1 0 } \\times \\frac { 7 } { 1 0 } = \\frac { 2 1 } { 5 0 } ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            198,
+            209,
+            440,
+            246
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$X$ 的分布列为：",
+        "bbox": [
+            198,
+            331,
+            322,
+            348
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/03843b02308b38e91b8cfa59d86174f67d750cf6b808e1a7ec4d3af68644dde1.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>14</td></tr><tr><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>9100</td><td rowspan=1 colspan=1>2150</td><td rowspan=1 colspan=1>49100</td></tr></table>",
+        "bbox": [
+            342,
+            360,
+            655,
+            437
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "所以 $E X = 1 0 \\times { \\frac { 9 } { 1 0 0 } } + 1 2 \\times { \\frac { 2 1 } { 5 0 } } + 1 4 \\times { \\frac { 4 9 } { 1 0 0 } } = { \\frac { 6 4 } { 5 } } ,$ ",
+        "bbox": [
+            193,
+            447,
+            564,
+            483
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ) $\\textcircled{1}$ ",
+        "bbox": [
+            149,
+            504,
+            220,
+            520
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（19）（本小题15分）",
+        "bbox": [
+            147,
+            538,
+            312,
+            555
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "解：（I）由题意， $\\left\\{ \\begin{array} { l l } { \\displaystyle a ^ { 2 } + b ^ { 2 } = 5 , } \\\\ { \\displaystyle \\frac { 1 } { 2 } \\cdot 2 a \\cdot b = 2 , } \\end{array} \\right.$ b=1.所以，椭圆 $W$ : ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$ ，其长轴长为 $2 a = 4$ （IⅡ）由（I）得， $A ( - 2 , 0 )$ , $B ( 2 , 0 ) , ~ C ( 0 , 1 ) ~ ;$ ,直线 $A C$ 的方程为 $y = \\frac { 1 } { 2 } x + 1 .$ $P ( x _ { 0 } , \\frac { 1 } { 2 } x _ { 0 } + 1 )$ $\\bar { x } _ { 0 } \\neq 0$ ",
+        "bbox": [
+            137,
+            569,
+            573,
+            694
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            700,
+            517,
+            793
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$x _ { 0 } ^ { - } = 2$ 时， $P M : x = 2$ , $E ( 2 , 0 )$ 与 $B$ 重合，此时 $B P$ 与 $E C$ 的交点 $Q$ 即点 $B$ ,$Q$ ",
+        "bbox": [
+            191,
+            807,
+            813,
+            853
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第4页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 当 $x _ { 0 } \\neq 2$ 时，  \n直线 $P M : y - 1 = { \\frac { ( { \\frac { 1 } { 2 } } x _ { 0 } + 1 ) - 1 } { x _ { 0 } - 2 } } \\cdot ( x - 2 )$ ，即y= $y = \\frac { x _ { 0 } } { 2 x _ { 0 } - 4 } x - \\frac { 4 } { 2 x _ { 0 } - 4 }$   \n令 $y = 0$ 得， $x = \\frac { 4 } { x _ { 0 } }$ ，即 $E ( \\frac { 4 } { x _ { 0 } } , 0 )$   \n直线 $B P$ 在线 $\\stackrel { \\gg } { y = } \\frac { x _ { 0 } + 2 } { 2 x _ { 0 } - 4 } x - \\frac { x _ { 0 } + 2 } { x _ { 0 } - 2 } .$ x+1 即 $y = - { \\frac { x _ { 0 } } { 4 } } x + 1$ .XV √ = $\\left\\{ \\begin{array} { l } { \\displaystyle x = \\frac { 8 x _ { 0 } } { x _ { 0 } ^ { 2 } + 4 } , } \\\\ { \\displaystyle y = - \\frac { x _ { 0 } ^ { 2 } - 4 } { x _ { 0 } ^ { 2 } + 4 } } \\end{array} \\right.$   \n联立 y = 2x0 −4 −x −2 x0+2\\$ 即 $Q ( \\frac { 8 x _ { 0 } } { x _ { 0 } ^ { 2 } + 4 } , - \\frac { x _ { 0 } ^ { 2 } - 4 } { x _ { 0 } ^ { 2 } + 4 } )$ 因为x +4\\$ $\\frac { ( \\frac { 8 x _ { 0 } } { x _ { 0 } ^ { 2 } + 4 } ) ^ { 2 } } { 4 } + ( - \\frac { x _ { 0 } ^ { 2 } - 4 } { x _ { 0 } ^ { 2 } + 4 } ) ^ { 2 } = \\frac { 1 6 x _ { 0 } ^ { 2 } + ( x _ { 0 } ^ { 2 } - 4 ) ^ { 2 } } { ( x _ { 0 } ^ { 2 } + 4 ) ^ { 2 } } = \\frac { 1 6 x _ { 0 } ^ { 2 } + ( x _ { 0 } ^ { 4 } - 8 x _ { 0 } ^ { 2 } + 1 6 ) } { x _ { 0 } ^ { 4 } + 8 x _ { 0 } ^ { 2 } + 1 6 } = 1 ,$ 所以， $Q$ 在椭圆 $W$ 上.  \n综上， $Q$ 在椭圆 $W$ 上.  \n■",
+        "bbox": [
+            191,
+            141,
+            684,
+            391
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            189,
+            401,
+            732,
+            581
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（20）（本小题15分）",
+        "bbox": [
+            147,
+            585,
+            314,
+            601
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "解：（I） $f ^ { \\prime } ( x ) = - { \\cos } x + k$ , www-y因为曲线 $y = f ( x )$ 在 $( 0 , f ( 0 ) )$ 处的切线方程为 $y = - \\frac { 3 } { 2 } x$ ,所以 $f ^ { \\prime } ( 0 ) = - 1 + k = - \\frac { 3 } { \\cosh }$ $k = - \\frac 1 2$ $f ( 0 ) { = } 0$ $y = f ( x )$ $( 0 , f ( 0 ) )$ $y = - \\frac { 3 } { 2 } x \\cdot \\cdots 4$ 分",
+        "bbox": [
+            137,
+            606,
+            853,
+            796
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【Ⅱ）因为f(x)为R上的单调函数，",
+        "bbox": [
+            149,
+            814,
+            430,
+            831
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第5页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            956,
+            959
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "所以对任意 $x$ ，有 $f ^ { \\prime } ( x ) \\leq 0$ ；或对任意 $x$ ，有 $f ^ { \\prime } ( x ) \\geq 0$ ,  \n即 $k \\leq \\cos x$ 恒成立，或 $k \\geq \\cos x$ 恒成立，  \n所以 $k$ 的取值范围是 $( - \\infty , - 1 ] \\bigcup [ 1 , + \\infty )$   \n囚刀 $g ( x )$ 是句函数，$k$ $g ( x )$ $( 0 , + \\infty )$ omg (x) と， 令 $h ( x ) = \\frac { k } { 2 } x ^ { 2 } + 1 + \\cos x$ , h(x) = kx −sin x = f (x) ,$k \\leq - 1$ $h ^ { \\prime } ( x )$ $( 0 , + \\infty )$   \n所以，任意 $x > 0$ , $h ^ { \\prime } ( x ) < h ^ { \\prime } ( 0 ) = 0$ , $h ( x )$ 在 $( 0 , + \\infty )$ 上是减函数.$h ( 0 ) = 2$ , $h ( \\pi ) = \\frac { k \\pi ^ { 2 } } { 2 } < 0$ ，故存在 $x _ { 0 } \\in ( 0 , \\pi ) \\ , h ( x _ { 0 } ) = 0 .$ {存在其它取点情况，由 $h ( x ) \\leq - { \\frac { x ^ { 2 } } { 2 } } + 1 + \\cos x \\leq 2 - { \\frac { x ^ { 2 } } { 2 } }$ 可得 $x > 2$ 时， $h ( x ) < 0 \\}$ (d当 $x$ 变化时， $g ^ { \\prime } ( x ) , g ( x )$ 的变化情况如下表： 亨者  \n故x ∈(0,x01时，g(x)>g(0)=  \n$g ( \\pi ) = \\frac { k } { 6 } \\pi ^ { 3 } + \\pi \\leq - \\frac { 1 } { 6 } \\pi ^ { 3 } + \\pi \\leq 0 .$ $\\mathrm { \\hat { \\boldsymbol { x } } } > 0 \\mathrm { \\hat { \\boldsymbol { } } }$ - 时，由 $g ( x ) \\leq - { \\frac { x ^ { 3 } } { 6 } } + x + 1$ 可得 $x > 3$ 时， $g ( x ) < 0 \\}$   \n故存在唯一的 $x _ { 1 } \\in ( x _ { 0 } , \\pi )$ , $g ( x _ { 1 } ) = 0$ .于是 $k \\leq - 1$ 时， $g ( x )$ 在 $( 0 , + \\infty )$ 上存在唯一的零点.  \n于是 $k$ 存在无数个取值使得 $g ( x )$ 恰有三个不同的零点.",
+        "bbox": [
+            189,
+            141,
+            648,
+            224
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            183,
+            249,
+            820,
+            577
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "table",
+        "img_path": "images/7c001b3e8884f2b313bb314c167a21eae087eb4cc6197cc8ff025e91e3e2dad1.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>x</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>(0, x))</td><td rowspan=1 colspan=1>x0</td><td rowspan=1 colspan=1>(x0,+∞)</td></tr><tr><td rowspan=1 colspan=1>g (x)</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>一</td></tr><tr><td rowspan=1 colspan=1>g(x)</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>↑</td><td rowspan=1 colspan=1>极大值</td><td rowspan=1 colspan=1>↓</td></tr></table>",
+        "bbox": [
+            189,
+            586,
+            568,
+            701
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            189,
+            707,
+            773,
+            840
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第6页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            191,
+            142,
+            623,
+            198
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（21）（本小题15分）",
+        "bbox": [
+            147,
+            234,
+            314,
+            249
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "解：（I） $A _ { 1 } : - 1 , 1 , - 1$ , $A _ { 2 }$ : −1,−1,1$n = 2 t - 1$ $t \\in \\mathbf { N } ^ { * }$ m$k$ $A _ { k }$ $A _ { 0 }$ $A _ { 0 } , A _ { 1 } , . . . , A _ { k - 1 }$ $A _ { k }$ 记ANW $A _ { k - 1 } : b _ { 1 } , b _ { 2 } , \\cdots , b _ { 2 t - 2 } , b _ { 2 t - 1 }$ ，则 $A _ { k } : b _ { 1 } b _ { 2 } , b _ { 2 } b _ { 3 } , \\cdots , b _ { 2 t - 2 } b _ { 2 t - 1 } , b _ { 2 t - 1 } b _ { 1 }$ 令 $b _ { 2 t } = b _ { 1 } , b _ { 2 t + 1 } = b _ { 2 }$ 当 $i = 1 , 2 , \\cdots , 2 t - 1$ 时，因为 $b _ { i } b _ { i + 1 } = b _ { i + 1 } b _ { i + 2 }$ ，且 $b _ { i + 1 } \\in \\{ - 1 , 1 \\}$ ，所以 $b _ { i } = b _ { i + 2 }$ .故 $b _ { 1 } = b _ { 3 } = b _ { 5 } = \\cdots = b _ { 2 t - 1 } = b _ { 2 } = b _ { 4 } = \\cdots = b _ { 2 t - 2 } .$ 此时 $A _ { k - 1 }$ 为常数列，矛盾.另法：",
+        "bbox": [
+            137,
+            260,
+            749,
+            594
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 若 $A _ { k } : 1 , 1 , \\cdots , 1$ ，则 $b _ { 2 } = b _ { 1 }$ , $b _ { 3 } = b _ { 2 }$ ",
+        "bbox": [
+            193,
+            606,
+            731,
+            627
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/659f425b894841173b690672abcf5681cc3ea749e87d981caec020466b90c952.jpg",
+        "text": "$$\nb _ { 1 } = b _ { 2 } = \\cdots = b _ { 2 t - 1 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            452,
+            646,
+            584,
+            663
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "此时 $A _ { k - 1 }$ 为常数列，矛盾.",
+        "bbox": [
+            218,
+            682,
+            420,
+            699
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 若 $A _ { k } : - 1 , - 1 , \\cdots , - 1$ ，则 $b _ { 1 } b _ { 2 } = b _ { 2 } b _ { 3 } = \\cdots = b _ { 2 n - 2 } b _ { 2 n - 1 } = b _ { 2 n - 1 } b _ { 1 } = - 1$ ，有",
+        "bbox": [
+            193,
+            719,
+            721,
+            739
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/39afbae64ceeee73197a450cc4934ed4c8d50a430f0890403c5bd22a3970856d.jpg",
+        "text": "$$\n( - 1 ) ^ { 2 t - 1 } = ( b _ { 1 } b _ { 2 } ) ( b _ { 2 } b _ { 3 } ) \\cdot \\cdot \\cdot ( b _ { 2 t - 2 } b _ { 2 t - 1 } ) ( b _ { 2 t - 1 } b _ { 1 } ) = b _ { 1 } ^ { 2 } b _ { 2 } ^ { 2 } \\cdot \\cdot \\cdot b _ { 2 t - 1 } ^ { 2 } = 1 ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            255,
+            756,
+            685,
+            776
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "矛盾. ",
+        "bbox": [
+            220,
+            790,
+            263,
+            804
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "综上，对任意正整数 $k$ , $A _ { k }$ 都不是常数列.",
+        "bbox": [
+            191,
+            819,
+            522,
+            837
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第7页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            956,
+            959
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ) $\\textcircled{1}$ 首先证明，若 $n = 2 ^ { m } \\cdot ( 2 s - 1 )$ ，其中 $\\ b { m } \\in \\mathbf { N } ^ { * }$ , $s \\geq 2$ , $s \\in \\mathbf { N } ^ { * }$ ,则存在 $n$ 项的数列 $A _ { 0 }$ ，使得对任意的正整数 $k$ , $A _ { k }$ 都不是常数列",
+        "bbox": [
+            147,
+            142,
+            690,
+            197
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "证明：构造2s-1项的数列 $C _ { 0 }$ d $\\mid \\implies C _ { 1 } , C _ { 2 } , . . . , C _ { 2 s - 1 }$ ，其中",
+        "bbox": [
+            191,
+            216,
+            589,
+            235
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/87f0bfdbfa47ce6cf5d7ba0f6c6626e77440843f0be0d7fc9c1cb8eb73cd500d.jpg",
+        "text": "$$\nc _ { 1 } = c _ { 2 } = \\cdots = c _ { 2 s - 2 } = 1 , \\quad c _ { 2 s - 1 } = - 1 .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            406,
+            256,
+            657,
+            272
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "构造 $n$ 项的数列 ",
+        "bbox": [
+            245,
+            287,
+            373,
+            303
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e52e207013d4981200661f3eabbda700b7e547ab721dd33d057974468ab0c867.jpg",
+        "text": "$$\nA _ { 0 } : \\underbrace { c _ { 1 } , c _ { 2 } , . . . , c _ { 2 s - 1 } , c _ { 1 } , c _ { 2 } , . . . , c _ { 2 s - 1 } } _ { 2 ^ { m } \\sharp \\mathrm { d } c _ { 1 } , c _ { 2 } , . . . , c _ { 2 s - 1 } } , \\cdot \\cdot , c _ { 1 } , c _ { 2 } , . . . , c _ { 2 s - 1 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            373,
+            310,
+            709,
+            346
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "对任意的正整数 $k$ ，设 $C _ { k } : d _ { 1 } , d _ { 2 } , . . . , d _ { 2 s - 1 }$ ，则",
+        "bbox": [
+            245,
+            354,
+            589,
+            372
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cf7d76d9f5c9f6ed7a0278ee068f5cdf9a3d50e367479328bb743a2075e19d79.jpg",
+        "text": "$$\nA _ { k } : \\underbrace { d _ { 1 } , d _ { 2 } , . . . , d _ { 2 s - 1 } , d _ { 1 } , d _ { 2 } , . . . , d _ { 2 s - 1 } } _ { 2 ^ { m } \\sharp { \\mathrm { H } } d _ { 1 } , d _ { 2 } , . . . , d _ { 2 s - 1 } } , \\cdot \\cdot , d _ { 1 } , d _ { 2 } , . . . , d _ { 2 s - 1 } \n$$",
+        "text_format": "latex",
+        "bbox": [
+            369,
+            385,
+            731,
+            418
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "由（ⅡI）得， $C _ { k }$ 不是常数列，故 $A _ { k }$ 不是常数列.",
+        "bbox": [
+            243,
+            428,
+            620,
+            447
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 其次证明：若 $n = 2 ^ { m }$ ，其中 $\\boldsymbol { m } \\in \\mathbf { N } ^ { * }$ ，对任意 $A _ { 0 }$ ，都存在正整数 $k$ , $A _ { k }$ 是常数列.",
+        "bbox": [
+            186,
+            466,
+            833,
+            483
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "证明：假设存在 $n = 2 ^ { m }$ ，其中 $\\ b { m } \\in \\mathbf { N } ^ { * }$ ，使得存在数列 $A _ { 0 }$ ，使得对任意的正整数 $k$ , $A _ { k }$ 都不是常数列，不妨设 $m$ 的最小值为 $m _ { 0 }$ . 老情形一： $m _ { 0 } = 1$ ，则 $n = 2$ ，记 $A _ { 0 } : a _ { 1 } , a _ { 2 }$ ，则 $A _ { 1 } : a _ { 1 } a _ { 2 } , a _ { 1 } a _ { 2 }$ 为常数列，矛盾.",
+        "bbox": [
+            141,
+            502,
+            858,
+            558
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            191,
+            576,
+            759,
+            595
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "情形二：m0 ≥ 2，对任意的数列A:q₁,a₂,d₃,…an−2,an−1,an， 则",
+        "bbox": [
+            191,
+            613,
+            678,
+            632
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "$A _ { 1 } : a _ { 1 } a _ { 2 } , a _ { 2 } a _ { 3 } , a _ { 3 } a _ { 4 } , \\ldots , a _ { n - 2 } a _ { n - 1 } , a _ { n - 1 } a _ { n } , a _ { n } a _ { 1 } , \\quad A _ { 2 } : a _ { 1 } a _ { 3 } , a _ { 2 } a _ { 4 } , a _ { 3 } a _ { 5 } , \\ldots , a _ { n - 2 } a _ { n } , a _ { n - 1 } a _ { 1 } , a _ { n } a _ { 2 } .$   \n记 $A _ { 0 } : \\alpha _ { 1 } , \\beta _ { 1 } , \\alpha _ { 2 } , \\beta _ { 2 } , . . . , \\alpha _ { { \\frac { n } { 2 } } } , \\beta _ { { \\frac { n } { 2 } } }$ ,  \n定义数列 $E _ { 0 } : \\alpha _ { 1 } , \\alpha _ { 2 } , . . . , \\alpha _ { _ n } \\ , \\quad F _ { 0 } : \\beta _ { 1 } , \\beta _ { 2 } , . . . , \\beta _ { _ n }$ ，其中 $\\frac { n } { 2 } = 2 ^ { m _ { 0 } - 1 }$ \\$\\rac }\\$$E _ { 1 } : \\alpha _ { 1 } \\alpha _ { 2 } , \\alpha _ { 2 } \\alpha _ { 3 } , . . . , \\alpha _ { \\frac { \\mu } { 2 } } \\alpha _ { 1 } , \\mathrm { ~ } E _ { \\mathrm { j } } : \\beta _ { 1 } \\beta _ { 2 } , \\beta _ { 2 } \\beta _ { 3 } , . . . , \\beta _ { \\frac { \\mu } { 2 } } \\beta _ { 1 } , \\mathrm { ~ } A _ { 2 } : \\alpha _ { 1 } \\alpha _ { 2 } , \\beta _ { 1 } \\beta _ { 2 } , \\alpha _ { 2 } \\alpha _ { 3 } , \\beta _ { 2 } \\beta _ { 3 } , . . . , \\alpha _ { \\frac { \\mu } { 2 } } \\alpha _ { 1 } , \\beta _ { \\frac { \\mu } { 2 } } \\beta _ { 1 } .$ $k$ $E _ { k } : u _ { 1 } , u _ { 2 } , . . . , u _ { \\frac n n } , F _ { k } : \\nu _ { 1 } , \\nu _ { 2 } , . . . , \\nu _ { \\frac n 2 } \\ ;$ ",
+        "bbox": [
+            189,
+            652,
+            853,
+            822
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第8页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            78,
+            941,
+            956,
+            959
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/eb0cb88b1ada85db09fdd8530ce4d88f0a12d5deba443a0a791c1f2c9152b830.jpg",
+        "text": "$$\nA _ { 2 k } : u _ { 1 } , \\nu _ { 1 } , u _ { 2 } , \\nu _ { 2 } , . . . , u _ { { \\frac { n } { 2 } } } , \\nu _ { { \\frac { n } { 2 } } } \\cdot\n$$",
+        "text_format": "latex",
+        "bbox": [
+            425,
+            140,
+            610,
+            166
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "存在正整数 $k _ { 1 }$ , $k _ { 2 }$ ，使得 $E _ { k _ { 1 } }$ , $F _ { _ { k _ { 2 } } }$ 为常数列，记kq = max{k1 NW则数列 $E _ { k _ { 0 } } , F _ { k _ { 0 } }$ 均为常数列，设 $A _ { 2 k _ { 0 } } : \\alpha , \\beta , \\alpha , \\beta , . . . , \\alpha , \\beta$ , 则A2ko+1 的各项均为 $\\alpha \\beta$ .即 $k = 2 k _ { 0 } + 1$ 时， $A _ { k }$ 是常数列，矛盾.综上，当且仅当 $n { = } 2 ^ { m } ( m \\in \\mathbf { N } ^ { * } )$ 时，对任意 $A _ { 0 }$ ，都存在正整数 $k$ ，使得 $A _ { k }$ 为常数列.",
+        "bbox": [
+            188,
+            177,
+            855,
+            311
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（数学）参考答案第9页（共9页）",
+        "bbox": [
+            302,
+            859,
+            689,
+            876
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            78,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "关于我们",
+        "text_level": 1,
+        "bbox": [
+            147,
+            99,
+            260,
+            123
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线创办于 2014 年，隶属于北京太星网络科技有限公司，是北京地区极具影响力的中学升学服务平台。主营业务涵盖：北京新高考、高中生涯规划、志愿填报、强基计划、综合评价招生和学科竞赛等。",
+        "bbox": [
+            147,
+            146,
+            852,
+            239
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线旗下拥有网站门户、微信公众平台等全媒体矩阵生态平台。平台活跃用户50W+，网站年度流量数干万量级。用户群体立足于北京，辐射全国 31 省市。",
+        "bbox": [
+            149,
+            258,
+            850,
+            312
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线平台一直秉承“精益求精、专业严谨”的建设理念，不断探索“K12教育 $^ +$ 互联网 $^ +$ 大数据”的运营模式，尝试基于大数据理论为广大中学和家长提供新鲜的高考资讯、专业的高考政策解读、科学的升学规划等，为广大高校、中学和教科研单位提供“衔接和桥梁纽带”作用。",
+        "bbox": [
+            147,
+            331,
+            850,
+            461
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "平台自创办以来，为众多重点大学发现和推荐优秀生源，和北京近百所中学达成合作关系，累计举办线上线下升学公益讲座数干场，帮助数十万考生顺利通过考入理想大学，在家长、考生、中学和社会各界具有广泛的口碑影响力",
+        "bbox": [
+            147,
+            480,
+            855,
+            573
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "未来，北京高考在线平台将立足于北京新高考改革，基于对北京高考政策研究及北京高校资源优势，更好的服务全国高中家长和学生。",
+        "bbox": [
+            147,
+            590,
+            850,
+            646
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "推荐大家关注北京高考在线网站官方微信公众号：京考一点通，我们会持续为大家整理分享最新的高中升学资讯、政策解读、热门试题答案、招生通知等内容！",
+        "bbox": [
+            149,
+            663,
+            842,
+            717
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "微信搜一搜",
+        "text_level": 1,
+        "bbox": [
+            514,
+            759,
+            759,
+            799
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "京考一点通",
+        "bbox": [
+            500,
+            826,
+            667,
+            852
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "专註北京高中升學",
+        "bbox": [
+            665,
+            42,
+            823,
+            60
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "官方微信公众号：京考一点通官方网站：www.gaokzx.com",
+        "bbox": [
+            203,
+            912,
+            443,
+            951
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "咨询热线：010-57515980微信客服：gaokzx2018",
+        "bbox": [
+            615,
+            920,
+            838,
+            959
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "Q ",
+        "bbox": [
+            450,
+            826,
+            485,
+            851
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            218,
+            752,
+            374,
+            859
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "👧 ",
+        "bbox": [
+            431,
+            757,
+            505,
+            800
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "北京高考在线-www.gaokzx.com",
+        "bbox": [
+            151,
+            20,
+            428,
+            61
+        ],
+        "page_idx": 14
+    }
+]

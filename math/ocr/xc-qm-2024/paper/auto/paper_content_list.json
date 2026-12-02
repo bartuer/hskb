@@ -1,0 +1,1887 @@
+[
+    {
+        "type": "text",
+        "text": "2024北京西城高三（上）期末",
+        "text_level": 1,
+        "bbox": [
+            294,
+            65,
+            700,
+            90
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "数 学",
+        "text_level": 1,
+        "bbox": [
+            425,
+            99,
+            552,
+            126
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共 6 页，150 分。考试时长120 分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            89,
+            162,
+            904,
+            196
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分（选择题共40",
+        "text_level": 1,
+        "bbox": [
+            369,
+            204,
+            620,
+            224
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "一、选择题共10小题，每小题4分，共40分。在每小题列出的四个选项中，选出符合题目要求的一项。",
+        "text_level": 1,
+        "bbox": [
+            80,
+            231,
+            868,
+            248
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（1）已知集合 $A = \\{ x | - 1 < x < 3 \\}$ , $B = \\{ x \\vert x ^ { 2 } \\geqslant 4 \\}$ ，则 $A \\bigcup B =$ （A） $( - 1 , + \\infty )$ (B) (−1,2]$( - \\infty , - 2 ] \\bigcup { } ( - 1 , + \\infty )$ （D) $( - \\infty , - 2 ] \\cup ( - 1 , 3 )$ ",
+        "bbox": [
+            104,
+            258,
+            593,
+            274
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            284,
+            653,
+            331
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（2）在复平面内，复数 $\\frac { \\mathrm { i } - 2 } { \\mathrm { i } \\mathcal { D } }$ 对应的点位于（A）第一象限 （B）第二象限W（C）第三象限 （D）第四象限（3）设 $a , b \\in \\mathbf { R }$ ，且 $a > b$ ，则(A) $\\frac { 1 } { a } < \\frac { 1 } { b }$ （B） tan $a > \\tan b$ （C) $3 - a < 2 - b$ $\\mathrm { ( D ) } a \\mid a \\mid > b \\mid b \\mid$ （4）已知双曲线 $C$ 的一个焦点是 $F _ { 1 } ( 0 , 2 )$ ，渐近线为 $y = \\pm \\sqrt { 3 } x$ ，则 $C$ 的方程是(A)x^2}_2{2\\$ $\\begin{array} { c } { { x ^ { 2 } - { \\displaystyle \\frac { y ^ { 2 } } { 3 } } = 1 } } \\\\ { { { } } } \\\\ { { y ^ { 2 } - { \\displaystyle \\frac { x ^ { 2 } } { 3 } } = 1 } } \\end{array}$ (cd) $\\begin{array} { l } { \\displaystyle { \\textbf { B } ) \\ \\frac { x ^ { 2 } } { 3 } - y ^ { 2 } = 1 } } \\\\ { \\displaystyle { \\textbf { D } ) \\ \\frac { y ^ { 2 } } { 3 } - x ^ { 2 } = 1 } } \\end{array}$ ()",
+        "bbox": [
+            104,
+            342,
+            440,
+            363
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            381,
+            601,
+            425
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            104,
+            436,
+            346,
+            453
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            464,
+            620,
+            523
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            102,
+            533,
+            714,
+            552
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            560,
+            610,
+            638
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（5）已知点 $O ( 0 , 0 )$ ，点 $P$ 满足 $| P O | = 1$ ·若点 $A ( t , 4 )$ ，其中 $t \\in \\mathbf { R }$ ，则 $| P A |$ 的最小值为",
+        "bbox": [
+            95,
+            644,
+            764,
+            662
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（A）5 （B）4  \n（C)3 - （D)2",
+        "bbox": [
+            147,
+            673,
+            542,
+            717
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（6）在 $\\triangle A B C$ 中， $\\angle B = 6 0 ^ { \\circ }$ , $b = { \\sqrt { 7 } } , a - c = 2 ,$ 则 $\\triangle A B C$ 的面积为",
+        "bbox": [
+            105,
+            727,
+            630,
+            746
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3\\\\rac}\\$ C 3\\rac }\\$  \n（A) 北京高考 （B）4  \n(c) \\$2ac\\$ (D) \\$\\frac}\\$",
+        "bbox": [
+            147,
+            755,
+            564,
+            833
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "7）已知函数 $f ( x ) = \\ln { \\frac { 1 + x } { 1 - x } }$ 1+x，则 (id: ",
+        "bbox": [
+            105,
+            845,
+            364,
+            873
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（A） $f ( x )$ 在 $( - 1 , 1 )$ 上是减函数，且曲线 $y = f ( x )$ 存在对称轴(B) $f ( x )$ 在(-1,1)上是减函数，且曲线 $y = f ( x )$ 存在对称中心（C) $f ( x )$ 在 $( - 1 , 1 )$ 上是增函数，且曲线 $y = f ( x )$ 存在对称轴（D) $f ( x )$ 在 $( - 1 , 1 )$ 上是增函数，且曲线 $y = f ( x )$ 存在对称中心（8）设 $^ { \\mathbf { \\mu } } \\mathbf { \\mu } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } } \\mathbf { \\Sigma } _ { \\mathbf { \\mu } }$ 是非零向量，则“ $\\left| \\textbf { \\em a } \\right| < \\left| \\textbf { \\em b } \\right|$ ”是“ $\\begin{array}{c} \\left| \\mathbf { \\boldsymbol { a } } \\cdot \\mathbf { \\boldsymbol { b } } \\right| < \\left| \\mathbf { \\boldsymbol { b } } \\right| ^ { 2 }  \\end{array} ,$ 的（A）充分不必要条件 （B）必要不充分条件（C）充要条件 （D）既不充分也不必要条件（9）设 $\\{ a _ { n } \\}$ 是首项为正数，公比为ϥ的无穷等比数列，其前 $n$ 项和为 $S _ { n }$ .若存在无穷多个正整数 $k$ ，使 $S _ { k } \\leqslant 0$ ，则 $q$ 的取值范围是",
+        "bbox": [
+            149,
+            882,
+            623,
+            900
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2024.1 ",
+        "bbox": [
+            836,
+            139,
+            890,
+            153
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页/共4页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            954,
+            959
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            53,
+            640,
+            124
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            104,
+            135,
+            588,
+            153
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            164,
+            707,
+            209
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            107,
+            218,
+            768,
+            263
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（A） $( - \\infty , 0 )$ 在线 (B) (−∞,−1]（C) [−1,0) (D) (0,1)",
+        "bbox": [
+            146,
+            268,
+            593,
+            317
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（10）如图，水平地面上有一正六边形地块ABCDEF，设计师规划在正六边形的顶点处矗立六根与地面垂直的柱子，用以固定一块平板式太阳能电池板 $A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 } E _ { 1 } F _ { 1 }$ 若其中三根柱子 $A A _ { 1 } , B B _ { 1 } , C C _ { 1 }$ 的高度依次为W$1 2 \\mathrm { m } , 9 \\mathrm { m } , 1 0 \\mathrm { m }$ ，则另外三根柱子的高度之和为",
+        "bbox": [
+            95,
+            330,
+            672,
+            425
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/4d1e02189a6e7b06bd7acabec76548906e1dcc505958c692d9a3bb01d48deddf.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            680,
+            325,
+            842,
+            495
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（A）47m （B）48m（C）49m （D）50m",
+        "bbox": [
+            147,
+            492,
+            566,
+            536
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "第二部分（非选择题共110 分)",
+        "text_level": 1,
+        "bbox": [
+            357,
+            555,
+            633,
+            574
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "二、填空题共5小题，每小题5分，共25分。",
+        "text_level": 1,
+        "bbox": [
+            89,
+            581,
+            416,
+            599
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（11）在 $( x - { \\sqrt { 2 } } ) ^ { 4 }$ 的展开式中， $x ^ { 2 }$ 的系数为 ・（用数字作答）",
+        "bbox": [
+            95,
+            600,
+            620,
+            618
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（12）设 $\\omega > 0$ ，函数 $f ( x ) = \\sin \\omega x$ ．若曲线 $y = f ( x )$ 关于直线 $x = \\frac { \\pi } { 6 }$ 对称，则 $\\omega$ 的一个取值为",
+        "bbox": [
+            97,
+            634,
+            835,
+            689
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$f ( x ) = 2 \\log _ { 2 } x - \\log _ { 2 } ( x - 4 )$ $f ( x )$ ； $f ( x )$ 的最小值是",
+        "bbox": [
+            97,
+            697,
+            833,
+            744
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（14）已知抛物线 $C : y ^ { 2 } = 8 x$ $\\textcircled{1}$ 则 $C$ 的准线方程为",
+        "bbox": [
+            97,
+            755,
+            315,
+            771
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            139,
+            780,
+            383,
+            797
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 设 $C$ 的顶点为 $^ { O \\mathrm { ~ , ~ } }$ 焦点为 $F$ ·点 $P$ 在 $C$ 上，点 $Q$ 与点 $P$ 关于 $y$ 轴对称．若 $Q F$ 平分 $\\angle P F O$ ，则 点 $P$ 的横坐标为_ ",
+        "bbox": [
+            139,
+            806,
+            912,
+            851
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "15)设 $a \\in \\mathbf { R }$ ，函数 $f ( x ) = \\left\\{ \\begin{array} { l l } { { - x ^ { 3 } , } } & { { x > a , } } \\\\ { { - x ^ { 2 } + a ^ { 2 } , } } & { { x \\leq a . } } \\end{array} \\right.$ 给出下列四个结论：",
+        "bbox": [
+            92,
+            858,
+            605,
+            897
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息",
+        "bbox": [
+            80,
+            941,
+            949,
+            959
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页/共4页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ $f ( x )$ 在区间 $( 0 , + \\infty )$ 上单调递减；  \n$\\textcircled{2}$ 当 $a \\geqslant 0$ 时， $f ( x )$ 存在最大值；  \n$\\textcircled{3}$ 当 $a < 0$ 时，直线 $y = a x$ 与曲线 $y = f ( x )$ 恰有3个交点；  \n$\\textcircled{4}$ 存在正数 $a$ 及点 $M ( x _ { 1 } , f ( x _ { 1 } ) ) \\ ( x _ { 1 } > a )$ 和 $N ( x _ { 2 } , f ( x _ { 2 } ) ) \\ ( x _ { 2 } \\leqslant a )$ 其中所有正确结论的序号是",
+        "bbox": [
+            137,
+            53,
+            759,
+            190
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "三、解答题共6 小题，共85 分。解答应写出文字说明，演算步骤或证明过程。",
+        "text_level": 1,
+        "bbox": [
+            87,
+            196,
+            687,
+            214
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（16）（本小题13分）",
+        "bbox": [
+            95,
+            217,
+            260,
+            233
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "已知函数 $f ( x ) = 2 a \\sin { x } { \\cos { x } } - 2 \\cos ^ { 2 } { x }$ 的一个零点为 $\\frac { \\pi } { 6 }$ ",
+        "bbox": [
+            121,
+            246,
+            544,
+            273
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（I）求 $a$ 的值及 $f ( x )$ 的最小正周期；",
+        "bbox": [
+            97,
+            274,
+            381,
+            291
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）若 $m \\leqslant f ( x ) \\leqslant M$ 对 $x \\in [ 0 , \\frac { \\pi } { 2 } ]$ 恒成立，求 $m$ 的最大值和 $M$ 的最小值.",
+        "bbox": [
+            94,
+            307,
+            667,
+            328
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（17）（本小题13分）",
+        "bbox": [
+            95,
+            360,
+            257,
+            375
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "生活中人们喜爱用跑步软件记录分享自己的运动轨迹．为了解某地中学生和大学生对跑步软件的使用情况，从该地随机抽取了200 名中学生和80名大学生，统计他们最喜爱使用的一款跑步软件，结果如下：",
+        "bbox": [
+            87,
+            384,
+            910,
+            424
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/b9a881906d2bf2bd47fc7567de6a25987e8bcb1f3b7954ccffc6887b28a64bc0.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>跑步软件一</td><td rowspan=1 colspan=1>跑步软件二</td><td rowspan=1 colspan=1>跑步软件三</td><td rowspan=1 colspan=1>跑步软件四</td></tr><tr><td rowspan=1 colspan=1>中学生</td><td rowspan=1 colspan=1>80</td><td rowspan=1 colspan=1>60</td><td rowspan=1 colspan=1>40</td><td rowspan=1 colspan=1>20</td></tr><tr><td rowspan=1 colspan=1>大学生</td><td rowspan=1 colspan=1>30</td><td rowspan=1 colspan=1>20</td><td rowspan=1 colspan=1>20</td><td rowspan=1 colspan=1>10</td></tr></table>",
+        "bbox": [
+            230,
+            431,
+            768,
+            504
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "假设大学生和中学生对跑步软件的喜爱互不影响.",
+        "bbox": [
+            124,
+            505,
+            499,
+            520
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）从该地区的中学生和大学生中各随机抽取1人，用频率估计概率，试估计这2人都最喜爱使用跑步软件一的概率；记 $X$ 为这3人中最喜爱使用跑步软件二的人数，求 $X$ 的分布列和数学期望；$x _ { 1 } , x _ { 2 } , x _ { 3 } , x _ { 4 }$ $s _ { 1 } ^ { 2 }$ 样本中的大学生最喜爱使用这四款跑步软件的频率依次为 $y _ { 1 } , y _ { 2 } , y _ { 3 } , y _ { 4 }$ ，其方差为 $s _ { 2 } ^ { 2 }$ ;$x _ { 1 } , x _ { 2 } , x _ { 3 } , x _ { 4 } , y _ { 1 } , y _ { 2 } , y _ { 3 } , y _ { 4 }$ 的方差为 $s _ { 3 } ^ { 2 }$ ．写出 $s _ { 1 } ^ { 2 }$ , $s _ { 2 } ^ { 2 }$ , $s _ { 3 } ^ { 2 }$ 的大小关系．（结论不要求证明）",
+        "bbox": [
+            90,
+            527,
+            912,
+            702
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（18）（本小题14分）",
+        "bbox": [
+            95,
+            732,
+            260,
+            749
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "如图，在四棱锥 $P - A B C D$ 中，底面ABCD是菱形， $P D \\perp$ 平面ABCD，平面PAB⊥平面 $P A D , \\mathcal { E }$ 为 $P A$ 中点， $P D = A D = 2$ .",
+        "bbox": [
+            90,
+            756,
+            613,
+            797
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（I）求证： $A B \\perp$ 平面 $P A D$ ;  \nI）求直线 $D E$ 与平面PBC所成角的大小；  \n( ⅢI）求四面体 PEBC 的体积.",
+        "bbox": [
+            94,
+            804,
+            436,
+            870
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/4b087f19a67a739f20aaac3dc2ae394514e666c81bcd5b59aed0c68b8c7717c9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            675,
+            757,
+            910,
+            916
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页/共4页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（19）（本小题15分）",
+        "bbox": [
+            95,
+            53,
+            260,
+            68
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "已知椭圆 $E$ : ${ \\frac { x ^ { 2 } } { a ^ { 2 } } } + { \\frac { y ^ { 2 } } { b ^ { 2 } } } = 1 ( a > b > 0 )$ 的离心率为 $\\frac { \\sqrt { 3 } } { 2 }$ (id:) 且经过点 $C ( 2 , 1 )$ .",
+        "bbox": [
+            121,
+            77,
+            662,
+            111
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（I）求 $E$ 的方程；",
+        "bbox": [
+            95,
+            121,
+            242,
+            136
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）过点 $N ( 0 , 1 )$ 的直线交 $E$ 于点 $A , B$ （点 $A , B$ 与点 $C$ 不重合)．设 $A B$ 的中点为M，连接CM 并延长交$E$ 于点 $D$ ·若 $M$ 恰为 $C D$ 的中点，求直线 $A B$ 的方程. ",
+        "bbox": [
+            95,
+            142,
+            915,
+            189
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（20）（本小题15分）",
+        "bbox": [
+            95,
+            242,
+            260,
+            258
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "已知函数 $f ( x ) = { \\frac { \\mathbf { e } ^ { a x } } { x } }$ ，其中 $a > 0$ .（I）当 $a = 1$ 时，求曲线 $y = f ( x )$ 在点 $( 1 , f ( 1 ) )$ 处的切线方程；",
+        "bbox": [
+            122,
+            268,
+            379,
+            298
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            300,
+            568,
+            317
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（ⅡI）求 $f ( x )$ 的单调区间；",
+        "bbox": [
+            97,
+            328,
+            297,
+            344
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）当 $x _ { 1 } < x _ { 2 }$ $x _ { 1 } \\cdot x _ { 2 } > 0$ 时，判断 $f ( x _ { 1 } ) - f ( x _ { 2 } )$ 与 ${ \\frac { 1 } { x _ { 1 } } } - { \\frac { 1 } { x _ { 2 } } }$ 的大小，并说明理由.",
+        "bbox": [
+            95,
+            355,
+            712,
+            388
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（21）（本小题15分)",
+        "bbox": [
+            95,
+            419,
+            260,
+            436
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "给定正整数 $N \\geqslant 3$ ，已知项数为 $m$ 且无重复项的数对序列 $A : ( x _ { 1 } , y _ { 1 } ) , ( x _ { 2 } , y _ { 2 } ) , \\cdots , ( x _ { m } , y _ { m } )$ 满足如下三个性质：",
+        "bbox": [
+            75,
+            444,
+            912,
+            482
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled { 1 } \\ x _ { i } , y _ { i } \\in \\{ 1 , 2 , \\cdots , N \\}$ ，且 $x _ { i } \\neq y _ { i }$ (cid:) $( i = 1 , 2 , \\cdots , m )$ ;$\\textcircled { 2 } \\ x _ { i + 1 } = y _ { i } ( i = 1 , 2 , \\cdots , m - 1 ) \\ ;$ $\\textcircled{3}$ $( p , q )$ 与 $( q , p )$ 不同时在数对序列 $A$ 中.",
+        "bbox": [
+            121,
+            487,
+            489,
+            551
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（I）当 $N = 3$ , $m = 3$ 时，写出所有满足 $x _ { 1 } = 1$ 的数对序列 $A$ ;  \n（Ⅱ）当 $N = 6$ 时，证明： $m \\leqslant 1 3$ ;  \n（Ⅲ）当 $N$ 为奇数时，记 $m$ 的最大值为 $T ( N )$ ，求 $T ( N )$ .",
+        "bbox": [
+            94,
+            557,
+            571,
+            633
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（考生务必将答案答在答题卡上，在试卷上作答无效)",
+        "text_level": 1,
+        "bbox": [
+            206,
+            668,
+            791,
+            690
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            80,
+            941,
+            957,
+            959
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页/共4页",
+        "bbox": [
+            450,
+            983,
+            547,
+            998
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "高三数学答案及评分参考",
+        "text_level": 1,
+        "bbox": [
+            250,
+            78,
+            714,
+            118
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "一、选择题（共10小题，每小题4分，共40分）",
+        "text_level": 1,
+        "bbox": [
+            53,
+            142,
+            489,
+            166
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(1 )c ( 2)A (3)D 0 （6）B (7）D (8)A (10)A ",
+        "bbox": [
+            102,
+            183,
+            734,
+            258
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "二、填空题（共5小题，每小题5分，共25分）",
+        "text_level": 1,
+        "bbox": [
+            57,
+            264,
+            480,
+            289
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(11)12 12） om (答案不唯一)(13)(4,+0) 北京高考 (14)x=-2 2(15)①②",
+        "bbox": [
+            105,
+            303,
+            586,
+            393
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "三、解答题 (共6小题，共85分）",
+        "text_level": 1,
+        "bbox": [
+            63,
+            403,
+            364,
+            426
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(16)(共13分）",
+        "bbox": [
+            72,
+            442,
+            228,
+            463
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "解：（I）由题设2asin $2 a s i n \\frac { \\pi } { 6 } \\cos \\frac { \\pi } { 6 } - 2 \\cos ^ { 2 } \\frac { \\pi } { 6 } = 0$ ,解得 $\\pmb { a } = \\sqrt { 3 }$ .月 $\\begin{array} { l } { \\displaystyle \\mathcal { F } \\mathscr { L } f ( x ) = 2 \\sqrt 3 \\sin x \\cos x - 2 \\cos ^ { 2 } x } \\\\ { \\displaystyle } \\\\ { \\qquad = \\sqrt 3 \\sin 2 x - \\cos 2 x - 1 } \\\\ { \\qquad = 2 \\sin ( 2 x - \\frac \\pi 6 ) - 1 . } \\end{array}$ 北京高老www.gaokz·5分……6分所以 $f ( x )$ 的最小正周期为π： ……·7分",
+        "bbox": [
+            58,
+            484,
+            840,
+            729
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）因为 $0 \\leqslant x \\leqslant \\frac { \\pi } { 2 }$ ,高所以 元 5元0",
+        "bbox": [
+            99,
+            742,
+            359,
+            828
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "……9分",
+        "bbox": [
+            741,
+            794,
+            840,
+            815
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "所以 2≤sin(x)<1，-2≤2sin2x-)-1≤1.",
+        "bbox": [
+            139,
+            838,
+            660,
+            877
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "2024.1 ",
+        "bbox": [
+            818,
+            87,
+            882,
+            108
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "北京市西城区2023—2024学年度第一学期期末试卷 高三数学答案及评分参考 第1页（共6页）",
+        "bbox": [
+            68,
+            964,
+            863,
+            985
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            85,
+            940,
+            929,
+            959
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "北京市西城区20232024学年度第一学期期末试卷",
+        "bbox": [
+            112,
+            24,
+            813,
+            56
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\equiv 2 x - \\frac { \\pi } { 6 } = \\frac { \\pi } { 2 }$ 即 $x = \\frac { \\pi } { 3 }$ 时，f(x)取得最大值1：$\\equiv 2 x - \\frac { \\pi } { 6 } = - \\frac { \\pi } { 6 }$ 即 $\\pmb { x } = 0$ 时, $f ( x )$ 取得最小值-2。由题设m≤-2，且M≥1.所以m的最大值是-2：M的最小值是1.",
+        "bbox": [
+            149,
+            8,
+            547,
+            190
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "……分",
+        "bbox": [
+            682,
+            83,
+            781,
+            104
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "3分 (17)(共13分) ",
+        "bbox": [
+            684,
+            171,
+            786,
+            190
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            77,
+            248,
+            210,
+            270
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "：（1）记“这2人都最喜爱使用跑步软件 为事件A，则P(A)= 80200 80 20",
+        "bbox": [
+            70,
+            285,
+            551,
+            371
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "…分",
+        "bbox": [
+            690,
+            340,
+            783,
+            360
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "1)因为抽取的8人中最喜受跑步软件二的人数为 $8 \\times \\frac { 2 0 } { 8 0 } = 2$ ",
+        "bbox": [
+            110,
+            393,
+            611,
+            434
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "……5分",
+        "bbox": [
+            695,
+            463,
+            788,
+            482
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e737cfd0fee061418bf3fa201a16c1201fb14e3d7d2917ef4daa0b1145326ab6.jpg",
+        "text": "$$\nP ( X = 0 ) = \\frac { C _ { 6 } ^ { 3 } } { C _ { 8 } ^ { 3 } } = \\frac { 5 } { 1 4 } , \\qquad P ( X = 1 ) = \\frac { C _ { 2 } ^ { 1 } C _ { 6 } ^ { 2 } } { C _ { 8 } ^ { 3 } } = \\frac { 1 5 } { 2 8 } , \\qquad P ( X = 2 ) = \\frac { C _ { 2 } ^ { 2 } C _ { 6 } ^ { 1 } } { C _ { 8 } ^ { 3 } } = \\frac { 3 } { 2 8 } .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            154,
+            502,
+            763,
+            552
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "分",
+        "bbox": [
+            700,
+            572,
+            793,
+            590
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "所以 $\\pmb { \\chi }$ 的分布列为",
+        "bbox": [
+            152,
+            609,
+            305,
+            630
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/5a6c817ca46f487e1bbcd75644f4c96a38877facc09d247b4a724bfa919a1793.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td></tr><tr><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>$\\frac{}$</td><td rowspan=1 colspan=1>$28frac$</td><td rowspan=1 colspan=1>328</td></tr></table>",
+        "bbox": [
+            183,
+            635,
+            561,
+            709
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "故X的数学期望EX = 0× m 28 \\$\\=\\.\\$ 4 ",
+        "bbox": [
+            154,
+            711,
+            559,
+            751
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "……10分",
+        "bbox": [
+            709,
+            718,
+            808,
+            737
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            112,
+            765,
+            253,
+            788
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "…3分",
+        "bbox": [
+            709,
+            762,
+            810,
+            782
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信： 京考点通（微信号中获取更务试题资料及排名分析信息。202320241",
+        "bbox": [
+            102,
+            940,
+            931,
+            970
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(18)（共14分）",
+        "text_level": 1,
+        "bbox": [
+            48,
+            13,
+            205,
+            35
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "解：（1）因为 ${ P D } = A D$ ，E为PA中点，所以 $D E \\bot P A$ ……1分又因为平面PAB⊥平面PAD，平面PAB∩平面 $P A D = P A$ ,且DEC平面PAB.所以DE⊥平面PAB. ……2分所以DE⊥AB. ……3分因为PD⊥平面ABCD，所以AB⊥平面PAD 所以PD⊥AB. 考在线 4分(1）因为AB⊥平面PAD，ABⅡICD，所以CD⊥平面PAD.PD⊥平面ABCD，所以DA，DC，DP两两相互垂直. ……5分如图建立空间直角坐标系D-xyz， …6分则 D(0,0,0)，A(2,0,0)，B(2,2,0)，C(0,2,0)，P(0,0,2)，E(1,0,1).所以CB=(2,0,0)，CP=(0,−2,2)，DE=(1,0,1).设平面 PBC 的法向量为 $\\pmb { m } = ( x , y , z )$ ，则 $\\left\\{ { \\begin{array} { l } { m \\cdot { \\overrightarrow { C B } } = 0 , } \\\\ { m \\cdot { \\overrightarrow { C P } } = 0 . } \\end{array} } \\right.$ 即{2x=0,-2y令y=1，则z=1.于是m=(0,1,1). 北京高老布设直线DE与平面PBC所成角为α，则www.gac$\\sin \\alpha = | \\cos \\langle m , \\overrightarrow { D E } \\rangle | = \\frac { | m \\cdot \\overrightarrow { D E } | } { | m | | \\overrightarrow { D E } | } = \\frac { 1 } { 2 } \\cdot$ ……10分所以直线 $\\pmb { D } \\pmb { E }$ 与平面PBC所成角的大小为 $3 0 ^ { \\circ }$ ……1分",
+        "bbox": [
+            40,
+            47,
+            507,
+            337
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/07a86f3b783d0e6da754670004c52c1d40c77becdda28c1407941c4301d16cb3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            526,
+            66,
+            895,
+            325
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            97,
+            343,
+            857,
+            699
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            746,
+            684,
+            858,
+            704
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(Ⅲ) 因为EP=(−1,0,1),在线所以点E到平面PBC的距离为d=1m·EP_ 13分因为CBCA所以四面体 PEBC的体积为 $V = \\frac { 1 } { 3 } S _ { \\Delta P B C } \\cdot d = \\frac { 1 } { 3 } \\cdot \\frac { 1 } { 2 } \\cdot C B \\cdot C P \\cdot d = \\frac { 2 } { 3 } .$ - …14分",
+        "bbox": [
+            107,
+            702,
+            865,
+            895
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            97,
+            940,
+            926,
+            959
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "北京市西城区2023—2024学年度第一学期期末试卷 高三数学答案及评分参考第3页（共6页）",
+        "bbox": [
+            90,
+            964,
+            863,
+            984
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(19)（共15分）",
+        "bbox": [
+            50,
+            21,
+            226,
+            45
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "3分",
+        "bbox": [
+            815,
+            95,
+            934,
+            118
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "解：（I）由题设， $\\left\\{ \\begin{array} { l l } { \\displaystyle \\frac { c } { a } = \\frac { \\sqrt { 3 } } { 2 } , } \\\\ { a ^ { 2 } + b ^ { 2 } = c ^ { 2 } , } \\\\ { \\displaystyle \\frac { 4 } { a ^ { 2 } } + \\frac { 1 } { b ^ { 2 } } = 1 , } \\end{array} \\right.$ i(id:) (id解得 $\\pmb { a } ^ { 2 } =$ 8, $b ^ { 2 } = 2$ 所以椭圆 $\\pmb { \\cal E }$ 的方程为 $\\frac { x ^ { 2 } } { 8 } + \\frac { y ^ { 2 } } { 2 } = 1$ ",
+        "bbox": [
+            30,
+            57,
+            487,
+            297
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "…4分….5分…6分…8分",
+        "bbox": [
+            815,
+            196,
+            936,
+            220
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            815,
+            250,
+            934,
+            274
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            815,
+            352,
+            932,
+            376
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            815,
+            441,
+            932,
+            465
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "9分",
+        "bbox": [
+            816,
+            509,
+            934,
+            531
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "10分",
+        "bbox": [
+            820,
+            574,
+            947,
+            598
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "m( $\\mathbb { I }$ ）若直线AB与 $_ { y }$ 轴重合，则点 $M$ 与原点重合，符合题意，此时直线 $\\pmb { A } \\pmb { B }$ 的方程为 $\\scriptstyle x = 0$ .若直线AB与y轴不重合，设其方程为 $y = k x + 1$ .由 $\\left\\{ \\begin{array} { l l } { \\displaystyle { y = k x + 1 } , } \\\\ { \\displaystyle { x ^ { 2 } + 4 y ^ { 2 } = 8 } } \\end{array} \\right. \\overset { \\not { q } \\in } ( 4 k ^ { 2 } + 1 ) x ^ { 2 } + 8 k x - 4 = 0 \\ : .$ (id:)设 $A ( x _ { 1 } , y _ { 1 } ) , B ( x _ { 2 } , y _ { 2 } )$ ，则 $x _ { 1 } + x _ { 2 } = \\frac { - 8 k } { 4 k ^ { 2 } + 1 }$ -$x _ { M } = \\frac { x _ { 1 } + x _ { 2 } } { 2 } = \\frac { - 4 k } { 4 k ^ { 2 } + 1 } , y _ { M } = k x _ { M } + 1 = \\frac { 1 } { 4 k ^ { 2 } + 1 } .$ 北京京www.c因为 $\\pmb { M }$ 是 $_ { C D }$ 的中点，$x _ { D } = 2 x _ { M } - x _ { C } = \\frac { - 8 k } { 4 k ^ { 2 } + 1 } - 2 , y _ { D } = 2 y _ { M } - y _ { C } = \\frac { 2 } { 4 k ^ { 2 } + 1 } - 1 .$ 因为 $x _ { D } ^ { 2 } + 4 y _ { D } ^ { 2 } = 8$ ,m0所以 $( \\frac { - 8 k } { 4 k ^ { 2 } + 1 } - 2 ) ^ { 2 } + 4 ( \\frac { 2 } { 4 k ^ { 2 } + 1 } - 1 ) ^ { 2 } - 8 = 0 .$ (id:)vw.ga整理得 $4 k ^ { 3 } + k = 0$ .军得 $k = 0$ .",
+        "bbox": [
+            78,
+            306,
+            759,
+            912
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "…1分…12分…13分…14分",
+        "bbox": [
+            818,
+            671,
+            947,
+            694
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            818,
+            714,
+            946,
+            738
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            818,
+            824,
+            946,
+            847
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            818,
+            863,
+            944,
+            887
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "但此时直线AB经过点 $^ c$ ，不符合题意，舍去.",
+        "bbox": [
+            136,
+            905,
+            616,
+            932
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "关综上京高置线线的程 $\\scriptstyle x = 0$ （微信号：bjgkzx），获取更多试题资料及排名分析信5分",
+        "bbox": [
+            131,
+            940,
+            944,
+            974
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "(20) (共15分) ",
+        "text_level": 1,
+        "bbox": [
+            85,
+            14,
+            253,
+            35
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "……分分",
+        "bbox": [
+            789,
+            37,
+            897,
+            60
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            789,
+            87,
+            895,
+            107
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "解：（(1）当a=1时，f(x)=，所以(x)=(x-) 所以 $f ( 1 ) = e$ , $f ^ { \\prime } ( 1 ) = 0$ . 所以曲线y=f(x)在点(1，f(1)处的切线方程为y-e=0 ",
+        "bbox": [
+            75,
+            43,
+            707,
+            165
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "…6分",
+        "bbox": [
+            789,
+            177,
+            895,
+            197
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "$f ( x )$ 的定义域为 $( - \\infty , 0 ) \\cup ( 0 , + \\infty )$ , $f ^ { \\prime } ( x ) = { \\frac { ( a x - 1 ) e ^ { a x } } { x ^ { 2 } } }$ 令 $f ^ { \\prime } ( x ) = 0$ ，得 $x = \\frac { 1 } { a }$ .  \n$f ^ { \\prime } ( x )$ 与 $f ( x )$ 的情况如下",
+        "bbox": [
+            134,
+            173,
+            705,
+            296
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/69f600e4ba7c87072cee2a788eb655e674d95559ad7b249b03fe143cd63781ea.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>cO</td><td rowspan=1 colspan=1>(0, )a</td><td rowspan=1 colspan=1>1a</td><td rowspan=1 colspan=1>$(\\+∞)$a</td></tr><tr><td rowspan=1 colspan=1>f(x))</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>-</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1>y(x)</td><td rowspan=1 colspan=1>√</td><td rowspan=1 colspan=1>√</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>1</td></tr></table>",
+        "bbox": [
+            245,
+            309,
+            796,
+            410
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "所以 $f ( x )$ 的单调递增区间为 $( \\frac { 1 } { a } , + \\infty )$ ；单调递减区间为 $( - \\infty , 0 )$ 和 $( 0 , \\frac { 1 } { a } )$ ",
+        "bbox": [
+            198,
+            412,
+            855,
+            448
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "…10分",
+        "bbox": [
+            789,
+            452,
+            904,
+            473
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(m)当x<x且xx>0时，f(x)-(x)<-x，证明如下：令g(x)=f(x)−—，则g(x)=(αx−1)eα+1. 北京高考在线设 $h ( x ) = ( \\alpha x - 1 ) \\mathrm { e } ^ { \\alpha } + 1$ ，则 $h ^ { \\prime } ( x ) = a ^ { 2 } x \\mathbf { e } ^ { \\alpha \\mathbf { r } }$ .gaww.所以当 $\\pmb { x } \\in ( - \\infty , 0 )$ 时， $h ^ { \\prime } ( x ) < 0$ ：当 $x \\in ( 0 , + \\infty )$ 时， h^(x)>0.所以 $h ( x )$ 在 $( - \\infty , 0 )$ 上单调递减，在 $( 0 , + \\infty )$ 上单调递增.从而 $h ( x ) > h ( 0 ) = 0$ ，即 $g ^ { \\prime } ( x ) > 0$ .m所以 $g ( x )$ 的单调递增区间为 $( - \\infty , 0 )$ 和(0,+∞). 14分当 wwtlao g(x)<g(x₂)，即f(x)-f(x)<⊥-⊥； \\$x₁ x_}\\$当 $x _ { 1 } < x _ { 2 } < 0$ 时， $g ( x _ { 1 } ) < g ( x _ { 2 } )$ ，即f(x)-f(x)<=-⊥\\$\\$xx_}\\$综上，当x₁<x且xx₂>0时，\\$f(x)-f(x)<⊥-⊥. ……15分",
+        "bbox": [
+            119,
+            488,
+            909,
+            922
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "北京市西城区2023—2024学年度第一学期期末试卷高三数学符案及评分 $_ { \\stackrel { \\triangledown } { \\boldsymbol { v } } } { \\boldsymbol { v } } _ { \\boldsymbol { j } }$ $\\mathfrak { A }$ 5页（共6页）",
+        "bbox": [
+            119,
+            961,
+            904,
+            980
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号：bjgkzx），获取更多试题资料及排名分析信息",
+        "bbox": [
+            114,
+            940,
+            910,
+            960
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "(21) (共15分) ",
+        "bbox": [
+            45,
+            13,
+            210,
+            35
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "…4分",
+        "bbox": [
+            732,
+            49,
+            835,
+            70
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "解：(1)A:(,2)(2,3)(，1)，或A:(1,3)，(3,2)，(2，1).(11)因为(p,q)和 $( q , p )$ 不同时出现在A中，故 $m \\leqslant C _ { 6 } ^ { 2 } = 1 5$ ，所以1,2,3,4,5,每个数至多出现5次.又因为 $x _ { i  1 } = y _ { i } ( i = 1 , 2 , \\cdots , m - 1 )$ ,所以只有 $\\pmb { x } _ { 1 } , \\pmb { y } _ { \\ast }$ 对应的数可以出现5次，故 $m \\in { \\frac { 1 } { 2 } } \\times ( 4 \\times 4 + 2 \\times 5 ) = 1 3 .$ (id",
+        "bbox": [
+            43,
+            51,
+            626,
+            262
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "……9分",
+        "bbox": [
+            737,
+            228,
+            838,
+            246
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(Ⅲ)当 $N$ 为奇数时，先证明 $T ( N + 2 ) = T ( N ) + 2 N + 1$ .因为 $( p , q )$ 和 $( q , p )$ 不同时出现在A中，所以 $T ( N ) \\leqslant C _ { N } ^ { 2 } = \\frac { 1 } { 2 } N ( N - 1 ) .$ 当 $N = 3$ 时，构造A:(1,2),(2,3),(3,1)恰有 $\\mathbf { C } _ { 3 } ^ { 2 }$ 项，且首项的第1个分量与末项的第2分量都为1.对奇数N，如果可以构造一个恰有 $\\mathbf { C } _ { \\mathrm { { y } } } ^ { 2 }$ 项的序列 $\\pmb { A }$ ，且首项的第1个分量与末项的第2个分量都为1，那么对奇数 $N + 2$ 而言，可按如下方式构造满足条件的序列 $\\pmb { A } ^ { \\prime }$ :首先，对于如下 $2 N + 1$ 个数对集合：",
+        "bbox": [
+            99,
+            266,
+            887,
+            493
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8902a5e28d78d57b5912702b8960ef5a9d093fb7546c2bf828850b67309450b5.jpg",
+        "text": "$$\n\\{ ( 1 , N + 1 ) , ( N + 1 , 1 ) \\} , \\{ ( 1 , N + 2 ) , ( N + 2 , 1 ) \\} ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            278,
+            496,
+            653,
+            517
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f0438df7690c763419ddf21d2130cd93c3b2c8a60e7cb9d33c97327c78acb35f.jpg",
+        "text": "$$\n\\{ ( 2 , N + 1 ) , ( N + 1 , 2 ) \\} , \\{ ( 2 , N + 2 ) , ( N + 2 , 2 ) \\} ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            272,
+            519,
+            665,
+            541
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9f2467d3a09f712e71ef80a760fba66eafd8601508353178d1d92c01e1a1dedd.jpg",
+        "text": "$$\n\\{ ( N , N + 1 ) , ( N + 1 , N ) \\} , \\{ ( N , N + 2 ) , ( N + 2 , N ) \\} ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            258,
+            565,
+            678,
+            586
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/889b184e3aa9b4e54ddaaaae15e4b12d0aa173e61eb0658d3338a0e0c124105b.jpg",
+        "text": "$$\n\\{ ( N + 1 , N + 2 ) , ( N + 2 , N + 1 ) \\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            344,
+            588,
+            593,
+            611
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "每个集合中都至多有一个数对出现在序列 $\\pmb { A } ^ { \\prime }$ 中，所以 $T ( N + 2 ) \\leqslant T ( N ) + 2 N + 1$ .其次，对每个不大于 $N$ 的偶数ie $\\equiv \\{ 2 , 4 , \\cdots , N - 1 \\}$ 将如下4个数对并为一组：",
+        "bbox": [
+            159,
+            611,
+            877,
+            656
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9b34a92e80ae03b189f3dabb7d7d8df86cc7682fa43125018924d123a399e9ba.jpg",
+        "text": "$$\n( N + 1 , i ) , ( i , N + 2 ) , ( N + 2 , i + 1 ) , ( i + 1 , N + 1 )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            282,
+            659,
+            653,
+            681
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "共得到 $\\frac { N - 1 } { 2 }$ $\\frac { N - 1 } { 2 }$ 组数对以 人及 $( 1 , N + 1 ) , ( N + 1 , N + 2 ) , ( N + 2 , 1 )$ 按如下方式补充到A的后面，即： $A , ( 1 , N + 1 ) , ( N + 1 , 2 ) , ( 2 , N + 2 ) , ( N + 2 , 3 ) , ( 3 , N + 1 ) , \\cdots ,$ ,$( N + 1 , N - 1 ) , ( N - 1 , N + 2 ) , ( N + 2 , N ) , ( N , N + 1 ) , ( N + 1 , N + 2 ) , ( N + 2 , 1 )$ 此时恰有 $T ( \\boldsymbol { N } ) + 2 \\boldsymbol { N } + 1$ 项，所以 $\\begin{array} { r } { T ( N + 2 ) = T ( N ) + 2 N + 1 } \\end{array}$ .",
+        "bbox": [
+            159,
+            687,
+            884,
+            803
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "综上，当 $\\pmb { N }$ 为奇数时，",
+        "bbox": [
+            159,
+            808,
+            368,
+            829
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/494eb027b96136d6387adabc0bd15d3952abf615d8e040fa74b36e76b564d213.jpg",
+        "text": "$$\n{ \\begin{array} { r l r } & { T ( N ) = \\overline { { ( T ( N ) - T ( N - 2 ) ) + ( T ( N - 2 ) - T ( N - 4 ) ) + \\cdots + ( T ( 5 ) - T ( 3 ) ) + T ( 3 ) } } } & \\\\ & { \\quad \\quad = [ 2 ( N - 2 ) + 1 ] + [ 2 ( N - 4 ) + 1 ] + \\cdots + ( 2 \\times 3 + 1 ) + 3 } & \\\\ & { \\quad \\quad = { \\cfrac { 1 } { 2 } } N ( N - 1 ) \\ . } & { \\cfrac { 1 } { \\cdots \\cdots \\cdots } } \\end{array} }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            152,
+            824,
+            831,
+            932
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "·15分",
+        "bbox": [
+            774,
+            888,
+            887,
+            907
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "化京市西城区2023—2024学年度第一学期期末试卷高三数学答案及评分参考第6页（共6页）",
+        "bbox": [
+            95,
+            967,
+            889,
+            990
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息",
+        "bbox": [
+            95,
+            940,
+            934,
+            960
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "北京高一高二高三期末试题下载",
+        "text_level": 1,
+        "bbox": [
+            258,
+            89,
+            739,
+            117
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "京考一点通团队整理了【2024年1月北京各区各年级期末试题&答案汇总】专题，及时更新最新试题及答案。",
+        "bbox": [
+            146,
+            147,
+            852,
+            209
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "通过【京考一点通】公众号，对话框回复【期末】或者点击公众号底部栏目<试题专区>，进入各年级汇总专题，查看并下载电子版试题及答案！",
+        "bbox": [
+            146,
+            240,
+            853,
+            338
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/afd2ca1b03eedfa6e01eaa36a9b40895462afacc1e77b02fc310c85e065ccba1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            443,
+            386,
+            515,
+            429
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "微信搜一搜",
+        "text_level": 1,
+        "bbox": [
+            526,
+            390,
+            773,
+            426
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "京考一点通",
+        "text_level": 1,
+        "bbox": [
+            512,
+            454,
+            677,
+            481
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "< 京考一点通“北A计划”启动2024第七期全国海选！初二到高二可报名 报名2024，心想事必成！Flag留言中奖名单出炉，看看都是谁星期五1432  \n高三试题  \n高二试题 格考加油  \n高一试题  \n外省联考试题024北京第一次合格考开考，这个周末..  \n进群学习交流  \n=试题专区 $\\equiv$ 2024高考 =福利领取",
+        "bbox": [
+            277,
+            536,
+            726,
+            912
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            231,
+            385,
+            374,
+            487
+        ],
+        "page_idx": 10
+    }
+]
