@@ -1,0 +1,276 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "脱落酸（ABA）有“逆境激素”之称，在植物对抗干旱等不利环境因素时起重要作用。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "角膜环状皮样瘤（RDC）会影响患者视力甚至导致失明。图1为调查的某RDC 家系图。\n\n![](images/29a76ad6344e349ad10cb5b2425b851b31edaf15ed74875648898e4a1d85d29a.jpg)\n图1"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "咪唑喹啉衍生物（BEZ）和长春花碱（VLB）用于治疗卵巢癌、肝癌等癌症，为研究二者对肾癌的治疗效果，研究人员进行了系列实验。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "水是生命之源，下列有关水的叙述不正确 ．．．的是",
+   "choices": [
+    "A．水进出细胞需要消耗细胞代谢产生的 ATP",
+    "B．真核细胞光合作用水的光解发生在类囊体膜上",
+    "C．水既是有氧呼吸的原料，也是有氧呼吸的产物",
+    "D．抗利尿激素能促进肾小管和集合管对水的重吸收"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "真核细胞部分蛋白质需在内质网中进行加工。研究发现，错误折叠的蛋白质会通过与内质网中的伴侣蛋白结合而被“扣留”在内质网中，直到正确折叠（如图所示）。下列叙述不正确 ．．．的是\n\n![](images/10db93b9aca14587bd9e569e488e7043d2285c4fd7f590ed5f752232f2a582e5.jpg)",
+   "choices": [
+    "A．错误折叠的蛋白作为信号调控伴侣蛋白基因表达",
+    "B．转录因子和伴侣蛋白 mRNA 通过核孔进出细胞核",
+    "C．伴侣蛋白能使错误折叠的蛋白空间结构发生改变",
+    "D．蛋白质 A 和伴侣蛋白由细胞核中同一基因编码"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于细胞增殖、分化等生命进程的说法，不正确的是",
+   "choices": [
+    "A．有丝分裂可保证遗传信息在亲子代细胞中的一致性",
+    "B．有丝分裂过程主要通过基因重组产生可遗传的变异",
+    "C．减数分裂过程会发生同源染色体分离和姐妹染色单体分离",
+    "D．神经干细胞与其分化产生的神经胶质细胞 mRNA 存在差异"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "农作物的籽粒成熟后大部分掉落的特性称为落粒性，落粒性给水稻收获带来较大的困难。科研人员做了如图所示杂交实验，下列说法不正确 ．．．的是",
+   "choices": [
+    "A．控制落粒性的两对基因位于非同源染色体上 P落粒 × 不落粒",
+    "B．杂合不落粒水稻自交后代不发生性状分离落粒",
+    "C． $\\mathrm { F } _ { 2 }$ 代中纯合不落粒水稻植株的比例为7/16 $\\mathsf { F } _ { 2 }$ 落粒 不落粒",
+    "D．野生稻多表现落粒，利于水稻种群的繁衍 9"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "酵母菌细胞壁的主要成分是几丁质。酿酒酵母产酒精能力强，但没有合成淀粉酶的能力。糖化酵母能合成淀粉酶，但酒精发酵能力弱。科研人员通过两种途径改良酵母菌种，实现以淀粉为底物高效生产酒精的目的。下列叙述正确的是\n\n![](images/841f9213b5cdfd9a5035997994fd74f79aa0adfca7c5167942850f3b25d7c3da.jpg)",
+   "choices": [
+    "A．途径 I需用纤维素酶处理酵母菌，再利用PEG 诱导融合",
+    "B．途径 II需要以淀粉酶基因作为目的基因构建表达载体",
+    "C．途径 I和途径 II最终获得的目的酵母菌染色体数目相同",
+    "D．以淀粉转化为还原糖的效率作为最终鉴定目的菌的指标"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）ABA对植物的生命活动起 作用，其合成经过细胞内复杂的生物化学反应过程，需要 NCED1\\~NCED5等酶的 _作用。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "调节 催化",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）研究人员对水稻进行干旱胁迫 4h 及复水 4h 处理，测定叶片中 ABA 含量及相关基因的 mRNA含量，结果如图 1。\n\n![](images/fd28b7ebce458c6b417a3b65d20c1aa865f6e034462897fdfe944ab4cb824e0d.jpg)\n\n$\\textcircled{1}$ 由图 1 中甲图可知，干旱胁迫下，叶片 ABA 含量 _，诱导叶片气孔_，减少水分散失。\n\n$\\textcircled{2}$ NCED1\\~NCED5 基因的表达具有组织特异性，如 NCED4 基因主要在根中表达。仅根据图 1的结果，能否确认 NCED4基因不是干旱胁迫的响应基因。请做出判断并说明理由： 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\cdot$ 增加 关闭\n\n$\\textcircled{2} 2$ 不能 NCED4 基因主要在根部表达，检测的是叶片 mRNA 含量",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）研究人员将 NCED3 基因作为目的集因，正向连接构建表达载体导入水稻细胞，获得转基因幼苗Ⅰ，反向连接构建表达载体（转录 NCED3基因的非模板链），获得转基因水稻幼苗Ⅱ。将两种幼苗与野生型水稻幼苗一起培养，干旱胁迫处理 15 天后，检测植株相关生长指标及体内ABA含量，部分结果如下表和图2。\n\n<table><tr><td rowspan=1 colspan=1>水稻+幼苗</td><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>每株地上部分+干重（g）</td><td rowspan=1 colspan=1>每株根+干重（g）</td></tr><tr><td rowspan=2 colspan=1>野生型</td><td rowspan=1 colspan=1>正常灌溉</td><td rowspan=1 colspan=1>0.50.</td><td rowspan=1 colspan=1>0.12</td></tr><tr><td rowspan=1 colspan=1>干旱胁迫</td><td rowspan=1 colspan=1>0.41</td><td rowspan=1 colspan=1>0.2</td></tr></table>\n\n![](images/e0ef718dcc34440aa9e371aa90f06034efbc6a833857e66c4c2fd99c5fdc3179.jpg)\n图2\n\n$\\textcircled{1}$ 据表中结果阐述干旱胁迫下野生型植株形态改变的生物学意义： C$\\textcircled{2}$ 图 2中 1、2、3组 ABA含量无明显差异的原因是 o$\\textcircled{3}$ 综合上述研究，分析第 6 组植株 ABA 含量低于第 4 组的原因是________ 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\cdot$ 地上部分生长缓慢可减少蒸腾作用，并将有机物更多的分配到地下部分；地下部分生长快有利于水分吸收\n\n$\\cdot$ 干旱是促进 NCED3 基因表达的信号\n\n$\\cdot$ 反向连接载体的导入干扰了NCED3 基因的表达，NCED3 的合成减少",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（4）干旱胁迫下，野生型植株和 NCED3 基因敲除突变体中 NGA1 蛋白含量均增加。研究人员推测 NGA1蛋白是干旱环境促进 NCED3基因表达的调控因子。检测植株的 NCED3基因表达量，结果为实验组低于对照组，初步支持上述推测。若要进一步验证推测，应选择的实验材料、实验组处理及预期结果包括 （填选项前的符号）。",
+   "choices": [
+    "a．NGA1基因敲除突变体",
+    "c．导入含 NGA1突变基因的表达载体",
+    "e．导入空载体",
+    "g．模拟干旱环境",
+    "i．NCED3-mRNA 含量低于对照组",
+    "b．NCED3基因敲除突变体",
+    "d．导入含 NGA1基因的表达载体",
+    "f．正常供水环境",
+    "h．NCED3-mRNA 含量高于对照组"
+   ],
+   "passage": "p1",
+   "answer": "NGA1 基因敲除突变体和野生型植株 adgh",
+   "score": null,
+   "q_points": 17,
+   "figure": false
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）此家系代代都有患者，初步判断 RDC 为 性遗传病。请说明致病基因不可能位于 X 染色体上的理由： 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "显 I-1患病，其女儿 II-11和 II-12不患病（只要亲子关系和逻辑成立即给分）。",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究发现 RDC患者的P蛋白仅中部的第62位氨基酸由精氨酸变为组氨酸，据此推测患者 P 基因由于碱基对 _而发生突变。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "替换",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）Cyclin D1 是细胞周期调控基因，P蛋白能结合Cyclin D1 基因的启动子，调控其转录。\n\n为研究突变型 P 蛋白是否还有结合 Cyclin D1 基因启动子的功能，设计了3种 DNA探针：能结合 P 蛋白的放射性标记探针（A）、能结合 P蛋白的未标记探针（B）、未标记的无关探针（C）,按图 2 的步骤进行实验，结果如图 3。\n\n![](images/5f741705c7124602c95016371566ce2f0e16eefb8ba8f2f9cf1f29369f8733e6.jpg)\n图2\n\n![](images/ea4767beadd63b0e028067312ca96da2fa38212926cf08bc36e7c8de8579f3a3.jpg)\n图3\n\n请将图 2 使用探针的情况填入下表 i、ⅱ、ⅲ处（填“不加”或“A”或“B”或“C“），完成实验方案。\n\n<table><tr><td rowspan=2 colspan=1>步骤分组</td><td rowspan=1 colspan=3>野生型P蛋白</td><td rowspan=1 colspan=3>突变型P 蛋白</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td></tr><tr><td rowspan=1 colspan=1>步骤1</td><td rowspan=1 colspan=1>不加</td><td rowspan=1 colspan=1>i</td><td rowspan=1 colspan=1>ii</td><td rowspan=1 colspan=1>不加</td><td rowspan=1 colspan=1>同i</td><td rowspan=1 colspan=1>同ii</td></tr><tr><td rowspan=1 colspan=1>步骤2</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>iii</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>同iii</td></tr></table>\n\n图 3 结果说明突变型 P蛋白仍能结合 Cyclin D1 基因启动子，判断的依据是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "i-C，ii-B，iii-A 1、4 组均出现杂交带且位置相似，3、6 组未出现杂交带（多答 2、5 组给分）",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）P 基因在HeLa细胞（宫颈癌细胞）中不表达。利用基因工程技术构建稳定表达野生型P 基因的HeLa细胞系（甲）和稳定表达突变型P基因的 HeLa 细胞系（乙），培养一段时间后，检测各组细胞 Cyclin D1 基因表达水平，结果如图4。实验结果说明。\n\n![](images/12247f581dc67e59b80462417ed0826830b96ae23c26ed59c33cfe05d067a7b9.jpg)\n图4",
+   "choices": [],
+   "passage": "p2",
+   "answer": "突变 P 蛋白激活Cyclin D1基因表达的能力远低于野生型 P蛋白。",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "30.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）综合以上研究，从分子水平解释杂合子患病的原因 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "突变型P 蛋白与野生型P 蛋白均能结合Cyclin D1基因启动子，但突变P 蛋白激活 Cyclin D1基因表达的能力降低，进而改变细胞周期，使个体角膜出现病变。（突变P蛋白激活 Cyclin D1基因表达的能力降低，突变型P蛋白与野生型P 蛋白竞争结合 Cyclin D1基因启动子，干扰野生型 P蛋白发挥作用，使个体角膜出现病变。）",
+   "score": null,
+   "q_points": 17,
+   "figure": true
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）体外培养癌细胞：培养液中补充动物血清利于更好地模拟 的成分。将肾肿瘤组织用 处理后，制成细胞悬浮液。将装有细胞悬浮液的培养瓶置于中培养。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "内环境 胰蛋白酶 $\\angle 2 ^ { \\circ }$ 恒温培养箱",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）探究 BEZ和 VLB单独及联合使用对肾癌细胞凋亡的影响，结果如图 1所示。\n\n![](images/5a55c17d424af5b75c0c2f3141c2e887bcf21086d1a4df13eb5246b102606bda.jpg)\n\n该实验的自变量是 _，实验结果表明 O",
+   "choices": [],
+   "passage": "p3",
+   "answer": "BEZ的浓度、VLB的浓度及不同浓度的组合\n单独使用 BEZ 和 VLB 对癌细胞凋亡无明显影响，二者联合使用促进癌细胞凋亡，且\n与浓度呈正相关",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）Caspase-3 是细胞内促凋亡蛋白，Mcl-1 是 Caspase-3 基因表达的调控因子。为研究 BEZ 和 VLB 治疗肾癌的机制，研究人员对各组细胞进行实验处理 24 小时后，检测Mcl-1 的 mRNA 和蛋白质含量，结果如图 2。\n\n![](images/6f4eb92a045e80288cf9102b803ed7dfd4c0180d66bea8afc98e76c26edc97f2.jpg)\n图2\n\n$\\textcircled{1}$ 图 2 中左图与右图 GAPDH 内参的化学成分_____（填“相同”或“不同”）。据图 2 推测BEZ 和 VLB 通过_ _影响Mcl-1蛋白含量。\n\n$\\textcircled{2}$ 综合图 1、图 2结果，在下列箭头上标明“ $+$ ”或“-”（分别表示“促进”和“抑制”），图示药物发挥作用的机理。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\cdot$ 不同 抑制 Mcl-1蛋白质的合成（翻译）或促进 Mcl-1蛋白质降解$\\textcircled{2}$ BEZ 和 VLB (−)→ Mcl-1 蛋白 $\\cdot$ Caspase− 3 (+)→ 细胞凋亡 $\\xrightarrow { ( - ) }$ 肾肿瘤体积",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）请结合上述研究，为治疗肾癌提出合理建议： __________ 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "VLB和 BEZ联合用药、设法降低 Mcl-1蛋白量、增加 Caspase-3含量或功能（合理给分）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  }
+ ]
+}

@@ -1,0 +1,2159 @@
+[
+    {
+        "type": "text",
+        "text": "西城区高三统一测试试卷",
+        "text_level": 1,
+        "bbox": [
+            289,
+            105,
+            705,
+            131
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "生物",
+        "text_level": 1,
+        "bbox": [
+            452,
+            141,
+            566,
+            174
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共10页，100分。考试时长90分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一非交回。",
+        "bbox": [
+            163,
+            206,
+            833,
+            247
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            448,
+            256,
+            546,
+            280
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共15题，每题2分，共30分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            163,
+            293,
+            835,
+            328
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.哺乳动物的血红蛋白含4条肽链，由574个氨基酸组成。 $\\beta$ 链上谷氨酸被缴氮酸取代会使人忠镰状细胞贫血（SCA）。下列叙述错误的是",
+        "bbox": [
+            166,
+            331,
+            836,
+            374
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A一个血红蛋白含有574个肽键B.氮基酸的分子结构通式为H₂N-C-COOHC.氨基酸替换使蛋白空间结构改变D.SCA忠者血红蛋白携氧功能异常：",
+        "bbox": [
+            183,
+            377,
+            517,
+            509
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.下图是某种植物细胞的电镜照片，1\\~4均为细胞结构，对其描述错误的是",
+        "bbox": [
+            156,
+            514,
+            747,
+            534
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/80c436c07422b89cf63af2c74c8aa6a356f1b0b86616fd576002c17fecbfe60e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            247,
+            542,
+            642,
+            697
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.磷脂双分子层构成1的基本支架B、2是该细胞产生ATP的主要场所C.3中有由DNA和蛋白质组成的染色质D.4中基粒和类囊体扩大了受光面积",
+        "bbox": [
+            181,
+            699,
+            505,
+            793
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.过氧化氢（F₂O2）在高温下分解速率加快，细胞内的过氧化氢酶可将代谢产生的 $H _ { 2 } O _ { 2 }$ - 及时分解。下列关于过氧化氢酶的叙述，错误的是",
+        "bbox": [
+            159,
+            798,
+            840,
+            843
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.提供活化能的效率高 B.催化具有专一性C.活性受温度和pH彩响 D.是基因表达的产物",
+        "bbox": [
+            181,
+            846,
+            715,
+            890
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "…物054第1页(10页)",
+        "bbox": [
+            302,
+            934,
+            704,
+            948
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2025.4 ",
+        "bbox": [
+            771,
+            154,
+            825,
+            171
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息.",
+        "bbox": [
+            65,
+            958,
+            971,
+            976
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4.研究者利用野生型小风（WT）、无毛突变小鼠品系甲和乙进行杂交实验，结果如浓所示。相关叙述错误的是",
+        "bbox": [
+            154,
+            48,
+            912,
+            91
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/985f3533030d62da960557ba6fe3483de27bbb338e1ca23304ff3924daf95453.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>$F1$</td><td rowspan=1 colspan=1>F自交获得F2</td></tr><tr><td rowspan=1 colspan=1>一</td><td rowspan=1 colspan=1>WT×甲</td><td rowspan=1 colspan=1>有毛</td><td rowspan=1 colspan=1>有毛：无毛=3:1</td></tr><tr><td rowspan=1 colspan=1>二</td><td rowspan=1 colspan=1>WT×Z</td><td rowspan=1 colspan=1>有毛</td><td rowspan=1 colspan=1>有毛：无E=3:1</td></tr><tr><td rowspan=1 colspan=1>三</td><td rowspan=1 colspan=1>甲×乙</td><td rowspan=1 colspan=1>有毛</td><td rowspan=1 colspan=1>有毛：无毛=9:7N</td></tr></table>",
+        "bbox": [
+            329,
+            97,
+            746,
+            194
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.小照有毛和无毛是一对相对性状B.甲、乙无毛品系均为隐性突变体C.甲、乙无毛突变基因为等位基因D.组别三F测交子代约为1/4有毛",
+        "bbox": [
+            174,
+            201,
+            499,
+            289
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5.研究人员观察芦笋根尖细胞的有丝分裂并对染色体进行分析，结果如图。下列叙述正确的是",
+        "bbox": [
+            149,
+            293,
+            640,
+            334
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.制作临时装片的流程为解离 染色 深洗→制片B.观察到有丝分裂前期细胞染色体形态结构最消晰C.芦笋的一个染色体组含有10条非同源染色体D.芦笋花粉母细胞减数分裂可形成20个四分体",
+        "bbox": [
+            176,
+            338,
+            636,
+            427
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            673,
+            280,
+            899,
+            422
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6.杜氏肌营养不良（DMD）是一种单基因遗传病，图1为该病一个家系图，图2是对该家族成员相关基因进行PCR的结果，相关叙述错误的是",
+        "bbox": [
+            152,
+            431,
+            932,
+            475
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/3fa26ac00a2e6e06963607096e66de263ac5c9cce37dfd2d14c291e78ff24bca.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            220,
+            480,
+            458,
+            591
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/de7d77acb047a3920da896ba8438fb735180ddd172b8429cf87146803fbe7ce0.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            498,
+            865,
+            578
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.DMD是伴X染色体隐性遗传病 B. 3和6都是致病基因的携带者C.该家系中的致病基因一定来自2 该基因突变是碱基对增添引起的",
+        "bbox": [
+            166,
+            627,
+            929,
+            671
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "7.细胞色素c是细胞中普迎存在的一种蛋白质。据测算，其氨基酸序列每2000万年发生1%的改变，但对功能无影响。不同生物与人的细胞色素c氨基酸序列差异如表所示，相关叙述正确的是",
+        "bbox": [
+            147,
+            674,
+            937,
+            741
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/341b2ad712b104cd48740a7412a715dfb8260abc984cdcce68a7d7f84a7b2523.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>生物</td><td rowspan=1 colspan=1>黑猩猩</td><td rowspan=1 colspan=1>猕猴</td><td rowspan=1 colspan=1>狗m</td><td rowspan=1 colspan=1>鸡</td><td rowspan=1 colspan=1>响尾蛇</td><td rowspan=1 colspan=1>金枪鱼</td><td rowspan=1 colspan=1>果蝇</td><td rowspan=1 colspan=1>天蚕蛾</td><td rowspan=1 colspan=1>酵母菌</td></tr><tr><td rowspan=1 colspan=1>差异/个</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>KZ</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>14</td><td rowspan=1 colspan=1>21</td><td rowspan=1 colspan=1>27</td><td rowspan=1 colspan=1>31</td><td rowspan=1 colspan=1>44</td></tr></table>",
+        "bbox": [
+            154,
+            745,
+            947,
+            808
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.生物普遍含有细胞色素c提示他们有共同的祖先B.表中数据为生物进化提供了比较解剂学证据C. 不同生物间细胞色素c的差异越小，亲缘关系越D.自然选择学说可解释细胞色素 $\\mathfrak { c }$ 的不断变化",
+        "bbox": [
+            168,
+            814,
+            655,
+            907
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试类 A.dL.",
+        "bbox": [
+            299,
+            932,
+            556,
+            948
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            67,
+            958,
+            973,
+            976
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.人和高等动物遇到危险时，心跳、呼吸加快，同时有逃跑行为。当确认安全之后，心跳、呼吸逐渐恢复。以下叙错设的是 ",
+        "bbox": [
+            90,
+            51,
+            843,
+            93
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.心跳、呼吸加快受自主神经系统控制B.逃跑行为不受大脑皮层的运动中枢支配C.遇危险出现逃跑行为的结构基础是反射弧D.交感和副交感神经协调使机体更好适应环境",
+        "bbox": [
+            117,
+            97,
+            532,
+            188
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9.在平寒的环境中，无论是静止还是运动，人的体温总能保持相对恒定，在此调节过程中不会发生的是",
+        "bbox": [
+            90,
+            193,
+            845,
+            237
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.冷觉感受器产生的兴奋将传递到体温调节中枢B.骨骼肌战栗、汗腺分泌量减少、蒸发散热减少C.甲状腺激素、肾上腺素释放增加，促进细胞代谢D.皮肤毛细血管收缩，血流量减少降低机体产热景",
+        "bbox": [
+            117,
+            241,
+            589,
+            331
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10.光照作为环境因素参与调节植物生命活动的过程如图所示。下列叙述错误的是",
+        "bbox": [
+            90,
+            334,
+            796,
+            356
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/aa8bc08090494192d7c5e5b5ebd57ab070da868ed85b6057b620908786f74302.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            186,
+            363,
+            771,
+            619
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.光敏色素是接受光信号的受体分子  \nB主动运输进入细胞的 $\\mathsf { C a ^ { 2 + } }$ 激活酶2  \nC.图示感受信号 传导信号→发生反应的调节过程  \nD.基因、激素和环境因素共同参与调控过程",
+        "bbox": [
+            134,
+            635,
+            586,
+            730
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11.大熊猫主要食用冷箭竹，但体内缺乏纤维素酶，靠肠道内的纤维素分解菌帮助消化。由于受到道路、农田等干扰，秦岭地区的大熊猫被分割成几个局域种群，2017年建设秦岭国家公园以保护野生大熊猫。下列叙述上确的是",
+        "bbox": [
+            100,
+            733,
+            867,
+            802
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．国家公园里的大熊猫、冷箭竹共同构成一个样落B 大熊猫与肠道内纤维素分解菌的种间关系寄生C.被分隔在不同局域的大熊猫种群间存在地理隔离D. 建设国家公园属于易地保护生物多样性的措施",
+        "bbox": [
+            136,
+            807,
+            591,
+            901
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "西城区商三统一测试试卷 生物2025.4 第3页（共10页）",
+        "bbox": [
+            247,
+            933,
+            717,
+            952
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            65,
+            958,
+            973,
+            976
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12．下图分别示意生态系统某生物量金字塔（左）和某数量金字塔（右），叙述正确的是",
+        "bbox": [
+            105,
+            54,
+            926,
+            77
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "营养级 干重g·m  \n第四管养级 1.5  \n第三营养级 11  \n第二谐养级 37  \n第一背养织 809",
+        "bbox": [
+            131,
+            92,
+            472,
+            210
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "营养级 京高 个体数型第二背养级 昆出第一背养级 树",
+        "bbox": [
+            563,
+            92,
+            909,
+            212
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A．第一营养级干重值可代表流经该生态系统的总能量B.左图第三营养级到第四营养级能量传递效率约为 $1 3 . 6 \\%$ C.数量金字塔呈上宽下窄的形态是由于书虫破坏了生态系统稳定性D.上窄下宽的能量金字塔直观反映能量流动逐级逐减的特点",
+        "bbox": [
+            131,
+            235,
+            786,
+            333
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "13.我国科研人员成功地将大熊猫皮肤成纤维细胞培养成诱导多能于细胞（iPSC），这些iPSC注入小鼠体内后逐渐形成了一个包括神经，川陶和上皮组织的团块。下列叙述错误的是",
+        "bbox": [
+            87,
+            338,
+            927,
+            409
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A. 动物细胞培养技术是获得iPSC的基础B.细胞培养基中应含有糖类和动物血清等C.iPSC注入小鼠体内屈于细胞融合技术D.iPSC可用于心血管等疾病治疗的研究",
+        "bbox": [
+            126,
+            415,
+            546,
+            514
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "14.化疗会造成癌症病人血小板减少。血小板生成素（TPO）可促进血小板产生。研究人员将含人TPO基因的表达载体导入中国仓鼠卵巢细胞中，获得有生物活性的TPO并应用于临床。下列叙述错误的是 KZX",
+        "bbox": [
+            85,
+            519,
+            937,
+            591
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.用PCR技术可获取和扩增人TPO垫因B.构建表达载体需要解旋酶和DNA聚合酶C.表达载体包括TPO基因、标记基因、启动子和终止子等D．用抗原一抗体杂交技术可检测TPO基因的表边情况",
+        "bbox": [
+            124,
+            603,
+            695,
+            703
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "15.下列实验方法不能达成实验目的的是",
+        "bbox": [
+            85,
+            707,
+            478,
+            728
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.纸层析法分离叶绿体色素com  \nB.调查法研究遗传病发病率  \nC.构建数学模型用于研究种群数量增长规律  \nD.低温诱导洋葱鳞片叶细胞染色体数目加倍",
+        "bbox": [
+            122,
+            733,
+            556,
+            831
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官西城区三统考-点通（微信号：bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            58,
+            958,
+            973,
+            977
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            433,
+            61,
+            542,
+            85
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "本部分共6题，共70分。",
+        "bbox": [
+            144,
+            97,
+            342,
+            115
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "16.(12分)",
+        "bbox": [
+            109,
+            119,
+            213,
+            136
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "琥珀酸是一种天然有机酸，广泛应用于制药、食品等行业。产琥珀酸放线杆菌（SW）生长的最适H为7.0，能利用糖类发酵生产琥珀酸，但耐酸能力较粥。",
+        "bbox": [
+            105,
+            140,
+            880,
+            182
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）培养SW的培养基包含水、NaCl、 $\\mathbb { K } _ { 2 } \\mathbb { H } \\mathbb { P } \\mathbb { O } _ { 4 }$ 、葡萄糖、蛋白胀等成分，其中葡萄糖为SW提供 _。",
+        "bbox": [
+            115,
+            185,
+            882,
+            226
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "(2）有些微生物进化出由GadC和GadB组成的Gad系统以抵抗酸胁迫。研究人员将编码Gad系统的基因导入SW中，拟获得耐酸性强的亚组菌株GSW（如图1）。当外界环境pH降低时，启动Gad系统，运到组胞内的谷氨酸（Glu）转化为 $\\pmb { \\gamma }$ 基丁酸（GABA）运出细胞，此过程，同时运出细胞的H+也减少，从而缓解酸胁迫。",
+        "bbox": [
+            119,
+            230,
+            882,
+            317
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/89c1aa5f1dc10e61df11dac8b8d8aa9a5296343e9c8594fe34cc305a395bf9c9.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            247,
+            321,
+            726,
+            530
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3）研究人员对SW、GSW进行耐酸性实验测定。",
+        "bbox": [
+            104,
+            551,
+            551,
+            571
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 首先将等量菌液分为两组，分别接种到含或不含_且pH为4.6的液体培养基中培养1.5h。 ga-",
+        "bbox": [
+            144,
+            574,
+            900,
+            617
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 将上述菌液进行后，依次分别涂布于pH为7的固体培养基上， $3 7 \\%$ 培养24h，图2所示结果说明GSW菌株耐酸能力明显提高。此步骤配制的固体培养基 $\\tt p H$ 为7而非4.6，目的是",
+        "bbox": [
+            144,
+            621,
+            900,
+            691
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/76bf51c8e6f15f629e6454433bc2afab6dc4f3ab20be0fd017265ab35c2dd90e.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            221,
+            695,
+            800,
+            834
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "注：“+”“-”分别表示添加和不添加某种物质（4）若要确定GSW菌株是否适用于工业生产，还需检测",
+        "bbox": [
+            250,
+            837,
+            692,
+            856
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            888,
+            680,
+            910
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": ".关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            62,
+            946,
+            978,
+            976
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "17.（12分）学习以下材料，回答 $( 1 ) \\sim ( 4 )$ 题。",
+        "bbox": [
+            77,
+            51,
+            532,
+            72
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "线粒体基因编码蛋白质双重翻译模式的新发现",
+        "text_level": 1,
+        "bbox": [
+            267,
+            80,
+            684,
+            99
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "真核细胞生命活动所需能量约 $9 5 \\%$ 来自线粒体。线粒体正常运转需要上千种蛋白质，但线粒体基因组DNA（mtDNA）只编码13种蛋白，其中包括线粒体内膜上的细胞色素b(Cytb)。Cytb由380个氨基酸组成，是电子传递链复合体II的一个亚基，参与电子传递，驱动ATP合成。",
+        "bbox": [
+            75,
+            105,
+            872,
+            205
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "线粒体遗传密码与核遗传密码（标准密码子）相似但不完全相同。如标准异亮氨酸密码子AUA在线粒体中编码甲硫氨酸，精氨酸密码子AGA和AGG在线粒体中则为终止-密码子，而终止密码子UGA在线粒体中编码色氨酸。以往认为，线粒体中的CYTB基因只编码Cytb。近期，我国科研人员发现CYTB基因还能编码由187个氨基酸组成的蛋白质C-187，且C-187是在细胞质基质中的核糖体上按照标准密码子翻译出来的。有意思的是，C-187合成后，再由特定的序列引导其返回线粒体基质中。",
+        "bbox": [
+            77,
+            211,
+            872,
+            365
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "研究发现，C-187能与线粒体内膜上的SL蛋白结合。SL蛋白由核基因编码，可跨膜转运磷酸盐。若C-187合成障碍则会导致细胞内ATP含量下降，而SL基因过表达则能够恢复细胞内ATP水平，二者在能量代谢中共同发挥作用。",
+        "bbox": [
+            75,
+            371,
+            872,
+            444
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "该研究不仅改写了“线粒体基因组编码13个蛋白”的论断，提出的线粒体双重翻译模式也为研究能量代谢调控提供了新视角。",
+        "bbox": [
+            77,
+            451,
+            872,
+            497
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）线粒体是真核细胞进行_的主要场所，前两阶段产生的[H]通过电子传递链最终传递给 $\\scriptstyle \\mathbf { O } _ { 2 }$ 生成_。",
+        "bbox": [
+            80,
+            503,
+            873,
+            551
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "(2）下列能为 $\\yen 123,456$ 来源于mtDNA”提供证据支持的实验有_（多选）。",
+        "bbox": [
+            77,
+            557,
+            783,
+            577
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.用抑制线粒体基因转录的药物处理细胞，检测Cytb和C-187含量B．用抑制细胞质基质核糖体翻译的药物处理细胞，检测Cytb和C-187含量C.用C-187特异性抗体检测正常细胞和mtDNA缺失细胞中C-187的含量（3）在下图中补充文字、头、Cytb（用■表示）和C-187（用表示），完善线粒体基因编码蛋白质的双重翻论模型。 ▲",
+        "bbox": [
+            114,
+            583,
+            810,
+            659
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            665,
+            877,
+            713
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/503f9ba9b4daee5ab58dc1bca18761bbcb615b437dcc255f504bbaa7c39cac51.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            223,
+            719,
+            705,
+            868
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（4）阐述C-187和Cytb在合成ATP过程中的协调配合。",
+        "bbox": [
+            75,
+            872,
+            583,
+            894
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷 生物2025.4 第6页（共10页）",
+        "bbox": [
+            221,
+            928,
+            712,
+            946
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            68,
+            958,
+            973,
+            976
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "18.(12分）",
+        "bbox": [
+            124,
+            55,
+            228,
+            73
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "海芋的肉穗花序结构如图所示，一个花序你雌花先子雄花开放，单株先后经历雌花期(2.4天） 雄花期（3.2天）一结实期。佛焰爸紧缩处在雌花期开放使访花者进入雕花区，在雄花期收缩，花粉和访花者无法进入雌花区。整个种群在盛花期装现为连续开花。 ▲（1）从生态系统的组成成分划分，海芋属于（2）研究人员在某公园随机选择岩于海芋花序，在整个花期持续观察。",
+        "bbox": [
+            142,
+            83,
+            862,
+            103
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            122,
+            109,
+            559,
+            213
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            132,
+            220,
+            549,
+            241
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            131,
+            248,
+            522,
+            294
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "①用__法调查海芋的访花昆虫种类及访花次数发现隐翅虫、芋果蝇、露尾甲和密蜂访花频次较高，其中果崛是主要传粉者。",
+        "bbox": [
+            168,
+            301,
+            561,
+            375
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/660e1cd164044b6214abcee5842575f7ba9f47aa4f61b6942a25f4991667a272.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            561,
+            123,
+            853,
+            350
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "②进入花序的芋果蝇在雌花期聚集在下部，可将从上一个花序携带的花粉传递至柱头，并以雄花不育区和雌花分泌物为食，雄花期则聚集于花序上部，取食花粉并可携带花粉前往下一花序。芋果蝇将卵产在雄花区和不育区的缝隙，幼虫在雄花期孵化，在结实期成蛹。据此推测，海芋与芋果蝇的种间关系最可能是_",
+        "bbox": [
+            168,
+            382,
+            873,
+            485
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）用纸袋或不同目数（目数越大，孔径越小，的网袋对每组20个肉穗花序进行套袋处理，分组及结果如表。",
+        "bbox": [
+            131,
+            492,
+            872,
+            539
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "table",
+        "img_path": "images/70dffd3255d9879bba98e572d0e811c497b1af29e84b2ca532208fe5a3e0d70a.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td></tr><tr><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>自然传粉</td><td rowspan=1 colspan=1>同一花序人工投粉</td><td rowspan=1 colspan=1>纸袋套袋</td><td rowspan=1 colspan=1>100目套袋</td><td rowspan=1 colspan=1>20目套袋1</td><td rowspan=1 colspan=1>16目套袋</td></tr><tr><td rowspan=1 colspan=1>结实率(%)</td><td rowspan=1 colspan=1>83.35</td><td rowspan=1 colspan=1>0.00</td><td rowspan=1 colspan=1>0.00</td><td rowspan=1 colspan=1>0.25</td><td rowspan=1 colspan=1>76.26</td><td rowspan=1 colspan=1>70.24</td></tr></table>",
+        "bbox": [
+            142,
+            547,
+            870,
+            622
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "注：昆虫体宽隐翅虫 $< 1 0 0 E$ ，芋果蝇 $< 2 0$ 目，露尾甲 $< 1 6$ 目，蜜蜂 $> 1 6$ 目组别_用来研究海雌、雄花在时间和空间上的隔离。对第6组结实率低于第5组原因的推测，下列合理的有__（多选）。",
+        "bbox": [
+            154,
+            630,
+            872,
+            707
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A.露尾甲不具备传粉能力反而破坏雌花的结构B.露尾甲将大量的花粉携带到下一个花序C.露尾甲幼虫和芋果蝇幼虫竞争啃食雄花不育区D.雄花期露尾甲聚集于雄花区取食花粉",
+        "bbox": [
+            163,
+            714,
+            586,
+            819
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(4)阐述海芋花序结校及传粉策略对种群进化的意义。",
+        "bbox": [
+            126,
+            827,
+            581,
+            847
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "西城区商三统一测试试卷 生物2025.4第7页（共10页）",
+        "bbox": [
+            262,
+            902,
+            721,
+            921
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            62,
+            958,
+            971,
+            976
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "19.(10分）",
+        "bbox": [
+            95,
+            35,
+            206,
+            53
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "每个）细跑表面都带有一组和别人不同的蛋白质，称为组织相容性抗原（MHC），其中MHCI与肿您疫密切相关。",
+        "bbox": [
+            90,
+            59,
+            862,
+            103
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（1）如图1所示，肿瘤细胞内的某些蛋白质被蛋白酶体分解为短肽，这些短肽经（填细胞器）加工形成MHCI-抗原肽并呈递到细胞膜表面，与TCR结合后激活T组胞。活化的细胞毒性T细胞识别并杀伤肿瘤细胞，实现 这一基本功能。",
+        "bbox": [
+            97,
+            108,
+            867,
+            175
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/8a22061fcf1f75f020d9cf48dd0973dff335d3328962ede695ada2559537e06e.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            161,
+            182,
+            786,
+            416
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（2）肿瘤细胞内的蛋白质IR能够下调MHCI含量。检测人胰腺癌细胞（WT）和IR基因敲除的胰腺癌细胞（KO）相关物质含量。若IR仅促进MHCI降解降低其含量，请在图2中补全第3、4组实验结果。",
+        "bbox": [
+            84,
+            447,
+            487,
+            571
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（3）为探究R作用于MHCI促进其降解途径，分别用红色-紫色、绿色荧光标记WT中的IR、自噬泡定位蛋白、溶酶体定位膜蛋白。将标记的WT分为两组，实验组月.自噬诱导剂处理6h，对照组不处理。观察发现，实验组的三种炎光共定位（分布位置重叠），对照组红色荧光在组胞质基质中弥散分布，与绿色和紫色荧光无共定位。研究者是基于_假设设计的该实验方案。",
+        "bbox": [
+            80,
+            585,
+            494,
+            808
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（4）细胞中IR含量不同的胰腺癌忠者术后生存比例差异如图3所示，请解释造成生存率商或低的原因（任选其中一种情况）。",
+        "bbox": [
+            77,
+            813,
+            490,
+            884
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "组别12 3 4细胞类型WT KO WTKO蛋白质降解抑制剂 + +MHCIIR含量稳定的内参蛋白“+”“-”分别表示添加和不添加",
+        "bbox": [
+            502,
+            437,
+            867,
+            596
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/662437585dd79d82cf128140afcf723157e846a7ce146982fb402388d5cce51f.jpg",
+        "image_caption": [
+            "图2",
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            515,
+            619,
+            875,
+            855
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷 生物2025.4 第8页（共10页）",
+        "bbox": [
+            223,
+            918,
+            705,
+            935
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            60,
+            958,
+            971,
+            976
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "20.(10分）",
+        "bbox": [
+            100,
+            41,
+            208,
+            59
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "情绪是人脑的商级功能之一，岩由于压力等引发的消极情绪长期积累可能会使人患抑郁症，检测发现忠者突触间隙神经递质5-羟色胺（5-HT）含降低。",
+        "bbox": [
+            99,
+            65,
+            872,
+            109
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1）5-HT主要由大脑DRN神经元合成，如图1所示，当兴奋传至轴突末梢时， 向突触前膜移动并与之融合，以_方式释放5-IT，作川于大脑皮层及海马区突后膜受体（R），在细胞间传递信号，产生愉悦感。5-HT发挥作用后可被转运体（SERT）回收到突触小体。DRN胞体膜上也有SERT和5-HT受体（R)。 W",
+        "bbox": [
+            104,
+            114,
+            878,
+            209
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/120579a7ead36a232179c1e1a0fd70870a878cdc57f8d2dfe3b9c870e96f8068.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            275,
+            218,
+            692,
+            301
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）胞体区（A区）的5-HT也可作用于 $\\mathbb { R } _ { \\psi }$ 调控DRN动作电位的发放频率，如图2所示。抗抑郁药物F能与SERT结合，但使用早期效果不。检测正常小鼠（甲）、抑郁小鼠（乙）和脑部注射F2h后的抑郁小鼠（丙）A区胞外5-HT含量，结果如图3。",
+        "bbox": [
+            95,
+            325,
+            887,
+            400
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/8839ade8fb01b6c888ec231849cb7f3c9c1dcf3f23ada39614d2f3e3f9a3b39f.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            134,
+            416,
+            536,
+            570
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/42aa4ba01aff4232f115560cb191e151f20e927d96389b391ce5569562ee7592.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            630,
+            413,
+            821,
+            570
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "下列相关叙述错误的是_ (单选）。",
+        "bbox": [
+            132,
+            602,
+            478,
+            625
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A．释放到B区5-HT的量与DRN动作电位发放频率正相关B.药物F作用于SERT，促进释放更彩 $\\dot { \\pm } \\mathtt { T }$ C.药物F使用早期DRN动作电位发放频率降低",
+        "bbox": [
+            129,
+            629,
+            680,
+            705
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）已知胞体内的N蛋白可与SERT结合。为进一步探究抑郁症小鼠A区S-HT增多的原因，将小鼠DRN神经元中的N基因敲低，检测胞体相关物质含量（图4）。结果说明N蛋白能SERT转移到膜上。研究人员据此设计出阻断N蛋白与SERT结合的药物Z，弥补药物的缺点。请用文字和箭头完普药物乙快速级解抑郁的分子机制。",
+        "bbox": [
+            75,
+            710,
+            559,
+            919
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/48e9f013717d3115a0715fb3f9e200e3f729bb43cb1b44dc1fcf52b2753b9ef5.jpg",
+        "image_caption": [
+            "对照敲低N基因",
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            589,
+            742,
+            818,
+            891
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            62,
+            958,
+            973,
+            977
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "21.(14分）",
+        "bbox": [
+            80,
+            53,
+            193,
+            70
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "玉米为雌雄同株单性花植物，只能异花授粉，所结果穗上的每个籽粒都是受精后发育而来的（图1）。异花投粉易造成“串粉”，使得大田玉米难以保持其优良性状。研究人员发现自然界中玉米存在杂交不亲和现象，对其遗传机制及应用展开研究。",
+        "bbox": [
+            77,
+            74,
+            858,
+            140
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/5f82c4a2b46bb011349ce06fcda2558b9ba2aacaa049017c5da9c87cd420cc3e.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            191,
+            143,
+            695,
+            257
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）玉米杂交不亲和性状由 $G / \\tt g$ 控制。常见田间玉米品系基因型几乎都是 $\\mathtt { g g }$ ，研究人员用其与爆裂玉米品系（GG）进行实验，结果如下表。",
+        "bbox": [
+            80,
+            289,
+            858,
+            333
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/e3007d0ef9c10b20e07bc01c871f1647b6a95d619eea6e7c4240d532303187dd.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>组别O</td><td rowspan=1 colspan=1>亲本组合</td><td rowspan=1 colspan=1>结实率</td></tr><tr><td rowspan=1 colspan=1>1.9</td><td rowspan=1 colspan=1>GG(3)×GG(9）</td><td rowspan=1 colspan=1>100%</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>gg(a)×gg(早)</td><td rowspan=1 colspan=1>100%</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>GG(3)×gg($)</td><td rowspan=1 colspan=1>100%</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>GG($)×gg(3)</td><td rowspan=1 colspan=1>无法结实</td></tr></table>",
+        "bbox": [
+            260,
+            337,
+            675,
+            448
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "组1和组2结果说明G或 $\\pmb { \\mathrm { g } }$ 的雌、雄配子均_。组3和组4互为__实验，据此推测：玉米杂交不亲和是单向的，即只发生于 $\\pmb { \\mathrm { g } }$ 花粉和G卵细胞间而不发生于G花粉和 $\\pmb { \\mathrm { g } }$ 卵细胞间。后续研究证实该推测正确。",
+        "bbox": [
+            115,
+            456,
+            868,
+            527
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（2）请设计最少的杂交实验组合验证上述推测，以表格形式是现方案及结果。",
+        "bbox": [
+            73,
+            530,
+            764,
+            551
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（3）已知A/a位于9号染色体上，aa玉米表现为蜡质性状。研究人员诱导AaGg玉米非同源染色体间的片段转移（易位），获得一系列9号染色体保留 $\\mathbf { A } / \\mathbf { a }$ 所在片段的易位品系，如图2所示。将该系列品系的花粉授给aaGG玉米，统计子代性状及比例，发现大多杂交组合子代蜡质玉米约占，某5号染色体易位品系代蜡质玉米占比为$3 . 8 \\%$ ，结果说明_",
+        "bbox": [
+            77,
+            555,
+            870,
+            676
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/f2fd94a5885d5fd24740a00beb993a348efe9ab1b4bec3c23e752168d6937733.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            228,
+            679,
+            702,
+            825
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（4）玉米籽糕紫色对货包为显性，研究人员欲将黄粒田间玉米优良品系（甲）培育成GG型。谐完普答题卡图中育种过程。",
+        "bbox": [
+            68,
+            850,
+            870,
+            895
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷 生物2025.4 第10页",
+        "bbox": [
+            218,
+            915,
+            645,
+            934
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息.",
+        "bbox": [
+            60,
+            958,
+            969,
+            976
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "西城区高三统一测试试卷",
+        "text_level": 1,
+        "bbox": [
+            255,
+            27,
+            784,
+            55
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "生物答案及评分参考",
+        "text_level": 1,
+        "bbox": [
+            334,
+            73,
+            746,
+            109
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "第一部分，共15题，每题2分，共30分。",
+        "text_level": 1,
+        "bbox": [
+            95,
+            154,
+            495,
+            174
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "1.A 2.B 3.A C wW 5.C   \n6.C 7.A 8.B 10.B   \n11.C 12.D 13.C 15.D ",
+        "bbox": [
+            99,
+            178,
+            850,
+            254
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "第二部分，共6题，共70分。",
+        "text_level": 1,
+        "bbox": [
+            97,
+            266,
+            378,
+            286
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "16.(12分）",
+        "bbox": [
+            97,
+            289,
+            225,
+            307
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）碳源",
+        "bbox": [
+            107,
+            311,
+            198,
+            328
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（2）消耗FH+",
+        "bbox": [
+            107,
+            333,
+            226,
+            351
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(3) $\\textcircled{1}$ 谷氨酸",
+        "bbox": [
+            107,
+            356,
+            242,
+            374
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "②梯度稀释 ",
+        "bbox": [
+            149,
+            377,
+            260,
+            395
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "通过最适pH培养获得的菌落检测 $D H = 4 . 6$ 培养基中菌株的存活率",
+        "bbox": [
+            166,
+            399,
+            776,
+            419
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（4）琥珀酸产量",
+        "text_level": 1,
+        "bbox": [
+            105,
+            422,
+            262,
+            440
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "17.(12分）",
+        "bbox": [
+            95,
+            445,
+            223,
+            463
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）有氧呼吸 H₂O",
+        "bbox": [
+            107,
+            466,
+            334,
+            484
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(2)AC ",
+        "bbox": [
+            107,
+            491,
+            183,
+            507
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            107,
+            513,
+            141,
+            529
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/e6f735cebd0a7d1fb8b72c2b57ce1968cea52a1efe8c3f9f14622ce20d69f003.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            230,
+            510,
+            717,
+            680
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（4）C-187与SL互作，促进磷酸盐运进线粒体，为ATP合成提供原料，Cytb参与生成大量ATP的阶段，CYTB基因指导的两种蛋白协同调控ATP的合成",
+        "bbox": [
+            104,
+            688,
+            931,
+            730
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "18.(12分）",
+        "bbox": [
+            95,
+            733,
+            220,
+            750
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(1)生产者 (2) $\\textcircled{1}$ 样方 ",
+        "bbox": [
+            104,
+            755,
+            213,
+            771
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            105,
+            775,
+            211,
+            793
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "②原始合作（互惠）",
+        "bbox": [
+            292,
+            774,
+            477,
+            793
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(3)1、2、3ACD",
+        "bbox": [
+            105,
+            798,
+            347,
+            814
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(4）佛焰苞紧缩处随花期不同而开放或收缩、雌雄花先后花期差异造成了空间上和时间上的严格分离，避免了自交，借助昆虫实现异花传粉，增加了进传多样性，为自然选择提供原材料。",
+        "bbox": [
+            105,
+            818,
+            922,
+            881
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "西城区商三统一试试卷 生物答案及评分参考2025.4第1页（共2页）",
+        "bbox": [
+            196,
+            918,
+            798,
+            937
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "2025.4 ",
+        "bbox": [
+            875,
+            92,
+            941,
+            110
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            60,
+            958,
+            973,
+            977
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            978,
+            0,
+            989,
+            5
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "19.（10分）",
+        "bbox": [
+            45,
+            79,
+            183,
+            99
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）内质网和高尔基体 免疫监视",
+        "bbox": [
+            55,
+            106,
+            457,
+            129
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            57,
+            134,
+            94,
+            152
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/2ac0d8ed770ff1a8ea97b8debdd5e41c3272237241e616d7cc35e88d8e28d2dc.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            124,
+            137,
+            689,
+            294
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）IR通过溶酶体依赖的自噬途径降解MHCI（4）细胞中IR含量高，MHCI的自噬降解增强，无法将肿瘤相关抗原呈递到细胞膜上，从而避免了细胞毒性T细胞对其杀伤，出现免疫逃逸，术后生存率低。细胞中IR含量低，MHCI的自噬降解减少，将肿瘤相关抗原呈递到细胞膜上，增强细胞毒性T细胞对其杀伤，术后生存率高。",
+        "bbox": [
+            63,
+            309,
+            532,
+            331
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            62,
+            336,
+            924,
+            433
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "20.(10分）",
+        "bbox": [
+            55,
+            437,
+            194,
+            457
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）突触小泡 胞吐  \n(2）B  \n（3）抑制药物 $z$ 阻断N蛋白 DRN胞体膜上SERT增多， DRN动作电位发放频率恢复 快速缓解与SERT结合 5-HT被回收多，与Rk结合少一 正常，释放到B区5-HT增加 抑郁症状",
+        "bbox": [
+            67,
+            460,
+            952,
+            593
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "21.（14分）",
+        "bbox": [
+            65,
+            600,
+            200,
+            619
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）发育正常 正反交",
+        "bbox": [
+            75,
+            623,
+            369,
+            644
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            78,
+            652,
+            115,
+            668
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/827a443f102e0417ec96c4e58dbd609f0a7ec4838cddee34f21c28ec796d2fb8.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=2>杂交方案</td><td rowspan=1 colspan=2>预期结果</td></tr><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>亲本组合</td><td rowspan=1 colspan=1>子代基因型及比例</td><td rowspan=1 colspan=1>结实率</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>Gg()×gg</td><td rowspan=1 colspan=1>全为gg</td><td rowspan=1 colspan=1>50%</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>Gg(a)×gg($)n</td><td rowspan=1 colspan=1>Gg:gg=1:1</td><td rowspan=1 colspan=1>100%</td></tr></table>",
+        "bbox": [
+            171,
+            672,
+            820,
+            764
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(3) $50 \\%$ G/g位于5号染色体上 （4）甲 籽粒有黄有紫、籽粒全紫 ",
+        "bbox": [
+            80,
+            786,
+            505,
+            832
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx)",
+        "bbox": [
+            62,
+            958,
+            615,
+            976
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "关于我们",
+        "text_level": 1,
+        "bbox": [
+            147,
+            99,
+            260,
+            123
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线创办于 2014 年，隶属于北京太星网络科技有限公司，是北京地区极具影响力的中学升学服务平台。主营业务涵盖：北京新高考、高中生涯规划、志愿填报、强基计划、综合评价招生和学科竞赛等。",
+        "bbox": [
+            147,
+            146,
+            852,
+            239
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线旗下拥有网站门户、微信公众平台等全媒体矩阵生态平台。平台活跃用户50W+，网站年度流量数干万量级。用户群体立足于北京，辐射全国 31 省市。",
+        "bbox": [
+            149,
+            258,
+            850,
+            312
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "北京高考在线平台一直秉承“精益求精、专业严谨”的建设理念，不断探索“K12教育 $^ +$ 互联网 $^ +$ 大数据”的运营模式，尝试基于大数据理论为广大中学和家长提供新鲜的高考资讯、专业的高考政策解读、科学的升学规划等，为广大高校、中学和教科研单位提供“衔接和桥梁纽带”作用。",
+        "bbox": [
+            147,
+            331,
+            850,
+            461
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "平台自创办以来，为众多重点大学发现和推荐优秀生源，和北京近百所中学达成合作关系，累计举办线上线下升学公益讲座数干场，帮助数十万考生顺利通过考入理想大学，在家长、考生、中学和社会各界具有广泛的口碑影响力",
+        "bbox": [
+            147,
+            480,
+            855,
+            573
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "未来，北京高考在线平台将立足于北京新高考改革，基于对北京高考政策研究及北京高校资源优势，更好的服务全国高中家长和学生。",
+        "bbox": [
+            147,
+            590,
+            850,
+            646
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "推荐大家关注北京高考在线网站官方微信公众号：京考一点通，我们会持续为大家整理分享最新的高中升学资讯、政策解读、热门试题答案、招生通知等内容！",
+        "bbox": [
+            149,
+            663,
+            842,
+            717
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "微信搜一搜",
+        "text_level": 1,
+        "bbox": [
+            514,
+            759,
+            759,
+            799
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "京考一点通",
+        "bbox": [
+            500,
+            826,
+            667,
+            852
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "专註北京高中升學",
+        "bbox": [
+            665,
+            42,
+            823,
+            60
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "官方微信公众号：京考一点通官方网站：www.gaokzx.com",
+        "bbox": [
+            203,
+            912,
+            443,
+            951
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "咨询热线：010-57515980微信客服：gaokzx2018",
+        "bbox": [
+            615,
+            920,
+            838,
+            959
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "Q ",
+        "bbox": [
+            450,
+            826,
+            485,
+            851
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            218,
+            752,
+            374,
+            859
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "👧 ",
+        "bbox": [
+            431,
+            757,
+            505,
+            800
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "北京高考在线-www.gaokzx.com",
+        "bbox": [
+            151,
+            20,
+            428,
+            61
+        ],
+        "page_idx": 12
+    }
+]

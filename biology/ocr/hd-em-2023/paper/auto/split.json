@@ -1,0 +1,594 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "为研究捕食者对被捕食者的影响，科研人员进行实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "线粒体是真核细胞的重要细胞器。当线粒体受损时，细胞通过清理受损的线粒体来维持细胞内的稳态。我国科研人员对此开展研究。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "人体受病原体感染后通常会出现发热症状。为探究发热症状出现的机制，科研人员进行京尚 okN实验。 a"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答（1）～（5）题。\n# 细菌的群体感应\n群体感应（QS）是指细菌群体在生长过程中，随着种群密度的增加，细菌产生的自体诱导物如AHL、AIP、AI-2等信号分子在胞外不断积累，诱导菌群的生理和生化特性变化，显示出少量或单个菌体所不具备的特征。单个细菌的行动是单薄的，然而当它们在一起的时候，集体行动的能力令人刮目相看，例如同时释放大量毒力因子，会对宿主造成致命性伤害。的时\n某类细菌QS的机理如下图。当细菌密度达到一个临界点，AHIL达到一定阈值时与受体蛋白LuxR结合，形成复合物，促进LuxI基因和下游其他基因表达。\n细菌密度高时• •AHL烤线前体 →●AHL物质yao LuxI酶WV uxR 转录 mw >mRNA mRNA- 启动子 LuxI基因下游其他基因\n注：脂质小分子AHL作为信息分子可以自由进出细胞。\n另一类细菌的QS 由信号分子AIP 调控，当AIP 达到一定阈值时，激活细胞内靶基因的转录，促进“生物膜”形成、抗生素抗性增强、毒力因子的分泌等生理活动。QS调节形成的“生物膜”是指菌群生长繁殖并被自身产生的胞外多聚物（成分包括胞外多糖、蛋白质、脂质和胞外DNA等，形态如膜状）包裹而形成的微菌落聚集体。研究表明，“生物膜”为菌群对抗某些抗生素、对抗其他细菌产生的毒力因子和对抗宿主免疫杀伤提供了保护屏障。上述两类细菌均能利用信号分子AI-2进行调控。 Z>-\n近年来，通过干扰特定微生物的 QS 来实现群体感应猝灭。研究和利用群体感应猝灭控制疾病、促进健康是一个非常有希望的方向。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "炎症性肠病（IBD）是一种易导致结肠癌的慢性疾病，患者肠道内会产生硫代硫酸盐，且生成量与疾病严重程度正相关。为简化疾病诊断和精确用药，科研人员开发了智能工程菌。 a"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "通过雄性不育机制的研究可大幅降低杂交水稻的培育难度，对保障粮食安全具有重要意义。我国科研人员发现两个光周期依赖的雄性不育突变株，对其进行研究。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "酵母菌和蓝细菌中都能发生的生命活动是",
+   "choices": [
+    "A．细胞质基质中进行 $\\mathbf { C } \\mathbf { \\mathbf { { \\mathbf { 0 } } } } _ { 2 }$ 固定",
+    "B 线粒体内 $\\mathrm { O } _ { 2 }$ 和[H]结合生成水",
+    "C 核糖体上tRNA与mRNA结合",
+    "D.mRNA通过核孔进入细胞质"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "通过差速离心法从大鼠肝脏中分离得到破碎的质膜和呈小泡状的内质网。通过密度梯度离心法进一步分离，测定不同密度的组分中磷脂、蛋白质和 RNA 的含量，结果如图1。在显微镜下观察密度为 $1 . 1 3 0 \\mathrm { g } / \\mathrm { c m } ^ { 3 }$ 和 $1 . 2 3 8 \\ : \\mathrm { g } / \\mathrm { c m } ^ { 3 }$ 的组分，结果如图2。\n![](images/d32db8af50e6caf97b9bf5c33c1e15d9de27c4594766c1b474a67c60eae86465.jpg)\n图1\n![](images/d47c639074a4001de425e56eee7f7b8441ce0f301b14b314f758ab314e91fb90.jpg)\n图2\n依据上述结果作出的推测，不合理的是",
+   "choices": [
+    "A．质膜和光面内质网主要在图2-a的组分中",
+    "B.图2-b 的组分中小黑点为核糖体",
+    "据图1推测质膜可能有较高的蛋白质含量",
+    "D. 图2-b 的组分中含有DNA分子"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究者发现一种单基因遗传病——线粒体解偶联综合征，患者线粒体的氧化功能异常活跃，他们摄入远超身体所需的营养物质，但体重却很低。该病是由于12号染色体上的基因突变，使线粒体内膜上ATP合成酶功能异常，合成ATP明显减少。据此推测不合理的是",
+   "choices": [
+    "A.患者耗氧量可能高于正常人",
+    "B．患者线粒体分解丙酮酸高于正常人",
+    "C.患者以热能形式散失的能量增加",
+    "D.该病遗传不符合基因的分离定律"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图是果蝇DNA复制的电镜照片，图中泡状结构 $\\textcircled{1}$ $\\textcircled{2}$ 和 $\\textcircled{3}$ 是复制过程中形成的复制泡。下列叙述不正确的是",
+   "choices": [
+    "A．多起点、边解旋边复制提高了复制效率",
+    "B. $\\textcircled{3}$ 的DNA复制起始的时间早于①和 $\\textcircled{2}$",
+    "C. $\\textcircled{1} \\textcircled{2} \\textcircled{3}$ 中遵循碱基互补配对原则合成新链",
+    "D．参与DNA复制的酶有解旋酶和 DNA 聚合酶"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "-7 10bp\n.L综合征是一种单基因隐性遗传病。该病是由仅存在于X染色体上的H基因突变，导致Η 酶活力缺乏所致。据此不能得出",
+   "choices": [
+    "A.突变基因仅由女患者传递",
+    "B.H酶的合成由核基因控制",
+    "C．该病的遗传与性别相关联",
+    "D.人群中男性的发病率更高"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "为探究抗生素对细菌的选择作用，将含抗生素的滤纸片放到接种了大肠杆菌的平板培养基上（如下图），一段时间后测量并记录抑菌圈的直径。从抑菌圈边缘的菌落上挑取细菌扩大培养，重复实验2\\~5 次。下列叙述不正确的是 在\n![](images/1f94f24cd760d57f623b684dd5010d9a5e24436dbd14f6a14fa750ad8de5adc9.jpg)",
+   "choices": [
+    "A．接种时，将高浓度菌液涂布在平板培养基上",
+    "B. $\\textcircled{1}$ 处滤纸片上不含抗生素，起对照作用",
+    "C．重复2\\~5 次实验后，抑菌圈的直径会变大",
+    "D．抑菌圈边缘的菌落上挑取的细菌抗药性较强"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "以下过程不在内环境中进行的是",
+   "choices": [
+    "A．抗原和抗体的结合",
+    "B．血红蛋白与 $\\mathbf { O } _ { 2 }$ 结合",
+    "C．激素运输到靶细胞",
+    "D．乳酸与缓冲物质反应"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某人血液化验结果显示甲状腺激素含量高于正常范围，胰岛素含量则低于正常范围。上述指标 異常可能引起 KZ",
+   "choices": [
+    "血糖含量低於正常水平",
+    "B.组织细胞摄取葡萄糖加快",
+    "促甲状腺激素分泌减少",
+    "D.神经系统的兴奋性降低"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为电子显微镜拍摄的小脑局部神经组织图像， $\\textcircled{1} \\sim \\textcircled{4}$ 为相关结构。\n![](images/328de98da8945bdaaf9b549a211d9c27259d269e875db0dc3f910125d79e2aa2.jpg)\n下列叙述不正确的是",
+   "choices": [
+    "A. $\\textcircled{1}$ 可以为突触小泡释放神经递质提供能量",
+    "B. $\\textcircled{2}$ 是神经元的胞体膜或树突膜",
+    "C. $\\textcircled{3}$ 是神经递质释放前的储存场所",
+    "D. $\\textcircled{4}$ 处突触小泡与突触前膜融合释放神经递质"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "感染甲型H1N1流感病毒的患者会出现发热、咳嗽等症状。机体在清除病毒过程中，不会发生 的 是 ww",
+   "choices": [
+    "抗原呈递细胞向B 淋巴细胞呈递病毒抗原信息",
+    "B.B细胞活化需要抗原和辅助性T细胞分别与其结合",
+    "C．细胞毒性T细胞识别并裂解被病毒侵染的靶细胞",
+    "D．体液中的病毒可以被抗体结合或被巨噬细胞吞噬"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "玉米根尖处于垂直状态时，茎芽中合成的生长素（IAA）通过中柱运输到根尖，均等地分布在根冠的各个方向；将玉米幼苗水平放置时，幼根会弯向下方生长。科研人员建立下图所示模型解释上述现象产生的机理。\n![](images/8a60a4fb22a094ce794082f26401e022478442266cdd887f06cd76dce7bcf33a.jpg)\n根尖垂直状态时\n![](images/a0b21fd73ae4e77b8a3966c00de6012617f59ca88569e204d5e7df9fbb216870.jpg)\n根尖水平状态时\n注：图中箭头粗细代表生长素含量多少。\n推测弯曲生长过程中不会发生的是",
+   "choices": [
+    "A 含淀粉体的根冠细胞感受重力变化",
+    "B 根冠细胞中生长素载体重新分布",
+    "C· 根冠中的生长素向伸长区运输",
+    "D. 根尖近地侧的伸长区细胞生长更快"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "用一个装有葡萄糖溶液的容器培养酵母菌，一段时间后，酵母菌数量增长逐渐停滞。限制其增长的因素不包括 老在！",
+   "choices": [
+    "A．容器的大小",
+    "B．葡萄糖量",
+    "C、酵母菌增殖方式",
+    "D.酵母菌的密度"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将某同学用于维持自身生存需要的物质等换算为相应的自然土地和水域面积，获得该同学的生态足迹（如下图）。为减少其生态足迹，下列建议不合理的是\n![](images/465e0b77afb3a1c704d17c14e8b2683c1f776553f206527a655deb3d977d5302.jpg)",
+   "choices": [
+    "A.乘坐公共交通、绿色出行",
+    "B. 多吃肉类、少吃蔬菜",
+    "随手关灯、少用空调",
+    "D．参与垃圾分类、回收废纸"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "人源干细胞传代培养时，容易出现凋亡现象。为研究物质Y和E是否能阻断细胞凋亡，利用结果如下图。下列叙述正确的是",
+   "choices": [
+    "A．接触抑制不是细胞需传代培养的原因",
+    "B．Y能够明显阻断细胞凋亡的信号通路",
+    "C．内参蛋白G应在细胞间表达量差异较大",
+    "D．实验还需检测各处理组细胞的存活率"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列研究方法与研究内容相匹配的是\n![](images/d521af0a97e0e8b09e67003160e78dda5a4d82b2f07fe1c513e666cc500dedd5.jpg)\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>研究方法</td><td rowspan=1 colspan=1>研究内容</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>在固体培养基表面划线并培养</td><td rowspan=1 colspan=1>计数某种微生物的菌落数目</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>诱变剂处理愈伤组织细胞并观察其分裂</td><td rowspan=1 colspan=1>特定基因在减数分裂过程中的分配</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>标记重捕法进行调查</td><td rowspan=1 colspan=1>非本地鸟类种群的年龄结构</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>标记抗体与抗原特异性结合</td><td rowspan=1 colspan=1>转人的目的基因是否成功表达</td></tr></table>",
+   "choices": [],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "滨蟹在海岸潮间带中是玉黍螺的捕食者，玉黍螺取食墨角藻（一种海藻）。滨蟹和玉黍螺均为生态系统成分中的 。它们构成的食物链是生态系统 功能实现的渠道。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "消费者 物质循环和能量流动",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员制作了四个培养箱（水流可通过），每个培养箱内放置两块平板，平板上长有墨角藻供玉黍螺取食。四个培养箱分别如下图进行处理，若干天后计数并统计平板上墨角藻的存留率。 kzX\n注：滨蟹和玉黍螺不能通过带孔不透明隔板。箭头表示水流方向。\n![](images/1f23bcdd56e2feb9adb69b52815c52d51fd19042eb7fc71b7014db71fb2e5f9a.jpg)\n图1\na:有滨蟹和大、小玉黍螺b:仅有滨蟹c:仅有大、小玉黍螺d:滨蟹和玉黍螺均无\n$\\textcircled{1}$ 本实验中d组的作用是排除 对实验结果产生的影响。\n$\\textcircled{2}$ 本实验用带孔不透明的隔板隔开滨蟹和玉黍螺，防止滨蟹直接捕食玉黍螺，但滨蟹传递的 信息能对玉黍螺取食墨角藻产生影响。 北 -gao",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 环境因素引起的墨角藻生长或死亡\n$\\textcircled{2}$ 化学",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "上述实验统计得到的墨角藻存留率如图2。\n![](images/0a524afeef00c88a0ac8f9caf957d5e1b3916242c7f270db7c9c426334e4f358.jpg)\n图2\n依据实验结果可得出的结论是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "未接触玉黍螺的滨蟹传递的化学信息明显抑制玉黍螺取食墨角藻，对小玉黍螺取食的影响更大",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "线粒体中进行的代谢反应会生成大量ATP，这些ATP被用于细胞内多种 （选填ww.gaok“吸能”或“放能”）反应。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "吸能",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员推测受损线粒体可通过进入迁移体（细胞在迁移中形成的一种囊泡结构）而被释放到细胞外，即“线粒体胞吐”。为此，科研人员利用绿色荧光标记迁移体，红色荧光标记线粒体，用药物C处理细胞使线粒体受损，若观察到 ，则可初步验证上述推测。 在",
+   "choices": [],
+   "passage": "p2",
+   "answer": "红绿荧光（在迁移体中）重叠",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "为研究受损线粒体进人迁移体的机制，科研人员进一步实验。\n$\\textcircled{1}$ 真核细胞内的 a 锚定并支撑着细胞器，与细胞器在细胞内的运输有关。\n②为研究D蛋白和K蛋白在线粒体胞吐中的作用，对红色荧光标记了线粒体的细胞进行- 相应操作，检测迁移体中的红色荧光，操作及结果如图1 和2。\n![](images/45fa7631295793a507a7057b548529daa0a460e6bb6988bdcf5e3954a8eec929.jpg)\n图1\n![](images/310050a6bd01b3fbbaadb46ccb98c1ad77002bac3541643c76ca8654370807ef.jpg)\n图2\n注：“+”“-”分别代表进行和未进行操作。\n注：“+”“−”分别代表进行和未进行操作。\n图1结果表明，K蛋白 _。图2结果表明，",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 细胞骨架$\\textcircled{2}$ 在线粒体受损时促进线粒体胞吐有K蛋白时D 蛋白才能发挥抑制线粒体胞吐的作用",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究表明，正常线粒体内膜两侧离子分布不均，形成线粒体膜电位，而受损线粒体的膜电位丧失或降低。科研人员构建了D 蛋白基因敲除的细胞系，测定并计算经药物C处理的正常细胞和D蛋白基因敲除细胞系的线粒体膜电位平均值，结果如下表。\n<table><tr><td rowspan=1 colspan=1>细胞类型</td><td rowspan=1 colspan=1>正常细胞</td><td rowspan=1 colspan=1>D蛋白基因敲除细胞系</td></tr><tr><td rowspan=1 colspan=1>细胞中全部线粒体膜电位的平均值（荧光强度相对值）</td><td rowspan=1 colspan=1>4.1</td><td rowspan=1 colspan=1>5.8</td></tr></table>\nD蛋白基因敲除细胞系线粒体膜电位的平均值升高的原因是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "D 蛋白基因敲除细胞系的线粒体胞吐强于正常细胞，清除膜电位丧失或降低的受损线粒体，使线粒体膜电位平均值升高",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "向小鼠注射脂多糖模拟细菌感染，可引起发热。脂多糖作为_ 被小鼠免疫细胞识别，引发免疫应答，进而通过 调节，导致发热。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "抗原 神经-体液",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "Fos蛋白在神经元中表达量低，但神经元激活后，Fos蛋白表达量短暂迅速增加。科研人员给正常小鼠注射脂多糖，体温达到峰值后，检测下丘脑不同区域细胞的Fos蛋白表达量，其目的是 。实验发现，下丘脑V区细胞Fos蛋白表达量显著于对照组。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "找出下丘脑中响应细菌感染，参与发热调控的神经中枢",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究V区细胞如何感知来自身体的免疫信号时，科研人员发现V区紧邻血液与脑组织间的屏障（血脑屏障，构成血脑屏障的细胞可以释放出细胞因子C和I，而V区细胞膜上有C和I的受体。V区神经元还接受来自邻近区域其他神经元传来的抑制性信号或兴奋性信号。用细胞因子C和Ι分别处理培养的Ⅴ区神经元，结果如图1。\n![](images/02f11149cb528206e3accee42d6b4654572620829a6d879850ff281ecf613c71.jpg)\n图1\n![](images/5b15c31bf14a73424712f119143ad72aa8829a11eae6484cfc6b10c994ff3c47.jpg)\n图2\n请依据图2 所示机理，解释图1 中细胞因子C 和 $\\mathbf { I }$ 处理的结果。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "C促进兴奋性信号输入且通过与胞体上的C 受体结合，提高Ⅴ区神经元兴奋†Ⅰ除了与C相近的作用外，还能抑制抑制性信号输入，进一步提高V区神经元兴奋性",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "给正常小鼠注射脂多糖时，大脑皮层的M区（调控体温）也出现了Fos蛋白高表达。V区神经元的轴突与M区的神经元存在突触联系，科研人员推测，脂多糖激活V区神经元后，通过V区和M区的神经联系激活Μ区神经元导致发热。为验证上述推测，有人设计了如下方案：实验组阻断小鼠V区与M区的神经联系，然后注射脂多糖；对照组不阻断也不注射脂多糖，测定两组小鼠体温变化。请对该实验方案作出评价并加以完善。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "该方案存在两处缺陷。\n是对照组设计不合理，应为不阻断小鼠V区与M区的神经联系但注射脂多糖；\n二是检测指标不全，还应补充检测两组小鼠 M 区神经元的兴奋程度",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "引发QS 的自体诱导物是一种信号分子，与激素的信号传递相比，自体诱导物作用的重要特点是随细菌密度增加，自体诱导物达到 时发挥作用。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "一定阈值",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "QS是一种广泛存在于多种细菌细胞间的通信系统，可作为细菌“通用语言”的分子是 。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "AI-2",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "依据文中信息，下列叙述正确的是",
+   "choices": [
+    "a．QS调节形成的“生物膜”与细胞膜成分相同",
+    "b．自体诱导物对AHL 分泌的调节存在正反馈调节",
+    "．在某些致病菌中下游其他基因可能是毒力因子基因"
+   ],
+   "passage": "p4",
+   "answer": "b、c",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "请写出一种合理的群体感应猝灭的机制： O",
+   "choices": [],
+   "passage": "p4",
+   "answer": "抑制自体诱导物的产生；降解自体诱导物，使其浓度在阈值以下（或利用QS信号类似物，与QS信号受体竞争结合，干扰QS)",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "19.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "细菌通过S表现出单细菌所不具备的特征，这使菌群能够感应环境中的信号分子。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "适应性（或生存和繁衍能力）",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员将抗炎蛋白基因与硫代硫酸盐特异性诱导激活的启动子P连接，构建出图1所示表达载体。先用 $\\mathrm { C a } ^ { 2 + }$ 处理大肠杆菌细胞，使细胞处于 的生理状态，再将表达载体导入其中，筛选得到菌株E。饲喂菌株E的IBD小鼠症状明显缓解。选用启动子P的优点是仅在IBD发生时才表达抗炎蛋白且 能精准治疗IBD。\n![](images/b04b03a65775b6c399601ba5de8bf2ea5fdc522d9a28415199ce92d8f8a6610d.jpg)\n图1",
+   "choices": [],
+   "passage": "p5",
+   "answer": "能吸收周围环境中DNA分子 表达量与IBD 程度正相关",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员拟向菌株E中导入新元件，得到菌株Ec，以通过观察饲喂菌株Ec的小鼠粪便中的荧光情况来诊断IBD严重程度。制备新元件有图2 所示两种方案。\n![](images/64a6119b1ab9b0117d7559ddcb667e60520a5ae945a872f8ecd4a4e2cc3d5656.jpg)\n图2\n$\\textcircled{1}$ 与方案1相比，方案2的主要优势是排除不同的小鼠粪便样品中_ 对诊断结果的影响。\n$\\textcircled{2}$ okzX同时发红色和绿色荧光的菌为y个，则反映IBD 发病程度的数学表达式为_ O",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ Ec 菌数量差异",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "硫代硫酸盐易被分解，因此Ec菌荧光情况的观察只能反映观察时刻的情况。为了让曾经患过IBD的情况被记录下来，科研人员继续向菌株Ec中导入含图3所示元件的表达载体，得到智能工程菌R。正常的LacZ基因编码的蛋白可使大肠杆菌菌落在含X-gal（无色）的培养基上呈现蓝色。突变基因A-LacZ无法表达LacZ酶，B-sgRNA能使突变基因A-LacZ恢复正常序列。\n![](images/8a5c4b94a050bf47c8ac461a0bdf7342aa970d0ec7f5924aa1116ae59a6dca0c.jpg)\n图3\n给小鼠饲喂智能工程菌R后，收集小鼠粪便中的工程菌R，将工程菌R涂布在含 的平板上，若 ，则说明小鼠曾患IBD。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "x-gal 出现蓝色菌落",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "为将工程菌R用于临床诊断和治疗，请提出下一步应该研究的问题_",
+   "choices": [],
+   "passage": "p5",
+   "answer": "研究R 菌对人类肠道稳态是否有负面影响（或研究R 菌对治疗人类IBD 是否有效，合 合理可得分）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "A基因编码水稻花药正常发育必要的转录因子，A基因突变体（aa）表现为短日照条件下完全雄性不育，长日照条件下育性正常，AA和Aa在长日照、短日照条件下均育性正常。这体现出生物性状由 共同控制。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "基因和环境",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "B基因编码水稻花药正常发育必要的另一种转录因子，纯合的B基因突变体（bb）在长日照条件下雄性半不育（花粉只有 $50 \\%$ 可育），短日照条件下育性正常，BB和Bb在长日照、短日照条件下均育性正常。对B和b基因的测序结果如图1。\n![](images/ed432055050d6fd1faaa0940e31532d553602f9ca87432ada1b8e2b4b3738fda.jpg)\n图1\n据图1分析，B基因突变体（bb）长日照条件下雄性半不育的原因是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "b基因编码区碱基缺失，翻译提前终止，肽链变短，B蛋白功能异常所致",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "为探索A、B基因在花粉育性中的作用，科研人员构建了双隐性突变体（aabb），检测野生型和双隐性突变体在长日照和短日照条件下的花粉育性，结果如图2。结果显示，双隐性突变体的表型是 ，这说明在花粉发育中，A、B基因的作用关系为",
+   "choices": [],
+   "passage": "p6",
+   "answer": "在长日照条件下，花粉半不育，短日照条件下花粉全不育 相互独立",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "已知a和b基因位于非同源染色体上。若育种工作中以基因型为aaBB和AAbb的亲本杂交， $\\mathrm { \\sf { F } } _ { 1 }$ 自交，得到 $\\mathrm { F } _ { 2 \\textdegree }$ 请选择长日照或短日照条件之一，在答题卡上写出杂交的遗传图解（包括基因型、表型及 $\\mathrm { F } _ { 2 }$ 比例）。\n![](images/8f3dcd3488a8286ecc27d8381faab65098926dc730e6035ceb84f74f024d6ab3.jpg)\n图2",
+   "choices": [],
+   "passage": "p6",
+   "answer": "见下图（正确写出下图中的一个即可得分）\n父本 长日照条件 母本 父本 短日照条件 aBBW.g aaBB AAbb AAbbP （育性正常) × （雄性半不育） P （育性正常 ×（完全雄性不育）$\\mathrm { F } _ { 1 }$ (育性正常)) F1 (育性正常)$\\mathrm { F } _ { 2 }$ AaB LAb abb $\\mathrm { F } _ { 2 }$ A b} ab京高考な （雄性半不育） （育性正常） 3 : （完全雄性不育） 1qa",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "科研人员构建了A、B基因的启动子相互交换的重组表达载体（如图3），在短日照条件下得到图4所示结果。\n![](images/71922c0ae052cef4c08149c5ace32f9c97bf7aceed64080bff3fd45fddac120a.jpg)\n图3\nI:野生型\nⅡ:A基因突变体\nⅢ:重组质粒1转入A基因突变体 IV:重组质粒2转入A基因突变体\n![](images/6340e7ad93912dd41a6dc64c52778caa655b253ecf88a332195c5a92515af605.jpg)\n注：M基因是花药发育的关键基因图4\n本实验的结论是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "B基因编码区可以替代A基因编码区，调控花药正常发育（或M基因表达）；启动子是调控花药正常发育（或M基因表达）的关键",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}

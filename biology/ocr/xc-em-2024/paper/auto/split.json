@@ -1,0 +1,583 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "为防食草动物啃食，非洲稀树草原上生活的哨刺金合欢树除了长满锐利的长刺外，还长着种特殊的刺（图1），刺的下面膨大中空，能给蚂蚁提供巢穴。同时树叶基部有蜜腺，当受到食草动物攻击时会分泌蜜汁吸引蚂蚁巡逻，蚂蚁的叮咬可以逼退食草动物。\n\n![](images/76c91b8993b719e95df5da3de280a86898545a8ec98f6059aeff292e0dc0e2a2.jpg)\n图1"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "科研人员对生长素（IAA）参与莲藕不定根（Ar）形成的调控机制进行了一系列研究。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "免疫细胞能识别肿瘤，并浸润其中发挥重要作用。科学家利用免疫细胞这种“归巢性”实现巨噬细胞“搭便车”的设计，将药物输入到肿瘤内部。 KNX"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答 $( 1 ) \\sim ( 4 )$ 题。\n\n# 溶酶体快速修复机制\n\n溶酶体是细胞的“消化车间”，内含多种水解酶。研究发现溶酶体还具有参与细胞免疫、清除受损细胞组分等功能。溶酶体损伤是许多疾病的标志，尤其像阿尔茨海默病等神经退行性疾病。为此，科研人员对溶酶体修复机制进行了探索。 0\n\n溶酶体膜通透化（LMP）是溶酶体损伤的重要标志，严重的LMP会引发溶酶体自噬。研究者利用生物素标记，通过蛋白质组学方法筛选溶酶体受损后膜表面特异性富集的蛋白质，来研究与溶酶体损伤修复相关的蛋白，并弄清了溶酶体损伤的快速修复机制，即PITT途径（如图1）。一般的情况下，内质网和溶酶体几乎不接触，而当溶酶体发生膜损伤时，外溢的 ${ \\mathrm { C a } } ^ { 2 + }$ 迅速招募PI4K2A激酶，从而在受损的溶酶体膜上产生较高水平的PI4P。而PI4P招募ORP使内质网广泛包裹受损溶酶体、并介导PS转移进溶酶体。与此同\n\n![](images/6b8e89aca0de8a53d44f4ee4afcdf148ad678d9d2dc420ff530c0661d7e839b7.jpg)\n图1\n\nPI4P还可以招募OSBP，将胆固醇转运到受损溶酶体。胆固醇含量升高可以提高溶酶体膜的稳定性。而PS的积累会激活ATG2将大量脂质运送到溶酶体，修复溶酶体膜。\n\n研究表明PITT途径的关键酶缺失，会导致严重的神经退行性疾病和早衰，该途径的发现为我们研究与溶酶体功能障碍相关的衰老和疾病提供了新思路。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "科研人员获得了携带两种抗稻瘟病的抗性基因Pib和Pikm的稻品系- —川抗30，以及携带螟虫抗性基因CryIC的水稻品系一—昌恢。为获得同时携带抗螟虫基因和两种抗稻瘟病基因的改良株系，开展了相关研究。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "裸服鼠几乎不得癌症，其寿命可超过30年，同样大小的家鼠最长寿命为4年，为探究其原因，科研人员做了以下研究。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.支原体是目前发现的最小最简单的细胞，科学家将支原体中原有的遗传物质摧毁，导入人工合成的DNA，制造出基因组完全由人工设计的细胞。下列关于人工细胞的说法错误的是 /WW.",
+   "choices": [
+    "A. 导入的DNA基本单位是脱氧核苷酸",
+    "B.通过核孔实现细胞质和细胞核交流",
+    "C．细胞膜以磷脂双分子层为基本支架",
+    "D.可以作为理解生命运作规律的模型"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2．线粒体正常的形态和数量与其融合、裂变相关，该过程受DRP-1和FZO-1等基因的调控。衰老过程中，肌肉细胞线粒体形态数量发生变化、线粒体碎片化增加。下图是研究运动对衰老线虫肌肉细胞线粒体影响的结果。说法正确的是\n\n野生型 drp-1 fz0-1100 1000 0对照运动 对照运动 对照运动对照运动5日龄 10日龄 10日龄 10日龄注：颜色越深代表细胞中线粒体碎片化程度越高，drp-1、fzo-1代表相关基因突变体",
+   "choices": [
+    "A.线粒体是细胞合成ATP的唯场所",
+    "B.运动可减缓衰老引起的线粒体碎片化",
+    "C.敲除DRP-1基因会加重线粒体碎片化",
+    "D.线粒体融合与裂变不是运动益处所必需"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3. 下列关于细胞生命历程的说法错误的是",
+   "choices": [
+    "A.细胞增殖可以增加细胞数目",
+    "B.细胞分化可以增加细胞的种类",
+    "C.细胞衰老与个体衰老同步",
+    "D.细胞凋亡是自然的生理过程"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4．如图为二倍体生物蝗虫精巢中某细胞分裂时的局部显微照片，相关叙述正确的是\n\n![](images/b0704c6031a1f518a9a3d9744bfac7485d2e906e4862d72e77c49affa1ac45fe.jpg)",
+   "choices": [
+    "A.此刻细胞正处在有丝分裂中期",
+    "B.图示两条染色体正在彼此分离",
+    "C．姐妹染色单体间发生片段交换",
+    "D．图示过程可以增加遗传多样性"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.斑点分为褐和红，相关基因位于常染色体上。育种员将纯种红斑点母与纯种褐斑点公杂交，实验结果如下表。相关叙述错误的是\n\n<table><tr><td rowspan=1 colspan=1>子代</td><td rowspan=1 colspan=1>表现型</td><td rowspan=1 colspan=1>比例</td></tr><tr><td rowspan=1 colspan=1>$F_1}$</td><td rowspan=1 colspan=1>褐色公牛：红色母牛</td><td rowspan=1 colspan=1>1:1</td></tr><tr><td rowspan=1 colspan=1>$F^2}$</td><td rowspan=1 colspan=1>褐色公牛：红色公牛：褐色母牛：红色母牛</td><td rowspan=1 colspan=1>3:1:1:3</td></tr></table>",
+   "choices": [
+    "A.斑点牛体色的表现型与性别有关",
+    "B．该性状受2对独立遗传基因控制",
+    "C、F公牛、母牛的相关基因型相同",
+    "D.．反交实验结果应与上述结果相同"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6. 大肠杆菌的RNA聚合酶全酶由核心酶和 $\\pmb { \\sigma }$ 因子组成，能转录某类 $\\Upsilon 4$ 噬菌体的基因。分别将大肠杆菌中的RNA聚合酶全酶和核心酶与 $^ 3 \\mathrm { H }$ 标记的噬菌体 DNA 结合，然后加入未标记的噬菌体DNA。定期将混合物转移至硝化纤维素滤膜上，只有仍与酶结合的带标记DNA方可结合在滤膜上，实验结果如图。相关分析错误的是\n\n100全酶10核心酶20 40 50反应时间/分",
+   "choices": [
+    "A.大肠杆菌RNA聚合酶能将噬菌体DNA解旋",
+    "B．RNA聚合酶结合起始密码子启动基因转录",
+    "C.σ因子使RNA聚合酶与启动子紧密结合",
+    "D.实验加入未标记的噬菌体DNA应过量"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7．胰高血糖素样肽-1（GLP-1）是一种蛋白类激素，以葡萄糖浓度依赖的方式促进胰岛素分泌，抑制胰高血糖素分泌，并能抑制食欲，从而达到降血糖、减肥等作用，在体内可快速降解。临床使用的GLP-1类药物由人工合成，可在体内长效发挥作用。下列相关说法正确的是",
+   "choices": [
+    "A．口服GLP-1可治疗肥胖症",
+    "B.胰岛A、B细胞均存在GLP-1的受体",
+    "C.GLP-1类药物与天然GLP-L结构完全相同",
+    "D.临床使用GLP-1类药物无任何副作用"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8.肠-脑轴（GBA）是指大脑和肠道以及肠道微生物之间的相互沟通通路，在沟通方式中涉及神经、内分泌和免疫等途径。下列不涉及GBA通路的是",
+   "choices": [
+    "A.脑通过自主神经控制胃肠蠕动",
+    "B.微生物刺激肠分泌神经肽影响食欲",
+    "C.肠道炎症引起体温调节异常",
+    "D.下丘脑通过垂体调节血糖平衡"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9．植物生长调节剂在农业生产中已泛应，下列说法正确的是",
+   "choices": [
+    "A．生长调节剂的使用可减轻人工劳动成本",
+    "B.生长调节剂均是植物激素的结构类似物",
+    "C.探究生长调节剂最适浓度无需做预实验",
+    "D.过量使用植物生长调节剂不会影响环境"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10.黔金丝猴和藏酋猴为梵净山同域分布的两个物种。为了研究二者的生态位分化关系在梵净山保护区进行野外监测，调查结果如图。下列相关描述错误的是\n\n![](images/4030451cedce5fa09cf78d999ed4200276fe4adda02e5dc1b41dd571d86e15e3.jpg)\n时间段/时\n\n100□黔金丝猴藏猴树上采食 地上采食",
+   "choices": [
+    "A．梵净山的黔金丝猴和藏酋猴存在生殖隔离",
+    "B．结果显示黔金丝猴活动高峰早于藏酋猴约2小时",
+    "C.结果表明两种猴在觅食策略上未实现生态位分化",
+    "D．每种生物占据相对稳定的生态位是协同进化的结果"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11．为研究增温和放牧对高寒草地植物群落特征及生产力的影响，研究人员在藏北高原建立增温实验平台，统计数据如图。相关说法错误的是 ao\n\n净初级生产力放牧\n物种丰富度 女+增温\n杂草高度\n禾本类高度\n莎草类高度0 50 100处理效应（%）",
+   "choices": [
+    "A.放牧条件下增温会减弱净初级生产力提升",
+    "B.增温能显著增加杂草、禾草和莎草类高度",
+    "C.放牧条件下，增温对杂草高度无显著影响",
+    "D.放牧不会影响群落的演替方向和演替速度"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12.为加速绿色荧光蛋白基因（GFP）进化，快速获得荧光强度更高的GFP蛋白，科研人错误的是 KZX\n\n半乳糖苷 易错DNA\n诱导启动子 聚合酶基因 DNAI 8 DNA2\n卡那霉素 GFP基因\n抗性基因",
+   "choices": [
+    "A.用卡那霉素筛选含DNAI的大肠杆菌",
+    "B.易错DNA聚合酶催化GFP基因复制",
+    "C.GFP基因在此复制过程中突变率升高",
+    "D.连续传代并筛选强荧光菌落加速GFP进化"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13 将优质、耐藏的巨大口蘑（甲）和高产、适应性强的双孢蘑菇（乙）作为亲本菌株，进行原生质体融合育种，以得到具有新生理特性的融合菌株。图为育种过程，以下说法错误的是\n\n甲菌丝 甲原生质体i 促融去壁 融合原生质体 融合菌株\n乙菌丝 乙原生质体",
+   "choices": [
+    "A．利用酶解法对甲和乙的菌丝去壁",
+    "B.使用适宜浓度的PEG诱导原生质体融合",
+    "C．融合时间和温度不会影响原生质体融合率",
+    "D．原生质体融合育种可以实现远缘杂交的目的"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14．下列关于探究实践活动叙述错误的是",
+   "choices": [
+    "A．性状分离比模拟实验中同一桶中的两种彩球数量可以不等",
+    "B.模拟生物体维持pH稳定的实验中自来水和缓冲液作为对照",
+    "C.探究光强对光合作用的影响时利用光源与植物的距离来调节光强",
+    "D.设计制作生态缸观察其稳定性的实验过程中需要保证适宜的光照"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "15.下列关于生物学实验中科学方法和技术的应用，叙述错误的是",
+   "choices": [
+    "A.孟德尔在研究遗传规律时运用了假说-演绎法",
+    "B. “细胞学说”的建立基于科学观察和归纳概括的方法",
+    "C.探索光合作用的原理时科学家运用了同位素示踪的方法",
+    "D.格里菲思的肺炎链球菌体内转化实验使用了物质分离鉴定技术"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）哨刺金合欢树是生态系统组成成分中的 食草动物促进了稀树草原生态系统的 。该生态系统长期维持相对稳定状态，是因其具有一定的 能力。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "生产者物质循环和能量流动（1分） 自我调节（1分）",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）稀树草原上常见的三种蚂蚁 $C m , C n$ 和 $T p$ 争相占领哨刺金合欢树，通常一棵树上只存在一种蚂蚁。研究人员调查了不同高度的金合欢树被三种蚂蚁占领的比例（图2)，据图可知一种蚂蚁中 的竞争能力最强，约占据了一半的哨刺金合欢树。\n\n![](images/cbce5c3e8e3b225a6ecce9308cf8ebc5f402176d311182ec7e1482cf6b4c99af.jpg)\n图2",
+   "choices": [],
+   "passage": "p1",
+   "answer": "Cm(1分)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）进一步的研究发现 $C n$ 和 $T _ { \\cal P }$ 具有不同的生存策略。下表统计了被三种不同蚂蚁占据的哨刺金合欢树的相关特征。 <ZX$\\textcircled{1}$ 据表推测， $T _ { P }$ 通过 使这棵合欢树失去对其它蚂蚁的吸引力：而 $C n$ 则通过啃食芽对哨刺金合欢树进行“剪枝”，去除金合欢树的 ，减少与其他树的联系，避免邻近树上蚂蚁的“入侵”。\n\n<table><tr><td rowspan=1 colspan=1>蚂蚁种类</td><td rowspan=1 colspan=1>Cm</td><td rowspan=1 colspan=1>Cn</td><td rowspan=1 colspan=1>Tp</td></tr><tr><td rowspan=1 colspan=1>蜜腺啃食率</td><td rowspan=1 colspan=1>33%</td><td rowspan=1 colspan=1>48%</td><td rowspan=1 colspan=1>90%</td></tr><tr><td rowspan=1 colspan=1>芽啃食率</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>970</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1>顶端优势指数</td><td rowspan=1 colspan=1>40%</td><td rowspan=1 colspan=1>330%</td><td rowspan=1 colspan=1>43%</td></tr></table>\n\n$\\textcircled{2}$ 基于此研究得出“侵占蚂蚁的种类”与“哨刺金合欢树高度”的因果关系是 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 量啃食蜜腺顶端优势d $\\textcircled{2}$ 侵占蚂蚁种类不同导致哨刺金合欢树生长高度差异。(1分)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）有研究表明，当蜜汁减少时，Cm会饲养一种能分泌蜜汁的蚧壳虫“解馋”，这种蚧壳虫不仅对植物生长不利同时还传播疾病。生物学家曾用栅栏围起哨刺金合欢树以避免食草动物的采食，十年后发现这些受保护的哨刺金合欢树日渐枯萎、死亡。推测围栏造成哨刺金合欢树死亡的原因，并阐述该结果对你的启示。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "原因：栅栏围起导致食草动物刺激减少，哨刺金合欢树减少蜜汁分泌， $c m$ 缺少食物，而扩大饲养蚧壳虫，影响植物生长，传播病害，导致金合欢树死亡。（1分）启示：生物多样性对生态系统的稳定性具有重要的意义；自然生态系统存在一定的自我调节能力（稳定性），尽量减少人类活动对生态系统稳定性的干扰。（1分，答出一点给分，合理即可）",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）研究发现， $1 0 \\mu \\mathrm { m o l } \\cdot \\mathrm { L } ^ { \\cdot 1 }$ 的IAA能显著促进莲藕Ar的形成，150μmolL1的IAA则起到抑制作用，这体现了IAA的作用具有 的特点。后续研究中IAA处理组均选用 $1 0 \\mu \\mathrm { m o l } \\cdot \\mathrm { L } ^ { \\cdot 1 }$ 作为处理浓度。 wWi",
+   "choices": [],
+   "passage": "p2",
+   "answer": "浓度较低时促进生长，在浓度过高时抑制生长（两重性）",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）植物下胚轴分生组织的细胞经 发育成根原基（Rp）， 继续发育并突破表皮形成Ar，研究者通过显微结构观察莲藕Ar的发育过程，结果如图1。\n\n![](images/15280902cee270029a130d99cfb02be9d16d615943b4972e85f763b5ef284f2a.jpg)\n图1\n\n结果表明，IAA通过 从而促进了Ar的生长。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "增殖、分化促进Rp更早、更多的形成",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）IAA氧化酶（IAAO）能氧化分解IAA。研究者进一步检测了实验组和对照组IAAO活性和内源IAA含量，结果如图2。\n\n![](images/c225d0605fb453d6fe21ef6c5cc86a24a6111003ea3c44f8b3003460c3d98724.jpg)\n图2\n\n据图2推测，施加IAA后促进Ar生长的原因",
+   "choices": [],
+   "passage": "p2",
+   "answer": "外源IAA通过提高IAAO的活性，降低内源IAA含量，达到适宜Ar生长的IAA浓度",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）在生长素介导的信号转导机制中，ARF和AUX起到重要作用（图3）。研究者进一步检测了ARF基因的相对表达量（图4)。结合图3和图4阐释施加IAA促进莲藕Ar形成的分子机制。 om\n\n![](images/08f904c7603b32a0b7c0b70f82e17e0399b8a1c8e0317547714bda6da9b5ee68.jpg)\n图3\n\n![](images/9af2a006d57bbdb57fa0dd636af88aa87d94cdc74936a29ef8f08b336c202669.jpg)\n图4",
+   "choices": [],
+   "passage": "p2",
+   "answer": "施加IAA一方面能促进合成ARF；另一方面，IAA与AUX结合使其降解，解除了对ARF的抑制。ARF能够促进IAA响应基因进行表达，促进细胞增殖、分化，从而促进Ar的形成。",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）机体识别并清除肿瘤细胞，体现了免疫系统 的功能。TAM是存在于肿瘤中的巨噬细胞，具有极强的“归巢”肿瘤的能力。 NWW",
+   "choices": [],
+   "passage": "p3",
+   "answer": "免疫监视",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）金纳米棒（AuNR）是一种光热材料，常用于局部肿瘤治疗，在 ${ 8 0 8 } \\mathrm { n m }$ 的激光照射下，产生光热效应，使肿瘤细胞快速死亡。科研人员将AuNR与肿瘤细胞进行孵育，再用紫外光照射，获得了装载AuNR的肿瘤细胞凋亡小体（AuNR/ABs）。\n\n$\\textcircled{1}$ 研究者对AuNR/ABs的光热性能进行考察，结果如图1。该实验的对照组为 。\n\n$\\textcircled{2}$ 荧光标记AuNR和AuNR/ABs，分别与TAM进孵育，检测TAM细胞内的荧光强度，结果如图2。结合图1和图2实验结果，分析凋亡小体作为AuNR载体的优点是 qao\n\n![](images/787c0f4dcd1792abc0efcada8a7069146307d2d1d6f6e3ceaab30cc5b4e969a5.jpg)\n图1\n\n![](images/364cb245b4d1421e5ddca45392ee00602529f2fe8a5591946b2424a83b1bac4f.jpg)\n图2",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 缓冲液和AuNR（写对一个得1分） $\\textcircled{2}$ 与AuNR相，ABs包裹的AuNR光热性能未发生改变（1分），但增强了吞噬细胞对其的吞噬作用（1分）",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）为研究利用AuNR/ABs搭乘TAM靶向到肿瘤部位进行治疗的效果。科研人员在小鼠的右下肢皮下接种第一个肿瘤（R），一段时间后在左下肢皮下接种第二个肿瘤（L）模拟肿瘤转移。尾静脉注射相应药物。对右侧肿瘤R进行三次光疗，最后记录两个肿瘤的重量（图3）。结合免疫学原理阐释左侧肿瘤L第4组重量显著减小的主要原因。\n\n注： CpG是可激活特异性免疫的佐剂\n1组：缓冲液+照光\n2组：AuNR $\\mathsf { C p G } { \\mathrm { + } }$ 照光\n3组：AuNR/ABs+照光\n4组：AuNR-CpG/ABs+照光\n5组：AuNR-CpG/ABs\n\n![](images/493e405cc1000465effd29d5f126d793a88fd34b111943e90c57b493df4d53d5.jpg)\n图3",
+   "choices": [],
+   "passage": "p3",
+   "answer": "TAM能将AuNR/ABs靶向带到R瘤中，光疗导致R瘤温度上升使肿瘤细胞裂解（1分）；在CpG的参与下肿瘤细胞裂解释放的抗原有效激活机体细胞免疫（1分），产生的活化细胞毒性T细胞经循环系统到达L瘤，对其杀伤（1分）。",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）利用上述实验材料研究本免疫疗法对肿瘤复发的抑制效果，请完善实验组设计思路。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "进行三次光疗→相同部位接种第二个肿瘤→记录第二个肿瘤的体积/重量",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）真核细胞中的膜结构共同构成了 当溶酶体受损时，内质网将其包裹，体现了内质网膜具有 的结构特点。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "生物膜系统 一定流动性",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）为筛选与溶酶体损伤修复相关的蛋白，将生物素连接酶T靶向连接在溶酶体表面，再用物质L引发溶酶体损伤，实验组处理如图2。对照组步骤Ⅰ和步骤的处理分别为 （选填选项前的字母）。选择 的蛋白质作为候选蛋白。\n\na. $^ +$ 生物素 b.+L c.不处理注：生物素连接酶T可将临近的蛋白质标记上生物素\n\n![](images/25692e14ec454081bbc5278299a62e15238ca688c8f6f262d0bf2801578f5984.jpg)\n图2",
+   "choices": [],
+   "passage": "p4",
+   "answer": "c、a 实验组含量显著高于对照组",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究人员利用红色荧光标记溶酶体，利用绿色荧光标记内质网，通过显微镜观察溶酶体与内质网的作用情况（图3），根据文中信息预期3、4组绿色荧光的结果（“A”或“B”)填入表格。\n\n<table><tr><td rowspan=1 colspan=1>分组</td><td rowspan=1 colspan=1>材料</td><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>结果</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>正常细胞</td><td rowspan=1 colspan=1>不处理</td><td rowspan=1 colspan=1>A</td></tr><tr><td rowspan=1 colspan=1>V</td><td rowspan=1 colspan=1>正常细胞</td><td rowspan=1 colspan=1>+L</td><td rowspan=1 colspan=1>B</td></tr><tr><td rowspan=1 colspan=1>3N</td><td rowspan=1 colspan=1>敲除PI4K2A基因细胞</td><td rowspan=1 colspan=1>不处理</td><td rowspan=1 colspan=1>①</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>敲除PI4K2A基因细胞</td><td rowspan=1 colspan=1>+L</td><td rowspan=1 colspan=1>②</td></tr></table>\n\n![](images/9a30d6476de00dcd30ee01b6a9d423b5e299c26057d23066be74e0f8d90d9d4f.jpg)\n图3",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1} \\textcircled { 1 } \\textcircled { 1 }$ (1分） ②A(1分)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "4 根据本文信息，在答题卡上完善溶酶体修复的PITT途径。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "膜上 $\\mathrm { P I } 4 \\mathrm { P } \\uparrow $ 招募ORP $\\looparrowright$ 进入溶酶体→激活ATG2 将大量脂质输送到溶酶体\n\n![](images/e14f469926a2f0b91ef6758ca97d2280c8ae19fda73d583b4a9e9dfc2bc20720.jpg)\n\n招募OSBP 将胆固醇转运到受损的溶酶体",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）水稻的稻瘟病抗性与敏感为一对 。利用川抗30品系与野生型稻瘟病敏感水稻杂交， $\\mathrm { F } _ { 1 }$ 表现为稻瘟病抗性， $\\mathrm { { F } } _ { 1 }$ 与野生型杂交，子代性状及分离比为 ，证明Pib和Pikm位于非同源染色体上。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "相对性状稻瘟病抗性：敏感=3:1",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）昌恢品系稻在品质和产量上明显优于川抗30，科研人员结合分子标记技术筛选目标基因进行杂交育种，以获得改良优质水稻。请写出制备优质、高产的纯合双抗（抗螟虫和抗稻瘟病）水稻的杂交育种技术路线（总体思路）。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "川抗30与昌恢杂交获得 $\\mathbb { F } _ { 1 }$ , $\\mathrm { { F } } _ { 1 }$ 与昌恢回交获得 $\\mathtt { F } _ { 2 }$ ，利用分子标记技术筛选含有Pib和Pikom2基因的植株继续回交昌恢，重复筛选和回交步骤，将Fn所得植株自交，筛选Pib和Pikm2纯合的植株。",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究者利用PCR技术检测改良优质水稻中是否含有Pib基因。\n\n$\\textcircled{1}$ 下表为利用PCR进行检测的反应体系的配方，请将表格补充完整。\n\nPCR反应体系\n\n<table><tr><td>组分</td><td>总体积/10μL</td></tr><tr><td>倍浓缩的扩增缓冲液</td><td>1L</td></tr><tr><td>WW</td><td>1.5μL</td></tr><tr><td>4种脱氧核苷酸等量混合液（2.5mmol·L-1)</td><td>0.5μL</td></tr><tr><td>引物I/I(5.0μmol·L-)</td><td>1/1L</td></tr><tr><td>Taq DNA聚合酶</td><td>0.20</td></tr><tr><td>H₂O</td><td>ii</td></tr></table>\n\n$\\textcircled{2}$ 图1为 $P i b$ 基因的部分序列。\n\n${ \\boldsymbol { \\mathsf { S } } } ^ { \\prime }$ —.AATGCCC.. ..ATGTGGA...—3'$_ { 3 ^ { \\prime } }$ —.TTACGGG... .TACACCT..—5根据图1，选择 作为引物对Pib基因进行扩\n\nA. ${ \\boldsymbol { 5 } } ^ { \\prime }$ —.AATGCCC.—3' B.5 .TCCACAT.—3' C. $5 ^ { \\prime }$ —..TTACGGG..—3' D. .ATGTGGA.—3'\n\n研究者最终确定改良优质水稻具备了相关抗性基因，成功培育出优质、高产的双抗水稻。 ▲",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ 改良优质水稻的DNA（1分) $4 . 8 \\mu \\mathrm { L }$ (1分） $\\textcircled { 2 } \\mathbf { A }$ 和B",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）检测发现本研究获得的优质双抗水稻的部分性状与昌恢品系相比出现株高上升、千粒重下降的现象，但是利用基因定点编辑技术获得的纯合抗性突变株系，其他性状未发生改变，原因可能是 。请从育种的角度对这两种技术进行评价。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "与稻瘟病抗性基因在同一条染色体上的基因也被保留下来（1分）杂交育种技术简单，但育种周期长；基因编辑技术育种周期短，可定向改变生物的性状，但是技术难度高，存在“脱靶”等潜在风险。（1分）（合理即可）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）将裸鼠皮肤成纤维细胞置于 培养箱进行体外培养，经检测发现其分泌大量粘稠的高分子量透明质酸（HA），可抑制细胞过度增殖。 ga",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$C O _ { 2 }$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）研究者检测不同来源成纤维细胞中HA合成酶（HAS）的含量结果如图1。另外，发现裸鼠组织的HA降解酶（HAase）的活性远低于人和鼠。结合图信息，分析裸鼠皮肤成纤维细胞分泌大量高分子量HA的原因是 o\n\nNMRSF—裸鼠皮肤成纤维细胞 NMREF一裸鼠胚胎成纤维细胞 HSF一人皮肤成纤维细胞 MSF—小鼠皮肤成纤维细胞\n\n![](images/1b9a03c7610eebe8c4cc68b1c6f76ce3c0bc35b7658d8ef0141815baf6657c5c.jpg)\n图1\n\n结果显示，裸鼠胚胎期HA合成酶低表达，推测其意义是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "裸鼠体内HA合成酶2表达量（含量）高，促进HA合成；而HA降解酶活性低，减少分解避免对胚胎期细胞分裂的抑制作用，保障正常生长发育",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）为进一步研究高分子量HA能否提高小鼠的寿命，研究人员进行了下列实验（图2）.\n\n![](images/9cfdd5ae97bb3130ca0cbe44a14a369a4297d95c81c06912128225e3a2b390da.jpg)\n图2\n\nNeoR：新霉素抗性基因nmrHas2：裸鼠HA合成酶2基因CE：cre重组酶-雌激素受体融合基因注：启动子仅启动相邻基因的表达 0\n\n$\\textcircled{1}$ 通过转基因技术获得转基因小鼠A：为了将目的基因插入小鼠6号染色体的特定位点，需在其两端设计与6号染色体同源序列，实现同源序列之间的重组。由此获得的转基因小鼠A暂时无法表达HA合成酶2，原因是\n\n$\\textcircled { 2 } \\textcircled { 8 }$ 鼠为导入表达CE的纯合子，CE也插入6号染色体的相同位点。外源雌激素可诱导cre重组酶活化，活化的cre重组酶能识别并切除loxP位点间的序列。A、B鼠交配获得C、D鼠，请画出C鼠的基因组成情况。\n\n③利用C、D鼠进行实验，测得实验组小鼠HA含量升高，癌症概率降低、炎症反应减少，寿命也得到了延长。请写出对照组的选材（“C”或“D”）及实验处理。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "①启动子未直接与HA合成酶2的基因相连（1分)\n\n2 启动子 -NeR-nmrHAas2- l0xP loxP CE\n\n![](images/beae62801dccee3359b4719a111fe1381f62b34ee15aaa341ab78a61c1034eb3.jpg)\n\n$\\textcircled{3}$ 选材：D鼠，处理：注射外源雌激素",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）请简述本研究的应用前景。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "高分子透明质酸未来可以应用于改善人类健康状况，治疗癌症和提升入类寿命等。",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  }
+ ]
+}

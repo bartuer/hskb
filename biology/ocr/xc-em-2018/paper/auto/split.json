@@ -1,0 +1,239 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "胸腺素是胸腺产生的对淋巴细胞分化成熟具有重要作用的多肽kooleu 在线激素总称。为了解免疫系统与大脑早期发育的关系，以新生小鼠为对新东疗象开展了相关研究。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "野生大豆在短日照条件下表现为早开花、产量低。人们在栽培大豆过程中发现有些突变体可在短日照下晚开花，产量提高。我国科学家对相关的性状和分子机制进行了深入研究。"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "人和哺乳动物体内的脂肪组织可分为白色脂肪组织（WAT）和褐色脂肪组织（BAT），二者可以相互转化。WAT的主要功能是将多余的糖等能源物质以甘油三酯的形式储存起来。BAT则专门用于分解脂质等以满足额外的热量需求。研究人员对小鼠 $\\mathrm { B A T }$ 代谢进行了相关研究。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.图是食物促进胃上皮细胞分泌胃酸的过程。胃酸除了具有辅助消化功能之外，还能导致胃灼热。下列说法错误的是\n\n![](images/392760a65c1eefa66f0db5ba74e2aae57a9b76e0a11a54b203faf22be1a00896.jpg)\n\n$\\mathrm { H }$",
+   "choices": [
+    "C.胃酸分泌时上皮细胞朝向胃腔的膜面积有所增大",
+    "D.组织胺抑制物和 $\\mathrm { H ^ { * } / K ^ { * } / \\bar { \\Sigma } }$ 酶抑制物均可减轻胃灼热"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.DNA损伤时，核蛋白多聚腺三磷酸-核糖聚合酶（PARP）在核内积累可引起细胞凋亡，过程如下图所示。下列说法错误的是\n\nDNA损伤0NAD PARP ADP-核糖 核膜细胞质NAD浓度下降葡萄糖丙酸CO₂+HO东方优播新东方",
+   "choices": [
+    "A.产物ADP-核糖的组成元素是 $\\mathrm { c } ,$ H、O、N、P",
+    "B.在核糖体上合成的PARP通过核孔进入细胞核",
+    "C.细胞质NAD'浓度下降，只影响有氧呼吸过程 koolearn 在线",
+    "D.DNA损伤后，细胞能量供应减少导致自身死亡"
+   ],
+   "passage": null,
+   "answer": "c",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.脱落酸（ABA）和赤霉素（GA）在种子萌发中起重要作用。用 ${ } ^ { 4 5 } \\mathrm { S } -$ 甲硫氨酸“饲喂”不同激素处理的大麦种子，提取蛋白质进行电泳，结果如右图。下列说法错误的是\n\n![](images/3ee0c9159d26d6d58ad31d7760268785b27b1d6bd9f121b73065c6bd4cba78b6.jpg)",
+   "choices": [
+    "A.在图中所示的蛋白质中，α-淀粉酶分子最大",
+    "B.S-甲硫氨酸是合成淀粉酶等蛋白质的原料 优能中学教育新BA能拮抗GA诱导的a-淀粉酶合成",
+    "D.GA通过抑制某些蛋白质合成抑制"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.栎树是某森林中主要的生产者，舞毒蛾啃食栎树。栎树盛果期时丰富的果实会把白尾鹿吸引到森林中，鹿身上的扁虱会跳到森林地面产卵。大量的栎树果实也吸引着白足鼠，扁虱卵孵化出的幼虫吸食白足鼠血和人血，同时会将白足鼠体内的螺旋菌传播给人类，使人类患上莱姆病。下列相关分析错误的是",
+   "choices": [
+    "A.扁虱与鼠、鹿、人之间的寄生关系导致螺旋菌传播到人",
+    "B.舞毒蛾数量增加使栎树减产，人类患莱姆病的风险增加",
+    "C.栎树盛果期时，该区域人类患上莱姆病的风险明显提高",
+    "D.生物多样性是维持生态系统结构和功能稳态的必要条件"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.利用竞争酶联免疫检测技术，检测抗虫棉中Bt抗虫集育送量，持物上，待测样本中的抗原和酶标记抗原竞争结合固相抗体，标记抗新利门原的酶可催化颜色反应。下列说法错误的是\n\n![](images/99ce0a0e507599f3211db713b254d73596c328abb04344fbcb48fffca287ed92.jpg)",
+   "choices": [
+    "A.检测过程中待测抗原和酶标记抗原均为 $\\mathrm { B t }$ 抗虫蛋白",
+    "B.需设置仅有酶标记抗原或者仅有待测抗原的两组对照",
+    "C.实验组和对照组加入底物的量及显色时间必须一致",
+    "D.反应体系中蓝色越深说明待测样品 $\\operatorname { B t }$ 蛋白含量越高"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）胸腺是 细胞发育成熟的场所，作为机体的免疫器官和 器官发挥作用。破坏小鼠胸腺会影响免疫。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "（1)T淋巴 内分泌 体液和细胞（特异性）",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）为研究胸腺素对新生小鼠学习和记忆的影响，将新生小鼠随机分成两组，实验组小鼠前4天每天皮下注射 $2 0 \\mu \\mathrm { L }$ 胸腺素，与对照组置于相同的环境下培养，进行相关实验。\n\n$\\textcircled{1}$ 开放旷场实验：将小鼠置于“旷场”装置中，记录小鼠在旷场中的活动，结果如图1所示。由图可知 ，说明实验组小鼠具有更强的好奇心和探索欲等学习能力。\n\n![](images/f00ee53e6a2bac04352d5e40c18668089aef9a6e93dd09bdde383b11f629947b.jpg)\n图1\n\n$\\textcircled{2}$ 水迷宫实验：在开放旷场实验结束后，利用水迷宫装置将小鼠放入水中，进行逃生训练，记录逃生时间，实验结果为 ,说明实验组小鼠具有更强的学习和记忆能力。\n\n③区神经细胞分泌的神经营养因子BDNF可以维持神经元存活，促进神经干细胞增殖分化。为探究两组小鼠行为差异的细胞和分子基础，检测两组小鼠的脑组织，结果如图2、3所示。推测实验组小鼠新生神经细胞数量增加的原因： 0\n\n![](images/17ce4f891c9972448bee600dd21d304d35afae5032e5523bf029f38063bb48b8.jpg)\n\n![](images/ec373711b3b89c15355bfa507efc8b2573b176b6da775660335e8ea70b90d595.jpg)\n图3\n\n$\\textcircled{4}$ 检测两组小鼠 $\\mathrm { _ { T } }$ 细胞分泌的免疫因子IFNY和IL4在海马区的含量，发现实验组IFNY和 $\\mathrm { { I L 4 } }$ 含量均增加，结果如图4。据此推测：胸腺素通过 增加海马区BDNF含量，提高小鼠学习和记忆的能力\n\n![](images/ce512c28c28c126bc42d44ab93690820abd22b95b3aa5f62edf3657126d71df4.jpg)\n图4",
+   "choices": [],
+   "passage": "p1",
+   "answer": "(2) $\\textcircled{1}$ 实验组小鼠比对照组小鼠运动轨迹更复杂$\\textcircled{2}$ 实验组小鼠经过训练后成功逃生所用时间显著低窗疆新东③胸腺素通过提高海马区神条因子BDNF含量，从而促进神经koolea干细胞的增殖分化 新东方在线\n\n提高IFNY与L4比值",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）为研究胸腺素能否预防LPS（细菌毒素）导致的神经损伤。研究者提出两种实验方案。\n\n方案一：实验组小鼠在出生后连续四天注射适量胸腺素，对照组注射等量无菌生理盐水。第九天时，对实验组全部小鼠和对照组的半数小鼠注射等量的LPS，另外半数对照组的小鼠注射等量的无菌生理盐水。第三周对小鼠脑组织进行细胞学检测，比较各组小鼠脑部海马区神经干细胞、新生神经元的数量。\n\n方案二：实验组小鼠在出生后连续四天注射一定量的LPS，对照组注射等量无菌生理盐水。第九天时，对实验组半数小鼠注射适量的胸腺素，另外半数的实验组小鼠和对照组全部小鼠注射等量的无菌生理盐水。第三周的处理方式和检测内容同方案一。请评价两个实验方案的优劣，并陈述理由 0",
+   "choices": [],
+   "passage": "p1",
+   "answer": "（3）评价：方案一是正确的实验方案。\n\n理由：因为要验证胸腺素是否具有预防作用，所以应该对实验组小鼠先行注射胸腺素，方案一符合要求；方案二是实验组先注射LPS，验证的不是预防而是是否能治疗。",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图 $^ 1$ 揭示了 $\\mathrm { F T 2 a }$ 基因调控大豆花发育的分子机制。大豆叶细胞中 $\\mathrm { F T 2 a }$ 基因表达的 $\\mathrm { F T 2 a }$ 蛋白和 共同作用于LFY花发育基因的启动子上游的调控序列，促进LFY基因 ，使顶端分生组织细胞经过 形成花芽，从而早开花。\n\n![](images/ce3a79f13f6d2920e146ce5520b8f43ff4c84abd166504f704d922ff885eef33.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（1）FDL19蛋白（2分） 转录（表达）（2分）分裂分化(2分）alearn 新东方",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）E基因位于大豆6号染色体主，其表达的E蛋白有抑制 $\\mathrm { F T 2 a }$ 基因的作用，从而使大豆晚开花。进一步研究表明，E基因的表达受 $\\mathrm { ~ J ~ }$ 基因调控。一种J基因突变体如图2所示。（已知真核生物终止密码子为UAA、UAG、UGA）\n\n# 巧基因非模板链编码区序列及其对应的氮蒸酸序列\n\n![](images/7c395d6843fee325601ff15183ceb4b62fe8902269466b922826a756f458a62c.jpg)\n图2\n\n东方优播\n\nJ基因突变导致J蛋白功能丧失，通过 使大豆推迟开花，产量提高。结合图2从分子平分析J蛋白功能丧失的原因D",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（2）解除对E基因的抑制作用，从而恢复E蛋白对FT2a基因的抑制（2分)\n\nJ基因碱基对G/C缺失，mRNA提前出现终止密码子UAA，从而使翻译提前终止（蛋白分子量减小），其空间结构发生改变，导致1蛋白功能丧失。（2分）",
+   "score": 4,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）一种J基因和E基因的双突变体，基因型为jee，其性状又恢复到在短日照环境下开花早、产量低。用野生型纯合体（基因型为JJEE）与这种双突变体杂交，得到的 $\\mathrm { F } _ { 1 }$ 代自交产生F₂代。若 $\\mathrm { F _ { 2 } }$ 代在短日照环境下的性状表现及比例为 ，则J基因不在6号染色体上；若 $\\mathrm { F } _ { \\ast }$ 代在短照环境下的性状表现及比例为 ，则J基因也在6号染色体上且不发生交叉互换。借助特定的染色体DNA分子标记并结合杂交实验结果，研究者最终确定J基因位于大豆4号染色体上。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "（3）早开花低产：晚开花高产=13：3（2分）全部表现为早开花低产（2分）",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）近期我国大豆育种专家又发现，J基因的表达受到光敏色素蛋白E3的抑制。E3在短日照条件下表达量很低，长日照条件下表达量很高。由此揭示了大豆特异的光周期调控开花的J\n\n→E→FT2a→FDL→LFY信号调控通路，并简化为光周期调控大豆发新的“晓晓板”模型（图3)。为获得高产大豆，在长日照和短日照地区选育的基因型依次为 和\n\n![](images/eea09040dddd7aed2b8562cf6c75b3512c5e6819e0d54243aa5ae4b564377733.jpg)\n图3\n\nA. JJEE B. jjEE C. JJee D. jjee",
+   "choices": [],
+   "passage": "p2",
+   "answer": "(4)AB（2分） B（2分）",
+   "score": 4,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图1是小鼠WAT和BAT细胞结构模式图。从结构和功能相适应的角度分析，WAT转化为 $\\mathrm { B A T }$ 之后产热效率提高的原因： 。\n\n![](images/9e0941216cfa47ede66efd2aa8ff07e1145e2c9d5a2805f3ab7b4170f45fba63.jpg)\n图1",
+   "choices": [],
+   "passage": "p3",
+   "answer": "（1）脂肪滴变多，体积变小，相对面积增大，易于分解产热；线粒体增多，产热增加（2分）",
+   "score": 2,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）雌激素相关受体Y（ERRγ）与BAT代谢密切相关。科研人员利用无活性DNA片段构建重组DNA，导入野生型小鼠（WT） 细胞，使其插入ERRγ基因内部，导致ERRY基因发生 ，获得ERRY基因缺陷小鼠（K0）。将两种小鼠同时暴露在4℃冷环境中进行实验，结果如图2。在第 小时 $\\mathrm { E R R } \\gamma \\mathrm { K 0 }$ 小鼠全部死亡。结果说明ERRY与抵抗寒冷关系密切。\n\n![](images/9a3f6adb8ac918f4177977883480a6f0bc046fb1029544aa20bf2fcd6aacaf52.jpg)\n图2",
+   "choices": [],
+   "passage": "p3",
+   "answer": "（2)受精卵（2分） 基因突变（2分） 6（2分）",
+   "score": 6,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）检测两种小鼠在4C冷环境中体内BAT和WAT的数量，计算其比值（BAT/WAT），结果如图3，由此可推测 0\n\n![](images/5aab168c4c3cf004135dbd8d373180c2e4200259a11845b9a6c045499d977bf2.jpg)\n图3",
+   "choices": [],
+   "passage": "p3",
+   "answer": "（3）雌激素通过ERRy蛋白（通过一系列信号传导通路）促进WAT转化为BAT（2分）",
+   "score": 2,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）进一步测定两组小鼠BAT细胞代谢水平，结果如图4。据图可知，KO小鼠和WT小鼠的BAT细胞氧化分解等量能源物质所产生 $\\operatorname { A T P }$ 比值为 _。同时利用分子生物学技术检测发现，KO小鼠的UCP-1基因表达量显著低于WT小鼠，科学家最终将UCP-1蛋白定位在线粒体内膜上。结合图4结果推测， $\\mathrm { U C P - 1 }$ 蛋白的作用是 东方优播使小鼠适应寒冷环境。 新东方在线\n\n![](images/eb8bbff55e6761f68d62a0ee26025fc50c8da0ce5a3b4bce8d3077175e425ee2.jpg)\n图4",
+   "choices": [],
+   "passage": "p3",
+   "answer": "(4）1.4（17.5-12.5/7:5/17.5:12.5）（2分）\n\n减少ATP合成，促进能源物质中的化学能更大比例的转化为热能（2分）",
+   "score": 4,
+   "q_points": 16,
+   "figure": true
+  }
+ ]
+}

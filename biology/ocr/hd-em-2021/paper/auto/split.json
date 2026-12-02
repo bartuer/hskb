@@ -1,0 +1,622 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "对含海产品进行有计划放养的海域称为海洋牧场。研究者在某地设置了以人工鱼礁、海带养殖和牡蛎养殖为主体的海洋牧场，并在运行一段时间后调查了上述区域和对照海域的生态学数据，以期进一步优化海洋牧场布局。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "养殖家禽的饲料中富含谷物，纤维素是谷物的重要成分，但家禽消化道中缺少能降解纤维素的酶，阻碍了家禽对饲料的吸收与利用。研究人员利用转基因技术改造乳酸杆菌，将其添加于饲料中，以提高家禽养殖效率。 wW"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "植物根系结构（包括主根与侧根）具有高度可塑性，侧根分支对有效利用土壤养分具有重要意义。科研人员对 $\\mathrm { N H \\Omega _ { 4 } ^ { + } }$ 影响侧根分支的机理进行了研究。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "阅读以下材料，完成（1）～（4）题。\n\n# 理性看待间歇性断食\n\n近些年来，在一些健身或减肥人群中，悄然掀起一股“间歇性断食”的热潮。间歇性断食（intermittentfasting，以下简称 ⅡF饮食）指的是一些间断性的饮食策略。目前，国外营养师常推荐 5:2 断食法，即每周选定两天不进食或少吃（每天热量控制在 500卡以内），其他五天正常饮食。许多研究发现，IF饮食有减肥功效，并改善了多项健康指标。IF饮食对人体代谢的影响，成为近些年的研究热点。\n\n为研究ⅡF饮食对血糖的影响，研究人员以1 型及 2 型糖尿病模型小鼠为实验材料，其中1 型糖尿病模型小$^ 2$ a$\\beta$ 糖尿病小鼠胰岛β细胞已被破坏，但在接受“断食”处理后，它们以某种方式再生了有功能的胰岛 $\\beta$ 以上结果推测，间歇性断食或许能重设机体的葡萄糖代谢。然而目前大部分研究只限于动物实验，尚未有证明IF饮食对于糖尿病有治愈效果的人体实验。\n\n有研究发现 ⅡF饮食会对蛋白质代谢产生影响。细胞内无用或有害的蛋白会被泛素标记，进而被蛋白酶体清除。因此，泛素-蛋白酶体是机体清除体内无用或有害蛋白的重要结构。研究人员检测到 IF 饮食小鼠体内但同时IF饮食也会导致小鼠体内一些新的蛋白质合成受阻。\n\n也有学者发现短时间内禁食会增加氧化应激和自由基的产生。氧化应激和过量的自由基会加速衰老并破坏人体 DNA，增加癌症和神经退行性疾病的风险。长时间断食可引起脂肪酸代谢中间产物酮体水平上升，破坏人体内环境的稳态，因此对ⅡF饮食持反对态度。 WW\n\nⅡF饮食是一种新的生活方式，其益处虽有一定的研究结果支持，但并不适用于每一个人。因此不建议儿童、青少年、体重偏轻者、孕妇等进行间歇性断食。糖尿病患者、有低血糖等特殊病史的人都应寻求医师专业建议，不可自行尝试断食，否则会危及自身健康。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "鞭虫是一种人体肠道寄生虫，危害人体健康。为研究肠道抵抗鞭虫的免疫调节机制，研究者进行了相ka关研究。 9"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "果荚开裂并释放种子，是植物繁衍后代的重要途径。模式植物拟南芥果荚的开裂与传统油料作物具有相似的调控机制。研究者对拟南芥果荚开裂机理进行了系列研究。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于糖类的叙述，正确的是",
+   "choices": [
+    "A.是人体最主要的储能物质",
+    "B.都含有C、H、O、N元素",
+    "KC.其中一些单糖参与组成核酸",
+    "D.是遗传信息的载体"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "螺旋藻是一种原核生物，其所含的藻蓝蛋白是一种色素蛋白。下列相关叙述正确的是",
+   "choices": [
+    "A.螺旋藻的遗传信息储存在细胞核中",
+    "B.螺旋藻通过有丝分裂进行细胞增殖",
+    "C.藻蓝蛋白在螺旋藻的核糖体上合成",
+    "D.藻蓝蛋白位于螺旋藻的叶绿体膜上"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "丙肝病毒（HCV）是一种RNA病毒，可引起丙型病毒性肝炎。下列关于HCV的叙述，正确的是\n\n![](images/4f852af2b3b43ded78567b638fdef228f71081fed3d45ae6e3f07a64fd5f776b.jpg)",
+   "choices": [
+    "A.以宿主 DNA 为模板合成病毒 RNA",
+    "B.可用光学显微镜观察HCV结构",
+    "C.HCV体内有4种核苷酸",
+    "D.用含动物血清的培养基可培养HCV"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "聚对苯二甲酸乙二醇酯（PET）是塑料制品的主要成分，科学家合成了一种能降解PET 的“超级酶”，以期解决塑料垃圾难以降解的问题。下列有关“超级酶”的叙述，不正确的是",
+   "choices": [
+    "A.能特异性结合PET",
+    "C.也可作为其他酶促反应的底物",
+    "D.降解速率受温度、pH等影响"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员用显微镜观察被化学药剂处理过的某种植物根尖分生区细胞，发现有的细胞中姐妹染色单体末端黏合，进而在着丝粒分裂后向两极移动时形成“染色体桥”（下图所示）。下列相关叙述正确的是\n\n![](images/08ba553ee020aeab944148c770b48b98c36251bd8f36be3565b94a1f80f6378e.jpg)",
+   "choices": [
+    "A.碱性染料染色后，经解离、漂洗再进行观察",
+    "B.“染色体桥”结构增加了细胞中染色体数目",
+    "C.据图中染色体形态判断该细胞处于分裂间期",
+    "D.图中细胞与同时期正常细胞的着丝粒数目相同"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现癌细胞的线粒体分裂加速。研究者设计了一种小分子药物，可特异性抑制线粒体中的 RNA 聚合酶。对癌症模型小鼠使用该药物，小鼠肿瘤体积显著减小。下列叙述不正确的是",
+   "choices": [
+    "A.线粒体分裂需要自身DNA参与",
+    "B.该药物可抑制线粒体基因的转录",
+    "C.该药物减少了癌细胞的能量供应",
+    "D.该药物导致癌细胞积累大量 $\\mathrm { C O } _ { 2 }$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究表明卵母细胞发育早期有 8种关键基因表达。科学家诱导胚胎干细胞表达这些基因，将胚胎干细胞转化为卵母细胞样细胞（DIOL）。DIOL可进行减数第一次分裂，但不能进行减数第二次分裂，产的细胞受精后发育成早期胚胎。下列叙述不正确的是",
+   "choices": [
+    "A.DIOL 减数分裂过程中仅产生1个极体",
+    "B.DIOL 分裂后产生的子细胞中无同源染色体",
+    "C.基因的选择性表达改变了细胞的形态结构与功能",
+    "D.DIOL 受精后可发育为正常二倍体胚胎"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "家蚕的体色由多对等位基因共同控制，野生型家蚕的体色为白色。在实验中偶尔获得两种黄体色纯合突变品系M和N，研究者进行了如下杂交实验。\n\n实验一：M与野生型正反交，F₁均为黄体色：F₁随机交配， $\\mathrm { F } _ { 2 }$ 中黄色：白色 $\\scriptstyle 1 = 3 : 1$ $\\mathrm { F } _ { 2 }$ $\\scriptstyle = 3 : 1$ 下列分析不正确的是 是 W.gka",
+   "choices": [
+    "A.M的黄体色可能是单基因显性突变的结果",
+    "B.控制M黄体色的基因位于性染色体上",
+    "C.控制M和N的黄体色基因位于非同源染色体上",
+    "D.M与N杂交，所得 $\\mathrm { F } _ { 1 }$ 随机交配， $\\mathrm { F } _ { 2 }$ 中黄色：白色 ${ } _ { 1 } = 1 5 ; 1$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "真核细胞的DNA分子复制时可观察到多个复制泡（下图所示）。结合所学知识分析，下列叙述不正确的是\n\n![](images/fd342b78f570a02d57f7c35bd275dd46a3d6d621b56ac111b8c1c9c4601ecbbe.jpg)",
+   "choices": [
+    "A.真核细胞DNA是多起点复制",
+    "B.复制起始时间越晚，复制泡越大",
+    "C.这种复制方式提高了复制效率",
+    "D.DNA分子复制时需要解旋"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "BtPMAT1为植物中特有的基因，其编码的蛋白质可对植物产生的一种防御性化合物进行化学修饰，从而消除这种化合物的毒性。研究发现烟粉虱基因组中也存在高度类似 BtPMAT1基因的序列，使植物防御性化合物对烟粉虱失效。通过转基因技术使番茄产生能特异性抑制烟粉虱中 BtPMAT1 表达的 RNA 分子，烟粉虱食用该转基因番茄后会死亡。下列相关叙述不正确的是",
+   "choices": [
+    "A.煙粉虱基因组中存在 BtPMAT1 基因是自然选择的结果-",
+    "B.转基因番茄自身产生的该防御性化合物显著增多ao",
+    "C.转基因番茄可有效抵御烟粉虱侵害",
+    "D.大量种植转基因番茄可使煙粉虱的基因频率发生定向改变"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "酵母菌接种到装有 $1 0 \\mathrm { m L }$ 培养液的锥形瓶中，培养并定时取样计数。当酵母菌总数为a时，种群数量不再增加。关于该实验中酵母菌种群的环境容纳量（ $K$ 值）及种群数量变化分析不正确的是",
+   "choices": [
+    "A.可取少量菌液用血细胞计数板在显微镜下计数估算酵母菌数量",
+    "B.该酵母菌种群增长曲线为\"S\"型，数量为 $\\mathrm { { a } } / 2$ 时，种群增长最快",
+    "C.若将酵母菌的接种量增加一倍，培养条件不变，则 $K$ 值为2a",
+    "D.若将培养液的量改为 $5 \\mathrm { m L }$ ，接种量与培养条件相同，则 $K$ 值小于a"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "OsGLO1、EcCAT、EcGCL和 TSR 四个基因分别编码四种不同的酶，研究人员将这些基因分别与叶绿体转运肽（引导合成的蛋白质进入叶绿体）基因连接，构建多基因表达载体（载体中部分序列如下图所示），利用农杆菌转化法转化水稻，在水稻叶绿体内构建了一条新代谢途径，提高了水稻的产量。下列叙述正确的是\n\n![](images/d5fb32f6dfd7aad97b1fd9cb557df1120f1edde0506cce71a9ac37fb3afc252e.jpg)\n注：启动子止子叶绿体转运肤",
+   "choices": [
+    "A.可用抗原-抗体杂交技术检测四种酶在转基因水稻中的表达量",
+    "B.四个基因转录时都以 DNA 的同一条单链为模板",
+    "C.应选用含卡那霉素的培养基筛选被农杆菌转化的水稻细胞",
+    "D.四个基因都在水稻叶绿体内进行转录翻译"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "非洲狼尾草光合效率高，为培育高光效的水稻新品种，研究人员将粳稻与非洲狼尾草的原生质体进行体细胞杂如图所示。下列相关分析不正确的是\n\n![](images/2644409f493fc52de821cd0a03b74dbebe57198b9fe74ea605065c69e53f3c16.jpg)",
+   "choices": [
+    "A.制备的原生质体应高温灭菌后再进行细胞融合",
+    "C.所测的两株杂种植株的光合速率均高于亲本粳稻",
+    "D.所得其他杂种植株光合速率不一定都介于两亲本之间"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于果酒、果醋及腐乳制作的相关叙述，不正确的是",
+   "choices": [
+    "A.制作果酒过程中应适时放气",
+    "B.果醋制作可以在获得果酒后进行，也可利用葡萄糖直接制得",
+    "C.制作果酒、果醋和腐乳的主要微生物都属于真核生物",
+    "D.控制好温度和pH既有利于目的菌繁殖，又可抑制杂菌生长"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "猪瘟病毒（CSFV）蛋白质外壳上的 E2蛋白，对于病毒入侵细胞至关重要。研究人员利用E2蛋白来制备抗OCSFV的单克隆抗体，过程如图所示。下列叙述不正确的是 ka\n\nW\n注射E2蛋白细胞\n的小鼠 2.细胞3 筛选 细 体外增养抗CSFV的 单克隆抗体骨髓瘤细胞一",
+   "choices": [
+    "A.细胞 $\\textcircled{1}$ 可从注射 E2蛋白的小鼠脾脏中获得",
+    "B.过程 $\\textcircled{2}$ 可使用PEG或灭活的病毒",
+    "C.细胞 $\\textcircled{3}$ 均为既能无限增殖又能产生特異性抗体的细胞",
+    "D.此过程生产的单克隆抗体可用于 CSFV 的检测"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "线 工渔礁中的构成了一个生物群落。含量。牡蛎虽可取食水体中的藻类，但大规模养殖还需定期投喂饵料，从物质和能量角度分析其原因是 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 所有动物、植物和微生物 $\\textcircled{2}$ 溶解氧，藻类等生产者固定的太阳能不足以满足大规模养殖牡蛎的需求；牡蛎不断从该生态系统输出，其中的元素不能回归该生态系统",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）浮游动物是海洋生态系统中重要的动物类群，以浮游植物、细菌、碎屑等为食物，而它们本身又是很多海洋动物重要的食物来源。浮游动物分布与海洋环境密切相关。\n\n研究者调查了四个区域浮游动物的总丰富度，结果如下表。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>对照区</td><td rowspan=1 colspan=1>海带养殖区</td><td rowspan=1 colspan=1>牡蛎养殖区</td><td rowspan=1 colspan=1>人工鱼礁区</td></tr><tr><td rowspan=1 colspan=1>总丰富度（ind/m³）</td><td rowspan=1 colspan=1>20.35</td><td rowspan=1 colspan=1>20.95</td><td rowspan=1 colspan=1>12.11</td><td rowspan=1 colspan=1>47.54</td></tr></table>\n\n表中数据显示，人工鱼礁区浮游动物总丰富度最高，结合文中信息推测原因是 O",
+   "choices": [],
+   "passage": "p1",
+   "answer": "人工渔礁为海洋生物提供更多栖息和产卵场所；海洋动物的粪便、碎屑可为浮游动物提供食物，同时可促进浮游植物的生长，浮游植物又为浮游动物提供食物来源",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）研究者测定了四个区域表层海水的无机氮与活性磷含量（与海水富营养化程度呈正相关），结果如下图所示。\n\n■无机氮活性磷酸盐 0.8 8 0.04 0.6 .05 E \\$0. 0.6 :: 0. .03 0.02 + 0.2 0.01 0 对照区 海带养殖区牡蛳养殖区人工鱼礁区\n\n图中结果表明， 海水富营养化程度最高，分析可能的原因",
+   "choices": [],
+   "passage": "p1",
+   "answer": "牡蛎养殖区牡蛎养殖区的残饵、牡蛎的粪便等被分解者分解，释放出N、P；牡蛎养殖区藻类等被取食强度大，生产者少，吸收的含N、P少",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）综合上述调查数据，选择生态效益最佳的区域并简述理由 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "人工渔礁区。人工鱼礁区能够显著提升浮游动物的丰富度，使生态系统的营养结构变得更复杂，从而提-升生态系统的自我调节能力；人工鱼礁还能够降低水体中N和Ρ的含量，降低水体的富营养化程度",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）基于上述调查结果，研究者提出“多营养层次”生态养殖模式，即在水的上层，挂绳养殖海带等藻类；在水的中层，挂笼养殖滤食性贝类或网箱养殖投饵性鱼类；而在底层，则投放了人工鱼礁，并养殖海参等底栖杂食动物。这种养殖模式提升了群落 结构的复杂程度，提高了 ，进而增加了经济效m益。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "垂直空间和资源的利用率",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "1 乳酸杆菌是动物胃肠道的优势细菌之一。家禽肠道内的乳酸杆菌通过细胞_ 呼吸产生乳酸等代谢产物，可抑制有害细菌的生长和繁殖，维持肠道的正常机能，乳酸杆菌与家禽的种间关系属于",
+   "choices": [],
+   "passage": "p2",
+   "answer": "无氧互利共生",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）枯草芽孢杆菌分泌可降解纤维素的一种酶，这种酶由W基因编码。为在乳酸杆菌中表达W基因，需使用图1 中质粒为载体。图 2 为克隆得到的含W 基因的 DNA 片段，W基因以乙链为转录模板链，转录时mRNA自身延伸的方向为 $5  3 $ 。\n\n![](images/1323014bfb75f159fa2227d14c73499863c95c6975f154d84100139c0d37aca8.jpg)\n图1\n\n![](images/8d0322de1cfc5b5d6210d563db8a331ab2d296f39d80a73f8655e16b4120b0c4.jpg)\n图2\n\n$\\textcircled{1}$ 很多启动子具有物种特异性，在图1质粒中插入W基因，其上游启动子应选择_（填写字母）。\n\nA.枯草芽孢杆菌启动子·B.乳酸杆菌启动子C.农杆菌启动子$\\textcircled{2}$ 下表是几种限制酶识别序列及其切割位点，图1、图2 中标注了相关限制酶的酶切位点。\n\n<table><tr><td rowspan=1 colspan=1>限制酶</td><td rowspan=1 colspan=1>EcoRI</td><td rowspan=1 colspan=1>BamHI</td><td rowspan=1 colspan=1>KpnI</td><td rowspan=1 colspan=1>MfeI</td><td rowspan=1 colspan=1>Hind Ⅲ</td></tr><tr><td rowspan=1 colspan=1>识别序列及切割位点</td><td rowspan=1 colspan=1>5-GAATTC-33-CTTAAG-5</td><td rowspan=1 colspan=1>15&#x27;-GGATCC-3&#x27;3-CCTAGG-5′,</td><td rowspan=1 colspan=1>3&#x27;-CCATGG-5</td><td rowspan=1 colspan=1>5.CAATTG-33&#x27;-GTTAAC-5</td><td rowspan=1 colspan=1>S-AGCTT-33&#x27;-TTCGAA-5&#x27;</td></tr></table>\n\n根据上述信息，应使用限制酶 切割图1中质粒，使用限制酶 切割图2中含W基因的DNA片段，以获得能正确表达 W基因的重组质粒。所得重组质粒转化乳酸杆菌后，使用含抗生素的培养基筛选，以得到转入W基因的乳酸杆菌。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ B $\\textcircled{2}$ Mfe I、Hind ⅢEcoRI、Hind Ⅲ氨苄青霉素",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为确定导入重组质粒的乳酸杆菌是否具有分解纤维素的能力，研究人员用液体培养基分别培养下表所示菌种。所得部分菌液接种于固体鉴定培养基上，另取部分菌液上清液测定酶活力，下表所示。\n\n<table><tr><td rowspan=1 colspan=1>菌种</td><td rowspan=1 colspan=1>酶活性相对值</td></tr><tr><td rowspan=1 colspan=1>乳酸杆菌</td><td rowspan=1 colspan=1>未检出</td></tr><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>未检出</td></tr><tr><td rowspan=1 colspan=1>导入了重组质粒的乳酸杆菌</td><td rowspan=1 colspan=1>0.96</td></tr></table>\n\n$\\textcircled{1}$ 表中的Χ应为\n\n$\\textcircled{2}$ 在配制固体鉴定培养基时，除加入无机盐、刚果红、维生素、氮源外，还需要添加 _。导入了重组质粒的乳酸杆菌在此培养基上应出现 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "导入空质粒（或“空载体”）的乳酸菌纤维素、琼脂、水\n\n以菌落为中心的透明圈",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）解决谷物中纤维素难以被消化吸收的另一思路是将W基因转入家禽中，使转基因家禽消化道特异表达能够降解纤维素的酶。上述研究方法与该思路相比，有哪些优点（写出2点）。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "1.家禽转基因难度大，成本高，且通过家禽转基因只能改造一种家禽，本实验通过饲料添加转基因乳酸杆基因乳酸杆菌易扩大培养，生产成本低。（写出2 点即可）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）将三组拟南芥幼苗（如图1）分别培养在不同培养基中，处理及结果如图2所示。\n\n![](images/e53eacb40a9a77741c871b8540fd5e8f395a85935d31204bef6343329a44e01d.jpg)\n图1 图2\n图3\n\n$\\textcircled{1}$ 侧根发育受生长素（IAA）的调控，在幼苗阶段，幼苗顶端合成的 IAA_ 到侧根，调节侧根的分支。 - a ON\n\n②比较I、ⅡI组结果，说明 $\\mathrm { N H _ { 4 } ^ { + } }$ (id:) ；比较Ⅱ、Ⅲ组结果，说明 _；据此推测 $\\mathrm { N H \\Omega _ { 4 } ^ { + } }$ 对侧根分支的影响与IAA有关。N来",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 运输 $\\textcircled{2}$ 促进拟南芥幼苗侧根分支　在有 $\\mathrm { N H \\Omega _ { 4 } ^ { + } }$ 时，顶端合成的 IAA（或“NPA处理点以上部位合成的IAA”）促进侧根分支",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）将拟南芥幼苗种植在无氮元素但pH不同的土壤中，侧根分支情况如图3。\n\n$\\textcircled{1}$ 图3结果表明，与正常土壤 $\\mathrm { | p H 5 . 7 }$ ）相比较，$\\textcircled{2}$ 科研人员发现，有 $\\mathrm { N H \\Omega _ { 4 } ^ { + } }$ 的土壤中，野生型拟南芥幼苗侧根周围的pH降低，而敲除 $\\mathrm { N H \\Omega _ { 4 } ^ { + } }$ 运输载体的拟南芥幼苗，侧根周围的 $\\mathrm { p H }$ 并未降低，推测 导致细胞外pH降低。\n\n植物体内广泛存在IAA，其运输受到pH 的影响。IAA是弱酸性的，在细胞中常以阴离子（IAA）形式存在，与 $\\mathrm { H } ^ { + }$ 结合的IAA（IAAH）易于跨细胞膜运输。\n\n![](images/f851f006b77b532f449e5ae93cd06d7c671465c8bb50a9d43d0506675c662540.jpg)\n1814",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 侧根周围较低的 pH 促进侧根的分支 $\\textcircled{2}$ 根细胞吸收 $\\mathrm { N H \\Omega _ { 4 } ^ { + } }$",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）侧根起源于中柱鞘细胞，而表皮细胞和皮层细胞细胞壁的机械阻力阻碍侧根分支的形成。请结合图4的模型及上述实验结果，解释 $\\mathrm { N H _ { 4 } ^ { + } }$ 促进侧根形成的机理。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "根部细胞吸收 $\\mathrm { N H \\Omega _ { 4 } ^ { + } }$ ，引起 $\\mathrm { H } ^ { + }$ 释放到胞外， $\\mathrm { H } ^ { + }$ 与IAA-结合形成 IAAH，IAAH 易于进入皮层细胞和表层细胞，引起细胞壁松动酶基因表达，细胞壁松动，从而降低侧根生长时受到的细胞壁的机械阻力",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）植物在不同环境中生长时，根系周围的营养状况往往有差异，请阐述 $\\mathrm { N H } _ { 4 } ^ { + }$ 等养分诱导侧根分支对植物生长的意义。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "土壤养分不均或贫瘠的情况下，侧根向养分相对富集的方向发育，有利于养分吸收，促进植物生长",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）IF饮食可影响血糖水平。\n\n$\\textcircled{1}$ 在断食期间，机体血糖的来源有$\\textcircled{2}$ 肥胖是导致2型糖尿病的重要因素，患者体内胰岛素水平不低于正常值，但机体对胰岛素的敏感性降低，导致胰岛素不能正常发挥功能，推测原因有 。\n\n$\\textcircled{3}$ 有人认为IF饮食可用于改善糖尿病，根据文中信息，请写出所依据的实验结果",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ 肝糖原分解成葡萄糖进入血液；脂肪等非糖物质转化为葡萄糖进入血液 W\n$\\textcircled{2}$ 胰岛素分泌正常，但胰岛素受体受损、活性减弱；胰岛素信号传递过程中某些组分被破坏\n$\\textcircled{3}$ 采取 IF饮食的两种糖尿病小鼠的空腹血糖值均显著降低、对胰岛素敏感性高、胰岛β细胞数量明显多；1型糖尿病模型小鼠再生了有功能的胰岛β细胞",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）有研究发现IF饮食可加快清除体内的“废物蛋白”。\n\n$\\textcircled{1}$ 举例说出人体内“废物蛋白”产生的可能原因 （写出1种）。\n\n$\\textcircled{2}$ 据文中信息，请写出IF饮食促进体内“废物蛋白”降解的途径：",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ 行使完功能的蛋白，如已经发挥完功能的抗体；异常蛋白，如发生错误折叠、修饰的蛋白质等$\\textcircled{2} \\mathrm { I F }$ 饮食使 cAMP 水平升高，促进泛素-蛋白酶体的激活；同时蛋白酶体含量增加，促进泛素-蛋白酶体的运行",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（3）结合文中信息，下列叙述正确的是（）",
+   "choices": [
+    "A.IF饮食是已被证实的优于正常饮食的饮食策略",
+    "B.IF饮食对各类型糖尿病患者均可达到治愈效果",
+    "C.自行尝试IF饮食可能对身体健康造成一定损伤",
+    "D.促进“废物蛋白”降解、抑制蛋白质合成，均对机体有利"
+   ],
+   "passage": "p4",
+   "answer": "C",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）在青少年群体中，有些同学由于减肥、睡懒觉、忙于学习等原因，不按时吃饭，结合文中信息分析自行尝试这样的“间歇性断食”可能对身体健康造成的危害。（写出2点）",
+   "choices": [],
+   "passage": "p4",
+   "answer": "少年处于生长发育阶段，间歇性断食可能影响身体生长和发育；在短时间内禁食会增加氧化应激和自由基的产生，会加速衰老并破坏人体 DNA，增加癌症和神经退行性疾病的风险；长时间断食酮体升高破坏人体内环境的稳态（结合文中信息分析合理即可）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "鞭虫虫卵可随被污染的食物，进入人体消化道。虫卵在小肠内孵化为幼虫，幼虫侵入肠黏膜、粘膜下层 甚至可达肌层，突破了人体的 性免疫屏障，引发人体出现腹痛、溃疡等病症。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "非特异",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）破损的黏膜细胞可分泌白细胞介素-33（IL-33）。为探讨ⅡL-33 在机体抵御鞭虫感染中的作用，研究者以野生型小鼠为实验材料，实验处理及结果如图1所示。结果表明，IL-33 的作用是 。\n\n![](images/01b279e1497edb363017fc75beaa34d2e19a14432795f6c0f9a3e18fea8a483f.jpg)\n图1",
+   "choices": [],
+   "passage": "p5",
+   "answer": "促进虫卵排出体外",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）肠嗜铬细胞（EC细胞）是肠道中一种特化的细胞，可分泌 5-羟色胺（5-HT，一种神经递质），细胞膜上有ⅡL-33 的受体。为进一步研究肠道排出虫卵的机制，研究者分别以 IL-33 合成缺陷小鼠和 5-HT合成缺陷小鼠为实验材料，检测施加ⅡL-33前后系列生理指标，实验结果如图 2、图3。\n\n![](images/2230b20b6f545979168b873ac2afba0cf3667c37a754e1cbc40587a1557659e4.jpg)\n图2\n\n![](images/b78dacfbf0f57ec60fbe512239827b8aaa78b46bf31cc5ecc226cbe7f8149651.jpg)\n图3\n\n$\\textcircled{1}$ 据图 2 实验结果，对比两种缺陷小鼠在施加 IL-33 刺激前后排出虫卵的时间变化，说明 EC 细胞分泌5-HT与感受IL-33信号的先后顺序为 。\n\n$\\textcircled{2}$ 图3 箭头所示为施加 IL-33 刺激，结果显示， O$\\textcircled{3}$ 综合图2与图3结果，说明EC细胞",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ EC细胞感受IL-33信号后，分泌5-HT$\\textcircled{2}$ 有差异/ww.gka$\\textcircled{3}$ 感受IL-33 信号后，分泌 5-HT，肠道收缩强度增强，有助于排出虫卵",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）研究发现，鞭虫感染可引起 EC 细胞 $\\mathrm { C a } ^ { 2 + }$ 内流。请基于上述研究，从下列各项中选择合适的选项填入表格（填写字母），以探究EC细胞 $\\mathrm { C a } ^ { 2 + }$ 内流与感受ⅡL-33信号在肠道抵抗鞭虫感染中的上下游关系。\n\na. IL-33受体缺陷型小鼠 b.野生型小鼠c.钙离子通道激动剂 d.钙离子通道抑制剂 e.溶剂\n\n<table><tr><td rowspan=1 colspan=1>分组</td><td rowspan=1 colspan=1>实验材料</td><td rowspan=1 colspan=1>实验处理</td><td rowspan=1 colspan=1>检测指标</td></tr><tr><td rowspan=1 colspan=1>实验组一</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>施加IL-33，   ②</td><td rowspan=1 colspan=1>排出虫卵时间</td></tr><tr><td rowspan=1 colspan=1>实验组</td><td rowspan=1 colspan=1>caa</td><td rowspan=1 colspan=1>施加IⅡ-33，   ④</td><td rowspan=1 colspan=1>排出虫卵时间</td></tr></table>",
+   "choices": [],
+   "passage": "p5",
+   "answer": "①a $\\textcircled{2} \\textcircled { < } \\textcircled { < } \\textcircled { < } \\textcircled { < } \\textcircled { < } \\textcircled { < } \\textcircled { < } \\textcircled { < } \\textcircled { > } \\textcircled { > } \\textcircled { > } \\textcircled { > }$ $\\textcircled{3} \\textcircled { 3 } \\textcircled { < } \\textcircled { 3 } \\textcircled { < } \\textcircled { 3 } \\textcircled { < } \\textcircled { 7 }$ ④d\n（或者 $\\textcircled{1} \\textcircled { 1 } \\textcircled { 1 }$ ②d $\\textcircled{3} \\textcircled { \\scriptsize { \\mathbf { a } } }$ $\\textcircled{4} \\textcircled{4} \\textcircled{4} \\textcircled{4} \\textcircled{4 } \\textcircled { 1 }$",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）作为中学生，结合本题信息及已有知识，提出鞭虫感染的治疗思路及预防措施。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "治疗：使用IL-33；或刺激EC细胞分泌5-HT\n预防：洗手、食物洗净煮熟、分餐公 筷",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）植物果荚开裂区域细胞的细胞壁在 等酶的作用下被降解，导致果荚开裂。野生型拟南芥果荚成熟后会完全开裂，以便种子传播。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "纤维素酶、果胶酶",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）研究者通过筛选拟南芥T-DNA插入突变体库，获得两个果荚不开裂的突变体甲和乙。检测发现突变体甲的 M 酶活性丧失，推测编码 M 酶的 M基因由于插入T-DNA，突变为m 基因。研究者利用不同的引物对，分别进行 PCR，检测野生型拟南芥及突变体甲的基因型，结果如图1 所示，验证了上述推测。在图 2 中标出引物1、2的位置及方向。 证 w.g\n\n![](images/e0d8afcf246c66d5bec4c53aa4181bff575e409d2ccc6911651fa3ace015f48c.jpg)\n图1\n\n![](images/4d63d92e1304d2de8fed70a7f65449403a9d6228458e1ae3680e64960e7f2b88.jpg)\n注：完整的T-DNA长度过大，不能完成PCR。\n图2",
+   "choices": [],
+   "passage": "p6",
+   "answer": "![](images/8c49386114c37814ef9118d500d9ce954724890e4fa64eab0de41e92c105b4d7.jpg)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）进一步研究发现突变体乙的E酶活性丧失。另有一突变体丙的果荚开裂程度介于不开裂与完全开裂之间（中等开裂）。突变体乙、丙的果荚开裂程度分别由E/e、A/a基因控制。将上述突变体进行杂交，后代表型及比例如下表所示。\n\n<table><tr><td rowspan=1 colspan=1>杂交组合</td><td rowspan=1 colspan=1>F1表现型</td><td rowspan=1 colspan=1>F₂2表现型及比例</td></tr><tr><td rowspan=1 colspan=1>乙×丙</td><td rowspan=1 colspan=1>完全开裂</td><td rowspan=1 colspan=1>完全开裂:中等开裂:不开裂=9:3:4</td></tr></table>\n\n<table><tr><td>甲×丙</td><td>完全开裂</td><td>完全开裂:中等开裂:不开裂=2:1:1</td></tr></table>\n\n图3为甲与丙杂交所得 $\\mathrm { F } _ { 1 }$ 的部分染色体示意图，基因M、m的位置已标出，在图3中标出基因E/e、 A/a可能的位置。据上述信息，预测甲与乙杂交所得F1的表现型及比例为 _，F自交所得F2的表现型及比例为 。\n\n![](images/663fd4c1bba0c01cc67915732a92dc52f1ed81d1d6decffea22c3863e71dfc15.jpg)\n图3\n\n![](images/1ee5e22e8345a512bdacb89585b8bd8244a676fa45af323ba454d00e18995b28.jpg)\n图4",
+   "choices": [],
+   "passage": "p6",
+   "answer": "全部子代果荚完全开裂完全开裂:不开裂 $= 9 2$",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）突变体丙体内的A蛋白缺失。为确定A蛋白的功能，研究者检测了野生型及突变体丙体内Ε基因及 M基因的转录量，结果如图4所示。\n\n根据图 4数据推测A蛋白的功能是 ，突变体丙果荚开裂程度下降的原因是 。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "促进E基因及M基因的转录\n\n![](images/aca193f4184436e9e19f0caafb1358145d0f27c54911868e3bb5f011d95487d1.jpg)\n\n突变体丙体内E酶及 M酶的数量减少，导致果荚开裂区域细胞的细胞壁降解不完全，开裂程度下降",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5） 一些油料作物如油菜，若果荚过早开裂，会降低种子收获产量，从而影响经济收入。预测本研究成果在农业生产上的应用_ 。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "将拟南芥的研究成果转化到油菜的培育中，精准调控油菜果荚的开裂程度，实现最佳经济效益",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  }
+ ]
+}

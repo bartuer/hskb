@@ -1,0 +1,254 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "29.(16分)植物在漫长的进亿过程中逐渐形成了对病原体的特异性防卫反应(植物免疫反应)。为探究水杨酸(SA)对植物免疫的影响：科研人员进行实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "30.(18分）日节律是动物普遍存在的节律性活动，通常以24h为周期。研究者从昊蝇的习化节律开始，逐渐揭示出日节律的分了机制。"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "31.(16分)草本植物报春花多数为二型花柱，少数为同型花柱(如图1所示)。花药的位置明显低于柱头的为长柱型花；柱头位置明显低于花药的为短柱型花。同型花柱的花中，花药与柱头高度相近。\n\n![](images/d6626eb9d047999569b247832c150f5979beed258548c58c363085256e68d6be.jpg)  \n图1"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.国槐、季是北京的市树和市花。在国槐和季细胞的生命活动中，不会发生的是",
+   "choices": [
+    "A.分生区细胞分裂时形成纺锤体",
+    "B.水分透过原生质层进入液泡",
+    "C.花瓣细胞的细胞质基质中分解葡萄糖",
+    "D.叶肉细胞叶绿体外膜上合成ATP 新"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.许多基因的启动子内富含CG董复序列，若其中的部分胞嘧啶(C)被基化成为5一甲基胞嘧啶，就会抑制基因的转录。下列与之相关的叙述中，正确的是",
+   "choices": [
+    "A.在一条单链上相邻的C和G之间通过氢键连接",
+    "B.胞嘧啶甲基化导致表达的蛋白质结构改变",
+    "C.胞嘧啶甲基化会阻碍RNA聚合酶与启动子结合",
+    "D.基因的表达水平与基因的甲基化程度无关"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.科学家分离出两个蛙心进行心脏灌流实验，蛙心2的神经被剥离，蛙心1的神经未被剥离，实验处理及结果如下图所示。下列叙述不正确的是\n\n![](images/61a181aed878abaabb898ae5aef9836ad4606239b9a57f5f8b5a9ed669bb707c.jpg)",
+   "choices": [
+    "A.实验中所用任氏液的理化性质应接近蛙的内环境",
+    "B.电刺激蛙心1的神经之前，两个蛙心的收缩频率基本一致",
+    "C.蛙心1的电信号可以直接传递给蛙心2改变其节律",
+    "D.受到电刺激的蛙心1神经产生了抑制蛙心2收缩的化学物质"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.利用卷心菜发酵制作泡菜过程中，乳酸菌、酵母菌细胞数量和pH的变化如I右图所示。下列叙述不正确的是\n\n乳酸菌 6.0  \n5.5  \n5.0  \n酵母商 4.5  \n------- 4.0  \npH 3.5  \n0 3.0  \n3 610 14 18 22 26 32 46  \n发醇时间（天）",
+   "choices": [
+    "A.酵母菌和乳酸菌均有核膜包被的细胞核",
+    "B.发酵初期乳酸菌建立了明显的菌种优势",
+    "C.前6天pH下降主要由乳酸菌代谢引起",
+    "D.发酵中期酵母菌通过无氧呼吸进行增殖"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.下列实验中，不能达成实验日的的是",
+   "choices": [
+    "A.月 $H _ { 2 } O _ { 2 }$ 探究pH对酶活性影响",
+    "B.用TaqDNA聚合酶构建表达载体",
+    "C.用胰蛋白酶制备动物细胞悬液",
+    "D.用纤生素酶和果胶酶制备植物原生质体"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "()科研人员将特定基因转入烟草愈伤组织细胞，经过 _过程后发育成SA积累缺陷突变体植株。用烟草花叶病毒(TMV)分别侵染野生型和交变体植株，得到图1所示结果。据图分析，SA能 桓物的抗病性。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)司究发现，细胞内存在两和与SA结合的受体，分别是受体a和b，SA优先与受体b结合。结合态的受体a和游离态的受体b都能邦制抗病蛋白基因的表达病原体侵染时，若抗病蛋白基因不能表达，则会导致细胞调依据上述机理分析，SA含量适中对，直物抗病性强的原因是 ，抗病蛋白基因的表达未被抑制，抗病性强；SA含量过高会导致细胞调广，原因是抑制抗病蛋白基因表达，导致细胞凋亡。\n\n![](images/10f1e82b17f221ccf26f67d4af131aeffee000df0e52104eeecd2bd448df11eb.jpg)  \n图1",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)研究发现，植物一定部位被病原体侵染，一段时间后未感染部位对病原体的抗性增强。为探究机理，科研人员在图2所示烟草的3号叶片上接种TMV，得到图3所示结果。\n\n![](images/1a4334740ea73cf79e91e750ce4c3e9605622206a54f52c17846a9f300315aa9.jpg)  \n图2\n\n![](images/06df4c78c95c34fa813a5319592963033e6912b78dcba05d3b5ba484356b39eb.jpg)  \n图3\n\n$\\textcircled{1}$ 实验结果显示，接种后96小时，3号叶片中SA含量明显升高，未感染的上位叶片中SA含量略有升高，随着利向延长，\n\n②科研人员测定各叶片中SA合成酶的活性，发现该酶活性仅在3号叶片中明显增加，据此推测，未感染的上位叶片中SA的来源是 。 $\\textcircled{3}$ 为验证该推测，科研人员进一步实验：给3号叶神TMV，用透明袋罩住，透明袋内充入O2以掺入新合成的SA中，密封袋口。处理一段时间店，提取_叶片中的SA，测定结果证明该推测成立。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)综合上述结果分析，植物通过调控不同部位SA的量来抵御病原体的侵染，其原理是 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)羽化节律是果蝇的一种日节律行为，日机体的 系统、内分泌系统共同调控。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)研究者通过诱变得到羽化节律紊乱的雄蝇，推测雄蝇的羽化节紊乱与野生型基因per的突变有关。将羽化节律紊乱的雄_与两条梁色体融合在一起的雌蝇杂交，由于雌蝇经减数分裂产生X染色体的卵细胞，导致杂交子代中出现性染色体只有条止常×染色仁的个体(表现型为雄性)，这些子代雄性个体羽化节律 ，判断per基因位于x染色体上。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)per的突变基因 $p e r ^ { s }$ 、 $p e r ^ { \\iota }$ 、per分别导致果蝇的羽化节律变为短节律(羽化周期缩短)、长节律（羽化周期变长)和无节律。研究者利用棒眼（伴X显性遗传）正常节律雌蝇进行图1所示杂交实验，对per基因及突变基问的显隐关系进行研究。\n\n![](images/f9bf9d5e8e047eac8914361bbbaaeffe3b63424e25da4ada84d7d585f5dd60e4.jpg)  \n图1\n\n研究者观察 $\\mathsf { F } _ { 2 }$ 中_ 个体的羽化节律，可以判断per、per间的显隐件关系，这是由于该个体的x染色体_ _。利用1述杂交方法，可判断per基因及突变基因间的显隐性关系。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "[4)经过几十年的可究，人们对动物中以24h为周期的口节律形成机理有了基本了解，如图2所示。\n\n![](images/2747f4391c648b7c210df6a238d1e5e1639eb36be4404e915c5fe8f043918fc3.jpg)  \n注：X蛋白代表与日节律现象有关的多种蛋白  \n图2\n\n据图分析，P蛋白和T蛋白积累到一定数量时，会在细胞质内结合形成PT蛋白二聚体，二聚体通过 进入细胞核，抑制相关基因的 ，这是一种 调节机制。\n\n白天时，某光敏蛋白可以与T蛋白相互作用，导致T蛋白降解，蛋白积累量增加，动物表现出日节律现象。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(5)地球上很多生物都有口节律现象，但参与调控的基因和分子机制高度相似且在进化上比较保守，这是由于基因一旦发生改变，",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 18,
+   "figure": false
+  },
+  {
+   "q": "31.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(]熊蜂、蝴蝶和天蛾等昆虫为生态系统成分中的 ，它们的喙细而长，在吸食花筒底部花蜜的同时，也起到帮助报春花传粉的作用，这是长期 的结果。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)研究发现，随着海拔高度增加，高山上环境温度降低，传粉品虫减少，同型花柱的花比例增大。为研究上述现象，科研人员进行模拟实验，处理及结果如图2所示。\n\n![](images/b8ac672cdae8805f6ea748cb670110aa032416de2a57eb542d60a78ae3e830ac.jpg)\n\n$\\textcircled{1}$ 本实验中，套袋处理可以防止 ，模拟了高山上的条件。\n\n$\\textcircled{2}$ 据图可知，套袋处理后 ，推测同型花柱报春花传粉方式主要为_ (填“自花传粉”或“异花传粉”)",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)结合图1和图2分析，二型花柱的花主要传粉方式为，这种传粉方式虽然有利丁增加报春花的 多样性，但 ：因而高海拔环境下同型花柱的花比例增大。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  }
+ ]
+}

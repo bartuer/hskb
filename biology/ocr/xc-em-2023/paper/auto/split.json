@@ -1,0 +1,636 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "顺铂是一种抗肿瘤药，普遍用于肺癌等癌症的治疗，但长期使用会使癌细胞产生耐药性。科研人员研究了miRNA、糖酵解与乳腺癌细胞（MCF7）耐药性之间的关系。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "珊瑚础是生物多样性极高的生态系统，为更好地保护珊瑚础，开展了下列研究"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "赖于肌肉干细胞的肌肉损伤修复机制。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答（1）～（4）题。\n\n# 基因印记\n\n哺乳动物是二倍体生物，但并非所有基因来源于父方和母方的两个拷贝都有相同的表达活性。在配子发生期间，有些基因会获得标志其来源的遗传修饰，导致后代体细胞中两个亲本来源的等位基因只有一个表达，这种现象被称为基因印记，具有这种现象的基因称为印记基因。父源性印记基因是指父源性等位基因位点带有印记，母源性印记基因则相反。\n\n在人类基因组中只发现几百个印记基因。大多数印记基因成簇存在。每个印记基因簇都由一个印记控制中心(ICE)控制，该区域具有亲本特异性修饰，如DNA甲基化等。大部分印记基因簇都至少含有一个长链非编码RNA(IncRNA)的编码序列。IncRNA不编码蛋白质，但能调控基因簇中印记基因的表达。Igf21印记基因簇的组成(IncRNA基因的启动子位于ICE中）和表达情况如图1所示。\n\n![](images/865eca32eb19d0715bc6cc2f2752800438c87d6c3d3cd85a69cf2b1d62e9fcd8.jpg)\n图1\n\n在哺乳动物的生殖发育中，基因印记的建立和擦除过程如图2所示（以父源性印记基因为例）\n\n![](images/73634adf618a71654d9e24e4bf1da10e227db7d5f8cfcd8886afefc8e091a6d2.jpg)\n图2\n\n基因印记对胎儿的生长和行为发育起着至关重要的作用。 人类某些遗传疾病及癌症的发生过程与基因印记密切相关，如Prader-Willi综合征(PWS）等。对基因印记的更深入了解，将有助于我们诊断和治疗与基因印记相关的疾病。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "地塞米松（DEX）作为抗炎药用于临床治疗已有多年历史，但却会引起很多副作用。长期服用DEX会引发糖尿病，研究人员就此机制进行了研究。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "水稻淀粉包括直链淀粉和支链淀粉，一些工业领域对直链淀粉含量高的淀粉需求较图1示水稻胚乳细胞淀粉合成途径（部分）。研究人员利用基因工程技术将酶C反义基因导入水稻，培育出直链淀粉含量高的新品种。\n\n![](images/cd8f5b261a1117cde562a55a298e78f89e62743bdc319a39b5395c5dc7ef624a.jpg)\n图1"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "以下实验方法与研究目的不相符的是",
+   "choices": [
+    "A.用差速离心法分离不同的细胞器",
+    "B. 用同位素示踪法研究光合作用中氧气的来源",
+    "C.F 用测交法研究豌豆高茎与矮茎的显隐性关系",
+    "D．用样方法调查蒲公英的种群密度"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某蛋白质从细胞质基质进入线粒体基质的基本步骤如图所示。下列叙述正确的是\n\n线粒体外膜 线粒体内膜NH3前体 蛋白 上京京COO 序列活化蛋白",
+   "choices": [
+    "A．靶向序列引导蛋白质定位到线粒体",
+    "B．前体蛋白通过胞吞进入线粒体基质",
+    "C.活化蛋白与前体蛋白氨基酸数目相同",
+    "D．该蛋白由核基因和线粒体基因共同编码"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "己糖激酶催化糖酵解（细胞呼吸第一阶段）的第一步反应（如图）。水和葡萄糖均可进入己糖激酶的活性中心，但己糖激酶催化磷酸基团从ATP 转移到葡萄糖分子的效率是转移给水分子的 $1 0 ^ { 5 }$ 倍。下列叙述错误的是\n\n葡萄糖+ATP $\\frac { \\Xi \\delta \\sharp \\delta ( \\sharp \\varkappa ) } { \\mathbf { M } \\mathbf { g } ^ { 2 + } } \\qquad $ (id:) 葡萄糖-6-磷酸+ADP+Pi\n\n![](images/63ccbe4df7da87139224d33d591b634643ed0c4b914900a32b891f2d5f83d1fb.jpg)",
+   "choices": [
+    "A.糖酵解发生场所是细胞质基质",
+    "B.糖酵解过程不消 肖耗A P",
+    "C.已糖激酶具有专 性",
+    "D. 糖激酶与葡萄糖结合后空间 N 发生改变"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将来自灰毛鼠某种组织的癌细胞注入白毛鼠早期胚胎中，再将胚胎植入代孕雌鼠体内，生出的大鼠具有灰白条纹（嵌合体）。相关叙述正确的是",
+   "choices": [
+    "A．灰白条纹鼠所有体细胞遗传信息相同",
+    "B．挪癌基因表达水平上调导致细胞癌变",
+    "C．胚胎发育中癌细胞基因表达发生变化",
+    "D．嵌合体相互交配后代均为灰白条纹鼠"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "控制果蝇体色和翅型的基因均位于常染色体上，杂交实验结果如图。下列分析错误的是\n\nP早纯合灰身长翅 δ纯合黑身短翅 京高老 灰身长翅 bi:) $\\times$ 纯合黑身短翅 ↓ $\\mathrm { F } _ { 2 }$ 灰身长翅黑身短翅灰身短翅黑身长翅 比例 (id:) $4 1 . 5 \\%$ (id $4 1 . 5 \\%$ (id:) (id:) $8 . 5 \\%$ $8 . 5 \\%$",
+   "choices": [
+    "A.长翅对短翅为显性",
+    "B．体色和翅型的遗传均遵循基因分离定律",
+    "C. $\\mathrm { F } _ { 1 }$ 灰身长翅果蝇产生了 $1 7 \\%$ 的重组配子",
+    "D. $\\mathrm { F } _ { 1 }$ 灰身长翅自交后代性状分离比为 $9 : 3 : 3 : 1$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "增强子是DNA上一小段可与特定蛋白质（转录因子）结合的序列，可增强多个基因的转录水平（如图）。相关推测不合理的是\n\n![](images/e5b10262cd84e755340abcca4547af7d26f5eccf224c8b7123fa5b521c33a4db.jpg)",
+   "choices": [
+    "A．增强子具有特定的碱基序列",
+    "B．增强子与启动子互补配对",
+    "C．增强子可以远距离发挥作用",
+    "D.A酶为RNA聚合酶"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$T$ 基因为原癌基因。研究者将同属的新月鱼（有较少的黑素瘤，基因型为TTRR）和剑尾鱼（无黑素瘤，基因型为ttrr）进行种间杂交， $\\mathrm { F } _ { 1 }$ 长有较多的良性黑素瘤。 $\\mathrm { F } _ { 1 }$ 与剑尾鱼杂交，子代中一半个体无黑素瘤，一半个体的黑素瘤介于良性和恶性（致死）之间。相关分析错误的是N。",
+   "choices": [
+    "A $R$ 基因抑制黑素瘤形成",
+    "B. $\\scriptstyle R$ 基因具有“剂量效应”",
+    "C 恶性黑素瘤个体的基因型为TtRr",
+    "D. $T$ 和 $R$ 基因可能在生殖隔离中发挥作用"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "铃声与食物多次结合可使狗建立条件反射。在该反射的建立和消退中，不会出现",
+   "choices": [
+    "A．接受铃声刺激后听神经纤维膜对 $\\mathrm { N a ^ { + } }$ 通透性增加",
+    "B．兴奋在听神经纤维上和突触处双向传导",
+    "C．大脑皮层参与条件反射的建立和消退",
+    "D．条件反射消退使狗获得两个刺激间新的联系"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "为研究绞股蓝多糖对环磷酰胺所致免疫功能低下模型小鼠免疫功能的影响，进行实验得到下表所示结果（ $\\mathrm { C D 4 ^ { + } / C D 8 ^ { + } }$ 比值越大说明细胞免疫越强。香菇多糖组为阳性对照）。下列叙述正确的是 -\n\n<table><tr><td rowspan=2 colspan=1>组别</td><td rowspan=2 colspan=1>剂量(mg· kg)</td><td rowspan=1 colspan=2>CD4+/CD8+</td></tr><tr><td rowspan=1 colspan=1>7d</td><td rowspan=1 colspan=1>14d</td></tr><tr><td rowspan=1 colspan=1>对照组1（正常鼠）</td><td rowspan=1 colspan=1>?</td><td rowspan=1 colspan=1>2.39</td><td rowspan=1 colspan=1>2.42</td></tr><tr><td rowspan=1 colspan=1>对照组2（模型鼠）</td><td rowspan=1 colspan=1>?</td><td rowspan=1 colspan=1>1.24</td><td rowspan=1 colspan=1>1.45</td></tr><tr><td rowspan=1 colspan=1>香菇多糖组</td><td rowspan=1 colspan=1>200</td><td rowspan=1 colspan=1>2.17</td><td rowspan=1 colspan=1>2.31</td></tr><tr><td rowspan=1 colspan=1>绞股蓝多糖组</td><td rowspan=1 colspan=1>100</td><td rowspan=1 colspan=1>1.63</td><td rowspan=1 colspan=1>1.74</td></tr><tr><td rowspan=1 colspan=1>绞股蓝多糖组</td><td rowspan=1 colspan=1>200</td><td rowspan=1 colspan=1>1.89</td><td rowspan=1 colspan=1>1.93</td></tr><tr><td rowspan=1 colspan=1>绞股蓝多糖组</td><td rowspan=1 colspan=1>400</td><td rowspan=1 colspan=1>1.94</td><td rowspan=1 colspan=1>2.05</td></tr></table>",
+   "choices": [
+    "A.对照组1需注射绞股蓝多糖",
+    "B.仅对照组2需用环磷酰胺预处理",
+    "C.实验数据表明香菇多糖可以提升正常小鼠的细胞免疫功能",
+    "D.绞股蓝多糖可减缓环磷酰胺所致免疫功能下降"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "激素应用广泛。下列激素应用不当的是",
+   "choices": [
+    "A．成年人注射生长激素以促进身高增长",
+    "B．糖尿病患者定时注射胰岛素以控制血糖",
+    "C．给供体母牛注射促性腺激素促进超数排卵",
+    "D．应用生长素和细胞分裂素诱导愈伤组织分化"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一般来说，雌雄异株植物自然种群的性别比例为1:1，但环境因子会使性别比例偏离。斑子麻黄是耐贫瘠、干旱、寒冷的雌雄异株植物。下图为某山坡不同区域（S1、 $\\mathbf { S } _ { 2 }$ 样地的营养条件优于 ${ \\bf S } _ { 3 }$ 、 ${ \\pmb S } _ { 4 }$ ）斑子麻黄种群调查结果。下列分析正确的是\n\n![](images/7535572ba3b0b6bad4d491a582aa3b6e6bae7485622527d1e21d438c528dae7f.jpg)\n龄级（I幼年，Ⅱ成年，Ⅲ老年）",
+   "choices": [
+    "B. 调查斑子麻黄种群性别比例不需要随机取样",
+    "$\\mathbf { S } _ { 2 }$ 样地斑子麻黄种群的年龄结构为增长型",
+    "C 营养不良环境下幼龄雄株比雌株生命力更强",
+    "CD. 海拔越高则斑子麻黄种群性别比例偏离越明显"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为某海洋生态系统能量流动图（单位：t· $\\mathbf { k m } ^ { - 2 } \\cdot \\mathbf { a } ^ { - 1 }$ ）。下列分析不正确的是\n\n554.1 100.5 11.6 流入下一1081 342.2 ⅡI 217.7 Ⅲ 31.1 wy 营养级 Wga 流向碎屑 营养级x 57.8 6.8碎屑 呼吸作用\n\n注：碎屑是指水体中植物的残枝败叶、动物遗体及其粪便。",
+   "choices": [
+    "A.图中X的值应为578.1 .Co",
+    "B．第三营养级向第四营养级的能量传递效率约为 $1 1 . 5 4 \\%$",
+    "C. 能量在沿食物链流动过程中逐级递减",
+    "D 该生态系统不需要从系统外获得能量以维持其稳定"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科学家从转基因羊的羊奶中提取到治疗血栓性疾病的特效药一组织纤溶酶原激活剂（tPA）。获得转基因羊的过程中，以下操作非必要的是",
+   "choices": [
+    "A．将tPA基因与羊乳腺特异表达启动子重组",
+    "B．将表达载体显微注射到羊受精卵中",
+    "C．将羊受精卵的核注入去核的卵母细胞中",
+    "D．将体外培养的胚胎移植到羊的子宫内"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "医生可利用分子生物学技术检测受检人是否携带HITV 下列叙述错误的是",
+   "choices": [
+    "A．可根据HIV的RNA序列合成小段DNA作为引物-",
+    "B．血液样品中HIV的RNA经逆转录后进行PCR检测",
+    "C．可通过抗原-抗体杂交技术检测血液样品中HIV抗原",
+    "D．与检测抗原、核酸相比，检测抗体能更早诊断HIV感染"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "乙醇是生物学实验中常用的试剂。下表列出了乙醇在实验中的作用，其中错误的是\n\n<table><tr><td rowspan=1 colspan=1>选项</td><td rowspan=1 colspan=1>实验</td><td rowspan=1 colspan=1>乙醇的作用</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>DNA粗提取与鉴定</td><td rowspan=1 colspan=1>溶解DNA．初步分离 DNA与蛋白质</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>菊花的组织培养</td><td rowspan=1 colspan=1>工作台、手部、外植体的消毒</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>绿叶中的色素的提取</td><td rowspan=1 colspan=1>溶解绿叶中的色素</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>检测生物组织中的脂肪</td><td rowspan=1 colspan=1>洗去浮色</td></tr></table>",
+   "choices": [],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在氧气充足条件下，正常细胞主要通过有氧呼吸第 阶段产生ATP。但某些肿瘤细胞即使在有氧条件下，也主要通过糖酵解产生ATP，被称为有氧糖酵解。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "三",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "为获得耐药性较强的MCF7细胞，可在MCF7培养液中加入顺铂，当存活的细胞达到一定数量后，用 处理并传代培养。每次传代时，增加培养液中顺铂的剂量。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "胰蛋酶（或胶原蛋酶）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "检测MCF7耐药株与非耐药株在顺铂处理 后的乳酸产量，结果如图1。由图1可知， 耐药株的有氧糖醇解强度 非耐药株。\n\n![](images/25f3561808b38d0098144b8d2a64aee9591479c30a6980c1918448ed4287d56a.jpg)\n图1",
+   "choices": [],
+   "passage": "p1",
+   "answer": "高于",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "耐药株中miR-485-5p（一种miRNA，可与靶基因的mRNA结合）的表达量明显低于非耐药株。为研究miR-485-5p与 $M$ 基因的关系，在MCF7细胞中过表达或敲低miR-485-5p后，电泳分离细胞裂解物，用抗M蛋白抗体检测，结果如图2。\n\n![](images/a8bc4b2016c00eeb7272e2da63119ee6e370efd12123885d359a7d8f2778621d.jpg)\n图2\n\n图2结果表明miR-485-5p ，得出此结论的依据是 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "抑制 $M$ 基因表达耐药株中敲低组M蛋含量明显于对照组，耐药株中过表达组M蛋含量明显低于对照组 V",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "在MCF7细胞中过表达或敲低 $M$ 基因，检测乳酸产量， 结果如图3。过表达 $M$ 基因时非耐药株对顺铂的抗性增强，敲低 $M$ 基因时耐药株对顺铂的抗性减弱。\n\n![](images/97430712f963ca9146020b6112ea1351f6d74632dec704285c8420692b229b81.jpg)\n图3\n\n综合上述研究，说明MCF7产生耐药性的机制。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "MCF7耐药株中miR-485-5p下调，使细胞中M蛋含量增加，促进了有氧糖酵解，提了对顺铂的抵抗",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "珊瑚业体内含有能进行光合作用的虫货藻，虫黄藻为珊瑚虫提供光合产物，册瑚虫将其通过 产生的 $C 0 _ { 2 }$ 提供给虫澡。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "细胞呼吸",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "除了从共生的虫藻获取营养和能量外，册瑚虫在有些情况下也会捕食海水中的浮游生物，此时珊瑚共生体在生态系统的组成中屈于 W -",
+   "choices": [],
+   "passage": "p2",
+   "answer": "产者和消费者",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "不同含碳物质的碳元素中稳定同位素 $^ { 1 3 } C$ 含量不同。 $^ { 1 3 } C$ 值是追踪牛物食源的常用指标，相关物质的 $^ { 1 3 } C$ 的米源及 $^ { 1 3 } { \\mathsf { C } }$ 值如图1（虫货装和珊瑚虫的 $^ { 1 3 } C$ 分别用 $^ { 1 3 } { \\mathsf { C } } _ { z }$ 和 $^ { 1 3 } { \\mathsf { C } } _ { \\mathrm { h } }$ 农示）。 ▲\n\n![](images/5d971629d56209c3dc47224391d0c9caf65ca78741a67ab69cc79e3008ecd14b.jpg)\n图1\n\n注： $^ { 1 ) } C$ 值=[( $^ { 1 ) } \\mathsf { C }$ $/ ^ { 1 2 } \\mathsf { C }$ - $^ { 1 1 } \\mathsf { C }$ 标 $/ \" C$ 标) $/ ( ^ { 1 3 } C ~ \\hbar \\tilde { . } \\tilde { 1 } \\tilde { 3 } \\tilde { C }$ 标） $] \\times 1 0 0 0$ $=$ 样品，标 $\\mathbf { \\equiv }$ 标准物质虫黄藻和珊瑚虫的 $^ { 1 3 } C$ 含量会因其营养米源发生变化，虫黄藻光合作用强度越高 $^ { 1 3 } { \\mathsf { C } } _ { z }$ (id)值越大，珊瑚虫从海水中浮游生物获取的能量比例越大 $^ { 1 3 } { \\mathsf { C } } _ { \\mathrm { h } }$ 值就越 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "小",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "分别从珊瑚礁区1和础区2随机采集珊瑚，检测虫货藻密度和 $^ { 1 3 } { \\mathsf { C } } _ { \\tau }$ 值，结果如图2、图3（ $\\triangle ^ { 1 3 } \\mathrm { C }$ 仙 $= { } ^ { 1 3 } \\mathrm { C _ { h } }$ 仙 $\\sim { } ^ { 1 3 } C ,$ 值）。\n\n![](images/f960a9b1f046e7cc8fb6059ecbc5d0572a5b3d0ceb7ef6df20ea1948aef002ed.jpg)\n图2\n\n![](images/cf3a794c7f798b9b677d91a6408f591695e20ff6de54601f612ff048f8e06545.jpg)\n图3\n\n$\\textcircled{1}$ 由图3结朵可知，礁区1的珊瑚虫从海水中浮游生物获取的能量比例很小，作出判断的依据是 m\n\n$\\textcircled{2}$ 请解释珊瑚共生体在不同环境下的生存策略。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 礁区1的 $\\triangle ^ { 1 3 } \\mathrm { C }$ 值接近于0\n\n$\\textcircled{2}$ 在共的黄藻光合作较强、密度较的体，珊瑚共体以黄藻光合作为主要能量来源（养为主）；在共的黄藻光合作较弱、密度较低的体，珊瑚共体通过提摄取浮游物的例补充能量供给（增加异养例）。",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.5",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "珊瑚礁具有极高的生物多样性和多种价值。屈于何接价的是 。",
+   "choices": [
+    "A.珊瑚礁可以保护海岸线免受强风巨浪侵蚀",
+    "珊瑚礁中的生物可以作为制选药品的原料",
+    "c 瑚礁优美的景观促进旅游业发展",
+    "D.虫黄藻吸收 ${ \\mathsf { C O } } _ { 2 }$ 有利于碳循环的稳定"
+   ],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "骨骼肌细胞呈细长的圆柱状，细胞内往往含有多个细胞核，以实现对骨骼肌细胞的作用。 - w.ga",
+   "choices": [],
+   "passage": "p3",
+   "answer": "控制",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在成人骨骼肌中，肌肉干细胞一般处于静止状态。在运动损伤后，肌肉干细胞可以为成肌细胞，成肌细胞融合并发育为骨骼肌细胞。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "分裂和分化",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "对成年小鼠进行偏心运动，并对肌细胞进行Hsp27（肌节损伤的标记物）染色，结果如图（箭头所指部位为损伤的肌节，其他发光的结构为细胞核）。\n\n![](images/e4de88baa48131f38ef6b4b8e1929c14476478c7201cc8f10c3326919059ccdd.jpg)\n\n由实验结果推测，肌细胞的损伤修复与细胞核迁移有关，依据是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "运动后5时出现Hsp27，运动后24时Hsp27减少且细胞核聚集在损伤区域",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "肌细胞的损伤修复需要多种蛋白质参与。在肌细胞损伤修复中，细胞核迁移的作用可能是 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "更快地为损伤部位提供够的mRNA，以便于合成修复所需蛋",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "为验证肌肉损伤通过激活 ${ \\mathrm { C a } } ^ { 2 + } .$ -Cdc42信号通路（已知 ${ \\mathsf { C a } } ^ { 2 + }$ 促进Cdc42表达）引起肌细胞核迁移，请选择实验材料和处理，设计实验方案并预期实验结果\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>材料</td><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>预期结果</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>…</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>…</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>…</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>战m</td></tr></table>\n\n材料：\n\n1：肌细胞 9 ⅡI．表达钙报告基因的肌细胞\n\n处理：\n\na.不处理 b．激光损伤肌节 c.注入Cdc42抑制剂 d.局部激活Cdc42",
+   "choices": [],
+   "passage": "p3",
+   "answer": "答案1:\n\n或答案2：\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>材料</td><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>预  月结果</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>ⅡI</td><td rowspan=1 colspan=1>a</td><td rowspan=1 colspan=1>钙报告基因表达量低</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>ⅡI</td><td rowspan=1 colspan=1>b</td><td rowspan=1 colspan=1>钙报告基因表达量明显高于第1组</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>a</td><td rowspan=1 colspan=1>未出现细胞核聚集</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>细胞核逐渐聚集在激活部位</td></tr></table>\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>才料</td><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>预期结果</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>a</td><td rowspan=1 colspan=1>钙报告基因表达量低</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>II</td><td rowspan=1 colspan=1>b</td><td rowspan=1 colspan=1>钙报告基因表达量明显高于第1组</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>b</td><td rowspan=1 colspan=1>细胞核逐渐聚集在损伤部位</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>I</td><td rowspan=1 colspan=1>bc</td><td rowspan=1 colspan=1>损伤部位细胞核数量明显少于第3组</td></tr></table>",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "表观遗传是指基因的碱基序列保持不变，但 发生可遗传变化的现象。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "基因表达和性状",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "下列关于基因印记的表述，不正确的有",
+   "choices": [
+    "A.基因印记不属于表观遗传现象",
+    "B.母源、父源印记基因分别位于X、Y染色体上",
+    "C.在生殖细胞形成过程中，擦除并建立新的基因记",
+    "D.在减数分裂过程中不发生等位印记基因分离现象"
+   ],
+   "passage": "p4",
+   "answer": "ABD",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "根据文中信息推测ICE是如何调控母染色体上SIc22a2转录的？",
+   "choices": [],
+   "passage": "p4",
+   "answer": "母源染体上ICE被甲基化修饰，甲基化抑制了IncRNA基因的转录，没有1ncRNA的抑制，Slc22a2基因得以转录 WWW:",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "位于15号染色体上的印记基因1是父源表达的，父源染色体上的1基因缺失或不表达会导致PWS。约 $20 \\%$ 的PWS是由于忠者两条15号染色体米自于同一个亲本所致（单亲源二倍体）。请补充完善下面的“引发PWS的单亲源二倍体形成示意图”（画出一种情况即可）。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "父亲 受精 作用 发育减数分裂II PWS患者\n母亲 单亲源二倍体",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "DEX是糖皮质激素类药物。肾上腺分泌的糖皮质激素通过 运输作用于靶细胞，调控相关基因表达，参与血能调节，还具有免疫抑制作用 w.g",
+   "choices": [],
+   "passage": "p5",
+   "answer": "体液",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "用DEX和RU486（皮质激素受体拮抗剂）处理小L，提取肝细胞RNA进行检测，结果如图1。实验结果表明\n\n![](images/6b1749446c96887476aff03cc0c04939fcb73465c9e1c6ad96aba2872791f602.jpg)\n图1\n\n![](images/0e014f10caa8342d75a0240c71b501ae6a35fbb861e3b07d3aeed52f2f5fada8.jpg)\n图2",
+   "choices": [],
+   "passage": "p5",
+   "answer": "DEX与糖质激素受体结合后，促进了 $K$ 基因的转录",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "用DEX处理小鼠和体外培养的小鼠肝细胞，均检测到肝细胞糖异生（非糖物质转化为葡萄糖的过程）关键基因 $P$ 转录水平提高。为研究K蛋白调控 $P$ 基因转录的作用位点，获取了 $P$ 基因 $7 2 9 \\sim + 8 2 6 9$ 区域的不同片段以及突变片段，将其连接到荧光素酶基因（Luc）上游并转入高表达 $K$ 基因的细胞系中，检测荧光强度，结果如图2由图2结果推测，K蛋白结合在 $P$ 基因的 $1 7 4 \\sim + 8 2 6 \\mathrm { p }$ 区域，依据是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\cdot 1 7 4 \\sim + 8 2 \\mathrm { b p }$ 区城，在作用下光强度基本一第一$+ 8 2 \\mathrm { b p }$ 区域发突变后，荧光强度显著低于前三组。",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "分离（2）中小鼠肝脏细胞核物质，用超声波破碎DNA（与蛋白质结合区不易被超声波破碎），分别加入抗K抗体（A）和无关抗体（B），进行免疫沉淀实验以沉淀下来的DNA为模板，根据 $P$ 基因 ${ 7 2 9 \\sim 1 7 4 }$ 、-174\\~ $+ 8 2$ bp区域序列分别设计引物进行PCR，电泳结果支持（3）的结论。谐在图3中补充实验结果。\n\n![](images/401f374707adb83fb1187956e24c2e4707ca01fa75059aa5b62b1c11a3ae7f7b.jpg)\n图3",
+   "choices": [],
+   "passage": "p5",
+   "answer": "阳性 阳性对照 A B 对照 A B\n-729\\~-174bp\n-174\\~+82bpDEX",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "综合上述研究，推测长期服用DEX引发糖尿病的分子机制。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "地塞米松与糖质激素受体结合后促进 $K$ 基因的表达，K促进 $P$ 的表达，增强糖异 过程。长期服，导致糖进导致糖尿病。",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在转基因水稻细胞中，酶C反义基因转录出的RNA与 $C$ 基因的mRNA结合，阻止 $c$ 基因的mRNA ao! 使酶C含量下降，促进了ADP-葡萄糖向 转化，从而增加了直链淀粉的含量。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "翻译 直链淀粉",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究者获得若干株转基因水稻（ ${ \\sf T _ { 0 } }$ ），种植并单株收获种子（ $\\mathrm { \\Delta T _ { l } }$ ），分别选取若干T种植并收获种子（ $\\mathbf { \\bar { \\Pi } } _ { \\mathsf { T } _ { 2 } }$ ），检测稻米中直链淀粉含量，结果如下表。A植株 ${ \\sf T } _ { 1 }$ 与 $\\mathsf { T } _ { 2 }$ 代直链淀粉含量无明显差异，而B植株 ${ \\sf T } _ { 2 }$ 代明显高于 ${ \\sf T } _ { 1 }$ 代，原因可能是选取 $\\mathrm { T } _ { 1 }$ 种植时\n\n<table><tr><td rowspan=1 colspan=1>To编号</td><td rowspan=1 colspan=1>T₁直链淀粉含量(%)</td><td rowspan=1 colspan=1>T₂直链淀粉含量（%）</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>21.9</td><td rowspan=1 colspan=1>22.2</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>22.1</td><td rowspan=1 colspan=1>26.8</td></tr></table>\n\n注：非转基因水稻直链淀粉含量为 $1 8 . 6 \\%$",
+   "choices": [],
+   "passage": "p6",
+   "answer": "选取A的 $\\mathrm { T } _ { 1 }$ 时做到了随机（ $\\mathrm { T } _ { 1 }$ 、 $\\mathrm { T } _ { 2 }$ 代酶C反义基因频率相同）；从B的 $\\mathrm { T } _ { 1 }$ 中选取的那部分种的酶C反义基因频率于 $\\mathrm { T } _ { 1 }$ 代 $\\mathrm { T } _ { 2 }$ 代酶C反义基因频率于T1代）",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "研究者通过分子手段检测 ${ \\sf T } _ { 0 }$ 植株中酶C反义基因的数量。\n\n![](images/01552c4c58fbf954ffda401dcd007a0bb7067e3308608e812995b2fd46ec6ee2.jpg)\n图2插入基因组中的T-DNA结构示意图\n\n$\\textcircled{1}$ 用限制酶 处理To植株的总DNA，然后电泳分离。用标记的潮霉素抗性基因片段做探针与分离的DNA条带进行杂交，根据杂交条带的数量可初步判断To植株中酶C反义基因的数量。\n\n$\\textcircled{2}$ 若通过上述方法确定某 ${ \\sf T } _ { 0 }$ 植株含有2个酶C反义基因，对其 ${ \\sf T } _ { 1 }$ 植株进行潮霉素抗性检测，性状分离比可能为 （不考虑交换）。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ EcoRI或BamHI$\\textcircled{2}$ 抗潮霉素：不抗 $= 3 { : } 1$ 、全部为抗潮霉素、抗潮霉素:不抗 $\\vDash$ 15:1",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "开究发现，虽然通过上述方法提高了稻米直链淀粉的含量，但是淀粉总量有所下降。\n请分析原因并提出改良方案。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "原因：导酶C反义基因，使ADP-葡萄糖更多地向直链淀粉转化，也使ADP-葡萄糖堆积，阻碍蔗糖向ADP-葡萄糖的转化，降低了淀粉总量 W案：与酶C反义基因同时转表达的酶B基因",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "女性更年期雌激素水平下降，糖尿病发病率升高。为研究相关机制，研究者进行了系列实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "全球候变暖对物捕食会产影响，研究员利温室模拟地球候变暖，以、两种蜘蛛作为研究对象，发现捕食者的捕食发生了相关变化。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "种子成熟过程受脱落酸（ABA）等植物激素调控。为研究种子成熟的调控机制，研究者以拟南芥为材料进行了实验。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答（1）～（6）题。\n\n# 植物的共生固氮调控\n\n氮（N）元素在自然界中存在多种形式，包括NH₄+、N₂、NO₂和NO₃。植物氮同化是指植物吸收环境里的 $\\mathbf { N O } _ { 3 } ^ { - }$ 或 $\\mathrm { N H } _ { 4 } ^ { + }$ ，合成氨基酸等含氮有机物的过程。大气中的 ${ \\bf N } _ { 2 }$ 是地球上最大的氮库，但植物无法直接利用它，需要依赖固氮微生物将其转化为离子形式才能吸收。而共生固氮根瘤菌可以侵染某些植物的根系，进行共生固氮。\n\n固氯菌同化 ${ \\bf N } _ { 2 }$ ，形成 $\\mathrm { N H } _ { 4 } ^ { + }$ 并最终转化为有机物，是一个高耗能的还原反应过程。这个过程需要植物与固氮菌的协同作用才能完成。以豆科植物和中华根瘤菌为例，光合产物是促进根瘤菌侵染植物所必需的，光信号是促进地下根瘤发育的关键因子。当根瘤菌侵染植物时，会释放化学物质诱导植物根瘤形成基因的表达，植物细胞分裂并形成根瘤原基，最终形成包含类菌体的共生细胞（即根瘤细胞，如下图）。\n\n根瘤菌是一类好氧细菌，它们在侵入植物后形成的类菌体进行呼吸作用时需要 $\\mathbf { O } _ { 2 }$ 来维持。然而， $\\mathbf { O } _ { 2 }$ 会抑制固氮酶的活性。根瘤外侧形成皮质层，一定程度上阻碍 $O _ { 2 }$ 进入根瘤。同时，豆科植物合成豆血红蛋白（Lb）与游离的 $\\mathbf { O } _ { 2 }$ 结合，形成 $\\mathrm { L } \\mathsf { b } \\mathsf { O } _ { 2 }$ 储存，再通过 $\\mathrm { L b } \\mathrm { O } _ { 2 }$ 将 $\\mathbf { O } _ { 2 }$ 传递给类菌体和根细胞的线粒体（如图）。这样，两个相互矛盾的反应在共生系统中均得以正常进行。\n\n![](images/b9f11ce5eee88d66609f62f7f474f13fb034041f4182f5543fc6569cc1ebef5c.jpg)\n注：-表示运输； 表示化学反应\n\n根瘤的固氮能力与豆科植物提供碳源和能量水平相协调，以平衡共生固氮和其它生命过程的碳消耗，保证植物在不同环境下正常生长。最近，我国科学家发现大豆根瘤中的能量感受器蛋白S和P可通过调控根瘤碳源的重新分配来调整根瘤的固氮能力。当根瘤细胞处于碳源供应上升的高能状态，AMP含量降低，使得蛋白S和 $\\mathbf { P }$ 从与AMP结合形成的S-P异源二聚体状态，转变为S-S和P-P的同源二聚体。同源二聚体与转录因子Y（Y可促进上图中PK酶基因的转录）结合，并将Y锚定到线粒体上，使其不能入核，减少了植物细胞有氧呼吸对碳源的消耗，进而增强类菌体的碳源供应和根瘤固氮能力。\n\n利用固氮生物提高土壤肥力可减少施用工业氮肥带来的土壤、水体等污染，对发展绿色农业具有重要意义。N"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "雄性不育植株可简化育种流程，是杂交育种的重要材料。研究发现利用油菜纯合的雄性不育植株甲做母本与野生型杂交，后代均可育，但总会出现部分白化幼苗长到成体死亡。为研究相关机制，提高育种效率，科研人员进行了相关实验。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "葡萄糖二酸（GA）可作为原料应用于食品、能源和医药等领域，科研人员通过改造工程菌以实现GA的大量生产。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "百日咳是一种由百日咳杆菌感染引起的呼吸道传染病。下列关于百日咳杆菌的叙述，正确的是",
+   "choices": [
+    "A.通过有丝分裂增殖",
+    "B.遗传物质彻底水解可产生8种碱基",
+    "C.可引发机体产生特异性免疫",
+    "D.通过线粒体进行有氧呼吸"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "为检测黑曲霉蛋白酶的热稳定性，科研人员在不同温度下分别处理酶液10、60及 $9 0 \\mathrm { { m i n } }$ ，测定酶活力，结果如右图。下列关于该酶的叙述不正确的是\n\n![](images/8ee01fd74c17bb293065cd3a31d09bdf8ac9110df15bb9c27cef7582ff54b0c4.jpg)",
+   "choices": [
+    "A.温度升高可改变其空间结构",
+    "B．若长期保存应置于 $6 0 \\%$",
+    "C. 可将蛋白质水解为氨基酸或多肽",
+    "D.置于 $7 0 \\%$ 下 $6 0 \\mathrm { { m i n } }$ 后完全失活"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "环境适宜的条件下，研究人员测定某植物在不同温度下的净光合速率、气孔开放程度及胞间$\\mathrm { C O } _ { 2 }$ 浓度，结果如下图。下列叙述不正确的是\n\n![](images/b0d3a2ebb73d6741cb8fd7bcd4b5e9c88a2c4d5ffade886fe10be65826765ecd.jpg)",
+   "choices": [
+    "A.胞间 $\\mathbf { C O } _ { 2 } ^ { \\ast }$ 进叶肉细胞叶绿体基质被光合作用暗反应利用",
+    "B. $5 \\%$ 时，胞间 $\\mathbf { C O } _ { 2 }$ 浓度较高的原因可能是光合作用相关酶的活性较低",
+    "C.叶温在 $3 0 ^ { \\circ } \\mathrm { C } \\sim 4 0 ^ { \\circ } \\mathrm { C }$ 时，净光合速率下降主要是叶片气孔关闭所致",
+    "D. $3 0 \\%$ 下单位时间内有机物的积累量最大"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究者发现一种玉米突变体（S），用S的花粉给野生型二倍体玉米授粉，可结出一定比例的单倍体籽粒。检测所结甲、乙两个籽粒的幼胚中具有相应DNA含量的细胞数目，结果如下图。下列分析不正确的是\n\n250 250北0 2004006008001000 2004006008001000DNA相对含量 DNA相对含量甲",
+   "choices": [
+    "甲是二倍体幼胚，乙是单倍体幼胚",
+    "B. 甲、乙两籽粒中都有部分细胞正在进行DNA复制",
+    "C. 乙中DNA相对含量为200的细胞可能处于有丝分裂前期",
+    "D. 比较两图可确定单倍体幼胚的染色体来源于S"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究人员用基因型为AABB与aabb的植株杂交产生 $\\mathbf { F } _ { 1 }$ 。对 $\\mathbf { F } _ { 1 }$ 的花粉粒进行荧光标记，用红色荧光标记A基因，绿色荧光标记B基因。对 $\\mathrm { F } _ { 1 }$ 中有荧光的花粉粒统计其颜色及数目，结果如下表。\n\n<table><tr><td rowspan=1 colspan=1>荧光颜色</td><td rowspan=1 colspan=1>黄色</td><td rowspan=1 colspan=1>绿色</td><td rowspan=1 colspan=1>红色</td></tr><tr><td rowspan=1 colspan=1>花粉粒数目</td><td rowspan=1 colspan=1>8000</td><td rowspan=1 colspan=1>499</td><td rowspan=1 colspan=1>501</td></tr></table>\n\n注：红色荧光与绿色荧光叠加显示为黄色荧光。\n\n下列分析不正确的是",
+   "choices": [
+    "A.亲本的A与B基因在同一条染色体上",
+    "B.A/a基因的遗传遵循分离定律",
+    "C.F₁的花粉粒中有一部分无荧光",
+    "D．基因重组型花粉粒的占比约为1/"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "控制番茄叶型的基因位于6号染色体上。野外发现一株“三体”番茄含有三条6号染色体，其叶型正常。利用该“三体”正常叶番茄与马铃薯叶型的二倍体番茄杂交， $\\mathbf { F } _ { 1 }$ 均为正常叶型。选择 $\\mathbf { F } _ { 1 }$ 中的“三体”番茄与二倍体马铃薯叶番茄杂交，后代马铃薯叶植株占1/6。下列相关分析，不正确的是",
+   "choices": [
+    "A．“三体”番茄存在染色体数目变异",
+    "B. 马铃薯叶型对正常叶型是隐性性状",
+    "C.马铃薯叶型番茄的配子含一个染色体组",
+    "D.F中“三体”蕃茄的配子含三条6号染色体"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细菌S可寄生在豌豆蚜体内，携带S菌的豌豆蚜（S+品系）与不携带S菌的豌豆蚜（ ${ \\bf S } ^ { - }$ 品系）相比，体重、体型及繁殖力有所增加，检测两品系存活时间如下图。用两品系豌豆蚜分别投喂其天敌龟纹瓢虫，测定相关数据如下表。以下分析不正确的是\n\n![](images/aacc74557cc26166fa80b1fe263aed4f0f24550b237c0f589d3d2f0223ec3e9b.jpg)\n\n<table><tr><td rowspan=1 colspan=1>投喂品系龟纹瓢虫</td><td rowspan=1 colspan=1>S品系</td><td rowspan=1 colspan=1>S+品系</td></tr><tr><td rowspan=1 colspan=1>日最大捕食率</td><td rowspan=1 colspan=1>37.0</td><td rowspan=1 colspan=1>25.6</td></tr><tr><td rowspan=1 colspan=1>捕食耗时相对值</td><td rowspan=1 colspan=1>0.027</td><td rowspan=1 colspan=1>0.039</td></tr><tr><td rowspan=1 colspan=1>瓢虫幼虫体重（mg）</td><td rowspan=1 colspan=1>8.2</td><td rowspan=1 colspan=1>6.7</td></tr></table>",
+   "choices": [
+    "携带S 菌的豌豆蚜寿命更短",
+    "B. ${ \\bf S } ^ { + }$ 品系更易被龟纹瓢虫捕食",
+    "S菌、豌豆蚜及龟纹瓢虫存在协同进化",
+    "D.龟纹瓢虫同化的能量来源于豌豆蚜"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现果蝇复眼的一种感光细胞同时释放组胺和乙酰胆碱两种神经递质，其中组胺与精细的运动视觉信号传递有关，乙酰胆碱则通过作用于伞形神经元来调节昼夜节律，其形成的突触结构及作用机理如下图。据此分析不正确的是\n\n![](images/962484af7668b69402cf39b3bf081057523d5187760ce7cb3bb408490ae7e66e.jpg)",
+   "choices": [
+    "A．伞形神经元、视神经元膜上的受体与不同的神经递质结合，可引发不同的生理效应",
+    "B.两种神经递质均以胞吐形式通过突触前膜释放",
+    "C.两种神经递质均只与突触后膜上的受体结合",
+    "D.感光细胞通过负反馈调节维持突触间隙适宜的组胺浓度"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "人体内的免疫细胞在免疫防御过程中发挥着重要作用，下列叙述不正确的是",
+   "choices": [
+    "A.免疫细胞来自骨髓造血干细胞的分裂和分化",
+    "B 树突状细胞能够处理和呈递抗原",
+    "C.淋巴细胞不具有抗原呈递功能.巨噬细胞可识别外来病原体"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "千岛湖分布着众多岛屿，商陆是岛屿上的入侵植物，食果鸟取食商陆果肉有助于其种子繁殖和传播，研究发现周围空旷的岛屿被商陆入侵程度比周围密布小岛的岛屿更严重。下列叙述不正确的是",
+   "choices": [
+    "A.商陆、食果鸟等岛上的所有生物共同构成了生物群落",
+    "B. 食果鸟对商陆的取食减缓了商陆入侵",
+    "C. 若岛屿物种丰富度较高，商陆入侵程度较轻",
+    "D.食果鸟的活动范围可影响商陆在不同岛屿的入侵程度"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "乙醇梭菌可利用氧化 $\\mathrm { H } _ { 2 }$ 释放的能量，以CO和氨水等为主要原料合成乙醇、蛋白质等有机物。我国科学家利用乙醇梭菌发酵，收集发酵产物和菌体，作为燃料和饲料。以下有关叙述不正确的是 WW",
+   "choices": [
+    "A.乙醇梭菌属于生态系统组成成分中的生产者",
+    "B. 利用乙醇梭菌生产燃料和饲料体现了生物多样性的间接价值",
+    "C. 以乙醇梭菌菌体蛋白作为饲料有助於提高能量利用率",
+    "D．使用乙醇梭菌发酵产物作为燃料有助于减少化石燃料导致的污染"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究者将M病毒膜蛋白注射小鼠，分离小鼠脾细胞并将其与S细胞融合，通过筛选获得单稳定分泌单克隆抗体的杂交瘤细胞。下列相关叙述正确的是",
+   "choices": [
+    "A.用动物细胞培养液培养M病毒，通过离心可获得膜蛋白作为抗原",
+    "B．可用M病毒膜蛋白多次免疫小鼠，以获得更多的浆细胞",
+    "C.S细胞应具备产生抗体和无限增殖的能力",
+    "D.体外培养单个杂交瘤细胞获得大量抗体体现了细胞的全能性"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细菌素是某些细菌产生的具有抑菌活性的多肽类物质，可代替食品防腐剂使用。研究人员将乳酸菌在液体培养基中发酵，取发酵液上清滴加到长有金黄色葡萄球菌的固体培养基的孔洞中，测定所形成的抑菌圈直径，结果如下图。下列叙述不正确的是\n\n![](images/2c89edd586c01b009283a853226aaecb21f7a893c98fafc22a0189a16223ae15.jpg)\n液体培养基培养时间（h）",
+   "choices": [
+    "A．固体培养基孔洞中滴加的上清液体积需保持一致",
+    "B. 培养约8h收获细菌素相对节约成本",
+    "C. 整个培养过程中上清液的抑菌活性与乳酸菌密度呈正相关",
+    "D．细菌素进入人体肠道可以被消化酶分解，安全性较高"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "体外培养发现绝大多数的克隆胚胎在囊胚阶段出现发育阻滞。Wnt通路抑制剂处理克隆囊胚后，供体的核移植胚胎出生率可大幅提高。下列相关叙述不正确的是",
+   "choices": [
+    "A.胚胎发育早期依次经历卵裂、囊胚和桑葚胚",
+    "B. 动物克隆需用到动物细胞培养、核移植和胚胎移植等技术",
+    "C Wnt信号通路持续异常激活可阻碍克隆胚胎发育过程",
+    "D.胚胎发育过程中部分细胞的凋亡是基因选择性表达的结果"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列实验直接使用到无水乙醇的是",
+   "choices": [
+    "A.绿叶中色素的提取",
+    "B.菊花的组织培养",
+    "C.生物组织中脂肪的检测和观察",
+    "D.还原糖的鉴定"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "雌激素有助于胰岛素对血糖的调节，胰岛素可促进血糖进入肝、肌肉并合成 进而降低血糖。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "糖原",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究者利用转基因技术获得了雌激素受体（R）基因敲除小鼠。向野生型和R基因敲除小鼠注射葡萄糖，短时间内检测发现两者血液中胰岛素水平的增加量相似。而向两种小鼠注射等量胰岛素5分钟后，检测骨骼肌组织中胰岛素含量，结果如图1。结合以上信息，从胰岛素合成和运输的角度分析，说明雌激素\n\n![](images/fbd6a96e333c3b561e29e2a9108ee0c7e94a53288b7303b404c55608489503a0.jpg)\n图1",
+   "choices": [],
+   "passage": "p1",
+   "answer": "不影响胰岛素的合成，促进胰岛素向骨骼肌组织运输",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究发现，骨骼肌血管内表面的细胞（内皮细胞）表达R蛋白。研究者推测雌激素通过调节内皮细胞相关基因表达，影响胰岛素发挥作用，进行了下列实验。\n\n$\\textcircled{1}$ 为检测内细胞中受雌激素调节的基因，研究员利转GFP-核糖体蛋白融合基因的鼠进行如下实验：\n\n![](images/5061a358c01649bee45172d08fbafcc40a2b15c892787daa5beb99ca98eb0358.jpg)\n图2\n\n施加雌激素引起内皮细胞中 的种类及含量变化。通过分析比对，研究人员认为囊泡运输相关蛋白基因S为内皮细胞中受雌激素调节的重要靶基因。\n\n$\\textcircled{2}$ 为验证上述结果，研究人员以骨骼肌血管内皮细胞为材料，进行了下表所示实验，结果如图3。\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>注射RNA</td><td rowspan=1 colspan=1>转入基因</td><td rowspan=1 colspan=1>处理及检测</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>a</td><td rowspan=1 colspan=1>无</td><td rowspan=4 colspan=1>施加生理盐水或雌激素，检测R蛋白的含量、S基因的转录量</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=3 colspan=1>与R-mRNA互补的RNA</td><td rowspan=1 colspan=1>无</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>b</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>缺失核定位信号序列的R蛋白基因</td></tr></table>\n\n注：核定位信号序列可引导R蛋白进入细胞核。\n\n![](images/bed9b3952bc81573ea5e092406c8034860653f0881ff1db90df52804d9664383.jpg)\n图3\n\na、b处应分别为 。2\\~4组注入与 $\\mathrm { R - m R N A }$ 互补的RNA的目的是排除\n\n在上述细胞培养基中加入荧光标记的胰岛素，施加雌激素后，1、3组的内皮细胞中可观察到荧光，而2、4组几乎无荧光分布。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 正在翻译的 mRNA$\\textcircled{2}$ 与R-mRNA 不能互补的RNA、完整的R蛋白基因\n1内源R蛋白对S基因表达的影响",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "综合上述信息，完善下列雌激素调控胰岛素发挥作用的机制：雌激素与R结合，使R促进S基因的转录 促进胰岛素 胰岛素作于骨骼肌细胞。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "进入细胞核在骨骼肌内皮细胞的转运",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "有人提出通过注射雌激素可以用于治疗糖尿病。综合上述研究，你是否同意这种想法并说明理由",
+   "choices": [],
+   "passage": "p1",
+   "answer": "不同意，注射雌激素会影响患者体内性激素平衡，带来副作用；同意，对于雌激素水平低的女性糖尿病患者，注射适量雌激素能够降低血糖；不完全同意，需要检测糖尿病患者体内雌激素水平，评估注射雌激素对糖尿病患者的影响（能够清晰阐明所持观点的依据即可）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "蜘蛛是一种肉食性节肢动物，它与杂食性、植食性昆以及植物通过捕食关系形成成为生态系统行使主要功能的途径。 WW",
+   "choices": [],
+   "passage": "p2",
+   "answer": "食物链/食物网",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "实验在两个温室中进行，其中一个温度适宜且恒定，另一个温度较高以模拟气候变暖，每个温室中有大、小两个不同物种的蜘蛛及其猎物。其中，大型昆虫多为肉食性，小型昆虫多取食禾本科植物，中型昆虫多为杂食性。研究人员统计了不同年份相关数据，结果如图1及图2。\n\n![](images/f309b938f4e09be37cd99736449b8f9d555361fee3bec1965f94fdb9203994c4.jpg)\n图1\n\n![](images/dab911c57f5dbaf905d40acf4272bec753fd8728d3609d44aa8da7dfabccf235.jpg)\n图2\n\n$\\textcircled{1}$ 据图1可知，变暖导致、蜘蛛所结蛛网网孔尺寸的变化分别为 $\\textcircled{2}$ 结合图2结果，推测高温环境下， ，因而大蜘蛛蛛网网孔大小发生相应变化，以获得足够的猎物。\n\n$\\textcircled{3}$ 蛛孔越，结吐丝量越低。蜘蛛的蛛孔随环境变暖所发的变化，与高温下温室内生物群落的多种因素有关。综合上述信息，结合猎物的变化，对此进行合理解释：环境温度变暖，禾本科植物占优势， 减少结网捕食的能量代价，利于生存；另一方面，中型昆虫营养丰富，口感更佳，也获得了小蜘蛛的偏爱。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 变小、变大 w.9$\\textcircled{2}$ 中型昆虫增加，大型昆虫减少 WW$\\textcircled{3}$ 取食禾本科植物的小型昆虫增加，中型昆虫也增加，蛛网网孔变大、结网吐丝量减小的情况下，小蜘蛛猎物依旧充足",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "据文中信息，推测全球气候变暖对生物造成的影响可能有 （选填选项前的字母）。",
+   "choices": [
+    "a.植食性昆虫数量改变x.com",
+    "b.大型昆具生存优势",
+    "c.昆虫等节肢动物种类、数量及分布均不变化",
+    "d.捕食者食物的种类及比例发生变化",
+    "e.大、小蜘蛛的生态位重叠加剧"
+   ],
+   "passage": "p2",
+   "answer": "a、d、e",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "ABA是对植物生长发育起 作用的微量有机物，在种子成熟过程中起重要作用。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "调节",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究发现，种子成熟阶段S蛋白和J蛋白均有表达。研究者检测了不同拟南芥种子的成熟程度，结果如图1。根据图分析，S蛋白和J蛋白对种子成熟的调控作用分别是 O\n\n![](images/d0cfadd4c9cd4f56c8ef9541fa9cb6677f2284250930fd4c4c54d9335f558cd9.jpg)\n图1",
+   "choices": [],
+   "passage": "p3",
+   "answer": "S蛋白促进种子成熟、J蛋白抑制种子成熟",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "S蛋白可与J蛋白结合。为探究两蛋白在植物体中的作用关系，研究者在纯化的J蛋白溶液中分别加入野生型及S蛋白缺失突变体的种子细胞裂解液；使用药剂M进行相关处理，检测结果如图2。结果说明：S蛋白可使J蛋白\n\n注：药剂M抑制蛋白酶体降解蛋白质。\n\n![](images/199e14ae9d8196679fbf67a678d848f6d5677111723f4fec07c4bf5bdeefeb78.jpg)\n图2",
+   "choices": [],
+   "passage": "p3",
+   "answer": "被蛋白酶体降解",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "检测发现，S蛋白缺失突变体比野生型体内的ABA含量低。编码S蛋白基因的启动子区有转录调控因子T的结合序列，T可被ABA 激活。J蛋白也为一种转录调控因子。为研究T、J蛋白对S蛋白基因表达的调控，研究者构建了图3所示质粒并转化烟草叶肉原生质体，实验结果如图4。\n\n![](images/4c89c53d2d13bb37ff8e7a5ffd2b2f5b8b46955031e19abc94ba86390ab78576.jpg)\n图3\n\n![](images/b2de168f419c99c1cb4c176f118312a20aaf238b3f3bb27184f2fe31c1271139.jpg)\n图4\n\n图4结果说明：",
+   "choices": [],
+   "passage": "p3",
+   "answer": "T蛋白与S 蛋白基因启动子结合促进S 蛋白基因的转录，J蛋白抑制T蛋白的作用",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "18.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "种子成熟对于种子提高萌发活力等具有重要作用。综合上述研究，分析ABA对种子成熟的调控机制 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "ABA激活T蛋白，促进S 蛋白基因转录，S 蛋白与J蛋白结合促进J蛋白被降解，降低J蛋白对T蛋白的抑制，使S 蛋白基因表达增加，正反馈调节促进种子成熟",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "植物利用吸收的N元素可合成的两类生物大分子是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "蛋白质和核酸",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "据上述文字及图中信息分析，下列叙述不合理的是",
+   "choices": [
+    "A.光合作用和呼吸作用均可为N同化过程提供还原剂",
+    "B.根通过主动运输从土壤中吸收NH4、N₂、O2、NO₃",
+    "C. 叶片合成的有机物主要以蔗糖的形式运输到根部",
+    "D. 植物根细胞有氧呼吸释放的能量为固氮酶催化的反应供能",
+    "E.光合作用所固定的太阳能是生物固氮作用能量的根本来源"
+   ],
+   "passage": "p4",
+   "answer": "B、D",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "结合文中图示信息，解释植物-类菌体共生系统保障固氮酶活性的原因： O",
+   "choices": [],
+   "passage": "p4",
+   "answer": "阻碍 $\\mathrm { O } _ { 2 }$ 进入；游离的 $\\mathrm { O } _ { 2 }$ 与Lb结合形成 $\\mathrm { L b } \\mathrm { O } _ { 2 }$ 储存； $\\mathrm { O } _ { 2 }$ 被呼吸作用消耗",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "据文中信息，从光合产物与光信号两方面，概括植物调控生物固氮的机制： $\\mathcal { P }$",
+   "choices": [],
+   "passage": "p4",
+   "answer": "光合产物为固氮菌提供能量与碳源；光信号促进根瘤的发育",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "据文中信息结合图中植物根共生细胞代谢过程，从稳态与平衡的角度，分析植物调控高耗能生物固氮过程的分子机制：植物通过能量感受器蛋白S和P感知自身能量状态，，使PEP更多转化为苹果酸供应给类菌体，从而更高效利用植物光合作用合成的有机物作为碳源，实现碳－氮平衡。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "当能量较高时，两者形成同源二聚体使转录因子Y不能进入细胞核，不能结合PK 酶基因的启W动子，不促进PK基因转录，进而减少了PEP向丙酮酸的转化",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.6",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "一些禾本科植物是重要的粮食作物，种植过程需要施加无机氮肥。有人尝试将固氮酶基因导入这些作物以提升产量，但效果不佳。请结合上述研究，提出利用共生固氮菌进行改造以提高禾本科植物粮食产量的思路 。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "筛选、培育、施用与禾本科植物共生的固氮菌／改进禾本科植物与固氮菌之间的相互识别（合理即可）▲",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "植株甲中存在雄性不育基因A'，导致雄蕊不能发育。实验发现甲与油菜品系丙杂交，后代均可育，且不出现白化现象。科研人员将甲与野生型杂交所得存活的 $\\mathrm { F } _ { 1 }$ 与甲、丙杂交得到的 $\\mathrm { F } _ { 1 }$ 杂交，发现子代中雄性可育幼苗占比为 ，进而推测丙产生了新的显性突变基因（记作B），使雄性不育基因A'导致的不育性状得以恢复，且两基因位于非同源染色体上。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "7/8",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "为研究A、B基因与白化性状的关系，科研人员进行如下实验。\n\n$\\textcircled{1}$ 从油菜中分离A、B基因，将A'基因导入拟南芥（拟南芥不含与A、B同源的基因），筛选得到至少插入一个外源基因的转基因植株 $\\mathrm { T _ { A } }$ 群体。将B基因转入拟南芥，经筛选获得纯合子 $\\mathrm { { T _ { B } } }$ 。设计杂交实验，检测存活 $\\mathrm { F } _ { 1 }$ 的基因组成，杂交组合及结果如下表。\n\n<table><tr><td rowspan=2 colspan=1>组号</td><td rowspan=2 colspan=1>杂交组合</td><td rowspan=1 colspan=3>存活的F1</td></tr><tr><td rowspan=1 colspan=1>成体总数</td><td rowspan=1 colspan=1>含A&#x27;成体数</td><td rowspan=1 colspan=1>不含A&#x27;成体数</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>TA群体×野生型</td><td rowspan=1 colspan=1>630</td><td rowspan=1 colspan=1>95</td><td rowspan=1 colspan=1>535</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>TA群体×T</td><td rowspan=1 colspan=1>607</td><td rowspan=1 colspan=1>415</td><td rowspan=1 colspan=1>192</td></tr></table>\n\n据实验结果推测，A'基因引起部分子代死亡，B基因可抑制 $\\mathbf { A ^ { \\prime } }$ 基因的作用，依据是 。二组 $\\mathrm { { F } } _ { 1 }$ 中含有A'的植株比例超过1/2的原因\n\n$\\textcircled{2}$ 植物中核蛋白N与叶绿体发育有关。新的研究发现，基因A'的表达产物可与核蛋白N形成复合体。科研人员推测，基因B通过抑制A'基因的表达而解除A'对N的影响。为证明该推测，请完成下列实验设计。\n\n<table><tr><td rowspan=1 colspan=1>实验材料</td><td rowspan=1 colspan=1>操作</td><td rowspan=1 colspan=1>观察指标</td></tr><tr><td rowspan=2 colspan=1>野生型拟南芥</td><td rowspan=1 colspan=1>导入A&#x27;基因</td><td rowspan=4 colspan=1>叶绿体发育情况</td></tr><tr><td rowspan=1 colspan=1>I</td></tr><tr><td rowspan=2 colspan=1></td><td rowspan=1 colspan=1>Ⅲ</td></tr><tr><td rowspan=1 colspan=1>IV</td></tr></table>\n\na.导人A'基因 b.导入B基因 c.导人A'、B基因\nd.野生型拟南芥 N缺失突变拟南芥\nI\\~V应依次填写 （填写选项前字母）",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ 第一组F₁含A的成体数远小于不含A'的成体数，第二组 $\\mathrm { F } _ { 1 }$ 中含A'基因成体的比例高于第一组TA群体中存在插入多个A'基因的个体，产生含有A'的配子比例大于 1/2",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "现有两个具有某优良性状的品系 $1$ 和2，科研人员利用甲和丙进行杂交实验，获得兼具品系1、2优良性状的杂种株，同时避免后代白化。请完善下列育种流程。\n\n步骤一：\n\n步骤二：品系2×丙 所得子代经PCR鉴定，选择有B基因的 $\\operatorname { F } _ { 1 } \\times$ 品系 $2  \\cdots $ 获得B基因纯合兼具品系2遗传背景的植株。\n\n步骤三：",
+   "choices": [],
+   "passage": "p5",
+   "answer": "品系 $1 1 ( \\mathcal { J } ) \\ \\times$ 甲（） 所得 $\\mathrm { F } _ { 1 }$ 自交，选择 $\\mathrm { F } _ { 2 }$ 中雄性不育个体作母本 $. \\times$ 品系 $1 {  } ^ { \\bullet \\bullet \\underline { { \\quad } } } {  }$ 获得具有品系1优良性状的雄性不育植株\n\n将步骤一所得植株作母本和步骤二所得植株作父本杂交获得子代",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "M酶和U酶是GA合成途径中的两个关键酶，科研人员将图1所示质粒1导 处理的大肠杆菌，改造后的大肠杆菌可合成GA。\n\n![](images/d5435adfbc8c3aed7ff002e53e6238412e41aa7870d5cb96be16e34f029ac926.jpg)\n图1\n\n注：质粒1在原核和真核细胞中均可表达；质粒2只能用于原核细胞；\nGFP基因编码绿色荧光蛋白。为持续表达型启动子； $\\Rightarrow$ 为调节型启动子。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\mathrm { C a } ^ { 2 + }$",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "为实现对工程菌合成GA的实时监测，科研人员设计了质粒2，并进行下表所示两种检测方案。\n\n<table><tr><td rowspan=1 colspan=1>方案一</td><td rowspan=1 colspan=1>质粒1和2共同导大肠杆菌菌株E中</td><td rowspan=2 colspan=1>在液体培养基中培养一段时间</td><td rowspan=1 colspan=1>菌液分为5组</td><td rowspan=2 colspan=1>每组上清液加入适量GA，检测荧光强度。</td></tr><tr><td rowspan=1 colspan=1>方案二</td><td rowspan=1 colspan=1>质粒1和2分别导入大肠杆菌菌株Ｅ和菌株Ｓ中</td><td rowspan=1 colspan=1>将E菌液与S菌液混合，混合菌液培养段时间后分为5组</td></tr></table>\n\n$\\textcircled{1}$ 据图1分析检测方案的原理为\n\n![](images/c655ee7dd412d2fc679ac58efc58c43bb35e0c0bd6b4003408849978784d6018.jpg)\n图2\n\n$\\textcircled{2}$ 检测结果如图2，据图对两种案，并结合两种质粒适范围，选择其中种更优方案并说明理由： .",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ 菌株E可产生GA，GA与C蛋白结合激活 GFP 基因转录，通过荧光强度反映 GA 含量$\\textcircled{2}$ 方案二更优。理由：与方案一相比，方案二单位菌体密度的荧光强度更高，检测GA 更灵敏，且还可检测真核生物合成GA 的量",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "进一步发现由于产物GA呈酸性影响了大肠杆菌合成GA的能力，因而科研人员尝试以酵母菌为受体细胞导入质粒1，改造后的酵母菌以葡萄糖为原料合成并分泌GA 的途径如图3。但M酶的活性远小于U酶，限制了GA产量。为改进M酶的催化效率，将含不同突变的M酶基因分别导入酵母菌，利用上述所选方案菌株监测不同酵母菌的GA产量，操作为：取等量培养液，测定其荧光值和吸光度（反应菌体浑浊程度），挑选 高的菌株即为GA高产菌株。 nao",
+   "choices": [],
+   "passage": "p6",
+   "answer": "将不同酵母菌培养液上清分别与S 菌液混合并培养荧光值与吸光度比值",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "据图3分析还可以通过 等方法改造酵母菌以提高GA的产量。\n\n![](images/981910643bedeca0d432bd701af2dc145cceec26e33dca121f6ccc2d7d8c03eb.jpg)\n图3",
+   "choices": [],
+   "passage": "p6",
+   "answer": "提高I酶和N酶的表达量（合理即可）",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}

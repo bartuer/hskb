@@ -1,0 +1,227 @@
+{
+ "paper": {
+  "minutes": 40,
+  "points": 80
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "29",
+   "text": "研究表明，嫁接会影响砧木和接穗（嫁接到站木上的芽、枝等）的性状。为研究嫁接后mRNA转运的机理，科研人员进行了如下实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "30",
+   "text": "科研人员获得了两种单基因被“除”的拟南芥突变体——C2和C5，与野生型比较，根毛长度或主根长度发生了变化，如下图所示。\n\n400 3.5 300 根毛长度 200 主根长度 00. 0 对照C2 C5"
+  },
+  {
+   "pid": "p3",
+   "title": "31",
+   "text": "科研人员利用秀隐打近究施确抽描发生的机理"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1、叶肉细胞的下列生命活动中，会发生ATP水解的是",
+   "choices": [
+    "A.C的还原",
+    "C.光能的吸收",
+    "B.O0.结合生成水"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.某考生参加高考体检，早晨没有进食和饮水。在等待体检的过程】 内发生的变化",
+   "choices": [
+    "A.神经调控皮肤毛细血管收编体退退尺",
+    "B.胰岛B细胞释放肤素地浓下降下丘脑释放促甲状腺激索增加，细胞代谢增强",
+    "D重体释放抗利尿激索增加，水的重吸收增加"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.果蝇的羽化(从蛹变为蝇)时间有一定昼夜节律。影响昼夜节律的野生型基因per及其三个等位基因perperper都仅位于X染色体上，突变基因per、perper分别导致果蝇的羽化节律的周期变为19h（per）、29h（per）和无节律（per）。下图所示为野生型及纯合突变体1、2.3的羽化节律，对此分析不正确的是\n\n![](images/cbc73a87b7c16900a26b1e94a80cd5bc58584de6a46d98bbc44651b483135077.jpg)\n生型\n天数\n\n![](images/d094b8887e96b3fdc20ba04dc934bb944e7d25781bee2adf1cd9de27c245a170.jpg)\n医变体\n天数（天）\n\n![](images/ad0b9e8caa1de4858f5f2c42566fcd0d3e6079ff6ffb53539a63d9aada4655a4.jpg)\n天数（天）\n\n![](images/1eee65a604ef442ce8990f6916c573fedb8f791548e00e6fad53fc025ba293b2.jpg)\n天数（天）",
+   "choices": [
+    "更于基因突变的多方向性导致perperper出现",
+    "B.突变体1与野生型正交或反交，F羽化周期均为24h",
+    "C.突变体2雌雄个体相互交配，F，羽化周期大约为19h",
+    "D.突变体3与2杂交，F，雄性的羽化周期与野生型不同"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.末覆度高的取上，无的合欢树分布较多，林木盖度低的草原上，有制的合欢树 4分布多。相对更喜爱取无制合欢树的叶的上，有制的合欢树",
+   "choices": [
+    "A 合欢树、跨平和一条食物链",
+    "B.有制有利于合确树抵御羚羊的取食 小研空赤霉素和光敏色素（",
+    "D.野狗捕食羚羊影响了有制基因的额"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 6,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.为研无而 无报号的强自）在水相幼发育中的作用。科失将野生型，无色家A突变体光敏包素目突變体的水首摄费在含有不同浓度赤霉合成抑制(PAC的培养基中，在光照务件下培有关后量地上部分和主根长度，\n\n![](images/7d6aca0e5ae02bde21ab253fe10a3ced30173e3397a3f5935dfc216c722c9062.jpg)\n\n![](images/518e0069affb1e5d054c895b1c6e92d36c31705cfb0d290c0f8d421604b3b0c6.jpg)\n\n对实验结果的分析，不正确的是",
+   "choices": [
+    "A.三种水稻地上部分的生长均随PAC浓度增加而受到抑制",
+    "B.浓度为10和10L的PAC对主根生长均制作用",
+    "C.适当降低赤霉素含量对三种水箱主根生长均有促进作用",
+    "D.光敏色素B接受光信号异常使赤霜素对主根伸长的抑制减"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 6,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "29.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "店(1)接后，在接穗与础末的接合部分形成组织，使接合部位的伤口愈合，这时通过细融分裂和形成新的组织，使按稿和站木间的韧皮部上下连通\n\n![](images/51427e35ed4543cbda6d1bf02bf5e4278444aac5f558d830c4c3d652660e2e5d.jpg)\n图1",
+   "choices": [],
+   "passage": "p1",
+   "answer": "愈伤 分化",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "29.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "①科研人员将枝条的树皮（含韧皮部）进行环剥，同时要去除两道环剥间的所有片,去除叶片的目的是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "①避免PbmRNA运输到叶片对实验结果产生干扰（或“避免叶片产生PbmRNA对实验结果产生下扰”）",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "29.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)为进一步研究砧木和接穗间mRNA的传递规律，科研人员将取自鸭梨的接穗嫁接到杜梨上，嫁接后第2、3、7天分别提取接德部位和砧木部位细胞的总mRNA,经 获得cDNA,PCR扩增后，用特定的限制酶处理，电泳检测得到图2所示续果案验结果说明",
+   "choices": [],
+   "passage": "p1",
+   "answer": "逆转录 mRNA可在站木和接穗间双向传递",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "29.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）为了验证上述结给册天质利用以下三种烟草作为实验材料，进行嫁接实验，检测接穗和砖木韧度部的PhmRNA含量。请写出实验组应选用的砧木和接穗。实验材料：野生型烟草，转入P基因的转基因烟草、转入空载体的转基因烟草实验组：\n\n![](images/f82f034fbedd8d94f92f9ffb29f60b35d5f2244c2107ab294df406fdf83a11c3.jpg)",
+   "choices": [],
+   "passage": "p1",
+   "answer": "一组砧木用野生型烟草，接穗用转入Pb基内的转基闪烟草：另一组站木用转入Pb基因的转基因烟草，接穗用野生型烟草（或这两组顺序调换）",
+   "score": null,
+   "q_points": 18,
+   "figure": true
+  },
+  {
+   "q": "30.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）科研人员通过 法将T-DNA上插入了青霉素抗性基因的Ti质粒转入拟南介细胞中，经筛选获得C2和C5突变体。从功能上来说，筛选转基因拟南芥时所使用的含有青霉素的培养基属于 培养基。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "农杆菌转化选择",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "30.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)据图可知，C2的表现型是 ，推测C2的基因被“除”后，很可能影啊了细肥的 生长。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "根毛明显变知、卞根略变知伸长",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "30.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）将C2和C5突变体杂交，F全部表现为野生型，说明这两种突变均为让F植株随机授粉，将所得的种子播种在含有背霉素的培养基中，发现有1%的种子不能完成萌发，推测这两对基因 双突变体植株在F，中所占比例为 预测双突变体植株的表现型为 优能对",
+   "choices": [],
+   "passage": "p2",
+   "answer": "隐性位于对同源染色体上根毛长度与C2无显著差异，主根长度比C5知 1/99",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "30.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(4)研究发现，C5植株根部的分生细胞在有丝分裂时缺乏一种周期性出现和消失的脚，这种酶与纤维索的合成有关。请解释C5植株出现突变性状的原因： _0",
+   "choices": [],
+   "passage": "p2",
+   "answer": "基因被“敲除”厅，其根部的分生细胞在有丝分裂过程中不能表达出相应的的，影响细胞板（或细胞壁）的形成，抑制了细胞分裂，从而使主根变短",
+   "score": null,
+   "q_points": 16,
+   "figure": false
+  },
+  {
+   "q": "31.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "科研人员利用A基因和Z基因突变体进行实验，得到如图所示结果。据图分析，A基因突变导致肌细胞 ，说明A基因突变导致信息传递功能(填“增强”或“减弱”)。由组实验结果分析，Z基因的功能是抑制抽搞发生。\n\n6 4- 2 0+   \n组别 3 A 5   \nZ基因   \n转入Z基因",
+   "choices": [],
+   "passage": "p3",
+   "answer": "持续重复收缩增强2、4、5",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  },
+  {
+   "q": "31.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）为进一步探究Z基因功能，科研人员进行了下表所示实验。\n\n<table><tr><td rowspan=2 colspan=1>组别</td><td rowspan=1 colspan=2>对野生型秀丽隐杆线虫的处理</td><td rowspan=2 colspan=1>突触数目相对值</td></tr><tr><td rowspan=1 colspan=1>敲除Z基因入Z基因</td><td rowspan=1 colspan=1>敲除Z基因入Z基因</td></tr><tr><td rowspan=1 colspan=1>1组</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>25.1</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>代起</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>34.3</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>24.9</td></tr></table>\n\n注：“+”表示处理，”-“表示未处理。\n\n①实验结果说明Z基因\n\n②据此分析，图中第4组抽摘次数明显高于2组的原因是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "(1)能够抑制（神经-肌肉）突触的形成②Z基因突变后，突触数日增加，使突变的A基内导致的信息传递功能增强，抽捕次数增加",
+   "score": null,
+   "q_points": 16,
+   "figure": true
+  }
+ ]
+}

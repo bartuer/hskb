@@ -1,0 +1,2160 @@
+[
+    {
+        "type": "text",
+        "text": "西城区高三统一测试试卷",
+        "text_level": 1,
+        "bbox": [
+            243,
+            82,
+            741,
+            109
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "生 物",
+        "text_level": 1,
+        "bbox": [
+            440,
+            121,
+            573,
+            155
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共10页，100分。考试时长90分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回",
+        "bbox": [
+            92,
+            193,
+            889,
+            234
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            435,
+            246,
+            547,
+            269
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共15题，每题2分，共30分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            94,
+            282,
+            887,
+            321
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.大量纳米材料如金属纳米颗粒、金属氧化物纳米颗粒等已被证明能够像天然酶一样发挥作用，称为纳米酶。下列关于纳米酶和天然酶的说法正确的是",
+        "bbox": [
+            97,
+            322,
+            889,
+            365
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A 均为生物大分子 B．都能降低化学反应活化能C.均由核糖体合成 D．都只能在生物体内发挥作用图a为三角叶滨藜和野姜的光合作用光响应曲线，图b为长期在一定光强下生长的两株三角叶滨藜的光合作用光响应曲线，相关说法错误的是",
+        "bbox": [
+            126,
+            369,
+            697,
+            411
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            414,
+            889,
+            454
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/2779a92f22a546ef9f097cb2557af180564a57933a0ba0263292c4624889d60d.jpg",
+        "image_caption": [
+            "图a"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            161,
+            457,
+            500,
+            626
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/a0675b79a0d81b71a76a9cbae9235a5309dfb13369d621353eedf2d4c2dbb6ad.jpg",
+        "image_caption": [
+            "图b"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            522,
+            456,
+            860,
+            626
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A相同光强三角叶滨藜净光合速率大于野姜B．野姜能够在较低光强达到其最大光合速率C. $\\mathbf { P A R } { > } 8 0 0$ 时增加 $\\mathbf { C O } _ { 2 }$ 可能会提高野姜光合速率D.图 $\\boldsymbol { \\mathbf { b } }$ 表明叶片的光合作用特性与其生长条件有关",
+        "bbox": [
+            126,
+            652,
+            589,
+            740
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.斑马鱼 $\\scriptstyle 2 n = 5 0$ ）幼鱼皮肤中的一类浅表上皮细胞（SEC）会在发育过程中出现一种无DNA复制的分裂方式，单个SEC最多形成4个子代细胞。下列分析错误的是",
+        "bbox": [
+            97,
+            745,
+            890,
+            783
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．正常有丝分裂后期斑马鱼细胞含100条染色体B. SEC经此分裂方式产生的子细胞遗传物质相同C. 利用DNA复制抑制剂处理后的SEC仍能分裂D. 该机制利于上皮细胞覆盖快速生长的幼鱼体表",
+        "bbox": [
+            126,
+            793,
+            573,
+            882
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷生物2024.4第1页（共10页）",
+        "bbox": [
+            253,
+            921,
+            726,
+            939
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2024.4 ",
+        "bbox": [
+            818,
+            134,
+            880,
+            151
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            67,
+            954,
+            968,
+            972
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4．杜氏肌营养不良为单基因遗传病，由编码肌细胞膜上抗肌萎缩蛋白的 $D$ 基因发生突变导致，最终造成肌肉进行性坏死。图为某患该病家系的系谱图，相关分析错误的是",
+        "bbox": [
+            112,
+            85,
+            890,
+            124
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. $D$ 基因不在Y染色体上B.I-2和Ⅲ-4必为致病基因携带者C.Ⅲ-3产生正常配子的概率为 $50 \\%$ D．建议IV-2在产前进行基因筛查",
+        "bbox": [
+            137,
+            134,
+            463,
+            227
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/8a10874c47dc09242cee3409b66d297a6171a1e2660da0b7124541bc70c73336.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            532,
+            127,
+            862,
+            260
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5.FTO蛋白可擦除N基因mRNA的甲基化修饰，避免mRNA彼Y蛋白识别而降解，从而提高了鱼类的抗病能力。相关分析正确的是",
+        "bbox": [
+            110,
+            267,
+            899,
+            311
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.Y蛋白能识别mRNA甲基化修饰 B．mRNA甲基化会影响其转录C.mRNA甲基化会提高其稳定性 D．N基因表达会降低鱼类抗病能力果蝇3号染色体可发生不同位置的片段颠倒（倒位）。调查某山脉不同海拔地区野生果蝇种群中三种不同倒位变异（ST、AR、CH）个体所占的比例，结果如下表。研究者推测温度是导致该结果的重要因素。相关分析错误的是",
+        "bbox": [
+            134,
+            317,
+            835,
+            361
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            109,
+            367,
+            900,
+            434
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．倒位不改变基因数量，对果蝇无影响B．据表可知AR变异更适应高海拔环境C.不同温度饲养该地果蝇可检验此推测D．变异类型分布情况是自然选择的结果",
+        "bbox": [
+            136,
+            442,
+            502,
+            537
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/2628ae49c3cdfac8b30d687f3649a28dccc2e24d1562798d03663a56f4db271a.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>ST</td><td rowspan=1 colspan=1>AR</td><td rowspan=1 colspan=1>CH</td></tr><tr><td rowspan=1 colspan=1>低海拔</td><td rowspan=1 colspan=1>53%</td><td rowspan=1 colspan=1>32%</td><td rowspan=1 colspan=1>15%</td></tr><tr><td rowspan=1 colspan=1>中海拔</td><td rowspan=1 colspan=1>30%</td><td rowspan=1 colspan=1>48%</td><td rowspan=1 colspan=1>22%</td></tr><tr><td rowspan=1 colspan=1>高海拔</td><td rowspan=1 colspan=1>5%</td><td rowspan=1 colspan=1>91%</td><td rowspan=1 colspan=1>24%</td></tr></table>",
+        "bbox": [
+            630,
+            441,
+            885,
+            530
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "7．研究不同激素对猕猴桃组织培养过程的影响，实验结果如下，相关说法错误的是",
+        "bbox": [
+            109,
+            542,
+            848,
+            562
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/33c0538092faf653abb3936e8c836d3e36319e4a2f800370b6105f10fc6a855d.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>处理（浓度/ppm）</td><td rowspan=1 colspan=1>愈伤组织诱导率(%)</td><td rowspan=1 colspan=1>愈伤组织生长状况</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>一</td><td rowspan=1 colspan=1>29.6</td><td rowspan=1 colspan=1>++</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>细胞分裂素0.5</td><td rowspan=1 colspan=1>26.7</td><td rowspan=1 colspan=1>++</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>玉米素1</td><td rowspan=1 colspan=1>87.5</td><td rowspan=1 colspan=1>++</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>2,4-D0.5</td><td rowspan=1 colspan=1>85.2</td><td rowspan=1 colspan=1>+++</td></tr><tr><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>2,4-D0.5，细胞分裂素0.5</td><td rowspan=1 colspan=1>95.0</td><td rowspan=1 colspan=1>+++</td></tr></table>",
+        "bbox": [
+            136,
+            568,
+            588,
+            730
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "注： $^ { \\prime \\prime } + \\prime \\prime$ 越多，生长状况越好 ",
+        "bbox": [
+            139,
+            744,
+            405,
+            762
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．愈伤组织是已分化植物细胞发生脱分化的结果B．第1组能诱导愈伤组织形成是内源激素的作用C．诱导猕猴桃组织脱分化应选择第 5组处理方案D 玉米素浓度超过1ppm会抑制愈伤组织再分化",
+        "bbox": [
+            136,
+            769,
+            584,
+            869
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/2cd1a9a82ccfb379050bd5e3c28c885ff86b2e1a24b5d9af0d1946e3c538cac6.jpg",
+        "image_caption": [
+            "玉米素浓度/ppm"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            606,
+            567,
+            897,
+            741
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷 生物2024.4第2页（共10页）",
+        "bbox": [
+            262,
+            927,
+            742,
+            945
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            68,
+            954,
+            971,
+            972
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.谷氨酸是维持正常脑功能所必需的兴奋性神经递质，而癫痫病患者脑组织液中谷氨酸浓度显著升高。图为谷氨酸在神经组织细胞间的部分代谢过程，下列叙述不正确的是",
+        "bbox": [
+            107,
+            76,
+            895,
+            118
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．突触前神经元以胞吐的方式释放谷氨酸B．突触后神经元的细胞膜上有谷氨酸受体C．健康人过量摄入谷氨酸会导致癫痫病D．谷氨酸转运蛋白不足可能导致癫痫病",
+        "bbox": [
+            132,
+            128,
+            514,
+            228
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "突触前神经元  \n谷氨酸←谷氨酰胺 -谷氨酰胺1谷氨酸转运蛋白  \n谷 氨酸 谷氨酸突触后神经元 星形胶质细胞",
+        "bbox": [
+            544,
+            128,
+            877,
+            237
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9图为抗原呈递细胞（APC）呈递抗原过程的示意图，下列说法不正确的是",
+        "bbox": [
+            99,
+            256,
+            781,
+            278
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.APC可来自造血干细胞B.B细胞属于一种APCC.特异性免疫存在该过程D．图中Th为细胞毒性T细胞",
+        "bbox": [
+            129,
+            287,
+            410,
+            386
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/3bba717e5cabd1f9b8151d610df92dc5f1862985e937b3016a029a6a67859e97.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            541,
+            306,
+            801,
+            374
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10.近年来，图们江下游的敬信湿地地区废弃稻面积逐年增加。统计不同弃耕年限稻相关数据如下表，下列说法正确的是",
+        "bbox": [
+            105,
+            394,
+            895,
+            439
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/aac7ce2fecd2072d70a34fc7031352d2393f4967bc50ba780ff62c5bfff18f79.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>弃耕年限/年</td><td rowspan=1 colspan=1>一年生草本/种</td><td rowspan=1 colspan=1>多年生草本/种</td><td rowspan=1 colspan=1>湿地植物占比/%</td></tr><tr><td rowspan=1 colspan=1>&lt;5</td><td rowspan=1 colspan=1>23</td><td rowspan=1 colspan=1>38</td><td rowspan=1 colspan=1>72</td></tr><tr><td rowspan=1 colspan=1>5-15</td><td rowspan=1 colspan=1>15</td><td rowspan=1 colspan=1>33</td><td rowspan=1 colspan=1>83</td></tr><tr><td rowspan=1 colspan=1>&gt;15</td><td rowspan=1 colspan=1>15</td><td rowspan=1 colspan=1>26</td><td rowspan=1 colspan=1>76</td></tr><tr><td rowspan=1 colspan=1>自然湿地</td><td rowspan=1 colspan=1>11</td><td rowspan=1 colspan=1>24</td><td rowspan=1 colspan=1>83</td></tr></table>",
+        "bbox": [
+            189,
+            443,
+            805,
+            557
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A废弃稻田演替过程属于初生演替B.废弃后群落中各种群K值均上升C．自然湿地能量的输入大于输出D．废弃稻田植物丰富度逐渐趋近自然湿地",
+        "bbox": [
+            137,
+            560,
+            522,
+            661
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11．图示某海边潮间带分布着藤壶、贻贝、帽贝和石鳖，海星以这四种动物为食。在一个 $1 6 \\mathrm { m } ^ { 2 }$ 的实验样地中人为去除海星，几个月后藤壶在该样地占据优势，再过一段时间，贻贝成为最终占据优势的物种。下列说法正确的是",
+        "bbox": [
+            100,
+            667,
+            566,
+            794
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．藤壶等全部潮间带动物构成群落B. 潮间带生物群落仅具有垂直结构C 去除海星后该群落优势种发生了变化D.去除海星其他四种生物种群数量均上升",
+        "bbox": [
+            136,
+            801,
+            517,
+            901
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/a10ac569531bc4120f82adfba00cd0b1f4791d9fd989df0d091501ef37f52597.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            574,
+            676,
+            853,
+            883
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷生物2024.4第3页（共10页）",
+        "bbox": [
+            247,
+            929,
+            726,
+            947
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            954,
+            971,
+            972
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12．图为构建苘麻抗除草剂基因 $\\boldsymbol { A }$ 重组质粒的技术流程，其中NptII是卡那毒素抗性基因，GUS基因仅在真核细胞中表达，表达产物可催化底物呈蓝色。下列说法错误的是",
+        "bbox": [
+            124,
+            129,
+            910,
+            170
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/e6fdcb80096ea8e818cc6f3b1c3a02132237724fa5b96d8957f39f4d2c4e7007.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            178,
+            177,
+            796,
+            351
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.PCR扩增A时可在引物中加入PstI和XhoⅠ的酶切位点B．在培养基中添加卡那霉素初步筛选导λ重组质粒的农杆菌c. 用农菌转化植物愈伤组织选择呈现蓝色的组织进行培养D．启动子若为除草剂诱导启动子将减少细胞物质和能量浪费",
+        "bbox": [
+            156,
+            359,
+            707,
+            455
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "13．下列技术能够体现细胞全能性的是",
+        "bbox": [
+            121,
+            461,
+            468,
+            480
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A植物组织培养 B.动物细胞培养 C.动物细胞融合 D．胚胎移植",
+        "bbox": [
+            141,
+            485,
+            887,
+            504
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "14．科研人员分离并筛选发酵能力强的酿酒酵母，以提高葡萄酒产量及品质。以下说法错误的是",
+        "bbox": [
+            121,
+            511,
+            910,
+            556
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A．可从新鲜葡萄表面获得天然酵母  \nB．可通过稀释涂布平板法纯化菌株  \nC.根据菌落的形态等特征初步筛选酵母  \nD．有氧条件下检测菌株产气速率鉴定其发酵能力",
+        "bbox": [
+            157,
+            567,
+            600,
+            663
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "15．下列实验材料不能达到实验目的的是",
+        "bbox": [
+            121,
+            670,
+            489,
+            690
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.伞藻嫁接和核移植实验探究细胞核功能B．通过豌豆杂交实验研究伴性遗传规律C．利用鸡血进行DNA的粗提取和鉴定D．对杂交瘤细胞筛选培养获得单克隆抗体",
+        "bbox": [
+            156,
+            700,
+            541,
+            796
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷4关注北京高考在线官方微信：景考一点通”（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            65,
+            942,
+            974,
+            972
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            436,
+            97,
+            547,
+            120
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "本部分共6题，共70分。",
+        "text_level": 1,
+        "bbox": [
+            142,
+            129,
+            341,
+            147
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "16.(12分)",
+        "bbox": [
+            102,
+            159,
+            211,
+            177
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "大气氮沉降是指大气中的含氮化合物通过降水和降尘被输入到土壤或水体中，对植物生产力和生态系统碳循环等造成不良影响。为在植物多样性降低和大气氮沉降背景下，对草地生态系统进行科学管理，科研人员进行了相关研究。",
+        "bbox": [
+            102,
+            183,
+            885,
+            249
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）碳循环是指碳元素不断在 之间反复循环的过程。碳循环失衡会导致温室效应加剧，全球变暖，南极冰盖融化等，同时还会加速土壤中 对有机碳的分解，释放温室气体，进一步加剧温室效应，此调节机制为 反馈调节。",
+        "bbox": [
+            109,
+            254,
+            885,
+            321
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（2）土壤有机碳库是全球陆地表层系统中最大的碳库，其微小变动会对碳平衡产生巨大影响。研究者通过模拟实验对某草地生态系统开展相关研究。$\\textcircled{1}$ 据图1分析，该实验的目的是探究低植物多样性条件下，",
+        "bbox": [
+            107,
+            325,
+            887,
+            393
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/81f8dce03066c42448fbded54d4bb609156f050a69e70ae4a42f7cb47f14c161.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            196,
+            407,
+            470,
+            564
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/2eb66c24f19fe5c2e40f543f19926134ea87e43dc0a835013b2580916acba338.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            515,
+            407,
+            761,
+            564
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 地下植物碳库是土壤有机碳库的主要来源。研究者进一步对植被地下生物量进行测定结果如图2。适度放牧可以缓解氮添加导致的土壤有机碳含量降低的可能原因是 。",
+        "bbox": [
+            139,
+            606,
+            887,
+            675
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3）科研人员对高植物多样性群落也进行了相关研究，结果如图3。结合图1、图3进行分析，提出保护土壤有机碳库的两条措施。",
+        "bbox": [
+            102,
+            681,
+            887,
+            724
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/22c820ca41f819fc2ea3dc41602e7244d7f254e90ab4593cac623152e72e76a7.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            327,
+            734,
+            605,
+            878
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷 生物2024.4 第5页（共10页）",
+        "bbox": [
+            236,
+            939,
+            722,
+            954
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            72,
+            956,
+            971,
+            972
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "17.（10分）学习以下材料，回答（1）～（4）题。",
+        "bbox": [
+            97,
+            127,
+            515,
+            146
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "植物的免疫",
+        "text_level": 1,
+        "bbox": [
+            416,
+            151,
+            514,
+            167
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "植物在与病原物长期的斗争中，逐渐形成了自己的免疫防御机制，通过识别“自我”和“非我”，将信号传递到细胞核内，调控相应基因表达，启动防卫反应抵抗外来入侵。",
+        "bbox": [
+            102,
+            173,
+            833,
+            215
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "病原物侵染植物需要通过植物表面的物理屏障。叶片表面的角质层、蜡质层以及植物细胞的细胞壁，均可有效阻止病原物入侵。一旦突破第一层屏障，植物体内的水杨酸和茉莉酸将激活相关基因表达，进行基础性的广谱抗病。茉莉酸可诱导生物碱和酚酸的产生，抑制病原物的生长繁殖；水杨酸可抑制病原物分泌的植物细胞壁降解酶活性，降低其致病力，同时可以诱导几丁质酶和葡聚糖酶的表达，水解真菌细胞壁等。",
+        "bbox": [
+            95,
+            219,
+            835,
+            332
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "此外，植物还会启动模式触发免疫(PTI)。PTI是植物通过细胞膜表面的模式识别受体(PR）识别病原物相关分子（PA）所引发的免疫过程。PA是广泛存在于微生物中的保守分子 如细菌的脂多糖、真菌的几丁质等。PR会特异性识别PA并引发相应的免疫应答抑制病原物。PR和PA都具有种间差异，二者虽然相对保守，但在选择压力下都不断进化。",
+        "bbox": [
+            95,
+            337,
+            835,
+            428
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "尽管PTI成功抵抗了大多数病原物，但少数病原物进化出效应子抑制植物的PTI，从而继续侵染植物。效应子类型多样，蛋白质、RNA和代谢产物都可作为效应子发挥作用。为应对效应子对PTI的抑制，植物又进化出识别效应子的抗病R蛋白，启动效应子触发免疫反应（ETI)，最终导致侵染位点宿主细胞死亡，抑制病原物扩散。",
+        "bbox": [
+            94,
+            431,
+            835,
+            520
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "在自然选择的作用下，病原物可通过已有效应子的进化或获取新的效应子来避开植物的ETI，而植物又进化出新的R蛋白来再次触发ETI。植物与病原物之间的互作呈现Z字形的“拉锯战”局面。植物和病原物长期互相选择，形成了病原物致病性和植物抗病性的多样性。 丁 ga（1）PR在细胞中的加工需要 （细胞器）的参与。",
+        "bbox": [
+            92,
+            525,
+            836,
+            614
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            99,
+            620,
+            576,
+            639
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（2）植物与病原物在长期的互相选择中不断演化，这称为 根据本文信息将选项前字母排序，概述植物与病原物的互作过程： $\\mathbf { C } {  } .$ +D",
+        "bbox": [
+            97,
+            644,
+            836,
+            687
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.R蛋白识别效应子触发植物ETI免疫反应B．病原物分泌效应子抑制植物PTI免疫反应C.PR识别PA触发植物PTI免疫反应 mD..植物进化出新的R蛋白 kzX.cOE．病原物获取新的效应子",
+        "bbox": [
+            131,
+            693,
+            515,
+            809
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（3）植物免疫和人体免疫存在相似之处，请从文中找出两点进行类比。",
+        "bbox": [
+            94,
+            814,
+            682,
+            833
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "4 本文从一定程度上体现了“生物界具有统一性”。请依据高中所学从细胞和分子水平，各提供一个支持该观点的新证据。",
+        "bbox": [
+            90,
+            839,
+            833,
+            882
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            68,
+            954,
+            969,
+            973
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "18.(12分）",
+        "bbox": [
+            97,
+            104,
+            206,
+            122
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "糖皮质激素（GC）具有调节糖脂代谢、抑制免疫等作用，临床可用于缓解化疗的副作用等。为评估GC对肾癌发展的作用，科研人员进行了相关实验。 a",
+        "bbox": [
+            95,
+            126,
+            897,
+            166
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1)GC的分泌受 _轴的分级调节，GC可通过促进非糖物质转化为葡萄糖（糖异生途径）来升高血糖。",
+        "bbox": [
+            100,
+            168,
+            897,
+            210
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(2)PGC-1为糖异生途径的关键因子，K9是一种转录激活因子。推测GC 通过K9激活肝脏的糖异生途径。研究者用GC处理野生鼠和K9基因敲除的模型鼠，测定肝脏细胞相关蛋白水平（图1）。结果（填“支持”或“不支持”）该推测。",
+        "bbox": [
+            104,
+            215,
+            601,
+            334
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/bbaccb492ac36079e46fef0979bfe7db47f333f75cfe3ce0473d8d7c1aa41ba9.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            611,
+            196,
+            884,
+            312
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）研究表明，癌症的发生常与miRNA有关，其中miR-140在肾癌细胞中的表达显著上调。研究者收集了临床上74例肾癌患者相关数据（图2），结果显示 _；此外，肾癌细胞体外培养实验表明，miR-140能够促进其增殖，据此说明miR-140是肾癌的一种促癌因子。",
+        "bbox": [
+            102,
+            338,
+            902,
+            432
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/6faba35c2c8e19ef536fcc096c648674395233bea848373c1f8fb4bbc0006f1a.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            157,
+            449,
+            852,
+            593
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "miR-140可与K9mRNA结合而抑制其发挥作用。在上述肾癌组织样本中miR-140与K9的含量呈负相关，且肾癌组织中K9含量明显低于正常组织。据此 （填“能”或“不能”）确定K9为肾癌的抑癌因子。",
+        "bbox": [
+            142,
+            624,
+            904,
+            694
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（4）体外培养肾癌细胞进行实验，进一步确定了miR-140通过抑制K9而促进肾癌发展，部分结果如下表。组3的处理为 。",
+        "bbox": [
+            102,
+            700,
+            900,
+            745
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "table",
+        "img_path": "images/d8ee5dea0b2d44daf0377361f9bec7f4a24535a1d38afdcdbb9e73248a1fd8f0.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>组号</td><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>细胞数量</td><td rowspan=1 colspan=1>迁移程度</td><td rowspan=1 colspan=1>侵袭情况</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>生理盐水</td><td rowspan=1 colspan=1>+ 111+</td><td rowspan=1 colspan=1>+111+</td><td rowspan=1 colspan=1>+ 111+</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>miR-140抑制剂</td><td rowspan=1 colspan=1>++</td><td rowspan=1 colspan=1>++</td><td rowspan=1 colspan=1>++</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>?</td><td rowspan=1 colspan=1>+11+</td><td rowspan=1 colspan=1>+十—+</td><td rowspan=1 colspan=1>+1-1</td></tr></table>",
+        "bbox": [
+            183,
+            758,
+            813,
+            852
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "(5）结合本研究分析，将GC用于肾癌治疗的合理性以及可能存在的风险。",
+        "bbox": [
+            99,
+            862,
+            774,
+            883
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            70,
+            953,
+            973,
+            973
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            253,
+            976,
+            447,
+            985
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "19.（12分）",
+        "bbox": [
+            100,
+            107,
+            205,
+            123
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "BAT（褐色脂肪组织）细胞含有大量线粒体，具有分解脂肪和产热的功能，其数量及代寒冷刺激 a谢异常与肥胖、衰老等现象相关。",
+        "bbox": [
+            94,
+            130,
+            867,
+            171
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/90250df997ba46e1c98c624b41b1eefe42d36b6195f5d9c76dd3c87775c4333f.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            126,
+            191,
+            443,
+            291
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/e0d824a1b7ec91fed878aba46e53feda90baeedf740f1ae33460e2284fd85a8e.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            524,
+            167,
+            831,
+            292
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（1）图1示有氧呼吸第三阶段， $\\bar { \\mathsf { H } } ^ { + }$ 通过复合体I、Ⅲ、IV运至线粒体膜间隙，并顺浓度梯度通过 （细胞结构）上的ATP合酶，生成大量ATP。",
+        "bbox": [
+            105,
+            323,
+            868,
+            366
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2 图2为BAT细胞在寒冷刺激下增加产热的机制：产热复合体提高线粒体中 $\\mathsf { C a } ^ { 2 + }$ 浓度$\\twoheadrightarrow$ 促进有氧呼吸第二阶段（三羧酸循环） $\\twoheadrightarrow$ 提高 $\\mathrm { H } ^ { + }$ 跨膜浓度梯度→、产热增加。",
+        "bbox": [
+            105,
+            370,
+            867,
+            437
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（3）产热复合体包含E、M和UCP1三种蛋白质。为研究三者的互作情况，构建了三种质粒，分别表达UCP1-HA融合蛋白、E-FLAG融合蛋白、M-FLAG融合蛋白，并获得了转入不同质粒组合的细胞。先利用抗HA抗体偶联磁珠对各组总蛋白进行收集，将收集的蛋白电泳，再分别用抗FLAG抗体与抗·HA抗体进行检测，结果如图3。分析图2产热复合体中的A、B分别为 蛋白。 1（4）BAT细胞在凋亡过程中会释放肌苷，与相关细胞膜上受体结合发挥作用。用肌苷处理健康BAT和WAT（白色脂肪细胞，主要储存脂肪），发现二者UCP1基因的表达量均显著提高。阐释BAT凋亡时释放肌苷的意义。",
+        "bbox": [
+            104,
+            441,
+            868,
+            557
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/9feed31334908240a3ab480cd13220ee47a3a8a136afbd039b891a19c6431d19.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            314,
+            564,
+            635,
+            692
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            732,
+            867,
+            801
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（5）ENT1是肌苷转运蛋白，在BAT细胞高表达。研究表明，抑制ENT1可以增加胞外肌苷水平，增强细胞产热能力。有人提出可通过抑制ENT1治疗肥胖，从稳态与平衡的角度评价该方案并说明理由。",
+        "bbox": [
+            90,
+            806,
+            867,
+            875
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线曹势言统一测域试通生物4号：b\\$kzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            65,
+            946,
+            973,
+            972
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "20.（12分）",
+        "bbox": [
+            92,
+            89,
+            200,
+            105
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "人类肠道微生物具有限制病原体在肠道定植的能力，称为定植抵抗力。科研人员开展了相关研究。",
+        "bbox": [
+            94,
+            111,
+            878,
+            152
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1）将含有荧光素酶基因的 导入病原菌，获得转基因菌株A1，该菌株产生的荧光素酶可催化底物发荧光。通过检测荧光强度可以确定",
+        "bbox": [
+            97,
+            156,
+            878,
+            198
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）将10种非致病肠道微生物（B1—B10）在适宜条件下进行体外培养：加入A1共培养2天，实验结果如图1，结果表明 。",
+        "bbox": [
+            92,
+            203,
+            877,
+            246
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/ca2016526eb06715c54f453f4e6682e183876d7eeee6d2e81c0d04c0ee146b14.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            124,
+            256,
+            480,
+            424
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/0f24dacc1670f6b9b07d84595f1088bba92e50f0e229638aeb533045bbbe82bd.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            484,
+            254,
+            877,
+            420
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）进一步将不同菌种组合与A1共培养，实验结果如图2，结果显示 ，说明微生物多样性导致的定植抵抗依赖B5。",
+        "bbox": [
+            94,
+            456,
+            885,
+            498
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（4）为证明体外研究的结论适用于体内。研究者使无菌小鼠被肠道微生物定植，检测A1感染1天后A1菌的浓度。结果支持以上结论。但哺乳动物肠道中实现相同的定植抵抗效果需更高的微生物多样性。将实验结果 $( 1 0 ^ { 6 } 、 1 0 ^ { 8 } 、 1 0 ^ { 9 } )$ 填入下表对应位置。",
+        "bbox": [
+            97,
+            501,
+            882,
+            567
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/9768d2109a8144cfaabe3f0eb5eecf3011eddcc79f5f75c72a500ff9b598219b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>B5</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=2>+</td><td rowspan=1 colspan=2></td></tr><tr><td rowspan=1 colspan=1>其他肠道微生物</td><td rowspan=1 colspan=1>无</td><td rowspan=1 colspan=1>10种</td><td rowspan=1 colspan=1>50种</td><td rowspan=1 colspan=1>10种</td><td rowspan=1 colspan=1>50种</td></tr><tr><td rowspan=1 colspan=1>A1菌浓度</td><td rowspan=1 colspan=1>1010</td><td rowspan=1 colspan=1>i</td><td rowspan=1 colspan=1>ii</td><td rowspan=1 colspan=1>ili</td><td rowspan=1 colspan=1>108</td></tr></table>",
+        "bbox": [
+            152,
+            569,
+            815,
+            637
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（5）A1和B5能利用半乳糖醇而其他肠道微生物不能。B5的突变体b5失去了该能力。科研人员利用B5、b5和其他肠道微生物进行实验，结果如图3。除半乳糖醇外，培养基还应含有营养物质。据图 3 实验结果，下列推测合理的是 COr",
+        "bbox": [
+            90,
+            649,
+            554,
+            777
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/2aba806c6e499379935ef2a3a8fa9354d18a982e48fd99d2a124863f13b1332e.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            568,
+            650,
+            902,
+            788
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A. $\\textcircled{3}$ 显著低于 $\\textcircled{1}$ ，说明b5对营养的需求与A1重叠度高於其他9种微生物B. $\\textcircled{4}$ 显著高於 $\\textcircled{3}$ 的原因是半乳糖醇对b5有害C. $\\textcircled{6}$ 显著低于 $\\textcircled{4}$ 是因为B5能利用半乳糖醇D•生态位重叠度越高，竞争越激烈",
+        "bbox": [
+            126,
+            781,
+            552,
+            888
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（6）结合本研究及所学知识，阐述滥用抗菌药可能带来的风险（两点）。",
+        "bbox": [
+            77,
+            891,
+            734,
+            912
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "西城区三统测试试卷 物2024.4 第9页（共10页）",
+        "bbox": [
+            230,
+            939,
+            727,
+            954
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            68,
+            956,
+            969,
+            972
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "21.（12分）",
+        "bbox": [
+            99,
+            92,
+            210,
+            109
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "茄子的果皮和花因富含花青素而呈现紫色。花青素能清除人体内的自由基、增强免疫力等。为揭示茄子花青素合成的分子机制，科研人员开展了相关研究。 a",
+        "bbox": [
+            100,
+            116,
+            899,
+            161
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（1）研究者用甲、乙两白花白果纯合突变体进行杂交，结果如图1。已知甲为单基因突变W体 $A$ 突变为 $^ { a }$ )",
+        "bbox": [
+            107,
+            166,
+            899,
+            210
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/5eeb62824003a48ca5628d892cc9f644e5b37abb82231941cc18b4db1700edb2.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            312,
+            216,
+            677,
+            342
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 据图1可知，茄子花色由 对基因控制。而 $\\mathrm { F } _ { 2 }$ 紫果：白果为27:37，可得出果皮颜色由3对独立遗传的基因控制，理由是 0",
+        "bbox": [
+            144,
+            376,
+            899,
+            422
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 两亲本的基因型为 （另外两对基因为D/d、M/m）。",
+        "bbox": [
+            142,
+            428,
+            692,
+            448
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（2）研究者推测， $M$ 基因的调控具有组织特异性，其突变会抑制果皮花青素合成，却不抑制花中花青素合成。可选用亲本乙与表型为紫花白果的纯合体杂交进行验证，若 $\\mathsf { F } _ { 2 }$ 表型及比例为 ，则支持上述推测。 \\`（3）光是诱导茄子花青素合成的信号之一，进一步研究上述基因与光信号间诱导成色的机制。克隆茄子蓝光受体基因CRYI和光信号调控因子基因COPI。将CRYI与黄色荧光蛋白基因（YFP）的C端融合（CRYI-cYFP），COP1与YFP的N端融合（COP1-nYFP)分别构建质粒，并转入烟草叶片表皮细胞中瞬时表达，检测荧光，结果如图2。",
+        "bbox": [
+            105,
+            453,
+            902,
+            525
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            104,
+            531,
+            902,
+            629
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "COPI-nYFP+CRY1-cYFP（蓝光）",
+        "bbox": [
+            225,
+            644,
+            416,
+            682
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "注：若YFPN端融合的基因表达的蛋白与C端融合基因表达的蛋白存在互作，则YFP蛋白的N端与C端接近，可检测到黄色荧光。",
+        "bbox": [
+            524,
+            649,
+            863,
+            734
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/f8ba4943c50d006b3edbc176f8aed98dc9a9f3c84775b8f2e7520b8b1100e7c4.jpg",
+        "image_caption": [
+            "COPI-nYFP+CRY1-cYFP（黑暗） ",
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            440,
+            637,
+            510,
+            739
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "结果说明CRY1能与COP1发生依赖蓝光的相互作用。本实验除 $\\scriptstyle \\mathrm { n Y F P + c Y F P }$ 外，还应设置的对照组为 _。研究者还证实了COP1与 $M$ 基因表达产物M蛋白也存在互作，并使M降解。",
+        "bbox": [
+            137,
+            772,
+            897,
+            844
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（4）进一步研究表明，前体物质（无色）在D酶催化下转变为无色花青素，无色花青素在A酶催化下生成花青素（紫色）。M蛋白能促进 $D$ 基因的表达。综合上述研究，在答题卡上完善野生型茄子果皮成色的过程（选择其一）。",
+        "bbox": [
+            99,
+            851,
+            899,
+            919
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官西城三统京粤试试巍伟物含024.6jgkzx)，获取更多试题资料及排名分析信息。",
+        "bbox": [
+            62,
+            950,
+            968,
+            972
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "西城区高三统一测试试卷",
+        "text_level": 1,
+        "bbox": [
+            280,
+            81,
+            722,
+            106
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "生物答案及评分参考",
+        "text_level": 1,
+        "bbox": [
+            346,
+            118,
+            692,
+            150
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "第一部分、共15题，每题2分，共30分。",
+        "text_level": 1,
+        "bbox": [
+            141,
+            185,
+            484,
+            205
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "1.B 2.A 3.B 5.A   \n6.A 7.D 8.C 9. 10.D   \n11.C 12.C 13.A 14.D 15.B ",
+        "bbox": [
+            144,
+            213,
+            783,
+            269
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "第二部分，共6题，共70分。",
+        "text_level": 1,
+        "bbox": [
+            139,
+            289,
+            381,
+            308
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "16.(12分)",
+        "bbox": [
+            139,
+            317,
+            250,
+            332
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1)非生物（无机）环境和生物群落微生物/分解者正(2) $\\textcircled{1}$ 氨添加和适度放牧对草地生态系统土壤有机碳含量的影响②草食动物的啃食使植物增加对地下部分光合产物的投入，地下生物量增加；草食动物的粪便及啃食的植物碎屑使土壤有机碳含量增加（答出其一即可）",
+        "bbox": [
+            147,
+            334,
+            643,
+            353
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            357,
+            868,
+            421
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(3）保护并提高植物（物种）多样性；采取措施减少大气氮沉降（减少化石燃烧）；适度放牧。（答对一条得1分）",
+        "bbox": [
+            142,
+            425,
+            867,
+            466
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "17.(10分)",
+        "bbox": [
+            132,
+            471,
+            248,
+            488
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1)内质网、高尔基体（答对一个得1分）",
+        "bbox": [
+            146,
+            490,
+            495,
+            508
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(2) 协同进化 B→A→E",
+        "bbox": [
+            141,
+            510,
+            366,
+            527
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(3）植物表面的物理屏障与人体免疫第一道防线（皮肤、黏膜）类似；茉莉酸和水杨酸引起的基础抗病类似于人体第二道防线：PTI、ETI的免疫过程类似人体特异性免疫。（答对一点得1分） 1<7(4)细胞水平：细胞结构的统一性（膜、质、核/拟核）：都由核糖体合成蛋白质。(分)分子水平：遗传物质都是核酸：生物共用一套遗传密码：都具有核酸和蛋白质。（1分）（合理即可） W",
+        "bbox": [
+            139,
+            529,
+            870,
+            586
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            136,
+            589,
+            873,
+            647
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "18.(12分)",
+        "bbox": [
+            124,
+            653,
+            243,
+            671
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(1)下丘脑-垂体-肾上腺皮质（1分）",
+        "bbox": [
+            137,
+            675,
+            450,
+            694
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（3）肿瘤直径≥5cm组的miR-140的表达水平显著高于直径 $< s \\mathrm { c m }$ 组；miR-140高表达组惠者相同时间的存活率显著低于miR-140低表达组（3分，对一点得2分）不能(4）敲低/敲除K9，并加入miR-140抑制剂",
+        "bbox": [
+            132,
+            700,
+            884,
+            743
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            132,
+            748,
+            510,
+            767
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "(5）合理性：miR-140通过抑制K9促进肾癌发展，GC促进K9的合成，因此GC对肾癌理论上有抑制作用.（1分)",
+        "bbox": [
+            132,
+            771,
+            889,
+            814
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "风险：GC具有免疫抑制作用，使癌症发展具有不确定性：GC可能导致高血，灯裙尿病息者不利；外源GC可能造成内分泌素乱。（1分，答出一点即可）",
+        "bbox": [
+            166,
+            815,
+            894,
+            861
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷生物谷案及评分参考2024.4第1页（共2页）",
+        "bbox": [
+            223,
+            901,
+            788,
+            920
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "2024.4 ",
+        "bbox": [
+            796,
+            137,
+            850,
+            153
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            68,
+            953,
+            968,
+            972
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "19.（12分）",
+        "bbox": [
+            84,
+            42,
+            211,
+            60
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）线粒体内膜",
+        "bbox": [
+            94,
+            66,
+            245,
+            84
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(2)UCPI将H+运至线粒体基质，减小了膜两侧H'的跨膜浓度梯度 ATP合成比例减少",
+        "bbox": [
+            94,
+            87,
+            882,
+            110
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）M、E（顺序不能错）",
+        "bbox": [
+            94,
+            115,
+            329,
+            133
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（4）BAT细胞凋亡时释放肌苷，可促进健康的BAT和WAT细胞UCPI基因表达增加产热（1分），从而维持机体的体温平衡。（1分） - w.ga",
+        "bbox": [
+            92,
+            135,
+            889,
+            179
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（5）有定的合理性。抑制ENT1可提高胞外肌苷水平，促进BAT和WAT细胞有机物分解，增加产热，达到减重的效果（1分）。然而ENT1通过调节胞外肌苷平，维持体温相对稳定，抑制ENT1可能破坏机体体温平衡的稳态（1分）。（合理给分）",
+        "bbox": [
+            92,
+            185,
+            892,
+            252
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "20.（12分）",
+        "bbox": [
+            84,
+            260,
+            211,
+            277
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）重组质粒（基因表达载体）A1菌体浓度/数量（1分）",
+        "bbox": [
+            95,
+            281,
+            655,
+            300
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）B5比其他微生物抵抗A1的能力强，十种微生物共同抵抗A1的效果最对（正但抵n力主要取决于微生物的多样性）",
+        "bbox": [
+            94,
+            299,
+            892,
+            349
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(3）随微生物种类增加，加B5组A1浓度明显降低，而不加B5组A1浓度变化不显著（1分）",
+        "bbox": [
+            90,
+            347,
+            885,
+            370
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "4) $1 0 ^ { 8 }$ $1 0 ^ { 6 }  1 0 ^ { 9 }$ (三个全对得1分) ",
+        "bbox": [
+            107,
+            377,
+            463,
+            395
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(5) 水、其它碳源、氮源、无机盐（2分，写出三种得1分） ACD(1分)",
+        "bbox": [
+            92,
+            397,
+            794,
+            418
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(6） 滥用抗菌药会降低肠道微生物的多样性，对病原体的定植抵抗作下降；对病原困行选择，易形成耐药菌；抗菌药也是药物，可能会对身体产生副作用。（合理即可，答对一点得1分）",
+        "bbox": [
+            94,
+            421,
+            897,
+            491
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "21.（12分）",
+        "bbox": [
+            85,
+            498,
+            211,
+            516
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1)①23对基因杂合的F1可以产生8种不同类型的雌雄配子，雌雄配子由结合可以三对相对性状的显性性状自由组合的比例）（合理即可）gaokzx,②aaDDMM、AAddmm-",
+        "bbox": [
+            94,
+            515,
+            900,
+            612
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(2)紫花白果：白花白果=3:1 ",
+        "bbox": [
+            99,
+            615,
+            349,
+            635
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(3）COP1-nYFP+cYFP和nYFP+CRY1-cYFP（2分，写对一组得1分）",
+        "bbox": [
+            94,
+            635,
+            731,
+            654
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（4）光照 CRY1 积累/含量升/不降解 表达 能黑暗 M蛋 降解 不表达 不能 白",
+        "bbox": [
+            95,
+            660,
+            640,
+            704
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "(2分，写对前三个得1分)",
+        "bbox": [
+            151,
+            709,
+            396,
+            729
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "西城区高三统一测试试卷 生物答案及评分参考2024.4 第2页（共2页）",
+        "bbox": [
+            198,
+            915,
+            783,
+            932
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "关注北京高考在线官方微信：京考一点通（微信号:bjgkzx），获取更多试题资料及排名分析信息。",
+        "bbox": [
+            72,
+            953,
+            968,
+            972
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "北京各区高三一模试题下载",
+        "text_level": 1,
+        "bbox": [
+            292,
+            89,
+            705,
+            117
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "京考一点通团队整理了【2024 年北京各区高三一模试题&答案汇总】专题，及时更新最新试题及答案。",
+        "bbox": [
+            147,
+            148,
+            852,
+            209
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "通过【京考一点通】公众号，对话框回复【一模】或者点击公众号底部栏目<试题专区>，进入各年级汇总专题，查看并下载电子版试题及答案！",
+        "bbox": [
+            146,
+            240,
+            853,
+            338
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "微信搜一搜",
+        "text_level": 1,
+        "bbox": [
+            526,
+            390,
+            773,
+            426
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "京考一点通",
+        "text_level": 1,
+        "bbox": [
+            512,
+            454,
+            677,
+            481
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "<京考一点通推荐|500-600分能报考哪些院校？定位院校专业必备！ 数据最新|2024年北京师范大学附属实验中学高三零模数学试题！ 零模2024年北京西城、东城普通高中登记入学试点工作通知发布！ 中招  \n高三一模 大附三3月考数学试题、  \n高二试题 代题答案 月考  \n高一试题州一模赋分表出炉！完整版试  \n外省联考试题 下载 必看  \n进群学习交流  \n三试题专区 =2024高考 =福利领取",
+        "bbox": [
+            284,
+            532,
+            712,
+            897
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            231,
+            385,
+            374,
+            487
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            443,
+            386,
+            515,
+            429
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "Q ",
+        "bbox": [
+            463,
+            454,
+            495,
+            479
+        ],
+        "page_idx": 12
+    }
+]

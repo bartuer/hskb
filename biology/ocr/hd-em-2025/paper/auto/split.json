@@ -1,0 +1,576 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "为监测、调控和利用细菌的葡萄糖代谢途径，优化目标产物的生产过程，研究者尝试通过基因工程技术构建生物传感器。 aao"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "学习以下材料，回答（1）～(5）题。\n# 蚂蚁引发的生态“蝴蝶效应”\n在东非稀树草原上，镰英金合欢是近乎唯一的优势种，它能为举腹蚁提供食物与庇护。举腹蚁在大象觅食金合欢时释放信息素，集结后成群爬进大象口鼻狠咬并释放大量蚁酸，迫使大象离开，从而保护了镰英金合欢。长此以往，大象也变聪明了，它们会用鼻子轻嗅，判断居住在镰英金合欢中的蚂蚁种类和密度，再决定是否取食该树。因此，高密度举腹蚁居住的镰英金合欢得到了很好的保护。镰英金合欢不仅庇护举腹蚁，更是许多动物的“掩体”，直接影响草原的可见度。\n研究发现，一种外来的大头蚁会杀死举腹蚁，使镰英金合欢树失去保护，进而导致该地区的生态景观发生了翻天覆地的变化。为研究大头蚁入侵对稀树草原的影响，研究者选取多个样地，每样地上设置若干样方，分别进行不同处理。Ⅰ组样方不干预任何生物的活动，且大头蚁可入侵；Ⅱ组样方维持草原原有物种，且防止大头蚁入侵。3年后，Ⅰ组样方可见度高于Ⅱ组样方可见度2.67倍。 W\n斑马以青草和灌木为食，非洲水牛以鲜嫩的水草为食。随着大头蚁的持续入侵，斑马越来越难被捕食。那么，以斑马为食的狮子是否会迁移到未被大头蚁入侵的区域去呢？奇怪的是，狮子在这两种区域的活动程度似乎不相上下。在大头蚁入侵后的十几年中，狮子的数量也并未因大头蚁的入侵而减少。但是，被狮子猎杀的非洲水牛的比例却逐年上升，直接从2000年的 $0 \\%$ 跃升至2020年的 $4 2 \\%$ 。\n这场悄悄发生的生态“变革”提醒我们，生态系统是一个相互关联、相互依存的复杂整体，每一个细微的变化都可能引发深远的影响。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "肥胖会引起IgG（一种抗体）特异性堆积在发育的脂肪组织中，进而出现胰岛素抵抗（胰岛素作用敏感性降低）。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "研究者对植物遭受机械损伤后的防御和再生机制开展了下列研究。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "大肠杆菌是基因工程中应用最广泛的受体细胞。研究者利用大肠杆菌开展转录起始和调控机制的研究。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "细胞周期是靠细胞内部精确的调控实现的，研究细胞周期的调控机制对防治癌症有重要意义。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.下列各项中，化学本质差别最大的是",
+   "choices": [
+    "质粒和启动子 9",
+    "B.染色质和染色体",
+    "光合色素和淀粉酶",
+    "D.细胞骨架和抗体"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "胞间连丝是贯穿两个相邻植物细胞的管状结构，如下图。下列关于胞间连丝的推测，错误的是",
+   "choices": [
+    "A.有助于多细胞物形成有序的细胞“社会”",
+    "B. $\\textcircled{1} \\textcircled{2}$ 为高尔基体，连通相邻细胞的生物膜系统",
+    "C.是相邻细胞间进行信息交流的通道",
+    "D.可能成为病毒在细胞间传播的通道"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3.反硝化细菌可将硝酸盐( $\\mathrm { N O } _ { 3 } ^ { - }$ ）中的氮转化为一系列中间产物，最终还原为氮气（ $\\mathrm { N } _ { 2 } )$ ，上述过程中的关键酶是亚硝酸盐还原酶（NR）。检测不同条件下菌体中NR的含量和活性，结果如下表。 W\n<table><tr><td rowspan=1 colspan=1>亚硝酸盐</td><td rowspan=1 colspan=1>氧气</td><td rowspan=1 colspan=1>实验结果</td></tr><tr><td rowspan=1 colspan=1>无</td><td rowspan=1 colspan=1>无</td><td rowspan=1 colspan=1>无NR</td></tr><tr><td rowspan=1 colspan=1>有</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>有NR，有活性</td></tr><tr><td rowspan=1 colspan=1>无</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>有NR，无活性</td></tr></table>\n下列关于反硝化细菌的叙述，错误的是",
+   "choices": [
+    "4. 合成NR需要核糖体内质网等的参与",
+    "B.NR的活性可能依赖于亚硝酸盐的诱导",
+    "在有氧条件和无氧条件下均可合成NR",
+    "D 参与氮元素在生态系统中的物质循环"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4、白三叶的花册通带为白色、偶然发现一株红花突变休。研究者进行下图所示杂交实验，以分析白三叶的花色热传。下列推测错误的是\nP 红花 白花 F 红花 白 日花 49 7 739",
+   "choices": [
+    "A.红花为隐性性状",
+    "B.花色的遗传遵循自由组合定律",
+    "C.F,测交后代中红花约占1/4",
+    "D. $\\mathrm { F } _ { 2 }$ 白花自交后代不发生性状分离"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.高温导致番茄叶运输到果实的蔗糖难以转化为单糖，果实糖度降低。为解决该问题，研究者将一个热响应元件序列插人蔗糖转化酶基因（CN）的启动子中，培育环境智能型作物。下列关于热响应元件的叙述，错误的是",
+   "choices": [
+    "A.导致番茄CN发生基因突变",
+    "B.抑制RNA聚合酶与CN的启动子结合",
+    "C.促进高温条件下CN的转录",
+    "D.提高高温环境下番茄果实的糖度"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6.为探究DNA的复制方式，梅塞尔森和斯塔尔以大肠杆菌为实验材料进行实验，结果如下图。关于该实验的叙述。错误的是",
+   "choices": [
+    "A.利用含有 $^ { 1 s } \\mathrm { N } \\mathrm { E } _ { s } { \\mathsf { C } } { \\mathsf { I } }$ 的培养液获得第0代大肠杆菌",
+    "B.第1代离心结果不支持DNA的复制方式为全保留复制",
+    "C.第2代大肠杆菌的DNA中， ${ } ^ { 1 5 } \\mathrm { N / \\Omega ^ { 1 4 } N } .$ -DNA占1/2",
+    "D.本实验采用差速离心技术"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7.下图所示的基因编码区字列，编码的氨基酸序列为：甲硫氨酸-组氨酸-脯氨酸-赖氨酸……。 下列叙述错误的是\n序号 1 2 3 4 5 6 7 8 9 10 11 12甲链 \\$TAC TA O O ATT C…乙链 A TCCTAAG…注：AUG：起垢张码子、甲硫氨酸 UAA：终止密码子 CCU:脯氨酸CAU、CAC：组氮的 AAG:酸 UCC：丝氨酸",
+   "choices": [
+    "A.甲链是转录的模板链，其左侧是3'端，右是5'端",
+    "6号碱基对由AT替换为G/C后，合成的肽链不变",
+    "5号和6号碱基对之间插人G/C，合成的肽链变短",
+    "D.甲链和乙链上均有终止密码子，可使转录终止"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": ".松林是人休夜节的主要内分邀，知下断。下别能述错误时是白天 槐夜 祝进 抑制 网胞 传人丝，下丘越交文上谈 传出坤，集分 - 电用荐促进 ga i入.",
+   "choices": [
+    "上迷人休昼夜节律的调节方式国于神经-体液节",
+    "B.直接刺激下丘脑视交叉上核引起松果体分泌褪黑素属于反射",
+    "C.褪黑索随体液运输作用于靶器官，具有微量、高效的特点",
+    "D.青少年临睡前长时间使用电子产品可能难以进睡眠状态"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9.对拟南芥进行长日照处理，叶片中F基因的mRNA含量上升并运输至茎顶端、促进开花：对-短日照处理的拟南芥叶片外施赤霉素或生长素类似物，也能诱导开花。下列叙述正确的是",
+   "choices": [
+    "A.开花是光合色素接受光信号调控的结果",
+    "B. 短日照不开花的原因可能是F蛋白含量高",
+    "$\\mathcal { F }$ 基因可直接控制赤霉素或生长素的合成",
+    "D 赤霉素和生长素可以协同促进拟南芥开花"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10.植物生长调节剂在农业生产上应用广泛，下列叙述正确的是",
+   "choices": [
+    "A.植物生长调节剂的分子结构和生理效应与植物激素完全相同",
+    "B.用禁乙酸促进插条生根时，应先做预实验确认最适浓度范围",
+    "C.用赤霉素处理大麦可以促进 $^ { a - }$ 淀粉酶的合成，不利于啤酒发酵",
+    "D.乙烯利分解释放乙烯，用于果蔬催熟，过量使用对人体无影响"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11.蝗虫为群聚型尾虫。高密度种群中，雌蝗体内P蛋白可结合并促进某种小RNA的高表达，进而调节下游相关基因表达，促进子代同步解化。下列叙述错误的是种小",
+   "choices": [
+    "A.可利用样方法调查蝗虫的幼虫——跳的种联密度",
+    "B.P蛋白对种群密度高低的调节展于非密度制约因素",
+    "C，子代同步孵化可导致种样数量在短时间内爆发增长",
+    "D.押制雌蝗体内P蛋白与RNA结合可预防灾发生"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12.回柏是北京古建筑园林中的重婴绿化树种之一，依靠风媒传粉、春季散播的大量花粉会引起部分人群的季节性过欲反应。为解决此问题，下列措施合理的是",
+   "choices": [
+    "4. 建议春季佩口单进行防护",
+    "B 号召市民全员接种抗花粉疫苗",
+    "要求园林部门砍伐所有圆柏",
+    "D.推广长期服用抗组胺药物预防"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13．高中生物实验中，下列利用酒精进行的实验操作与目的不符的是",
+   "choices": [
+    "A.观察花生叶脂肪颗粒——洗去多余的苏丹Ⅲ染液",
+    "B.观察洋葱根尖有丝分裂——用于配制解离液使组织细胞分离开来",
+    "C.DNA的粗提取与鉴定——用于溶解DNA以除去杂质",
+    "D.培养菊花茎段愈伤组织——避免愈伤组织受到杂菌污染"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14.木霉菌可降解环境中的纤维素。为筛选纤维素酶高产菌株，用紫外线对木霉菌进行诱变处理。已知纤维素与刚果红结合形成红复合物。下列叙述错误的是",
+   "choices": [
+    "A.木霉菌属于生态系统中的分解者",
+    "B.筛选培养基中应添加纤维素和刚果红",
+    "C.用平板划线法将菌液接种于筛选培养基上",
+    "D.应筛选透明圈与菌落直径比值大的菌落"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "15.为合成出局部为双链的RNA用于沉默特定基因，先将目的基因 $X$ 从重组质粒pHIBS切割出- 来，再巧妙地连接到质粒载体pUAST中，如下图，其中质粒只展示了局部。\nPHIBS S一段DNA序列 B基因XK E 基因X 段DNA序列 基因X> PUAST 启动子 E Bg Xh K 限制酶 B}\\$ B{}\\$ Kr}\\$ s Xh G'GATCC AGATCT G'AATTC GGTAC'C GTCGAC CTCGAG 识别序列 CCTAGG TCTAGA CTTAAG CCATGG CAGCTG GAGCTC ↑ ↑ ↑\n下列叙述正确的是",
+   "choices": [
+    "A.该操作过程中还需要DNA连接酶和耐温的DNA聚合酶",
+    "B.利用B和 $\\mathbf { B } \\mathbf { g }$ 、S和Xh黏性末端相同，实现基因 $X$ 与 $p U A S T$ 连接",
+    "C.基因X的DNA段需要完整保留启动子和终子区域",
+    "D.可以用E和Bg，或者Xh和K双酶切重组pUAST"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1）将GFP（绿色荧光蛋白）基因作为报告基因，构建出基因表达载体（R），将其导人大肠W杆菌时，应先用 处理大肠杆菌。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "Ca2+",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2) $P E$ 基因编码的PE酶催化E蛋白磷酸化，磷酸化的E蛋白可转运葡萄糖进大肠杆菌细胞，转运葡萄糖后E蛋白去磷酸化。M蛋白是一种转录抑制因子。 $R$ 作为生物传感器，包括启动子 $. P$ ）、GFP基因和 $P E$ 基因等元件，工作过程如图1、图2。\n图1\n图2\n$\\textcircled{1}$ 据图1、图2可知，存在葡萄糖时，葡萄糖通过E蛋白转运进细胞中后被磷酸化，推测M蛋白 , $P E$ 表达产物可使E蛋白重新磷酸化。 laok$\\textcircled{2}$ 在周围环境中葡萄糖存在状态不同时， $R$ 均可监测大肠杆菌的葡萄糖摄取状态，请阐释其工作原理。 WW$\\textcircled{3}$ 在含有葡萄糖的培养基中培养转入 $\\pmb { R }$ 的大肠杆菌，分别在不同培养时间检测 和荧光强度。若结果显示二者呈正相关，则可确定该生物传感器具有检测可靠性。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 脱离 $R$ 后，启动子 $P$ 启动GFP基因、 $P E$ 基因转录$\\textcircled{2}$ 不摄取葡萄糖时，M蛋白阻止GFP基因转录，无荧光；摄取葡萄糖时，M蛋白脱离 $R$ ，启动GFP基因转录，有荧光；伴随 $P E$ 基因的转录，摄取的葡萄糖越多，荧光强度越高。$\\textcircled{3}$ 菌体细胞中的葡萄糖含量",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）在工业发酵生产色氨酸过程中，研究者利用 $\\pmb R$ 监测大肠杆菌对葡萄糖的摄取，发现菌体摄的葡萄糖偏多，因为代谢过程中形成了一些副产品，导致生产成本偏高。已知大肠杆菌 $c$ 基因编码的蛋白C可结合启动子 $P c$ ，促进RNA聚合酶也结合 $P c$ ；当胞内葡萄糖含量较高时，C蛋白无法结合 $P c , P c$ 无法启动下游基因转录。研究者将 $R$ 的启动子 $P$ 更换为启动子 $\\scriptstyle P c$ ，解决葡萄糖摄取偏多导致浪费的问题。请在表格中补充不同条件下，2个调控元件对 $R$ 的精准调控过程。 $\" + \"$ 表示相应蛋白结合、“-”表示相应蛋白脱离。\n<table><tr><td rowspan=1 colspan=1>条件WW</td><td rowspan=1 colspan=1>Pc中C蛋白的结合序列</td><td rowspan=1 colspan=1>M蛋白的结合序列</td></tr><tr><td rowspan=1 colspan=1>无葡萄糖-</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1>低浓度葡萄糖</td><td rowspan=1 colspan=1>i.</td><td rowspan=1 colspan=1>i.</td></tr><tr><td rowspan=1 colspan=1>高浓度葡萄糖</td><td rowspan=1 colspan=1>i.</td><td rowspan=1 colspan=1>iv.</td></tr></table>",
+   "choices": [],
+   "passage": "p1",
+   "answer": "i. $^ +$ .- ii.- iv.-",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1）大象通过轻嗅判断蚂蚁种类和密度的为，体现了信息传递能够调节生物的_ 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "种间关系",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)依据文中信息写一条具有3个营养级的食物链。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "青草（、灌木） $\\twoheadrightarrow$ 斑马 $\\twoheadrightarrow$ 狮子（或“水草 $\\twoheadrightarrow$ 非洲水牛→狮子”",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "(3）下列关于大头蚁侵的叙述，合理的包括 选 ）",
+   "choices": [
+    "a.可见度增大让斑马更易发现危险，降低了狮子的捕食成功率",
+    "b.狮子在大头蚁侵后，将捕猎活动完全集中在未被侵区域",
+    "c.大头蚁侵导致大象啃食镰荚金合欢树增多，使可见度提高",
+    "d.狮因为斑马数量逐渐减少，所以更多地转向捕洲"
+   ],
+   "passage": "p2",
+   "answer": "a、c",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）除中第2段所述实验外，研究者还设置了第Ⅲ组样：用电网围住周边，阻挡大型食草动物进人，仅能允许大头蚁人侵；结果是可见度无显著变化。设置该组样方的目的是 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "排除大头蚁取食对样方可见度的影响",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "17.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）从能量流动的过程分析，在大头蚁人侵后狮子数量未发生明显改变的原因是 。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "植物固定的能量，更多地通过非洲水牛流入狮子，维持狮子这一营养级同化量相对稳定",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）IgG由浆细胞分泌。浆细胞是B细胞受到两个信号的刺激后经过 过一形成的。这两个信号分别是 -",
+   "choices": [],
+   "passage": "p3",
+   "answer": "分裂、分化\n表面的特定分子发生变化并与B 细胞结合",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2）研究发现，脂饮喂养鼠诱导肥胖，2周后即可检测到IgG在脂肪组织中的特异性堆积。研究者推测，肥胖状态下脂肪组织可能存在不依赖浆细胞的IgG富集机制。为证实该假设，研究者设计图1所示实验。\n图1\n若检测到 —，则说明假设成。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "甲组小鼠脂肪组织中的IgG含量明显高于乙组",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3）为进一步研究IgG对胰岛素功能的影响，研究者开展相关实验，结果如图2、图3。据此推测IgG _0\n图2\n图3",
+   "choices": [],
+   "passage": "p3",
+   "answer": "抑制胰岛素与受体的结合，进而抑制胰岛素发挥降血糖的功能",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）IgG在液中会自然降解，或被某些细胞胞吞并在溶酶体中水解。巨噬细胞 $F$ 基因编码的F受体位于细胞膜表面，可以结合IgG。研究发现肥胖状态下巨噬细胞内F受体表达量显著升高。若敲除肥胖小鼠巨噬细胞中的 $F$ 基因，可显著缓解胰岛素抵抗，试从分子与细胞水平解释该现象的原因。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "敲除肥胖小鼠巨噬细胞中的 $F$ 基因，细胞膜上F受体不足，结合的IgG 减少，IgG在血液中更多地被自然降解或被某些细胞胞吞并在溶酶体中水解，解除了IgG对胰岛素与胰岛素受体结合的抑制，缓解了胰岛素抵抗。",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）番茄遭受机械损伤后会启动与防御相关的基因的表达，以避免病虫侵害；同时，伤口处京尚 KN细胞经脱分化形成 ，以完成组织修复与器宜再生。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "愈伤组织",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)野生型番茄（WT）的 $R$ 基因编码R肽，突变型番茄（r）的 $\\pmb { R }$ 基因缺失。研究者分别检测茎切除后WT、r和外施R肽的r三者茎的再能，结果如图1。结合图1，若补充检测上述3种番茄植株茎切除后的细胞中 ，则可得出“R基因可以启动防御反应并促进再生”这一结论。\n图1",
+   "choices": [],
+   "passage": "p4",
+   "answer": "与防御反应相关基因的mRNA含量（或“表达产物含量”)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3）跨膜蛋白P可催化胞内蛋白磷酸化过程，且能结合R肽。研究者开展如下实验，证实了P蛋白是R肽的受体。请完善下表实验方案，并预期相应结果（i、ⅱ处选填字母序号，■ iv处填适合数量的 $\" + \"$ )\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>番茄</td><td rowspan=1 colspan=1>处理</td><td rowspan=1 colspan=1>再生能力</td></tr><tr><td rowspan=1 colspan=1>71</td><td rowspan=2 colspan=1>WT</td><td rowspan=1 colspan=1>蒸馏水</td><td rowspan=1 colspan=1>++</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>i.</td><td rowspan=1 colspan=1>++++</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=2 colspan=1>i.</td><td rowspan=1 colspan=1>蒸馏水</td><td rowspan=1 colspan=1>i.</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>同i</td><td rowspan=1 colspan=1>iv.</td></tr></table>\n注： $\" + \"$ 的多少代表再生能力的强弱。\nA. WT B.突变体r C. $P$ 基因缺失突变体 D.蒸馏水 E.外源P蛋白 F.外源R肽",
+   "choices": [],
+   "passage": "p4",
+   "answer": "i.F i.C ii.+ iv.+",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）受到机械损伤或外施R肽时，番茄相应部位的细胞中W基因的表达均显著增加。为确认W基因的作用，研究者分别检测茎切除后WT、W基因缺失突变体（W）、外施R肽的w三者的再情况，如图2。进步研究发现，W蛋白可以结合 $R$ 基因的启动子；切除茎后，突变体w损伤处细胞中的 $R$ 基因mRNA含量显著低于WT。\n图2\n图3\n综上所述，研究者提出番茄受机械损伤后启动修复与再生的调控模型，如图3。请利用上述研究结果评述该模型，若认为正确，请基于上述研究提供支持 $\\textcircled{1}$ \\~ $\\textcircled{4}$ 的证据；若认为错误，请指出错误序号并基于上述研究证据进行改正。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "序号： $\\textcircled{3}$ 错误。证据：图 2 结果显示， $\\mathbf { w } { \\mathrm { + R } }$ 和w 的再生能力无显著差异，且均明显弱于 WT。模型应改正为：R肽必须通过促进 W基因表达，才能激活与修复和再生相关基因的表达。",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）作为基因工程载体的质粒上一般含有启动子、 （至少填2个）等序列，其中启动a子是RNA聚合酶识别和结合的部位。 -",
+   "choices": [],
+   "passage": "p5",
+   "answer": "复制原点、标记基因、限制酶切割位点、终止子（答出其中2个即可）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）研究者利用大肠杆菌质粒进行体外单轮转录实验：用限制酶切割质粒，获得包含启动序列的DNA模板，与量RNA聚合酶混合并保温，使RNA聚合酶充分结合至启动子； 依次加人足量的肝素（能与游离的RNA聚合酶结合，使其不能再结合启动子）和放射性标记的4种核糖核苷酸，一段时间后电泳检测转录产物，结果如图1。\n图1\n注：数字表示对应条带所含的核苷酸数目。\n$\\textcircled{1}$ 电泳结果显示，除了正常长度的RNA外，转录还会产 ，研究者称其为“无效转录物”\n②对“无效转录物”的产机制有两种假说：\na. 一个RNA聚合酶与启动子结合后，先反复转录出多个无效转录物，然后该聚合酶在DNA上延伸并只转录出一个正常长度的RNA，最后从DNA上脱离。\nb.一个RNA聚合酶与启动子结合后，仅转录出一个RNA，该聚合酶就从DNA上脱离；转录出的RNA多数为无效转录物，少数为正常长度的RNA。\n单轮转录实验中，若DNA模板的数目 $\\pmb { m }$ )、无效转录物的数目 $( p )$ )、正常长度RNA的数目（q）之间存在数量关系 （用m、P、 $q$ 表示），则支持假说a。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ 长度为 $2 { \\sim } 6$ 个核苷酸的多种 RNA",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3)阻遏蛋白R能与启动子附近下游序列结合，抑制转录。设计实验探究R的作用是抑制RNA聚合酶与启动子的结合，还是抑制RNA聚合酶在DNA上的延伸。 aaok\n$\\textcircled{1}$ 其中实验组的步骤如下。请将正确的试剂对应的字母填横线上。\nDNA模板与足量 混合并保温，再加入足量 混合并保温；依次加人足量的 和 反应一段时间，然后加入 再反应一段时间，电泳检测转录产物。 ▲\na.IPTG（使R脱离且不再与DNA结合） b.肝素 c.RNA聚合酶 d.放射性标记的4种核糖核苷酸 e.阻遏蛋白R\n$\\textcircled{2}$ 电泳结果如图2，表明R十 。\n图2",
+   "choices": [],
+   "passage": "p5",
+   "answer": "①ec，bd、a（或“e、c、d、b、a”)\n②不抑制 RNA 聚合酶与启动子的结合，而是抑制其在 DNA上的延伸",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)连续分裂的细胞， —，为一个细胞周期。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "从一次分裂完成时开始到下一次分裂完成时为止",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）细胞周期调控的经典模型如图1所，有丝分裂原是类能刺激细胞启动有丝分裂的信号分子，可影响一系列下游蛋白质的活性。 WW\n图1\n$\\textcircled{1}$ 当Rb的活性低于某一临界值时，由于CDK2对Rb活性存在 调节，即使有丝分裂原消失，Rb活性也会持续下降，细胞正常完成细胞周期；当Rb的活性高于临界值时，若有丝分裂原消失，细胞会退出细胞周期。“R点”是Rb活性等于临界值的关键调控点，该调控过程应发生在DNA复制之前。\n②研究者用CDK4抑制剂处理人类宫颈癌细胞（模拟有丝分裂原消失），一段时间后检测退出细胞周期的宫颈癌细胞中的DNA数目，发现部分细胞中DNA数目 （选填“<”“=”“>”）46条，说明这些细胞在R点后才退出细胞周期，不符合经典模型。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ 反馈（或“正反馈”）$\\textcircled{2} >$",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为探究上述细胞退出细胞周期的机制，研究者利用已通过R点的宫颈癌细胞进行图2所示实验。已知CNA蛋白有助于CDK2活性的维持。据（2）和图2结果推测，有丝分裂原消失，①，CDK2 $\\textcircled{2}$ ，部分细胞在R点后退出细胞周期。\n图2",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ CDK4活性降低，导致Rb 活性升高$\\textcircled{2}$ 活性降低，减弱对Rb 活性的抑制，导致Rb 活性超过临界值",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(4）结合上述研究成果，提出一条治疗癌症的思路。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "开发靶向抑制CDK4活性（或“提高Rb活性”“抑制CNA活性”“抑制CDK2活性”）的药物",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  }
+ ]
+}
