@@ -1,0 +1,842 @@
+{
+ "paper": {
+  "minutes": null,
+  "points": null
+ },
+ "passages": [
+  {
+   "pid": "c1p1",
+   "title": "A",
+   "text": "During my childhood, whenever the sun dropped and the blue sky came up, my father and I would climb the mountain near our house. Walking together, we had a lot of conversations through __1__ I learned many valuable lessons. He always stressed to me, “You should have objectives and capacity like the mountain.” This has __2__ (large) influenced my life. __3__ the mountain-climbing, we couldn't have had enough time to spend together because my father was busy."
+  },
+  {
+   "pid": "c1p2",
+   "title": "B",
+   "text": "You have probably dreamed about __4__ you would change the world, only to find that it seems impossible. However, you may have the power __5__ (make) the world better with baby steps. That's the idea behind the BA Challenge, which is a public service campaign co-initiated by Alibaba and Sina Weibo. It asks people to do something positive and then record the changes before and after. Since its first __6__ (appear) on Sina Weibo on Sept. 2nd, the BA Challenge has attracted millions of viewers and participants. __7__ these little things may be easily ignored in our daily lives, they are well received by many viewers."
+  },
+  {
+   "pid": "c1p3",
+   "title": "C",
+   "text": "There's nothing better than flying to a foreign destination to visit the attractions it __8__ (have) to offer. Millions of people are doing the same, and why not? The world has an amazing variety of must- -see sights, from breathtaking natural scenery to impressive old cities. But the problem is that too many of us __9__ (visit) them at the same time, putting pressure on these delicate and ancient places. That's why a number of beauty spots and historic sites have been introducing charges or restrictions on the number of tourists. There are many reasons for this: to reduce overcrowding, to manage wear and tear on old buildings and to tidy up the mess __10__ (leave) behind."
+  },
+  {
+   "pid": "c1p4",
+   "title": "How Running Helped My Turn My Life Around",
+   "text": "I’ve never been an athlete. Aside from excelling at all academic disciplines at school, my main goal was to __11__ PE at all costs. In my twenties, I went for an occasional yoga or Zumba class, but that wa ..."
+  },
+  {
+   "pid": "c1p5",
+   "title": "A",
+   "text": "You may have seen the term “bullet journal” bullet journal floating around online, but what exactly is a bullet journal? This article will highlight the uses for a bullet journal and why they're great fo ..."
+  },
+  {
+   "pid": "c2p1",
+   "title": "B",
+   "text": "Stuttering (口吃) has nothing to do with intelligence. I know this because I stutter. If it takes me a while longer to say a word, it's not because I can't remember the word; it's because the neural (神经 ..."
+  },
+  {
+   "pid": "c2p2",
+   "title": "C",
+   "text": "The ancient tale of the Country Mouse and the Town Mouse was only the first to emphasize rural folk’s supposed simplicity when compared with some sophisticated urbanites. However, neuro-scientists anno ..."
+  },
+  {
+   "pid": "c3p1",
+   "title": "D",
+   "text": "Communities across the world are starting to ban facial recognition technologies. The efforts are well intentioned, but banning facial recognition is the wrong way to fight against modern surveillance ..."
+  },
+  {
+   "pid": "c4p1",
+   "title": "Once considered an optional lifestyle choice",
+   "text": "Once considered an optional lifestyle choice, recycling has become a commonplace activity in most areas. One type of recycling, called downcycling, involves re-purposing a material into a new product  ..."
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "Walking together, we had a lot of conversations through __1__ I learned many valuable lessons.",
+   "choices": [],
+   "passage": "c1p1",
+   "answer": "which",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "This has __2__ (large) influenced my life.",
+   "choices": [],
+   "passage": "c1p1",
+   "answer": "largely",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "__3__ the mountain-climbing, we couldn't have had enough time to spend together because my father was busy.",
+   "choices": [],
+   "passage": "c1p1",
+   "answer": "Without",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "You have probably dreamed about __4__ you would change the world, only to find that it seems impossible.",
+   "choices": [],
+   "passage": "c1p2",
+   "answer": "how",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "However, you may have the power __5__ (make) the world better with baby steps.",
+   "choices": [],
+   "passage": "c1p2",
+   "answer": "to make",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "Since its first __6__ (appear) on Sina Weibo on Sept. 2nd, the BA Challenge has attracted millions of viewers and participants.",
+   "choices": [],
+   "passage": "c1p2",
+   "answer": "appearance",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "__7__ these little things may be easily ignored in our daily lives, they are well received by many viewers.",
+   "choices": [],
+   "passage": "c1p2",
+   "answer": "Though/Although/While",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "There's nothing better than flying to a foreign destination to visit the attractions it __8__ (have) to offer.",
+   "choices": [],
+   "passage": "c1p3",
+   "answer": "has",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "But the problem is that too many of us __9__ (visit) them at the same time, putting pressure on these delicate and ancient places.",
+   "choices": [],
+   "passage": "c1p3",
+   "answer": "are visiting",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "grammar-fill",
+   "type": "blank",
+   "stem": "There are many reasons for this: to reduce overcrowding, to manage wear and tear on old buildings and to tidy up the mess __10__ (leave) behind.",
+   "choices": [],
+   "passage": "c1p3",
+   "answer": "left",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "Aside from excelling at all academic disciplines at school, my main goal was to __11__ PE at all costs.",
+   "choices": [
+    "A. attend",
+    "B. avoid",
+    "C. pursue",
+    "D. postpone"
+   ],
+   "passage": "c1p4",
+   "answer": "B",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "The __12__ of getting a new job soon were not in my favor and __13__ thoughts of not being good enough started to kick in.",
+   "choices": [
+    "A. options",
+    "B. plans",
+    "C. hopes",
+    "D. odds"
+   ],
+   "passage": "c1p4",
+   "answer": "D",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "The __12__ of getting a new job soon were not in my favor and __13__ thoughts of not being good enough started to kick in.",
+   "choices": [
+    "A. dark",
+    "B. deep",
+    "C. critical",
+    "D. random"
+   ],
+   "passage": "c1p4",
+   "answer": "A",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "I was feeling quite depressed but pushed myself to go and __14__ for the TCS NYC Marathon runners as the course was going through our neighborhood.",
+   "choices": [
+    "A. call",
+    "B. look",
+    "C. cheer",
+    "D. stand"
+   ],
+   "passage": "c1p4",
+   "answer": "C",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "However, while being there, I got phenomenal __15__ from all the runners, smiling, applauding and high-fiving constantly.",
+   "choices": [
+    "A. sympathy",
+    "B. pleasure",
+    "C. luck",
+    "D. energy"
+   ],
+   "passage": "c1p4",
+   "answer": "D",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "16",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "Not a runner myself, I thought maybe I could give running a __16__, just to try, to use my neglected gym membership and see where it __17__ me.",
+   "choices": [
+    "A. lift",
+    "B. shot",
+    "C. break",
+    "D. choice"
+   ],
+   "passage": "c1p4",
+   "answer": "B",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "17",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "Not a runner myself, I thought maybe I could give running a __16__, just to try, to use my neglected gym membership and see where it __17__ me.",
+   "choices": [
+    "A. meets",
+    "B. leaves",
+    "C. takes",
+    "D. drops"
+   ],
+   "passage": "c1p4",
+   "answer": "C",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "18",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "I was out of breath by minute five, but I __18__ down, walked for a bit and then restarted.",
+   "choices": [
+    "A. came",
+    "B. fell",
+    "C. went",
+    "D. slowed"
+   ],
+   "passage": "c1p4",
+   "answer": "D",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "19",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "I came back the next day, hoping to __19__ a few minutes longer.",
+   "choices": [
+    "A. last",
+    "B. walk",
+    "C. rest",
+    "D. function"
+   ],
+   "passage": "c1p4",
+   "answer": "A",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "20",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "By the end of two weeks, I could run for 30 minutes, which was a huge __20__.",
+   "choices": [
+    "A. credit",
+    "B. impact",
+    "C. success",
+    "D. opportunity"
+   ],
+   "passage": "c1p4",
+   "answer": "C",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "21",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "While I saw my body starting to look more toned, I also noticed my negative thoughts didn’t occur that __21__.",
+   "choices": [
+    "A. readily",
+    "B. frequently",
+    "C. normally",
+    "D. occasionally"
+   ],
+   "passage": "c1p4",
+   "answer": "B",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "22",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "And it sparked a thought—what if I could set a running __22__ and sign up for my first-ever race?",
+   "choices": [
+    "A. goal",
+    "B. limit",
+    "C. record",
+    "D. standard"
+   ],
+   "passage": "c1p4",
+   "answer": "A",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "23",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "In the meantime, I was able to __23__ a few freelance(⾃由职业的) projects.",
+   "choices": [
+    "A. create",
+    "B. secure",
+    "C. approve",
+    "D. continue"
+   ],
+   "passage": "c1p4",
+   "answer": "B",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "24",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "They offered me a good __24__, and, most importantly, the time to work out for the big race.",
+   "choices": [
+    "A. service",
+    "B. position",
+    "C. future",
+    "D. income"
+   ],
+   "passage": "c1p4",
+   "answer": "D",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "25",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "Also, when I was going for interviews, I started to feel very __25__ in my abilities, experience and skills.",
+   "choices": [
+    "A. absorbed",
+    "B. interested",
+    "C. confident",
+    "D. confused"
+   ],
+   "passage": "c1p4",
+   "answer": "C",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "26",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "I got my full-time job __26__ at my dream company just a couple of weeks before the half-marathon.",
+   "choices": [
+    "A. offer",
+    "B. permit",
+    "C. schedule",
+    "D. application"
+   ],
+   "passage": "c1p4",
+   "answer": "A",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "27",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "Although I got an __27__ from overtraining right before the race, I still went for it and still finished within my __28__ time.",
+   "choices": [
+    "A. award",
+    "B. honor",
+    "C. injury",
+    "D. issue"
+   ],
+   "passage": "c1p4",
+   "answer": "C",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "28",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "Although I got an __27__ from overtraining right before the race, I still went for it and still finished within my __28__ time.",
+   "choices": [
+    "A. appointed",
+    "B. expected",
+    "C. original",
+    "D. spare"
+   ],
+   "passage": "c1p4",
+   "answer": "B",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "29",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "I still have a long running __29__ ahead of me—I’d love to work on my speed, my technique and I dream of running a marathon outside of the US.",
+   "choices": [
+    "A. show",
+    "B. route",
+    "C. distance",
+    "D. journey"
+   ],
+   "passage": "c1p4",
+   "answer": "D",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "30",
+   "section": "cloze",
+   "type": "choice",
+   "stem": "Running gives me __30__ that I can do anything I set my mind to.",
+   "choices": [
+    "A. faith",
+    "B. consideration",
+    "C. evidence",
+    "D. guidance"
+   ],
+   "passage": "c1p4",
+   "answer": "A",
+   "score": 1.5,
+   "figure": false
+  },
+  {
+   "q": "31",
+   "section": "reading",
+   "type": "choice",
+   "stem": "Bullet journals are intended for those who hope to ______.",
+   "choices": [
+    "A. keep life in order",
+    "B. lead a relaxing life",
+    "C. highlight their progress",
+    "D. Reduce their workload"
+   ],
+   "passage": "c1p5",
+   "answer": "A",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "32",
+   "section": "reading",
+   "type": "choice",
+   "stem": "Keeping bullet journals helps people ______.",
+   "choices": [
+    "A. develop artistic taste",
+    "B. get rid of stress",
+    "C. build a better mood",
+    "D. give up a hobby"
+   ],
+   "passage": "c1p5",
+   "answer": "C",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "33",
+   "section": "reading",
+   "type": "choice",
+   "stem": "Which of the following is most likely to be included in a bullet journal?",
+   "choices": [
+    "A. Weekly expenses.",
+    "B. Appointments with a dentist.",
+    "C. Weather forecasts.",
+    "D. Passwords to your computer."
+   ],
+   "passage": "c1p5",
+   "answer": "",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "34",
+   "section": "reading",
+   "type": "choice",
+   "stem": "It takes the author longer to say a word because she has ______.",
+   "choices": [
+    "A. a comparatively low IQ",
+    "B. trouble in organizing ideas",
+    "C. a relatively small brain",
+    "D. problems in her neural system"
+   ],
+   "passage": "c2p1",
+   "answer": "D",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "35",
+   "section": "reading",
+   "type": "choice",
+   "stem": "What annoys the author most about her stuttering is ______.",
+   "choices": [
+    "A. the unfriendly reactions of others",
+    "B. the difficulty in memorising words",
+    "C. her unpromising future as a stutterer",
+    "D. her embarrassing pauses during talks"
+   ],
+   "passage": "c2p1",
+   "answer": "A",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "36",
+   "section": "reading",
+   "type": "choice",
+   "stem": "The author got over stuttering by ______.",
+   "choices": [
+    "A. adjusting her attitude towards it",
+    "B. getting help from non-stutterers",
+    "C. telling herself constantly to stop it",
+    "D. silencing herself whenever possible"
+   ],
+   "passage": "c2p1",
+   "answer": "A",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "37",
+   "section": "reading",
+   "type": "choice",
+   "stem": "Paragraph 5 is mainly about the author's ______.",
+   "choices": [
+    "A. success as a comedian",
+    "B. respect for other comedians",
+    "C. resistance to others' strength",
+    "D. acceptance of her imperfection"
+   ],
+   "passage": "c2p1",
+   "answer": "D",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "38",
+   "section": "reading",
+   "type": "choice",
+   "stem": "The study led by Dr. Spiers shows that ______.",
+   "choices": [
+    "A. the seniors score higher at computer games",
+    "B. rural life benefits people’s sense of direction",
+    "C. participants are better at finding ways in cities",
+    "D. the young remember checkpoints better in maps"
+   ],
+   "passage": "c2p2",
+   "answer": "B",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "39",
+   "section": "reading",
+   "type": "choice",
+   "stem": "The underlined word “offset” in Para. 2 most probably means ______.",
+   "choices": [
+    "A. achieve",
+    "B. confirm",
+    "C. reduce",
+    "D. replace"
+   ],
+   "passage": "c2p2",
+   "answer": "C",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "40",
+   "section": "reading",
+   "type": "choice",
+   "stem": "What is the purpose of the passage?",
+   "choices": [
+    "A. To introduce a new way of driver training",
+    "B. To expose the drawbacks of living in the urban area.",
+    "C. To show the contrast between lives in the country and city.",
+    "D. To present environments’ impact on one’s ability to locate places."
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "41",
+   "section": "reading",
+   "type": "choice",
+   "stem": "What is the best title for the passage?",
+   "choices": [
+    "A. Lost in the City",
+    "B. Brain Weakened in Cities",
+    "C. Navigating to the Countryside",
+    "D. The Negative Effects of City Living"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "42",
+   "section": "reading",
+   "type": "choice",
+   "stem": "According to Para. 2, with facial recognition, ______.",
+   "choices": [
+    "A. one's lifestyle changes greatly",
+    "B. one's email content is disclosed",
+    "C. one's profiles are updated in time",
+    "D. one's personal information is released"
+   ],
+   "passage": "c3p1",
+   "answer": "D",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "43",
+   "section": "reading",
+   "type": "choice",
+   "stem": "We can learn from the passage that ______.",
+   "choices": [
+    "A. discrimination based on new tech surveillance is illegal",
+    "B. different browsing data bring in different advertisements",
+    "C. using mobiles anonymously keeps us from being correlated",
+    "D. data brokers control the current technologies of surveillance"
+   ],
+   "passage": "c3p1",
+   "answer": "B",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "44",
+   "section": "reading",
+   "type": "choice",
+   "stem": "The underlined part the point\" in the last paragraph probably refers to ______.",
+   "choices": [
+    "A. people's concern over their safety",
+    "B. the nature of the surveillance society",
+    "C. proper regulation of mass surveillance",
+    "D. the importance of identification technology"
+   ],
+   "passage": "c3p1",
+   "answer": "C",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "45",
+   "section": "reading",
+   "type": "choice",
+   "stem": "The author wrote this passage to ______.",
+   "choices": [
+    "A. call for banning facial recognition technologies",
+    "B. advocate the urgent need for changes in related laws",
+    "C. inform readers of the disadvantages of facial recognition",
+    "D. evaluate three broad components in modern mass surveillance"
+   ],
+   "passage": "c3p1",
+   "answer": "B",
+   "score": null,
+   "figure": false
+  },
+  {
+   "q": "46",
+   "section": "seven-choose-five",
+   "type": "choice",
+   "stem": "One type of recycling, called downcycling, involves re-purposing a material into a new product of lesser quality. __46__",
+   "choices": [
+    "A. These recycled materials may often be put into new use.",
+    "B. It can include varying grades of plastic, paper products, and other materials.",
+    "C. Their recycled form is typically both weaker and cheaper than their original one.",
+    "D. They may not be used to contain food-grade items again upon being downcycled.",
+    "E. Products are provided with codes to determine their grades and whether or not they may be recycled.",
+    "F. A code will determine the type of the recycled materials and give an idea of how many times they can be recycled.",
+    "G. This usually occurs when a substance is blended with other substances, such as different types of plastic with various recycling codes."
+   ],
+   "passage": "c4p1",
+   "answer": "B",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "47",
+   "section": "seven-choose-five",
+   "type": "choice",
+   "stem": "These products lose their value as they are recycled, which limits their capacity for new use. __47__ White writing paper, for example, is often downcycled into cardboard; once downcycled to this new form, it can no longer be used as white paper again.",
+   "choices": [
+    "A. These recycled materials may often be put into new use.",
+    "B. It can include varying grades of plastic, paper products, and other materials.",
+    "C. Their recycled form is typically both weaker and cheaper than their original one.",
+    "D. They may not be used to contain food-grade items again upon being downcycled.",
+    "E. Products are provided with codes to determine their grades and whether or not they may be recycled.",
+    "F. A code will determine the type of the recycled materials and give an idea of how many times they can be recycled.",
+    "G. This usually occurs when a substance is blended with other substances, such as different types of plastic with various recycling codes."
+   ],
+   "passage": "c4p1",
+   "answer": "C",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "48",
+   "section": "seven-choose-five",
+   "type": "choice",
+   "stem": "__48__ Plastic, glass, and aluminium products coded with the number one may be remade into something of equal or greater value.",
+   "choices": [
+    "A. These recycled materials may often be put into new use.",
+    "B. It can include varying grades of plastic, paper products, and other materials.",
+    "C. Their recycled form is typically both weaker and cheaper than their original one.",
+    "D. They may not be used to contain food-grade items again upon being downcycled.",
+    "E. Products are provided with codes to determine their grades and whether or not they may be recycled.",
+    "F. A code will determine the type of the recycled materials and give an idea of how many times they can be recycled.",
+    "G. This usually occurs when a substance is blended with other substances, such as different types of plastic with various recycling codes."
+   ],
+   "passage": "c4p1",
+   "answer": "E",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "49",
+   "section": "seven-choose-five",
+   "type": "choice",
+   "stem": "Materials available for downcycling, such as water, juice, and milk bottles, are coded with the number two. __49__",
+   "choices": [
+    "A. These recycled materials may often be put into new use.",
+    "B. It can include varying grades of plastic, paper products, and other materials.",
+    "C. Their recycled form is typically both weaker and cheaper than their original one.",
+    "D. They may not be used to contain food-grade items again upon being downcycled.",
+    "E. Products are provided with codes to determine their grades and whether or not they may be recycled.",
+    "F. A code will determine the type of the recycled materials and give an idea of how many times they can be recycled.",
+    "G. This usually occurs when a substance is blended with other substances, such as different types of plastic with various recycling codes."
+   ],
+   "passage": "c4p1",
+   "answer": "D",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "50",
+   "section": "seven-choose-five",
+   "type": "choice",
+   "stem": "When a product reaches a code seven, it is considered no longer recyclable. __50__ Since these products can no longer be made into new ones, they will either have to be reused or discarded, typically in a landfill.",
+   "choices": [
+    "A. These recycled materials may often be put into new use.",
+    "B. It can include varying grades of plastic, paper products, and other materials.",
+    "C. Their recycled form is typically both weaker and cheaper than their original one.",
+    "D. They may not be used to contain food-grade items again upon being downcycled.",
+    "E. Products are provided with codes to determine their grades and whether or not they may be recycled.",
+    "F. A code will determine the type of the recycled materials and give an idea of how many times they can be recycled.",
+    "G. This usually occurs when a substance is blended with other substances, such as different types of plastic with various recycling codes."
+   ],
+   "passage": "c4p1",
+   "answer": "G",
+   "score": 2,
+   "figure": false
+  },
+  {
+   "q": "w1",
+   "section": "writing",
+   "type": "essay",
+   "stem": "假设你是红星中学高三学生李华。你们班拟开展“阳光心态，轻装前行的活动，现面向全班征集活动设计方案。请给你的英国朋友 Jim 写信，内容包括：\n1）介绍你的方案；\n2）征求他的建议。\n\n注意：1. 词数不少于 50；\n2. 开头和结尾已给出，不计入总词数。\n\nDear Jim,\n__________________________________________________________________________________________\n__________________________________________________________________________________________\n__________________________________________________________________________________________\nYours,\nLi Hua\n\n（请务必将作文写在答题卡指定区域内）",
+   "choices": [],
+   "passage": null,
+   "answer": "Dear Jim,\n\nHow is everything going? I’m more than delighted to tell you that our class will hold an activity themed as “With an optimistic state of mind, take a load off”, and opinions on specific plans are needed. Here come some details about my plan.\n\nThe activity is scheduled to be held on next Sunday, which consists of three parts. First of all, considering that students are generally stressful before college entrance examination, we intend to make a variety of posters, aiming to help students have a better understanding of how to relieve pressures. Additionally, it is suggested that every teacher should communicate with the students in trouble so that they can overcome the adversity they are facing. Furthermore, the regular exercise is necessary since the physical fitness of most students is imperative to be enhanced.\n\nThe above information is what comes to my mind as to this activity. Any advice you can give will be highly appreciated. Looking forward to your reply.\n\nYours,\nLi Hua",
+   "score": 15,
+   "figure": false
+  },
+  {
+   "q": "w2",
+   "section": "writing",
+   "type": "essay",
+   "stem": "假设你是红星中学高三学生李华。请根据下面四幅图的先后顺序，以“Concert at the Balcony”为题，用英语写一篇短文向校刊“英语园地”投稿，记述上周末发生在你们小区的一个真实故事。\n\n注意：词数不少于 60。\n\n（请务必将作文写在答题卡指定区域内）",
+   "choices": [],
+   "passage": null,
+   "answer": "Last weekend, I went through a delightful afternoon as I participated in a concert at the balcony, which turned out to be a memorable experience.\n\nHaving finished my heavy assignment，I occasionally awoke to the beautiful sound from the window，which refreshed my mind instantly. With strong curiosity, I was drawn to stood up and found out the source of sound. To my amazement, on the balcony stood a man, who was playing the violin gracefully. Watching him fluently play music, I was completely immersed in it.\n\nHearing the familiar melody, I couldn't help singing a song, and then attracted a woman playing the guitar, joining us. Soon, another girl who heard the music also joined in the “concert” with her pure voice. The sound of the guitar had a strong sense of rhythm and formed a perfect complement to the beautiful violin. Listening to the singing echoing in the air, I swelled with a sense of great power created by music.\n\nBathed in bright sunlight, we looked at each other and accomplished a wonderful performance. We sang one after another and applauded for our perfect cooperation as if we forgot the time. As the sun went down, we waved to say goodbye reluctantly. The cheerful and sweet voice still haunted around my ears.\n\nThanks to this “concert”, not only did I harvest the precious friendship in community, but also relieved my mental pressure. Nothing will erase the short yet unforgettable memory from my mind, as it demonstrates what great changes the music can make.",
+   "score": 20,
+   "figure": true
+  }
+ ]
+}
