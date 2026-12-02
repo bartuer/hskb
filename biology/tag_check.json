@@ -2,301 +2,332 @@
  "tagger": "gpt-6.1-sol",
  "retagger": "claude-sonnet-5-5",
  "n": 30,
- "agree": 20,
- "mean_jaccard": 0.558,
- "first_equal": 16,
+ "agree": 27,
+ "mean_jaccard": 0.662,
+ "first_equal": 26,
  "rows": [
   {
-   "id": "biology.tb-pep-bx1.u3.2.2-68",
+   "id": "biology.hd-ym.2024.q21.1",
    "tagger": [
-    "biology.K.1.2.3"
+    "biology.K.2.2.1",
+    "biology.K.2.2.6"
    ],
    "retagger": [
-    "biology.K.1.2.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.bjgk.2025.q21.4",
-   "tagger": [
-    "biology.K.4.1.1",
-    "biology.K.5.3.3"
-   ],
-   "retagger": [
-    "biology.K.5.3.3",
-    "biology.K.4.1.1",
-    "biology.K.2.2.7"
-   ],
-   "jaccard": 0.667,
-   "first_equal": false,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-bx1.u6.2.1.2",
-   "tagger": [
-    "biology.K.1.6.3"
-   ],
-   "retagger": [
-    "biology.K.1.6.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-xb2.u2.1.1-24",
-   "tagger": [
-    "biology.K.4.2.1"
-   ],
-   "retagger": [
-    "biology.K.4.2.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.bjgk.2020.q18.3",
-   "tagger": [
-    "biology.K.3.4.5",
-    "biology.K.3.4.2"
-   ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.bjgk.2022.q1",
-   "tagger": [
-    "biology.K.1.3.2",
-    "biology.K.1.5.8",
-    "biology.K.4.3.3"
-   ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.tb-pep-xb1.u1.1.3.2",
-   "tagger": [
-    "biology.K.3.1.1"
-   ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.bjgk.2023.q2",
-   "tagger": [
-    "biology.K.1.5.4",
-    "biology.K.1.1.5",
-    "biology.K.1.1.4"
-   ],
-   "retagger": [
-    "biology.K.1.5.4",
-    "biology.K.1.1.5",
-    "biology.K.1.1.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-bx1.u5.2.3-154",
-   "tagger": [
-    "biology.K.1.5.3",
-    "biology.K.2.4.1"
-   ],
-   "retagger": [
-    "biology.K.1.5.3",
-    "biology.K.2.4.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-xb1.u3.2.1",
-   "tagger": [
-    "biology.K.3.3.2"
-   ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.bjgk.2021.q10",
-   "tagger": [
-    "biology.K.3.5.1",
-    "biology.K.3.5.2"
-   ],
-   "retagger": [
-    "biology.K.3.5.2",
-    "biology.K.3.5.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": false,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-bx2.u6.2.17",
-   "tagger": [
-    "biology.K.2.4.2",
-    "biology.K.2.4.3"
-   ],
-   "retagger": [
-    "biology.K.2.4.2",
-    "biology.K.2.4.3",
-    "biology.K.4.4.1"
+    "biology.K.2.2.1",
+    "biology.K.2.2.2",
+    "biology.K.2.2.6"
    ],
    "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.gkb.2021.mcqs130",
+   "id": "biology.gkb.2024.mcqs6",
    "tagger": [
-    "biology.K.3.5.1"
+    "biology.K.3.3.2",
+    "biology.K.3.3.1"
    ],
    "retagger": [
-    "biology.K.3.5.1"
+    "biology.K.3.3.2",
+    "biology.K.3.3.1"
    ],
    "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.bjgk.2020.q5",
-   "tagger": [
-    "biology.K.1.6.2",
-    "biology.K.2.3.3",
-    "biology.K.1.6.1"
-   ],
-   "retagger": [
-    "biology.K.1.6.2",
-    "biology.K.2.3.3",
-    "biology.K.1.6.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.bjgk.2022.q18.4",
-   "tagger": [
-    "biology.K.2.1.7",
-    "biology.K.5.3.2"
-   ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.tb-pep-bx2.u2.3.3-55",
-   "tagger": [
-    "biology.K.2.2.7"
-   ],
-   "retagger": [
-    "biology.K.2.2.7"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-bx2.u1.review.5",
+   "id": "biology.tb-pep-bx2.u1.2.2",
    "tagger": [
     "biology.K.2.2.1"
    ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.bjgk.2021.q20.4",
-   "tagger": [
-    "biology.K.2.3.2",
-    "biology.K.2.2.6"
-   ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.gkb.2015.openendedque33",
-   "tagger": [
-    "biology.K.3.4.4",
-    "biology.K.5.3.2",
-    "biology.K.3.4.2"
-   ],
    "retagger": [
-    "biology.K.5.3.2",
-    "biology.K.3.4.4",
-    "biology.K.3.4.2"
+    "biology.K.2.2.1"
    ],
    "jaccard": 1.0,
-   "first_equal": false,
+   "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.bjgk.2022.q20.4",
+   "id": "biology.xc-ym.2018.q29.3",
    "tagger": [
-    "biology.K.3.4.3",
-    "biology.K.3.4.1"
+    "biology.K.3.5.4",
+    "biology.K.2.1.7",
+    "biology.K.5.3.3"
    ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
+   "retagger": [
+    "biology.K.3.5.4",
+    "biology.K.5.3.3",
+    "biology.K.2.1.5"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
   },
   {
-   "id": "biology.tb-pep-xb1.u2.1.2",
+   "id": "biology.bjgk.2023.q7",
    "tagger": [
-    "biology.K.3.2.2",
-    "biology.K.3.2.6"
+    "biology.K.3.2.2"
    ],
    "retagger": [
     "biology.K.3.2.2",
-    "biology.K.3.2.4",
-    "biology.K.3.2.3"
+    "biology.K.3.2.6"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.bjgk.2025.q18.4",
+   "tagger": [
+    "biology.K.2.4.2",
+    "biology.K.3.5.4"
+   ],
+   "retagger": [
+    "biology.K.2.4.2",
+    "biology.K.3.5.4",
+    "biology.K.2.1.7"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.tb-pep-xb2.u4.review.61",
+   "tagger": [
+    "biology.K.4.4.2",
+    "biology.K.4.4.1"
+   ],
+   "retagger": [
+    "biology.K.4.4.2",
+    "biology.K.4.4.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.gkb.2017.mcqs76",
+   "tagger": [
+    "biology.K.4.1.2"
+   ],
+   "retagger": [
+    "biology.K.4.1.2",
+    "biology.K.4.1.1"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.tb-pep-bx1.u5.1.1-128",
+   "tagger": [
+    "biology.K.1.5.1"
+   ],
+   "retagger": [
+    "biology.K.1.5.1",
+    "biology.K.1.5.4"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.xc-em.2020.q1",
+   "tagger": [
+    "biology.K.1.5.4",
+    "biology.K.1.5.3",
+    "biology.K.4.3.2"
+   ],
+   "retagger": [
+    "biology.K.1.5.4",
+    "biology.K.1.5.3",
+    "biology.K.4.3.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.bjgk.2024.q9",
+   "tagger": [
+    "biology.K.3.4.2"
+   ],
+   "retagger": [
+    "biology.K.3.4.2",
+    "biology.K.3.4.5",
+    "biology.K.3.4.3"
+   ],
+   "jaccard": 0.333,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.tb-pep-xb1.u5.4.concept.1",
+   "tagger": [
+    "biology.K.3.5.4",
+    "biology.K.3.5.2",
+    "biology.K.2.1.7"
+   ],
+   "retagger": [
+    "biology.K.3.5.4",
+    "biology.K.3.5.2",
+    "biology.K.2.1.7"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.hd-em.2025.q12",
+   "tagger": [
+    "biology.K.3.4.4"
+   ],
+   "retagger": [
+    "biology.K.3.4.4",
+    "biology.K.4.4.1"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.bjgk.2022.q6",
+   "tagger": [
+    "biology.K.2.4.1",
+    "biology.K.2.3.1",
+    "biology.K.1.1.6"
+   ],
+   "retagger": [
+    "biology.K.2.4.1",
+    "biology.K.2.3.1",
+    "biology.K.2.1.5"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.gkb.2015.mcqs43",
+   "tagger": [
+    "biology.K.1.4.4",
+    "biology.K.1.2.5"
+   ],
+   "retagger": [
+    "biology.K.1.4.4",
+    "biology.K.1.2.5",
+    "biology.K.1.2.4"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.tb-pep-bx2.u5.review.3",
+   "tagger": [
+    "biology.K.2.3.1"
+   ],
+   "retagger": [
+    "biology.K.2.3.1",
+    "biology.K.1.2.2"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.tb-pep-bx2.u3.4.11",
+   "tagger": [
+    "biology.K.2.3.2",
+    "biology.K.2.1.7"
+   ],
+   "retagger": [
+    "biology.K.2.3.2",
+    "biology.K.2.2.4",
+    "biology.K.2.2.5"
    ],
    "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-bx2.u2.1.3-36",
+   "id": "biology.bjgk.2025.q16.3",
    "tagger": [
-    "biology.K.2.2.4",
-    "biology.K.2.2.5"
+    "biology.K.3.3.1"
    ],
    "retagger": [
-    "biology.K.2.2.5",
-    "biology.K.2.2.4"
+    "biology.K.3.3.2",
+    "biology.K.3.3.1",
+    "biology.K.3.1.2"
+   ],
+   "jaccard": 0.333,
+   "first_equal": false,
+   "agree": false
+  },
+  {
+   "id": "biology.hd-qm.2018.q24",
+   "tagger": [
+    "biology.K.4.3.2",
+    "biology.K.4.3.1"
+   ],
+   "retagger": [
+    "biology.K.4.3.2",
+    "biology.K.4.3.1"
    ],
    "jaccard": 1.0,
-   "first_equal": false,
+   "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.bjgk.2021.q13",
+   "id": "biology.gkb.2016.mcqs62",
    "tagger": [
-    "biology.K.1.5.7",
-    "biology.K.5.3.4",
+    "biology.K.4.3.2",
+    "biology.K.4.3.1"
+   ],
+   "retagger": [
+    "biology.K.4.3.2",
+    "biology.K.4.3.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.tb-pep-xb3.u2.2.7",
+   "tagger": [
+    "biology.K.5.2.4"
+   ],
+   "retagger": [
+    "biology.K.1.6.1",
+    "biology.K.1.2.1"
+   ],
+   "jaccard": 0.0,
+   "first_equal": false,
+   "agree": false
+  },
+  {
+   "id": "biology.tb-pep-bx2.u4.review.1",
+   "tagger": [
+    "biology.K.2.1.5",
+    "biology.K.2.1.2"
+   ],
+   "retagger": [
+    "biology.K.2.1.5",
+    "biology.K.2.1.2"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.bjgk.2024.q14",
+   "tagger": [
+    "biology.K.1.6.2",
+    "biology.K.1.2.6",
     "biology.K.1.1.8"
    ],
    "retagger": [
-    "biology.K.1.5.7",
-    "biology.K.5.3.4",
+    "biology.K.1.6.2",
+    "biology.K.1.2.6",
     "biology.K.1.1.8"
    ],
    "jaccard": 1.0,
@@ -304,15 +335,78 @@
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb1.u2.4.2",
+   "id": "biology.tb-pep-xb3.u3.4.2",
    "tagger": [
-    "biology.K.3.2.5"
+    "biology.K.5.3.6",
+    "biology.K.5.3.2"
    ],
    "retagger": [
-    "biology.K.3.2.5",
-    "biology.K.3.2.2"
+    "biology.K.5.3.2",
+    "biology.K.5.3.6",
+    "biology.K.5.3.3"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.667,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "biology.gkb.2016.openendedque48",
+   "tagger": [
+    "biology.K.5.1.3",
+    "biology.K.5.1.2"
+   ],
+   "retagger": [
+    "biology.K.5.1.3",
+    "biology.K.5.1.2",
+    "biology.K.5.1.1"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.hd-qm.2017.q9",
+   "tagger": [
+    "biology.K.2.3.6",
+    "biology.K.2.3.7"
+   ],
+   "retagger": [
+    "biology.K.2.3.6",
+    "biology.K.2.3.7"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "biology.xc-qm.2018.q25.2",
+   "tagger": [
+    "biology.K.2.1.5",
+    "biology.K.3.4.1",
+    "biology.K.1.2.2"
+   ],
+   "retagger": [
+    "biology.K.2.1.7",
+    "biology.K.3.4.2",
+    "biology.K.2.1.5"
+   ],
+   "jaccard": 0.2,
+   "first_equal": false,
+   "agree": false
+  },
+  {
+   "id": "biology.xc-qm.2018.q21.2",
+   "tagger": [
+    "biology.K.1.5.9",
+    "biology.K.1.5.8",
+    "biology.K.1.5.7"
+   ],
+   "retagger": [
+    "biology.K.1.5.9",
+    "biology.K.1.5.8",
+    "biology.K.1.5.7"
+   ],
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
@@ -322,75 +416,27 @@
     "biology.K.3.5.1",
     "biology.K.2.1.7"
    ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.gkb.2022.mcqs148",
-   "tagger": [
-    "biology.K.1.5.4",
-    "biology.K.1.2.3",
-    "biology.K.2.1.5"
-   ],
    "retagger": [
-    "biology.K.1.5.4",
-    "biology.K.1.2.3",
-    "biology.K.2.1.5"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-xb1.u5.4.warmup.1",
-   "tagger": [
-    "biology.K.3.5.4"
-   ],
-   "retagger": [
+    "biology.K.3.5.1",
     "biology.K.3.5.4",
-    "biology.K.3.5.1"
+    "biology.K.3.5.2"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb1.u5.3.experiment.communication.1",
+   "id": "biology.xc-em.2018.q30.3",
    "tagger": [
-    "biology.K.3.5.3"
-   ],
-   "retagger": [],
-   "jaccard": 0.0,
-   "first_equal": false,
-   "agree": false
-  },
-  {
-   "id": "biology.bjgk.2021.q16.3",
-   "tagger": [
-    "biology.K.3.4.5",
-    "biology.K.2.1.5"
+    "biology.K.2.2.2",
+    "biology.K.2.2.6"
    ],
    "retagger": [
-    "biology.K.3.4.5",
-    "biology.K.2.1.5",
-    "biology.K.3.4.2"
+    "biology.K.2.2.2",
+    "biology.K.2.2.6",
+    "biology.K.2.2.4"
    ],
    "jaccard": 0.667,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "biology.tb-pep-xb1.u3.1.1",
-   "tagger": [
-    "biology.K.3.3.1"
-   ],
-   "retagger": [
-    "biology.K.3.3.1",
-    "biology.K.3.3.3"
-   ],
-   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   }
