@@ -1123,7 +1123,7 @@
 {"id": "biology.hd-em.2016.q30.2", "source": "hd-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:20:58Z"}
 {"id": "biology.hd-em.2016.q29.5", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:21:03Z"}
 {"id": "biology.xc-em.2017.q7.4", "source": "xc-em-2017", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:13Z"}
-{"id": "biology.xc-em.2017.q8.3", "source": "xc-em-2017", "page": 13, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但原页及续页均无对应图示。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z", "first_problems": ["所给两页中均未出现记录所列的图3图片。", "记录中的图题“图3草原鸡粪添加对土壤pH的影响”未见于原页。"], "fixed_tried": true}
+{"id": "biology.xc-em.2017.q8.3", "source": "xc-em-2017", "page": 13, "exact": false, "first_exact": false, "problems": ["题干缺少前文“研究者测定了鸡粪添加对草原土壤pH的影响，结果如图3所示。”", "figures非空，但所提供的两页中均未出现相应图示（图3）。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z", "first_problems": ["所给两页中均未出现记录所列的图3图片。", "记录中的图题“图3草原鸡粪添加对土壤pH的影响”未见于原页。"], "fixed_tried": true}
 {"id": "biology.xc-em.2017.q2", "source": "xc-em-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:02Z"}
 {"id": "biology.xc-em.2017.q5", "source": "xc-em-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:02Z"}
 {"id": "biology.xc-em.2017.q7.2", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z"}
@@ -1200,3 +1200,33 @@
 {"id": "biology.hd-ym-2023-var6-10.q9", "source": "hd-ym-2023-var6-10", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:27:20Z"}
 {"id": "biology.hd-ym-2023-var6-10.q39", "source": "hd-ym-2023-var6-10", "page": 54, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:27:21Z"}
 {"id": "biology.hd-ym-2023-var6-10.q11", "source": "hd-ym-2023-var6-10", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:27:23Z"}
+{"id": "biology.hd-ym-2023-var16-18.u15.1", "source": "hd-ym-2023-var16-18", "page": 54, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:10Z"}
+{"id": "biology.hd-ym-2023-var16-18.u9.3", "source": "hd-ym-2023-var16-18", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:09Z"}
+{"id": "biology.hd-ym-2023-var16-18.u1.2", "source": "hd-ym-2023-var16-18", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:10Z"}
+{"id": "biology.hd-ym-2023-var16-18.u10.1", "source": "hd-ym-2023-var16-18", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:10Z"}
+{"id": "biology.hd-ym-2023-var16-18.u23.3", "source": "hd-ym-2023-var16-18", "page": 82, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:09Z"}
+{"id": "biology.hd-ym-2023-var16-18.u7.4", "source": "hd-ym-2023-var16-18", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:10Z"}
+{"id": "biology.hd-ym-2023-var16-18.u15.2", "source": "hd-ym-2023-var16-18", "page": 54, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:13Z"}
+{"id": "biology.hd-ym-2023-var16-18.u3.3", "source": "hd-ym-2023-var16-18", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:13Z"}
+{"id": "biology.hd-ym-2023-var16-18.u4.4", "source": "hd-ym-2023-var16-18", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:16Z"}
+{"id": "biology.hd-ym-2023-var16-18.u16.2", "source": "hd-ym-2023-var16-18", "page": 58, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:16Z"}
+{"id": "biology.hd-ym-2023-var16-18.u23.4", "source": "hd-ym-2023-var16-18", "page": 83, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:15Z"}
+{"id": "biology.hd-ym-2023-var16-18.u5.2", "source": "hd-ym-2023-var16-18", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:15Z"}
+{"id": "biology.hd-ym-2023-var16-18.u5.5", "source": "hd-ym-2023-var16-18", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:17Z"}
+{"id": "biology.hd-ym-2023-var16-18.u8.3", "source": "hd-ym-2023-var16-18", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:17Z"}
+{"id": "biology.hd-ym-2023-var16-18.u10.3", "source": "hd-ym-2023-var16-18", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:19Z"}
+{"id": "biology.hd-ym-2023-var16-18.u11.1", "source": "hd-ym-2023-var16-18", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:18Z"}
+{"id": "biology.hd-ym-2023-var16-18.u12.1", "source": "hd-ym-2023-var16-18", "page": 40, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:18Z"}
+{"id": "biology.hd-ym-2023-var16-18.u5.3", "source": "hd-ym-2023-var16-18", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:20Z"}
+{"id": "biology.hd-ym-2023-var16-18.u8.4", "source": "hd-ym-2023-var16-18", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:20Z"}
+{"id": "biology.hd-ym-2023-var16-18.u5.1", "source": "hd-ym-2023-var16-18", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:19Z"}
+{"id": "biology.hd-ym-2023-var16-18.u21.1", "source": "hd-ym-2023-var16-18", "page": 75, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:21Z"}
+{"id": "biology.hd-ym-2023-var16-18.u13.4", "source": "hd-ym-2023-var16-18", "page": 46, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:23Z"}
+{"id": "biology.hd-ym-2023-var16-18.u6.1", "source": "hd-ym-2023-var16-18", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:22Z"}
+{"id": "biology.hd-ym-2023-var16-18.u4.3", "source": "hd-ym-2023-var16-18", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:29Z"}
+{"id": "biology.hd-ym-2023-var16-18.u14.2", "source": "hd-ym-2023-var16-18", "page": 49, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:22Z"}
+{"id": "biology.hd-ym-2023-var16-18.u10.4", "source": "hd-ym-2023-var16-18", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:25Z"}
+{"id": "biology.hd-ym-2023-var16-18.u9.4", "source": "hd-ym-2023-var16-18", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:23Z"}
+{"id": "biology.hd-ym-2023-var16-18.u19.4", "source": "hd-ym-2023-var16-18", "page": 69, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:51Z"}
+{"id": "biology.hd-ym-2023-var16-18.u19.3", "source": "hd-ym-2023-var16-18", "page": 69, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:51Z"}
+{"id": "biology.hd-ym-2023-var16-18.u22.1", "source": "hd-ym-2023-var16-18", "page": 79, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:07:05Z"}
