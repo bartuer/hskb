@@ -1230,3 +1230,42 @@
 {"id": "biology.hd-ym-2023-var16-18.u19.4", "source": "hd-ym-2023-var16-18", "page": 69, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:51Z"}
 {"id": "biology.hd-ym-2023-var16-18.u19.3", "source": "hd-ym-2023-var16-18", "page": 69, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:06:51Z"}
 {"id": "biology.hd-ym-2023-var16-18.u22.1", "source": "hd-ym-2023-var16-18", "page": 79, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T12:07:05Z"}
+{"id": "biology.hd-ym.2023.q16.1", "source": "hd-ym-2023", "page": 19, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:08Z", "first_problems": ["题干漏掉“光反应产生”与“最终影响”之间的填空位置。"], "fixed_tried": true}
+{"id": "biology.hd-ym.2023.q16.3", "source": "hd-ym-2023", "page": 19, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:10Z", "first_problems": ["实验结果表的组名原图为“c组”，记录写成了“C组”。", "注释原图为“‘+’数量多代表生长状况好”，记录将“+”误写成带有 prime 符号的表达式。"], "fixed_tried": true}
+{"id": "biology.hd-ym.2023.q21.2", "source": "hd-ym-2023", "page": 35, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:10Z", "first_problems": ["第②句在“E 基因在底色毛发处”之后漏掉了填空标记。"], "fixed_tried": true}
+{"id": "biology.hd-ym.2023.q18.4", "source": "hd-ym-2023", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:07Z"}
+{"id": "biology.hd-ym.2023.q16.2", "source": "hd-ym-2023", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:06Z"}
+{"id": "biology.hd-ym.2023.q18.1", "source": "hd-ym-2023", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:06Z"}
+{"id": "biology.hd-ym.2023.q1", "source": "hd-ym-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:06Z"}
+{"id": "biology.hd-ym.2023.q10", "source": "hd-ym-2023", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:06Z"}
+{"id": "biology.hd-ym.2023.q16.4", "source": "hd-ym-2023", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:09Z"}
+{"id": "biology.hd-ym.2023.q5", "source": "hd-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:09Z"}
+{"id": "biology.hd-ym.2023.q9", "source": "hd-ym-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:09Z"}
+{"id": "biology.hd-ym.2023.q20.2", "source": "hd-ym-2023", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:10Z"}
+{"id": "biology.hd-ym.2023.q18.3", "source": "hd-ym-2023", "page": 25, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:12Z", "first_problems": ["“正常小鼠和 小鼠”之间缺少填空标记。", "句末原文为填空横线，记录误作“-0”。"], "fixed_tried": true}
+{"id": "biology.hd-ym.2023.q2", "source": "hd-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:12Z"}
+{"id": "biology.hd-ym.2023.q14", "source": "hd-ym-2023", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:13Z"}
+{"id": "biology.hd-ym.2023.q6", "source": "hd-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:12Z"}
+{"id": "biology.hd-ym.2023.q7", "source": "hd-ym-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:13Z"}
+{"id": "biology.hd-ym.2023.q17.4", "source": "hd-ym-2023", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:13Z"}
+{"id": "biology.hd-ym.2023.q21.4", "source": "hd-ym-2023", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:16Z"}
+{"id": "biology.hd-ym.2023.q12", "source": "hd-ym-2023", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:15Z"}
+{"id": "biology.hd-ym.2023.q17.3", "source": "hd-ym-2023", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:15Z"}
+{"id": "biology.hd-ym.2023.q15", "source": "hd-ym-2023", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:15Z"}
+{"id": "biology.hd-ym.2023.q21.1", "source": "hd-ym-2023", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:17Z"}
+{"id": "biology.hd-ym.2023.q3", "source": "hd-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:16Z"}
+{"id": "biology.hd-ym.2023.q21.3", "source": "hd-ym-2023", "page": 35, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:19Z", "first_problems": ["题干末尾“电泳条带”后的“-0”是多余内容，原页此处仅有填空横线和句号。"], "fixed_tried": true}
+{"id": "biology.hd-ym.2023.q20.4", "source": "hd-ym-2023", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:18Z"}
+{"id": "biology.hd-ym.2023.q20.3", "source": "hd-ym-2023", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:20Z"}
+{"id": "biology.hd-ym.2023.q8", "source": "hd-ym-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:18Z"}
+{"id": "biology.hd-ym.2023.q13", "source": "hd-ym-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:22Z"}
+{"id": "biology.hd-ym.2023.q20.1", "source": "hd-ym-2023", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:21Z"}
+{"id": "biology.hd-ym.2023.q11", "source": "hd-ym-2023", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:21Z"}
+{"id": "biology.hd-ym.2023.q17.2", "source": "hd-ym-2023", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:23Z"}
+{"id": "biology.hd-ym.2023.q4", "source": "hd-ym-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:08:22Z"}
+{"id": "biology.hd-ym.2023.q19.4", "source": "hd-ym-2023", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:10:52Z"}
+{"id": "biology.hd-ym.2023.q19.2", "source": "hd-ym-2023", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:10:52Z"}
+{"id": "biology.hd-ym.2023.q17.1", "source": "hd-ym-2023", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:10:53Z"}
+{"id": "biology.hd-ym.2023.q19.1", "source": "hd-ym-2023", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:10:52Z"}
+{"id": "biology.hd-ym.2023.q19.3", "source": "hd-ym-2023", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:10:52Z"}
+{"id": "biology.hd-ym.2023.q18.2", "source": "hd-ym-2023", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:10:52Z"}
