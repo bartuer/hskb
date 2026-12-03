@@ -1,0 +1,561 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "15",
+   "text": "15．（2023·北京西城·统考一模）研究小组探究高铜酸钠(NaCuO2)的制备和性质。\n\n资料：高铜酸钠为棕黑色固体，难溶于水。\n\n实验Ⅰ.向 2mL1mol/LNaClO 溶液中滴加 1mL1mol/LCuCl2溶液，迅速产生蓝绿色沉淀，振荡后得到棕黑色的浊液 a，将其等分成 2 份。"
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "16．（2023·北京西城·统考一模）锂离子电池广泛应用于电源领域。"
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "17．（2023·北京西城·统考一模）镁基储氢材料 $\\mathrm { M g H } _ { 2 }$ 具有储氢量高、成本低廉等优点，发展前景广阔。\n\n$\\mathrm { I . M g H _ { 2 } }$ 热分解放出 $\\mathrm { H } _ { 2 }$\n\n该反应的能量变化如图。\n\n![](images/a41dbdb50ac10b3ed807acf8b3d01706a10bbfeeb615c29c6b8f4d6de4658bfb.jpg)"
+  },
+  {
+   "pid": "p4",
+   "title": "18",
+   "text": "18．（2023·北京西城·统考一模） $\\mathrm { ( N H _ { 4 } ) _ { 2 } S _ { 2 } O _ { 8 } }$ 电化学循环氧化法可用于废水中苯酚的降解，示意图如图。\n\n![](images/b5c2eb6f814b19b4502fc68a25ba0d05db076f5758cf36f19b29e3fec71fa73d.jpg)"
+  },
+  {
+   "pid": "p5",
+   "title": "19",
+   "text": "19．（2023·北京西城·统考一模）维生素 ${ \\bf B } _ { 2 }$ 可用于治疗口角炎等疾病，其中间体 K 的合成路线如图(部分试剂和反应条件略去)。\n\n![](images/e138faf9a490b3b8c0286ba386ee257581c584d3b18a0bb25400ca24765b0688.jpg)\n\n0已知： +H2N－R2→R1－CH=N－R2+H2O"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1．（2023·北京西城·统考一模）中医药根植于中华传统文化。下列说法不正确的是",
+   "choices": [
+    "A．屠呦呦团队用乙醚从青蒿中提取了青蒿素，采用了萃取的方法",
+    "B．中药甘草、金银花、石膏、明矾等的主要化学成分都是有机物",
+    "C．汤药存放于冰箱中，可以减小其腐败变质的速率",
+    "D．煎制草药不宜使用铁质容器，可能因为草药的有些成分能与铁发生反应影响药效"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2．（2023·北京西城·统考一模）下列化学用语或图示不正确的是",
+   "choices": [
+    "A．1－丁烯的实验式： $\\mathrm { C H } _ { 2 }$",
+    "B． SO2 的 VSEPR 模型：",
+    "C．基态 Cr 原子的价层电子排布式： $\\mathrm { 3 d ^ { 5 } 4 s ^ { 1 } }$",
+    "HC1D．HCl 分子中 $\\sigma$ 键的形成："
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "3．（2023·北京西城·统考一模）下列解释事实的化学用语不正确的是",
+   "choices": [
+    "∆A．C 和浓 $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 }$ 反应： $\\mathrm { C } { + } 2 \\mathrm { H } _ { 2 } \\mathrm { S } \\mathrm { O } _ { 4 }$ (浓) $\\mathrm { C O _ { 2 } \\uparrow + 2 S O _ { 2 } \\uparrow + 2 H _ { 2 } O }$",
+    "催化剂B． $\\mathrm { N H } _ { 3 }$ 的催化氧化反应： $4 \\mathrm { N } \\mathrm { H } _ { 3 } { + } 5 \\mathrm { O } _ { 2 }$ $\\Delta$ $4 \\mathrm { { N O + 6 } \\mathrm { { H _ { 2 } O } } }$",
+    "电解 C．工业冶炼 $\\mathrm { A l }$ 的反应：2AlCl3(熔融) $2 \\mathrm { A l } { + } 3 \\mathrm { C l } _ { 2 } \\uparrow$",
+    "D． $\\mathrm { C a ( O H ) } _ { 2 }$ 溶液与少量的 $\\mathrm { N a H C O _ { 3 } }$ 溶液反应： $\\mathrm { H C O _ { 3 } ^ { - } + C a ^ { 2 + } + O H ^ { - } = C a C O _ { 3 } \\downarrow + H _ { 2 } O }$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4．（2023·北京西城·统考一模）益母草中的提取物益母草碱具有活血化淤、利水消肿的作用，其分子结构如图。下列说法不正确的是\n\n![](images/201fb6efcd4410ed83bc523fe2eca21f86633dea007d6992e3f317db03198b70.jpg)",
+   "choices": [
+    "A．存在 3 种含氧官能团",
+    "B．能发生取代、加成和氧化反应",
+    "C．既能与 NaOH 溶液反应又能与盐酸反应",
+    "D．分子中 N 原子的杂化方式都是 sp3"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5．（2023·北京西城·统考一模）下列过程中，没有发生酯化反应或酯的水解反应的是",
+   "choices": [
+    "A．核苷酸聚合生成核酸",
+    "B．氨基酸缩合生成多肽",
+    "C．油脂在碱性溶液中反应制取肥皂",
+    "D．纤维素和乙酸反应制取纤维素乙酸酯"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6．（2023·北京西城·统考一模）探究影响 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 分解速率的影响因素，实验方案如图。\n\n![](images/eac6a662c2cf7d09566c258891e0be3e420cc63bdbe7326186abf71f5e32dbb2.jpg)\n\n下列说法不正确的是",
+   "choices": [
+    "A．对比 $\\textcircled{1} \\textcircled{2}$ ，可探究 $\\mathrm { F e C l } _ { 3 }$ 溶液对 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 分解速率的影响",
+    "B．对比 $\\textcircled{2} \\textcircled{3} \\textcircled{4}$ ，可探究温度对 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 分解速率的影响",
+    "C． $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 是直线形的非极性分子",
+    "D． $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 易溶于水，主要是由于 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 与 $_ \\mathrm { H _ { 2 } O }$ 分子之间能形成氢键"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7．（2023·北京西城·统考一模）下列反应产物不能用反应物中键的极性解释的是",
+   "choices": [
+    "A $\\begin{array} { c } { { \\mathrm { { } } } } \\\\ { { \\mathrm { { C H _ { 3 } - C - H _ { + H C N  } C H _ { 3 } - C H - C N } } } } \\end{array}$",
+    "B $\\underset { \\mathrm { C H } _ { 3 } \\mathrm { ~ - C - C l } _ { + \\mathrm { N H } _ { 3 } } \\mathrm { ~ - \\frac { - \\ m \\overset { \\ast } { \\mathrm { A } } \\ast \\mathrm { \\overset { \\ast } { \\mathrm { A } } \\mathrm { C l } } \\mathrm { ~ - \\mathrm { \\Lambda } } \\mathrm { C H } _ { 3 } \\mathrm { ~ - \\mathrm { N H } _ { 2 } \\mathrm { + H C l } } } { \\mathrm { \\Lambda } } } } { \\mathrm { ~ C H } _ { 3 } \\mathrm { ~ - C - N H } _ { 2 } \\mathrm { + H C l } }$",
+    "C． $\\mathrm { C H } _ { 3 } \\mathrm { C H } _ { 2 } \\mathrm { O H } + \\mathrm { H B r } ^ { - \\xrightarrow { \\Delta } } \\mathrm { C H } _ { 3 } \\mathrm { C H } _ { 2 } \\mathrm { B r } + \\mathrm { H } _ { 2 } \\mathrm { O }$",
+    "_催化剂 D．CH3CH=CH2+H2 ∆ CH3CH2CH3"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8．（2023·北京西城·统考一模）下列实验能达到实验目的的是\n\n<table><tr><td>A</td><td>B</td><td>C</td><td>D</td></tr><tr><td>④K K1 石墨 石墨 Na2Sφ 溶液</td><td>饱和 溴水 苯 苯酚 溶液</td><td>-浓HNO3 Cu</td><td>1mL5% NaOH溶液 AgNO₃漆液 上 上 ①加热、静置 ②取上层清液 1mL溴乙烷</td></tr><tr><td>制作简单的燃料 电池</td><td>证明苯环使羟基 活化</td><td>制备并收集NO2</td><td>检验溴乙烷的水解产物 Br</td></tr></table>",
+   "choices": [
+    "A．A",
+    "B．B",
+    "C．C",
+    "D．D"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "9．（2023·北京西城·统考一模）下列反应与电离平衡无关的是",
+   "choices": [
+    "A． $\\mathrm { F e S O _ { 4 } }$ 溶液与 $\\mathrm { N H _ { 4 } H C O _ { 3 } }$ 溶液反应制备 $\\mathrm { F e C O _ { 3 } }$",
+    "B．电解饱和 NaCl 溶液制备 NaOH",
+    "C．加氨水除去 $\\mathrm { N H } _ { 4 } \\mathrm { C l }$ 溶液中的杂质 $\\mathrm { F e C l } _ { 3 }$",
+    "D．将 $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液加入水垢中使CaSO4转化为 $\\mathrm { C a C O _ { 3 } }$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "10．（2023·北京西城·统考一模）实验小组探究 $\\mathrm { S O } _ { 2 }$ 与 ${ \\mathrm { N a } } _ { 2 } { \\mathrm { O } } _ { 2 }$ 的反应。向盛有 ${ \\mathsf { S O } } _ { 2 }$ 的烧瓶中加入 ${ \\mathrm { N a } } _ { 2 } { \\mathrm { O } } _ { 2 }$ 固体，测得反应体系中 $\\mathrm { O } _ { 2 }$ 含量的变化如图。\n\n![](images/1e2fe74a0facf2f270e96475a5434ef0a0ae66f9b9cc5ca2f46fa8f44f686f2c.jpg)\n时间/秒\n\n下列说法不正确的是",
+   "choices": [
+    "A．有 $\\mathrm { O } _ { 2 }$ 生成推测发生了反应： $2 N a _ { 2 } O _ { 2 } + 2 S \\mathrm { O } _ { 2 } { = } 2 N a _ { 2 } S \\mathrm { O } _ { 3 } { + } \\mathrm { O } _ { 2 }$",
+    "B．bc 段 $\\mathrm { O } _ { 2 }$ 含量下降与反应 $\\mathrm { O _ { 2 } + 2 N a _ { 2 } S O _ { 3 } { = } 2 N a _ { 2 } S O _ { 4 } }$ 有关",
+    "C．可用 $\\mathrm { H N O } _ { 3 }$ 酸化的 $\\mathrm { B a C l } _ { 2 }$ 溶液检验 b 点固体中是否含有 $\\mathrm { N a } _ { 2 } \\mathrm { S O } _ { 4 }$",
+    "D．产物 $\\mathrm { N a } _ { 2 } \\mathrm { S O } _ { 4 }$ 也可能是 $\\mathrm { S O } _ { 2 }$ 与 ${ \\bf N a O } _ { 2 }$ 直接化合生成的"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "11．（2023·北京西城·统考一模）我国科学家设计可同时实现 $\\mathrm { H } _ { 2 }$ 制备和海水淡化的新型电池，装置示意图如图。\n\n![](images/5f74ca382395232cdb50043dc513b27624f15088c4bcd40bad1a68416a1a2d63.jpg)",
+   "choices": [
+    "A．电极 a 是正极",
+    "B．电极b 的反应式： $\\mathrm { N _ { 2 } H _ { 4 } } – 4 \\mathrm { e ^ { - } } { + } 4 \\mathrm { O H ^ { - } } \\mathrm { = N _ { 2 } \\uparrow } + 4 \\mathrm { H _ { 2 } O }$",
+    "C．每生成 $\\mathrm { 1 m o l N _ { 2 } }$ ，有 2molNaCl 发生迁移",
+    "D．离子交换膜 c、d 分别是阳离子交换膜和阴离子交换膜"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "12．（2023·北京西城·统考一模）重氮羰基化合物聚合可获得主链由一个碳原子作为重复结构单元的聚合物，为制备多官能团聚合物提供了新方法。利用该方法合成聚合物P 的反应路线如图。\n\n![](images/e442a37a9e6eccf8ccbbd78c1db881fe7eb4539c26ce830de392ac4ebd9cd1e1.jpg)\n\n下列说法不正确的是",
+   "choices": [
+    "A．反应 $\\textcircled{1}$ 中有氮元素的单质生成",
+    "B．反应 $\\textcircled{2}$ 是取代反应",
+    "C．聚合物 P 能发生水解反应",
+    "D．反应 $\\textcircled{2}$ 的副产物不能是网状结构的高分子"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "13．（2023·北京西城·统考一模）实验小组设计实验除去粗盐溶液中的 $\\boldsymbol { \\mathrm { C a } ^ { 2 + } }$ 、 $\\mathbf { M g } ^ { 2 + }$ 、2- SO 并进行定性检验。\n\n已知： $\\mathrm { K } _ { \\mathrm { s p } } [ \\mathrm { M g ( O H ) } _ { 2 } ] = 5 . 6 { \\times } 1 0 ^ { - 1 2 }$ ， $\\mathrm { K _ { \\mathrm { s p } } ( B a S O _ { 4 } ) = 1 . 1 { \\times } 1 0 ^ { - 1 0 } }$ ， $\\mathrm { K } _ { \\mathrm { s p } } ( \\mathrm { B a C O } _ { 3 } ) { = } 2 . 6 { \\times } 1 0 ^ { - 9 } .$\n\n$\\textcircled{1}$ 过量饱和BaCl₂溶液$\\textcircled{2}$ NaOH溶液调节pH粗盐 $\\textcircled{3}$ 过量饱和 ${ \\bf N a } _ { 2 } { \\bf C O } _ { 3 }$ 溶液 滤液 加过量盐酸 $\\textcircled{7} 1 0 \\mathrm { m L }$ 水洛液 大量白色$\\textcircled{4}$ $\\textcircled{6}$ $\\textcircled{8}$\n\n下列说法不正确的是",
+   "choices": [
+    "A．调节溶液的 $\\mathrm { p H } > 1 2$ ，可使滤液中 $\\mathrm { c } ( \\mathrm { M g ^ { 2 + } } ) < 1 { \\times } 1 0 ^ { - 5 } \\mathrm { m o l / L }$",
+    "B．加入 $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液发生的反应是 $\\mathrm { B a ^ { 2 + } { + } C O _ { 3 } ^ { 2 - } = B a C O _ { 3 } \\downarrow }$ 、 $\\mathrm { C a ^ { 2 + } { + } C O _ { 3 } ^ { 2 - } = C a C O _ { 3 } \\downarrow }$",
+    "C．加入盐酸发生的反应是 $2 \\mathrm { H } ^ { + } { + } \\mathrm { C O } _ { 3 } ^ { 2 - } = \\mathrm { C O } _ { 2 } \\uparrow { + } \\mathrm { H } _ { 2 } \\mathrm { O }$ 、 $\\mathrm { H ^ { + } { + } O H ^ { - } { = } H _ { 2 } O }$",
+    "D．若步骤 $\\textcircled{1}$ 加入 $\\mathrm { B a C l } _ { 2 }$ 溶液后进行过滤，可以避免白色沉淀 $\\mathbf { M }$ 的生成"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "14．（2023·北京西城·统考一模） $\\mathrm { C H } _ { 4 }$ 和 $\\mathrm { C O } _ { 2 }$ 联合重整能减少温室气体的排放。其主要反应为：\n\n①CH4(g)+CO2(g) 2H2(g)+2CO(g)\n②H2(g)+CO2(g) H2O(g)+CO(g)\n\n其他条件相同时，投料比 $\\mathrm { n } ( \\mathrm { C H } _ { 4 } )$ ： $\\mathrm { n } ( \\mathrm { C O } _ { 2 } )$ 为 $1 : 1 . 3$ ，不同温度下反应的结果如图。\n\n![](images/d07da02566f97d4a40fd15e3544b687bfbc28c93754e4cba6273c1ce1866b084.jpg)",
+   "choices": [
+    "A． $5 5 0 \\sim 6 0 0 ^ { \\circ } \\mathrm { C }$ ，升温更有利于反应 $\\textcircled{1}$ ，反应①先达到平衡",
+    "B． $\\mathrm { n ( H _ { 2 } ) : n ( C O ) } ;$ 始终低于 1.0，与反应 $\\textcircled{2}$ 有关",
+    "C．加压有利于增大 $\\mathrm { C H } _ { 4 }$ 和 $\\mathrm { C O } _ { 2 }$ 反应的速率但不利于提高二者的平衡转化率",
+    "D．若不考虑其他副反应，体系中存在： $4 [ \\mathsf { c } ( \\mathsf { C } \\mathsf { H } _ { 4 } ) + \\mathsf { c } ( \\mathsf { C } \\mathsf { O } )$ $+ \\mathrm { c } ( \\mathrm { C O _ { 2 } } ) ] { = 2 . 3 [ 4 \\mathrm { c } ( \\mathrm { C H _ { 4 } } ) + 2 \\mathrm { c } ( H _ { 2 } ) + 2 \\mathrm { c } ( H _ { 2 } O ) ] }$"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)蓝绿色沉淀中含有 OH-。用离子方程式表示 NaClO 溶液显碱性的原因：_",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\mathrm { C l O ^ { - } \\mathrm { + H _ { 2 } O }  \\ H C l O + O H ^ { - } }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)探究棕黑色沉淀的组成。\n\n实验Ⅱ.将一份浊液 a 过滤、洗涤、干燥，得到固体 b。取少量固体 b，滴加稀 $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 }$ ，沉淀溶解，有气泡产生，得到蓝色溶液。\n\n$\\textcircled{1}$ 另取少量固体 b 进行实验，证实了 ${ \\mathrm { N a C u O } } _ { 2 }$ 中钠元素的存在，实验操作的名称是\n\n$\\textcircled{2}$ 进一步检验，棕黑色固体是 ${ \\mathrm { N a C u O } } _ { 2 }$ 。 ${ \\mathrm { N a C u O } } _ { 2 }$ 与稀 $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 }$ 反应的离子方程式是_ o",
+   "choices": [],
+   "passage": "p1",
+   "answer": "焰色试验 $4 \\mathrm { N a C u O _ { 2 } + 1 2 H ^ { + } } { = } 4 \\mathrm { C u ^ { 2 + } } + 4 \\mathrm { N a ^ { + } } + \\mathrm { O _ { 2 } \\uparrow + 6 H _ { 2 } O }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)探究实验条件对 ${ \\mathrm { N a C u O } } _ { 2 }$ 制备的影响。\n\n实验Ⅲ.向另一份浊液 a 中继续滴加 1.5mL1mol/LCuCl2溶液，沉淀由棕黑色变为蓝绿色，溶液的 $\\mathrm { p H }$ 约为 5，有 $\\mathrm { C l } _ { 2 }$ 产生。\n\n$\\textcircled{1}$ 对 $\\mathrm { C l } _ { 2 }$ 的来源，甲同学认为是 ${ \\mathrm { N a C u O } } _ { 2 }$ 和 Cl-反应生成了 $\\mathrm { C l } _ { 2 }$ ，乙同学认为该说法不严谨，提出了生成 $\\mathrm { C l } _ { 2 }$ 的其他原因：\n\n$\\textcircled{2}$ 探究“继续滴加 $\\mathrm { C u C l } _ { 2 }$ 溶液， ${ \\mathrm { N a C u O } } _ { 2 }$ 能氧化 Cl-”的原因。\n\ni.提出假设 1：c(Cl-)增大，Cl-的还原性增强。实验证明假设成立。操作和现象是：取少量 ${ \\mathrm { N a C u O } } _ { 2 }$ 固体于试管中，\n\nii.提出假设 2： __，经证实该假设也成立。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "pH 减小，ClO-也可能氧化 Cl-生成 $\\mathrm { C l } _ { 2 }$ 滴加浓 NaCl 溶液，产生使湿润的淀粉 KI 试纸变蓝的气体 $\\mathrm { c ( H ^ { + } ) }$ 增大， ${ \\mathrm { N a C u O } } _ { 2 }$ 的氧化性增强",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)改进实验方案，进行实验。\n\n实验Ⅳ.向 1mL1mol/LNaClO 溶液中滴加 0.5mL1mol/LCuSO4溶液，迅速生成蓝色沉淀，振荡后得到棕黑色浊液。浊液放置过程中，沉淀表面缓慢产生气泡并出现蓝色固体，该气体不能使湿润的淀粉 KI 试纸变蓝。NaCuO2放置过程中产生气体的化学方程式是_",
+   "choices": [],
+   "passage": "p1",
+   "answer": "4NaCuO2+6H2O $\\mid =$ 4Cu(OH)2+O2↑+4NaOH",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(5)通过以上实验，对于 ${ \\mathrm { N a C u O } } _ { 2 }$ 化学性质的认识是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "具有强氧化性，能与 $\\mathrm { H } ^ { + }$ 、 $_ \\mathrm { H _ { 2 } O }$ 反应",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.6",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(6)根据上述实验，制备在水溶液中稳定存在的 ${ \\mathrm { N a C u O } } _ { 2 }$ ，应选用的试剂是 NaClO 溶液、_和_",
+   "choices": [],
+   "passage": "p1",
+   "answer": "CuSO4溶液 NaOH 溶液",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)锂离子电池目前广泛采用溶有六氟磷酸锂(LiPF6)的碳酸酯作电解液。\n\n①Li、P、F 的电负性由大到小的排序是\n\n$\\textcircled { 2 } \\mathrm { P F } ^ { 6 }$ 中存在 _(填序号)。\n\na.共价键 b.离子键 c.金属键\n\n0 0$\\textcircled{3}$ 碳酸二乙酯( $\\mathrm { O C } _ { 2 } \\mathrm { H } _ { 5 }$ )的沸点高于碳酸二甲酯 $\\mathrm { C H } _ { 3 } \\mathrm { O }$ )，原因是\n\n$\\textcircled{4}$ 采用高温处理废旧电解液，会诱发碳酸酯发生变化，增大回收难度。碳酸二甲酯在高温发生如图转化。\n\n$$\n\\begin{array} { r l } { \\mathrm { H _ { 3 } C } } & { { } \\underset { \\mathrm { ~ \\stackrel { { \\wedge ~ } } { \\mathrm { ~ \\ddots ~ } } } } { \\mathrm { o } } \\overset { 0 } { \\underset { \\mathrm { ~ \\ddots ~ } } { \\mathrm { ~ \\wedge ~ } } } \\underset { \\mathrm { ~ \\vdash ~ , ~ \\mathrm { ~ L i ^ { + } ~ } ~ } } { \\mathrm { C H _ { 3 } } } \\longrightarrow \\mathrm { L i _ { 2 } C O _ { 3 } } + \\mathrm { C } _ { 2 } \\mathrm { H _ { 6 } } \\uparrow } \\end{array}\n$$\n\n0)发生类似转化的产物是 $\\mathrm { L i _ { 2 } C O _ { 3 } }$ 和_ _(答一种)。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\mathrm { F } > \\mathrm { P } > \\mathrm { L i }$ a 二者在固态均为分子晶体，碳酸二乙酯与碳酸二甲酯结构相似，前者的相对分子质量大，范德华力大，沸点高 $\\mathrm { C H _ { 2 } { = } C H _ { 2 } }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)废旧锂离子电池含 $\\mathrm { L i N i O } _ { 2 }$ 的正极材料经预处理后，可采用如图原理富集 $\\mathrm { N i }$ 元素。\n\n![](images/e6ec84a836f6f17719392b59d6d463bf64d8b8241894da90d4e249ef3de1b667.jpg)\n\n$\\textcircled{1}$ 基态 $\\mathrm { N i ^ { 2 + } }$ 的价层电子的轨道表示式是 -0\n\n$\\textcircled{2} \\mathrm { D M G }$ 中 N 原子均与 $\\mathrm { N i ^ { 2 + } }$ 配位，且 $\\mathrm { N i } ^ { 2 + }$ 的配位数是 4；DMG－Ni 中两个配体之间形成分子内氢键。写出 DMG－Ni 的结构简式(用“…”标出氢键)。__",
+   "choices": [],
+   "passage": "p2",
+   "answer": "![](images/d964235f68975dda7bd66299a53d545c0f4b6798592d9a0709a9b74e9c72a5cb.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)石墨可作锂离子电池的负极材料。充电时，Li+嵌入石墨层间。当嵌入最大量 $\\mathrm { L i ^ { + } }$ 时，晶体部分结构的俯视示意图如图，此时 C 与 Li+的个数比是\n\n![](images/ce91f05c461dd04abc05d1de9e14ce6cbfd761eea77cb1dc191f83a39e90ef75.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "6 1 ∶",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)E1=",
+   "choices": [],
+   "passage": "p3",
+   "answer": "160kJ/mol",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)提高 $\\mathrm { H } _ { 2 }$ 平衡产率的措施有 _(答 2 条)。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "高温、低压、及时移走 $\\mathrm { H } _ { 2 }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "Ⅱ. $\\mathrm { M g H } _ { 2 }$ 水解制备 $\\mathrm { H } _ { 2 }$\n\n$\\mathrm { ( 3 ) M g H _ { 2 } }$ 与 $_ \\mathrm { H _ { 2 } O }$ 反应制备 $\\mathrm { H } _ { 2 }$ 的化学方程式是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "MgH2+2H2O=Mg(OH)2+2H2↑",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\mathrm { ( 4 ) M g H _ { 2 } }$ 与 $_ \\mathrm { H _ { 2 } O }$ 反应时，最初生成 $\\mathrm { H } _ { 2 }$ 的速率很快，但随后变得很缓慢，原因是 0",
+   "choices": [],
+   "passage": "p3",
+   "answer": "产物 $\\mathrm { M g ( O H ) _ { 2 } }$ 逐渐覆盖在 $\\mathrm { M g H } _ { 2 }$ 表面，减少了 $\\mathrm { M g H } _ { 2 }$ 与 $_ \\mathrm { H _ { 2 } O }$ 的接触面积",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$( 5 ) \\mathrm { M g C l _ { 2 } }$ 、 $\\mathrm { N i C l } _ { 2 }$ 、 $\\mathrm { C u C l } _ { 2 }$ 等盐溶液能提升 $\\mathrm { M g H } _ { 2 }$ 的水解性能。1mol/L 的几种盐溶液对 $\\mathrm { M g H } _ { 2 }$ 水解制备 $\\mathrm { H } _ { 2 }$ 的性能曲线如图。\n\n![](images/258a5e5486ac8a5ad304636b422250b5a8e4385221ff233c92e2976e0cdb27ff.jpg)\n\n已知：ⅰ.\n\n<table><tr><td rowspan=1 colspan=1>物质</td><td rowspan=1 colspan=1>Mg(OH)2</td><td rowspan=1 colspan=1>Ni(OH)2</td><td rowspan=1 colspan=1>Cu(OH)2</td></tr><tr><td rowspan=1 colspan=1>Ksp</td><td rowspan=1 colspan=1>5.6×10-12</td><td rowspan=1 colspan=1>5.5×10-16</td><td rowspan=1 colspan=1>2.2×10-20</td></tr></table>\n\n$\\mathrm { i i . M g H _ { 2 } }$ 在 $\\mathrm { { M C l } _ { 2 } ( M }$ 代表 Mg、Ni、Cu)溶液中水解的示意图如图。\n\n![](images/ca9b87322b9c5d4b9a2b56144919f3b6040252ec48df1b8baf71777ab8611c7e.jpg)\n\n$\\textcircled{1} \\mathrm { N i C l } _ { 2 }$ 溶液制备 $\\mathrm { H } _ { 2 }$ 的性能优于 $\\mathrm { { M g C l } _ { 2 } }$ 溶液，原因是 -0\n\n$\\textcircled{2} \\mathrm { M g H _ { 2 } }$ 在 $\\mathrm { { M g C l } _ { 2 } }$ 溶液中制备 $\\mathrm { H } _ { 2 }$ 的性能不如在 $\\mathrm { N i C l } _ { 2 }$ 溶液中优异，但使用 $\\mathbf { M g C l } _ { 2 }$ 溶液利于发展“镁－氢”循环经济，原因是\n\n③CuCl2溶液制备 $\\mathrm { H } _ { 2 }$ 的性能不如 $\\mathrm { N i C l } _ { 2 }$ 溶液，可能的原因是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\mathrm { K _ { s p } [ N i ( O H ) _ { 2 } ] < K _ { s p } [ M g ( O H ) _ { 2 } ) ] }$ ， $\\mathrm { N i ^ { 2 + } }$ 结合 $_ \\mathrm { H _ { 2 } O }$ 电离的 OH-的能力强于 $\\mathbf { M g } ^ { 2 + }$ ，更有利于 $\\mathrm { H } _ { 2 }$ 的产生 反应后固体生成物仅有 $\\mathrm { M g ( O H ) _ { 2 } }$ ，便于回收利用；分离除去 $\\mathrm { M g ( O H ) _ { 2 } }$ ，可以循环使用 $\\mathrm { { M g C l } _ { 2 } }$ 溶液 $\\mathrm { M g H } _ { 2 }$ 将 $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 还原为难溶固体覆盖在 $\\mathrm { M g H } _ { 2 }$ 表面，阻止反应持续发生",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1) $\\mathsf { 1 } ( \\mathrm { N H _ { 4 } } ) _ { 2 } \\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 }$ 的电解法制备\n\nn(生成B所用的电子)已知：电解效率η 的定义为 $\\eta ( \\mathrm { B } ) =$ n(通过电极的电子) $\\times 1 0 0 \\%$\n\n$\\textcircled{1}$ 电极 $\\mathbf { b }$ 是_ __极。\n\n$\\textcircled{2}$ 生成 $\\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 } ^ { 2 - }$ 的电极反应式是_\n\n$\\textcircled{3}$ 向阳极室和阴极室各加入 $1 0 0 \\mathrm { m L }$ 溶液。制备 $\\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 } ^ { 2 - }$ 的同时，还在电极 $\\mathtt { b }$ 表面收集到 $2 . 5 { \\times } 1 0 ^ { - 4 } \\mathrm { m o l }$ 气体，气体是_____。经测定 $\\eta ( \\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 } ^ { 2 - } )$ 为 $8 0 \\%$ ，不考虑其他副反应，则制备的 $\\mathrm { ( N H _ { 4 } ) _ { 2 } S _ { 2 } O _ { 8 } }$ 的物质的量浓度为 _mol/L。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "阳 2SO -2e-=S2O $\\mathrm { O } _ { 2 }$ 0.02",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)苯酚的降解\n\n已知： $\\mathrm { S O } _ { 4 } ^ { - }$ ·具有强氧化性， $\\mathrm { F e } ^ { 2 + }$ 浓度较高时会导致 $\\mathrm { S O } _ { 4 } ^ { - }$ ·猝灭。 $\\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 } ^ { 2 - }$ 可将苯酚氧化为 $\\mathrm { C O } _ { 2 }$ ，但反应速率较慢。加入 $\\mathrm { F e } ^ { 2 + }$ 可加快反应，过程为：\n\n$$\n\\mathrm { S _ { 2 } O _ { 8 } ^ { 2 - } + F e ^ { 2 + } } = \\mathrm { S O _ { 4 } ^ { 2 - } + } \\mathrm { S O _ { 4 } ^ { - } } . + \\mathrm { F e ^ { 3 + } }\n$$\n\nⅱ. SO4 ·将苯酚氧化\n\n$\\textcircled { \\ 1 } ^ { \\mathrm { S O _ { 4 } ^ { - } } }$ ·氧化苯酚的离子方程式是\n\n$\\textcircled{2}$ 将电解得到的含 $\\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 } ^ { 2 - }$ 溶液稀释后加入苯酚处理器，调节溶液总体积为 1L， $\\mathrm { p H } { = } 1$ ，测得在相同时间内，不同条件下苯酚的降解率如图。\n\n![](images/7922da961f5db2e8e6c7f1d752af292aa19a8acf4744d1d286a78b3eec95a6ad.jpg)\n\n用等物质的量的铁粉代替 $\\mathrm { F e S O _ { 4 } }$ ，可明显提高苯酚的降解率，主要原因是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "—OH+ 285O $\\cdot + 1 1 \\mathrm { H } _ { 2 } \\mathrm { O } { = } 6 \\mathrm { C O } _ { 2 }$ $+ 2 8 \\mathrm { S O } _ { 4 } ^ { 2 - } + 2 8 \\mathrm { H } ^ { + }$ Fe 缓慢释放 $\\mathrm { F e } ^ { 2 + }$ ，使 $\\mathsf { c } ( \\mathsf { F e } ^ { 2 + } )$ 较低，减弱了 $\\mathrm { F e } ^ { 2 + }$ 对 SO ·的猝灭作用；且 Fe 可以和产生的 $\\mathrm { F e } ^ { 3 + }$ 反应，继续补充 $\\mathrm { F e } ^ { 2 + }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)苯酚残留量的测定\n\n已知：电解中转移 1mol 电子所消耗的电量为 F 库仑\n\n取处理后的水样 $1 0 0 \\mathrm { m L }$ ，酸化后加入 KBr 溶液，通电。电解产生的 $\\mathrm { B r } _ { 2 }$ 全部与苯酚反应，当苯酚完全反应时，消耗的电量为 a 库仑，则样品中苯酚的含量为_____g/L。(苯酚的摩尔质量： $9 4 \\mathrm { g } / \\mathrm { m o l } ;$ )",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\frac { 9 4 0 \\mathrm { a } } { 6 \\mathrm { F } }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)A 是芳香族化合物，其名称是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "邻二甲苯",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$( 2 ) \\mathrm { A } \\to \\mathrm { B }$ 所需试剂和反应条件是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "浓 $\\mathrm { H N O } _ { 3 }$ 、浓 $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 }$ ，加热",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)D 的官能团是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "氨基",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)下列有关戊糖 T 的说法正确的是 _(填序号)。\n\na.属于单糖\n\nb.可用酸性 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液检验其中是否含有醛基\n\nc.存在含碳碳双键的酯类同分异构体",
+   "choices": [],
+   "passage": "p5",
+   "answer": "a",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(5)E 的结构简式是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "![](images/b14d218751ddbc1708f0fddcedb033a319a585e8540acb8321a692dfc1fab884.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.6",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$( 6 ) \\mathrm { I }  \\mathrm { J }$ 的方程式是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "![](images/ac930372465a7c075621786f33491a5f01a9e46222318ad2e3ac51751ed79579.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.7",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(7)由 K 经过以下转化可合成维生素 $\\mathrm { B } _ { 2 _ { \\circ } }$\n\n![](images/c5808ddddf015e557d738c94b70ecfcab97a8d13fab1935cb11a1576a0f8b9ef.jpg)\n\n![](images/f5f8760da72dbb009935f802ebe0b5ac034ac73c2edb8f3f324a379b520d9609.jpg)\n\nM 的结构简式是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "![](images/f73dc2c03bbc5ad3f7e0f6a7f470e35635c10a89fd744ce8928f46cef8c8c977.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}

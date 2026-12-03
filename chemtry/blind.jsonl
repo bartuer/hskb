@@ -1010,3 +1010,36 @@
 {"id": "chemtry.hd-ym.2024.q16.1", "source": "hd-ym-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:23Z"}
 {"id": "chemtry.hd-ym.2024.q19.3", "source": "hd-ym-2024", "page": 34, "exact": false, "first_exact": false, "problems": ["表中ⅲ的加入试剂，原图仅为“4mL饱和碘水”，记录额外写入了“0.66g KI固体（溶液中KI约1mol·L⁻¹）”。", "所给页面未显示记录中的ⅳ行及末尾提问，无法核对这些内容。"], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:25Z"}
 {"id": "chemtry.hd-ym.2024.q19.4", "source": "hd-ym-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:22Z"}
+<<<<<<< Updated upstream
+=======
+{"id": "chemtry.xc-ym.2023.q19.4", "source": "xc-ym-2023", "page": 14, "exact": false, "first_exact": false, "problems": ["缺少选项：a.属于单糖；b.可用酸性KMnO₄溶液检验其中是否含有醛基；c.存在含碳碳双键的酯类同分异构体。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:02:54Z", "first_problems": ["缺少选项：a. 属于单糖；b. 可用酸性KMnO₄溶液检验其中是否含有醛基；c. 存在含碳碳双键的酯类同分异构体。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2023.q19.3", "source": "xc-ym-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:02:57Z"}
+{"id": "chemtry.xc-ym.2023.q17.4", "source": "xc-ym-2023", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:02:52Z"}
+{"id": "chemtry.xc-ym.2023.q17.5", "source": "xc-ym-2023", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:02:58Z"}
+{"id": "chemtry.xc-ym.2023.q4", "source": "xc-ym-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:02:59Z"}
+{"id": "chemtry.xc-ym.2023.q15.4", "source": "xc-ym-2023", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:02Z"}
+{"id": "chemtry.xc-ym.2023.q16.3", "source": "xc-ym-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:02Z"}
+{"id": "chemtry.xc-ym.2023.q18.2", "source": "xc-ym-2023", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:06Z"}
+{"id": "chemtry.xc-ym.2023.q6", "source": "xc-ym-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:06Z"}
+{"id": "chemtry.xc-ym.2023.q19.7", "source": "xc-ym-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:15Z"}
+{"id": "chemtry.xc-ym.2023.q17.1", "source": "xc-ym-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:10Z"}
+{"id": "chemtry.xc-ym.2023.q5", "source": "xc-ym-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:11Z"}
+{"id": "chemtry.xc-ym.2023.q17.2", "source": "xc-ym-2023", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:17Z"}
+{"id": "chemtry.xc-ym.2023.q18.3", "source": "xc-ym-2023", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:15Z"}
+{"id": "chemtry.xc-ym.2023.q16.1", "source": "xc-ym-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:20Z"}
+{"id": "chemtry.xc-ym.2023.q18.1", "source": "xc-ym-2023", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:19Z"}
+{"id": "chemtry.xc-ym.2023.q15.1", "source": "xc-ym-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:20Z"}
+{"id": "chemtry.xc-ym.2023.q15.3", "source": "xc-ym-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:22Z"}
+{"id": "chemtry.xc-ym.2023.q19.2", "source": "xc-ym-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:22Z"}
+{"id": "chemtry.xc-ym.2023.q2", "source": "xc-ym-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:25Z"}
+{"id": "chemtry.xc-ym.2023.q19.6", "source": "xc-ym-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:24Z"}
+{"id": "chemtry.xc-ym.2023.q17.3", "source": "xc-ym-2023", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:26Z"}
+{"id": "chemtry.xc-ym.2023.q19.5", "source": "xc-ym-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:27Z"}
+{"id": "chemtry.xc-ym.2023.q15.5", "source": "xc-ym-2023", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:03:27Z"}
+{"id": "chemtry.xc-ym.2023.q14", "source": "xc-ym-2023", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:07Z", "first_problems": ["题干缺少“下列说法不正确的是”。", "反应①、②的反应物与生成物之间均缺少原图中的可逆反应符号。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2023.q11", "source": "xc-ym-2023", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:08Z", "first_problems": ["题干缺少“下列说法不正确的是”。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2023.q10", "source": "xc-ym-2023", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:06Z", "first_problems": ["D项中记录为“NaO₂”，原图为“Na₂O₂”，缺少Na后的下标2。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2023.q12", "source": "xc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:06Z"}
+{"id": "chemtry.xc-ym.2023.q9", "source": "xc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:09Z"}
+{"id": "chemtry.xc-ym.2023.q8", "source": "xc-ym-2023", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:13Z", "first_problems": ["A栏装置文字识别有误：原图为电流表符号、K₂、K₁及“Na₂SO₄溶液”，记录为“④K K1”及“Na2Sφ 溶液”。", "D栏“AgNO₃漆液”应为“AgNO₃溶液”；多出“上 上”，并漏掉图中的“水层”标注。", "D栏实验目的中的“Br”应为“Br⁻”。"], "fixed_tried": true}
+>>>>>>> Stashed changes
