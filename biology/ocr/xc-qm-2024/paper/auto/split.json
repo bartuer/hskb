@@ -1,0 +1,600 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "克氏原螯虾俗称“小龙虾”，作为经济食用虾被引入我国。为探究克氏原螯虾对本地物种的影响，研究人员开展了一系列研究。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "植物的光呼吸是在光下消耗氧气并释放 $\\mathrm { C O } _ { 2 }$ 的过程，会导致光合作用减弱、作物减产研究人员为获得光诱导型高产水稻，在其叶绿体内构建一条光呼吸支路（GMA 途径）\n\n![](images/84c92370c3fa7b18085d47c3ae2f4b5f3ce8ff1fa3c19d9b0dcd31b51c76845c.jpg)\n图1\n\n![](images/40beee6ded4ac244e9bef011f20405616e901320925c6b36ed796da820bb02ff.jpg)\n图2"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "为研究动物捕猎行为的关键神经通路，科学家开展了实验研究。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答以下问题。\n\n植物春化作用的分子机制及应用，越冬植物在长期进化过程中形成了一种自我保护机制，即经历一定时间、一定温度范围内的低温处理才能开花，这种现象称为春化作用。春化作用是系统调控的结果。除温度外，春化作用还受到光照、水分、营养等因素的共同影响。植物激素在一定程度上也与春化作用有关，如两年生植物在成花诱导过程中赤霉素含量增加而脱落酸含量处于低水平，但具体的调控机理尚不明确。分子和遗传学研究表明，不同植物春化作用的分子调控机制不同。图 $1$ 中，FRI 和 FLC 是双子叶模式植物拟南芥的春化基因，FLC 编码抑制成花因子，FLC 的转录依赖于 FRI 蛋白。温暖条件下，FLC 高表达，抑制开花；低温条件下，FRI 蛋白容易在核内形成凝聚体，FLC 无法表达。同时通过组蛋白（组成染色体的蛋白质）修饰的调整也抑制了 FLC 的表达。当完成开花后，表观修饰重置。\n\n![](images/9186d0d58e8a7df59c78fc7aa29cdac89b750f66d4901e23fcfcf549840663ee.jpg)\n图1\n\n■组蛋白乙酰化·泛素化▲●组蛋白不同位点甲基化\n\n![](images/235a99ac7d8887c250b9d22687b12bd9d9af7f414f51dac2d039fe1570e370f3.jpg)\n图2\n\n单子叶作物春化作用的调控主要由开花促进基因V1 进行调控。图2 中，温暖条件下，组蛋白抑制标记的沉积阻止 V1 转录，V2 表达上调，从而阻止 V3 表达来抑制开花。低温通过两条途径诱导 V1 高表达：\n\n（1）通过活性组蛋白修饰标记在 V1 基因中逐渐增加，而抑制标记减少，使 $\\mathrm { V } 1$ 表达水平上调；（2）GRP2 是一种 RNA 结合蛋白，能够改变 V1 的前体 mRNA 的剪接。低温时，植物凝集素蛋白能够与 GRP2相互作用，将其从细胞核移至细胞质，使 VI 表达水平上调。研究人员通过调控春化作用，实现南北引种，使正常条件下一年两季的冬小麦实现一年多季。人工低温春化技术还能够应用于改变花卉观赏期等。此外，生产实践中有时还需应用脱春化作用来抑制植物开花，如提高洋葱鳞茎产量等。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "研究者通过辐射诱变获得一雄性不育水稻突变体 S。与野生型相比，S 营养生长正常，但无成熟的花粉粒。观察发现S 减数分裂正常，但无法形成花粉外壁，花药的绒毡层降解延迟。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "杂种优势是指两个遗传组成不同的亲本杂交产生的杂种子一代，在生长、繁殖、抗逆等性状上比其双亲优越的现象。我国研究者用两品系的野生型（WT）和 C、D 基因突变体（c 和 d）拟南芥进行杂交实验，用P 菌感染亲本和 $\\mathrm { F } _ { 1 }$ 后，检测叶片 $\\mathrm { P }$ 菌数量相对值，结果如下表。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>父本（品系1)</td><td rowspan=1 colspan=1>母本（品系2)</td><td rowspan=1 colspan=1>F1</td></tr><tr><td rowspan=1 colspan=1>WT</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>8</td></tr><tr><td rowspan=1 colspan=1>突变体C</td><td rowspan=1 colspan=1>8.8</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>9.1</td></tr><tr><td rowspan=1 colspan=1>突变体d</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>11.9</td><td rowspan=1 colspan=1>11.9</td></tr></table>"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "以下关于 $\\mathrm { T } _ { 2 }$ 噬菌体和大肠杆菌说法正确的是（　　）",
+   "choices": [
+    "A. 二者都含磷脂、蛋白质和 DNA",
+    "B. $\\mathrm { T } _ { 2 }$ 噬菌体在大肠杆菌内分裂增殖",
+    "C. 子代噬菌体的成分全部来自大肠杆菌",
+    "D. $\\mathrm { T } _ { 2 }$ 噬菌体不是独立的生命系统"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图为动物细胞内某些物质运输方式模式图，下列说法正确的是（　　）\n\n![](images/ff682dfa2efe687255f16455e7d857a6c645256ab890071a2af1f6bd51975822.jpg)",
+   "choices": [
+    "A. 方式 1 所示转运不具有特异性",
+    "B. 溶酶体内 $\\mathrm { p H }$ 高于细胞质基质",
+    "C. 方式3 转运溶质属于主动运输",
+    "D. 三种运输方式体现膜的流动性"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为淋巴细胞诱导癌细胞凋亡的过程，下列说法错误的是（　　）\n\n![](images/282d84236e1fcbf40631e82632c086120a065ec9e90a69bdce71fb5a1e39f2ac.jpg)",
+   "choices": [
+    "A. 该过程体现了细胞膜的信息交流功能",
+    "B. C 蛋白被激活后其空间结构发生改变",
+    "C. 细胞凋亡是特定基因表达的结果",
+    "D. 细胞凋亡不利于生物体的生存"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "粉花、深色茎与白花、浅色茎的矮牵牛杂交，得到 $\\mathrm { F } _ { 1 }$ 自交， $\\mathrm { F } _ { 2 }$ 统计结果如表。相关分析正确的是（　　）\n\n<table><tr><td rowspan=1 colspan=1>F2表型</td><td rowspan=1 colspan=1>所占比例</td></tr><tr><td rowspan=1 colspan=1>粉花、深色茎</td><td rowspan=1 colspan=1>3/16</td></tr><tr><td rowspan=1 colspan=1>粉花、浅色茎</td><td rowspan=1 colspan=1>1/16</td></tr><tr><td rowspan=1 colspan=1>蓝花、深色茎</td><td rowspan=1 colspan=1>6/16</td></tr><tr><td rowspan=1 colspan=1>蓝花、浅色茎</td><td rowspan=1 colspan=1>2/16</td></tr><tr><td rowspan=1 colspan=1>白花、深色茎</td><td rowspan=1 colspan=1>3/16</td></tr><tr><td rowspan=1 colspan=1>白花、浅色茎</td><td rowspan=1 colspan=1>1/16</td></tr></table>",
+   "choices": [
+    "A. 花色由2 对等位基因控制",
+    "B. 茎色遗传遵循自由组合定律",
+    "C. $\\mathrm { F } _ { 1 }$ 的表型为蓝花、深色茎",
+    "D. $\\mathrm { F } _ { 2 }$ 粉花植株自交后代浅色茎占1/4"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细胞会对损伤的 DNA 进行修复，如图为 DNA 的一种修复机制。相关叙述错误的是（　　）\n\n![](images/5f6f30d0ef558ab858bb8061b7559dc32734e4cac43605d8eb15c31f55be7f22.jpg)",
+   "choices": [
+    "A. 该机制使细胞不发生基因突变",
+    "B. 酶 A 切割磷酸二酯键",
+    "C. 合成新链的模板为保留的单链",
+    "D. 该机制利于保持 DNA 分子的稳定"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "热休克蛋白 HSP90 能帮助蛋白质折叠组装，并对错误折叠蛋白进行修复或降解。研究者选择一低表达HSP90 果蝇品系培养多代，并统计眼睛表型的变异频率，结果如图。相关分析错误的是（　　）\n\n![](images/8ea13cdb2f31685a9b2baf6a44da39bede9606a2033aa2b18606e1af55ab57f4.jpg)",
+   "choices": [
+    "A. 某些变异表型可被 HSP90 的功能隐藏",
+    "B. 对照品系为 HSP90 表达水平正常果蝇",
+    "C. 对照组突变基因类型可能多于该品系",
+    "D. HSP90 的功能不利于保留基因多样性"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究者欲开发无创血糖测定方法。下列不符合科学原理的是（　　）",
+   "choices": [
+    "A. 需寻找与血糖浓度相关的体表生理指标",
+    "B. 汗液中葡萄糖浓度可准确反映血糖浓度",
+    "C. 体表细胞葡萄糖转运水平可提示血糖浓度",
+    "D. 建立代谢产热量与血糖浓度函数关系的模型"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为赤霉素（GA）通过 GAI 调节拟南芥生命活动的实验研究，下列分析错误的是（　　）\n\n![](images/289ec9c19a86bbdf5768a100be2ef08c15a5fb73020f79ca3d3fbc0789e54d50.jpg)",
+   "choices": [
+    "A. $\\textcircled{1}$ 、 $\\textcircled{2}$ 组结果说明 GA 能促进茎的伸长",
+    "B. $\\textcircled{3}$ 组结果说明 GAI 能够促进茎的伸长",
+    "C. $\\textcircled{4}$ 组结果说明 GA 可能促进 GAI 降解",
+    "D. $\\textcircled{3}$ 组补充 GA 后仍应表现为矮化性状"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将人外周血部分细胞注射到先天胸腺缺失的裸鼠 $\\mathrm { L }$ 体内，培育出免疫系统人源化小鼠 R。下列叙述符合免疫学原理的是（　　）",
+   "choices": [
+    "A. 人血细胞会引起 $\\mathrm { L }$ 强烈免疫排斥",
+    "B. L 仍具有一定的免疫防御功能",
+    "C. 人外周血中不包含免疫细胞",
+    "D. R 可用于人类所有疾病研究"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研工作者用红外相机监测红腹角雉活动节律，结果如下图。下列叙述不合理的是（　　）\n\n![](images/1f6b915d044a29e3c228b7131cafeae4e8de18b2c5cb15cbe8936b529a49ab8a.jpg)",
+   "choices": [
+    "A. 该研究中拍照调查属于标记重捕法",
+    "B. 相机应设置于红腹角雉经常活动的地点",
+    "C. 结果显示红腹角雉主要在白天活动",
+    "D. 人类活动干扰了红腹角雉的活动节律"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "生物潜能表示种群的最大生殖能力，即一个特定种群在无限环境中所达到的最大瞬时增长率。下列不属于影响生物潜能的因素是（　　）",
+   "choices": [
+    "A. 出生率",
+    "B. 死亡率",
+    "C. 环境容纳量",
+    "D. 性别比例"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员制备抗 δ 病毒 $_ \\mathrm { N }$ 蛋白的单克隆抗体，并鉴定其与 $_ \\mathrm { N }$ 蛋白的结合位点。将 $_ \\mathrm { N }$ 蛋白第 91-170 位氨基酸（aa）分成 3 个片段（图 a），检测该抗体与 3 个片段结合的情况，电泳结果如图 b。相关叙述错误的是（ ）\n\n![](images/55f6bae5b11a2a421efb5f9475478933d8cfb3fb854c8e8d4e2f3bec856eba09.jpg)\n图a\n\n![](images/a52178cbbc0c8cad63dbf6083ef32d212f7fa0edea11799922d7a08a40236980.jpg)\n图b",
+   "choices": [
+    "A. 用N 蛋白免疫小鼠即可获得单克隆抗体",
+    "B. 体外培养杂交瘤细胞时需加入动物血清",
+    "C. 第 110-130 位氨基酸之间存在结合位点",
+    "D. 对照组需添加无关抗原"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关生物实验试剂以及现象的描述，正确的是（　　）",
+   "choices": [
+    "A. 二苯胺试剂鉴定 DNA 结果呈紫色",
+    "B. 苏丹Ⅲ染液可将蛋白质染成橘黄色",
+    "C. 甲紫染色可观察根尖细胞染色体的状态",
+    "D. 用黑藻观察细胞质流动需对叶绿体染色"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于无菌技术的叙述，错误的是（　　）",
+   "choices": [
+    "A. 常用湿热灭菌法对培养基灭菌",
+    "B. 制作泡菜时，靠水封坛沿灭菌",
+    "C. 接种环使用前后都需要灼烧灭菌",
+    "D. 组培时可用酒精和次氯酸钠消毒外植体"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "关于现代生物技术的应用及其安全性与伦理问题，以下说法正确的是（　　）",
+   "choices": [
+    "A. 动物细胞工程可用于保护濒危动物",
+    "B. 孩子身高明显高于父母，一定是试管婴儿",
+    "C. 转基因食品千万不能吃，吃了会导致性早熟",
+    "D. 诱导多能干细胞的研究不涉及任何安全与伦理问题"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）克氏原螯虾以大型水生植物、浮游藻类、底栖动物、本地鱼虾、有机碎屑等为食，属于生态系统组成成分中的_",
+   "choices": [],
+   "passage": "p1",
+   "answer": "消费者、分解者",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科学家在不同生境与养殖模式下统计克氏原螯虾与中华绒螯蟹存活率，结果如下表。由此得出，存在克氏原螯虾入侵风险的地区，中华绒螯蟹更适合在 _的生境下养殖。\n\n<table><tr><td rowspan=2 colspan=1>生境类型</td><td rowspan=1 colspan=2>克氏原螯虾存活率 (%)</td><td rowspan=1 colspan=2>中华绒螯蟹存活率 (%)</td></tr><tr><td rowspan=1 colspan=1>单养</td><td rowspan=1 colspan=1>混养</td><td rowspan=1 colspan=1>单养</td><td rowspan=1 colspan=1>混养</td></tr><tr><td rowspan=1 colspan=1>洞穴型</td><td rowspan=1 colspan=1>63.8</td><td rowspan=1 colspan=1>76.7</td><td rowspan=1 colspan=1>47.3</td><td rowspan=1 colspan=1>14</td></tr><tr><td rowspan=1 colspan=1>角落型</td><td rowspan=1 colspan=1>48.7</td><td rowspan=1 colspan=1>23</td><td rowspan=1 colspan=1>35.7</td><td rowspan=1 colspan=1>40</td></tr><tr><td rowspan=1 colspan=1>空旷型</td><td rowspan=1 colspan=1>18.3</td><td rowspan=1 colspan=1>34.3</td><td rowspan=1 colspan=1>20.3</td><td rowspan=1 colspan=1>6.7</td></tr></table>",
+   "choices": [],
+   "passage": "p1",
+   "answer": "角落型",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）沉水植物具有重要的生态价值。为探究克氏原螯虾对沉水植物可能造成的影响，研究人员以三种沉水植物为供试材料，检测不同体长克氏原螯虾对其取食的情况，结果如下图。\n\n![](images/ce84717100233d9156e72e013d4a480b405cfa7cbe9753f83c4c43c4fdb07327.jpg)\n\n比较各组_ ___，说明克氏原螯虾的存在不利于沉水植物的生长。其中对_ _的影响最为显著。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . （试验结束生物量-试验初始生物量）/试验初始生物量 $\\textcircled{2}$ . 轮叶黑藻",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）克氏原螯虾不仅营养价值高，还可作为科研的模式动物，也可用于监控水体污染，这体现了生物多样性的 价值。根据以上研究，请简述应如何看待克氏原螯虾的引进",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 直接 $\\textcircled{2}$ . 可以引进，但需加强管理，防止逃逸，避免造成生物入侵",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图 1 所示光呼吸过程中， $\\mathrm { O } _ { 2 }$ 与 $\\mathrm { C O } _ { 2 }$ 竞争结合_____，抑制了光合作用中的______阶段。同时乙醇酸从叶绿体进入过氧化物酶体在 ${ \\bf G }$ 酶的参与下进行代谢，造成碳流失进而导致水稻减产。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . R 酶 $\\textcircled{2}$ . 暗反应 $/ \\mathrm { C O } _ { 2 }$ 的固定",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）研究人员将外源 G 酶、A 酶和 $\\mathbf { M }$ 酶的基因导入水稻细胞，使其在光诱导下表达，并在叶绿体中发挥作用。检测发现，转基因水稻的净光合速率、植株干重等方面均高于对照组。可利用图2 所示模型解释其原因，但图中存在两处错误，请圈出并改正 0",
+   "choices": [],
+   "passage": "p2",
+   "answer": "“A 酶”改为“G 酶”/“A 酶”改为“G 酶、M 酶、A 酶”；GMA 途径使得 $\\mathrm { C O _ { 2 } } / \\mathrm { O } _ { 2 } \\uparrow$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究人员测定了转基因水稻叶片中外源 G 酶基因的表达量，以及 ${ \\bf G }$ 酶总表达量随时间的变化情况（图 3）。\n\n![](images/ba9e196763aca05e549991d47b62e934a61afa20b21ffb38a42c00a15a2b3966.jpg)\n图3\n\n$\\textcircled{1}$ 外源 ${ \\bf G }$ 酶基因表达量与 PFD（代表光合有效光辐射强度）大致呈正相关，仅在 14 时明显下降，由此推测外源G 酶基因表达除光强外，还可能受 等因素的影响。\n\n$\\textcircled{2}$ 据图 3 可知， $1 2 { \\sim } 1 4$ 时 _，推测此时段转基因水稻光呼吸增强。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 气孔导度 $\\mathrm { ^ { \\prime C O _ { 2 } } }$ 浓度/温度 $\\textcircled{2}$ . 内源 G 酶表达量显著升高",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）茎中光合产物的堆积会降低水稻结实率而减产，而本研究中 GMA 途径的改造并未降低水稻的结实率。\n\n结合上述研究将以下说法排序成合理解释：尽管 GMA 途径促进叶片产生较多光合产物 _____水稻茎中有机物不至于过度堆积而保证结实率。\n\nA. 光呼吸增强使得光合产物未爆发式增加；\nB. 光合产物可以及时运输到籽粒；\nC. G 酶表达量的动态变化，使中午进入 GMA 途径的乙醇酸未显著增加",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\mathrm { C } \\to \\mathrm { A } \\to \\mathrm { B }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）神经调节的基本方式是_____。为研究小鼠捕猎行为对视觉及触觉的依赖性，对同一只小鼠进行相应实验处理，并测定捕猎活动时小鼠相关脑区的电信号产生时间和强度（图1）。结果说明小鼠捕猎行为依赖\n\n![](images/22a1502152d3449fc0a23c07402194a0f676886727740fd6e3eb62f069339a60.jpg)\n图1",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 反射 $\\textcircled{2}$ . 视觉和触觉",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）已知视觉和触觉的感受器在中枢的投射区均为 SC 区，研究者在图 2 所示 SC 区部分神经元 a 中植入蓝光脉冲光电极。\n\n$\\textcircled{1}$ 在蓝光诱导下神经元 a 产生兴奋，而相邻未植入电极的神经元 c 随后也能兴奋的原因是 -0\n\n$\\textcircled{2}$ 研究者在实验组小鼠的SC 区导入表达神经毒素T 的病毒载体，用蓝光进行诱导，结果如图2，说明SC区神经信号的传递被有效阻断，依据是 -0\n\n![](images/6b6acc1cf3b3e123821e124cf3addd253c367cf82f4f1f56398d7ee433127019.jpg)\n图2\n\n$\\textcircled{3}$ 测定以上两组小鼠捕猎行为的相关指标，得出SC 区活动大大提高捕猎效率。本实验还对小鼠基本运动能力进行了检测，结果显示实验组与对照组无明显差异。你认为该检测是否必要并说明理由",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 蓝光诱导下神经元 a 兴奋并释放神经递质，与神经元 c 细胞膜上的受体结合，引起神经元 c兴奋 $\\textcircled{2}$ . 与对照组相比，实验组神经元 a 的兴奋未改变，神经元 c 不兴奋 $\\textcircled{3}$ . 有必要，说明小鼠捕猎行为的改变不是基本运动能力变化引起的",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）小鼠捕猎的过程中 SC 神经元轴突主要投射到 S 区，形成 SC-S 通路。为证明 S 区参与捕猎行为，研究者通过控制蓝光激发测得实验数据（图3），实验组小鼠的处理为 __（在表格中填写“+”“-”）。\n\n![](images/2bbecc110a09448dca862d590bf13394a05b9c2fcfa96152a857194e5be9e7c1.jpg)\n\n<table><tr><td rowspan=1 colspan=1>脑区/处理</td><td rowspan=1 colspan=1>SC区</td><td rowspan=1 colspan=1>S区</td></tr><tr><td rowspan=1 colspan=1>表达神经毒素T</td><td rowspan=1 colspan=1>-</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>植入光电极</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr></table>",
+   "choices": [],
+   "passage": "p3",
+   "answer": "<table><tr><td>脑区</td><td>SC</td><td>S 区</td></tr><tr><td>处理 表达神经毒素</td><td>区</td><td>-</td></tr><tr><td>T</td><td></td><td></td></tr><tr><td>植入光电极</td><td></td><td>+</td></tr></table>",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）综合上述实验结果，概述小鼠捕猎行为的神经通路",
+   "choices": [],
+   "passage": "p3",
+   "answer": "视觉和触觉感觉输入 $ { \\mathrm { S C } }$ 区 $ S C ^ { - S }$ 通路（S 区）",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）赤霉素和脱落酸都是在植物体内合成，对植物完成春化作用具有_____作用的化学物质，其作用都具有 _特点。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ . 调节 $\\textcircled{2}$ . 微量高效性/可移动性/内源性",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）据本文信息选择双子叶或单子叶植物之一，完成春化开花的分子机制示意图\n\n(2) _子叶植物\n\n![](images/0d378ab9be050c9915013f266567051b35386e7376ffbf60cfb29f7e40473e83.jpg)",
+   "choices": [],
+   "passage": "p4",
+   "answer": "![](images/8bcfc3437cd8f51cc69af2de9eaa4d28078e79796e12d471ed8cf829f3ec6506.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）植物春化作用的分子调控机制属于表观遗传，理由是 0",
+   "choices": [],
+   "passage": "p4",
+   "answer": "该调控未改变基因的碱基序列，而是通过调整组蛋白的修饰等，使基因的表达发生了变化",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（4）据本文信息可知，植物春化作用的整体调控是由 共同完成的。",
+   "choices": [
+    "A. 光合作用",
+    "B. 激素调节",
+    "C. 环境因素调节",
+    "D. 基因表达调控"
+   ],
+   "passage": "p4",
+   "answer": "BCD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）春化作用后，开花抑制被解除的“记忆”必须在完成开花后或者在其后代中消除或重置，请从进化与适应的角度分析其意义",
+   "choices": [],
+   "passage": "p4",
+   "answer": "开花“记忆”消除或重置使植物或者后代能避免在寒冷的冬季到来之前开花受冻害，这是植物经过长期寒冷选择的结果。",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）水稻是自花传粉作物，而雄性不育水稻可省去 _操作，利于杂交育种。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "人工去雄",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）扩增野生型水稻和 S 的 TIP3 基因并测序，发现 S 的该基因发生碱基对缺失，导致_ ___，从而表达一个截短的无活性蛋白。由此推测该雄性不育性状是TIP3 基因发生突变所致。以下证据支持该推测的包括\n\nA. 将正常 TIP3 基因导入 S，获得雄性可育水稻\nB. 敲除TIP3 基因的纯合体水稻表现为雄性不育\nC. TIP3 蛋白与某些植物中已知调控花药和花粉发育相关蛋白的结构高度相似",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ . S 的 TIP3 基因 mRNA 中终止密码子提前出现 $\\textcircled{2}$ . ABC",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）TDR 是花药绒毡层发育和花粉形成调控因子。图 $1$ 所示原理可检测 TIP3 蛋白是否与 TDR 互作。构建重组质粒 $1$ 和 2，并按照下表所示组合导入不具有 Leu（亮氨酸）、Trp（色氨酸）、His（组氨酸）和 Ade（腺嘌呤）合成能力的酵母细胞。\n\n![](images/dbed5f5f09e2f86ebe394ecece18d724e18ee1fb7a9b86b8df30be26849c2e04.jpg)\n图1\n\n注：X蛋白与Y蛋白有相互作用时，BD与AD靠近，启动下游基因转录。\n\n<table><tr><td rowspan=2 colspan=1>组别</td><td rowspan=1 colspan=2>导入基因</td></tr><tr><td rowspan=1 colspan=1>重组质粒1</td><td rowspan=1 colspan=1>重组质粒2</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>BD</td><td rowspan=1 colspan=1>AD</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>TIP3-BD</td><td rowspan=1 colspan=1>AD</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>BD</td><td rowspan=1 colspan=1>TDR-AD</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>TIP3-BD</td><td rowspan=1 colspan=1>TDR-AD</td></tr></table>\n\n将 $1 { \\sim } 4$ 组酵母菌接种于两种培养基，结果如图 2．培养基 I 不含 Leu 和 Trp，用来检测_____。培养基Ⅱ不含 Leu、 $\\mathrm { T r p }$ 、His 和 Ade，第 1 组在培养基Ⅱ上没有长出菌落可证明 _。实验结果表明 TIP3 与 TDR存在互作。在图 2 中绘制出 2、3、4 组在培养基Ⅱ上的菌落生长情况。\n\n![](images/590b777ac687d29b24e3e50c9492d74cc51107e704234fb7ce5b1e52dc1fe1f8.jpg)\n图2",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ . 重组质粒 1 和 2 是否导入受体酵母菌 $\\textcircled{2}$ . AD 和 BD 不会互作，从而不启动下游基因转录\n\n![](images/78866a9b4d6009aac6aa6ad1e9f42716f4f1ac39a64fe8e3610f88dc1cd614ff.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）进一步分析发现，与野生型相比，S 中 TDR 基因表达量下降，花粉壁形成相关的 O 基因表达量下降，花药绒毡层细胞凋亡相关的 C 基因表达量上升、A 基因表达量下降，请提出一个进一步研究的问题",
+   "choices": [],
+   "passage": "p5",
+   "answer": "TIP3 与 TDR 互作是否影响绒毡层的降解和花粉壁的形成；TDR 基因与 O 基因、C 基因、A 基因在控制花粉壁形成和绒毡层降解的通路中的关系；雄性不育株 S 的保持方法……。",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）WT 杂交结果显示_ __，表明拟南芥在抗P 菌的能力上具有杂种优势。研究者将WT 的 $\\mathrm { F } _ { 1 }$ 自交，得到的 $\\mathrm { F } _ { 2 }$ 中抗 P 菌个体比例很低，由此推测该杂种优势现象受 ___（填“1”或“多”）对等位基因的影响。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ . $\\mathrm { F } _ { 1 }$ 叶片 P 菌数量相对值显著低于亲本 $\\textcircled{2}$ . 多",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）突变体 c、d 的杂交实验结果说明_____。研究者用不同品系突变体 c 和 d 杂交， $\\mathrm { F } _ { 1 }$ 表现出杂种优势。\n\n据此推测 C、D 基因为非等位基因，理由是 -0",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ . C、D 基因参与拟南芥抗 $\\mathrm { P }$ 菌杂种优势的形成 $\\textcircled{2}$ . 若 C、D 为等位基因，则 $\\mathrm { F } _ { 1 }$ 不会出现杂种优势",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为进一步确定 C、D 基因的关系，研究者检测了 WT 和突变体 c 的 D 基因表达水平，结果如图 1．据结果推测，C 基因 _D 基因的表达。\n\n![](images/d211484ab58a7c541986efb22f0d6b0ebc902e5a8d26f67540438c3f20ad7d83.jpg)\n图1\n\n![](images/d6252d2934d75333598e9aa9c8139d39933664b97a2de588a6bf3cbbe33e0a61.jpg)\n突变体c",
+   "choices": [],
+   "passage": "p6",
+   "answer": "促进",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）水杨酸（SA）参与多种植物抗逆性的调节。进一步研究发现，D 基因能促进 SA 的合成，而 C 基因会抑制光合作用。研究者检测了一天中 WT 双亲及 $\\mathrm { F } _ { 1 }$ 植株 C 基因的表达情况，结果如图 2．由结果得出，C 基因表达具有 特点，而 $\\mathrm { F } _ { 1 }$ 表现比双亲更显著。请阐释 C 基因如何平衡植物抗病菌与生长之间的矛盾_ -0\n\n![](images/d7bfdb9a6356b44d205a1adbd271f06176a1561cb7356595a75e0d790fe6ef27.jpg)\n图2",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ . 昼夜节律 $\\textcircled{2}$ . C 基因夜晚表达水平高，促进 D 基因表达，从而使 SA 积累提高抗P 菌能力；白天C 基因表达水平低，解除对光合作用的抑制利于生长，从而平衡了植物抗病菌与生长之间的矛盾。",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}

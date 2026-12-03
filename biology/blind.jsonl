@@ -1384,3 +1384,43 @@
 {"id": "biology.hd-qm.2024.q16.2", "source": "hd-qm-2024", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:13Z"}
 {"id": "biology.hd-qm.2024.q14", "source": "hd-qm-2024", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:14Z"}
 {"id": "biology.hd-qm.2024.q19.5", "source": "hd-qm-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:42:07Z"}
+{"id": "biology.xc-qm.2024.q19.2", "source": "xc-qm-2024", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:09Z"}
+{"id": "biology.xc-qm.2024.q8", "source": "xc-qm-2024", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:09Z"}
+{"id": "biology.xc-qm.2024.q15", "source": "xc-qm-2024", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:09Z"}
+{"id": "biology.xc-qm.2024.q20.1", "source": "xc-qm-2024", "page": 34, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:10Z", "first_problems": ["题干将原文“利于杂交育种”中的“利于”多加了“于”字；原文为“利于杂交育种”。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2024.q20.2", "source": "xc-qm-2024", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:11Z"}
+{"id": "biology.xc-qm.2024.q10", "source": "xc-qm-2024", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:09Z"}
+{"id": "biology.xc-qm.2024.q4", "source": "xc-qm-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:09Z"}
+{"id": "biology.xc-qm.2024.q16.3", "source": "xc-qm-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:09Z"}
+{"id": "biology.xc-qm.2024.q6", "source": "xc-qm-2024", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:12Z"}
+{"id": "biology.xc-qm.2024.q21.1", "source": "xc-qm-2024", "page": 39, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:12Z"}
+{"id": "biology.xc-qm.2024.q18.1", "source": "xc-qm-2024", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:12Z"}
+{"id": "biology.xc-qm.2024.q3", "source": "xc-qm-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:12Z"}
+{"id": "biology.xc-qm.2024.q21.2", "source": "xc-qm-2024", "page": 39, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:14Z", "first_problems": ["题干缺少“研究者用不同品系突变体c和d杂交，F₁表现出杂种优势。”"], "fixed_tried": true}
+{"id": "biology.xc-qm.2024.q19.1", "source": "xc-qm-2024", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:13Z"}
+{"id": "biology.xc-qm.2024.q19.4", "source": "xc-qm-2024", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:15Z"}
+{"id": "biology.xc-qm.2024.q19.5", "source": "xc-qm-2024", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:14Z"}
+{"id": "biology.xc-qm.2024.q17.2", "source": "xc-qm-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:15Z"}
+{"id": "biology.xc-qm.2024.q7", "source": "xc-qm-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:15Z"}
+{"id": "biology.xc-qm.2024.q14", "source": "xc-qm-2024", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:16Z"}
+{"id": "biology.xc-qm.2024.q13", "source": "xc-qm-2024", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:15Z"}
+{"id": "biology.xc-qm.2024.q21.3", "source": "xc-qm-2024", "page": 40, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:18Z"}
+{"id": "biology.xc-qm.2024.q18.2", "source": "xc-qm-2024", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:20Z"}
+{"id": "biology.xc-qm.2024.q18.3", "source": "xc-qm-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:18Z"}
+{"id": "biology.xc-qm.2024.q12", "source": "xc-qm-2024", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:18Z"}
+{"id": "biology.xc-qm.2024.q9", "source": "xc-qm-2024", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:19Z"}
+{"id": "biology.xc-qm.2024.q20.4", "source": "xc-qm-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:18Z"}
+{"id": "biology.xc-qm.2024.q1", "source": "xc-qm-2024", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:18Z"}
+{"id": "biology.xc-qm.2024.q18.4", "source": "xc-qm-2024", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:19Z"}
+{"id": "biology.xc-qm.2024.q16.2", "source": "xc-qm-2024", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:22Z"}
+{"id": "biology.xc-qm.2024.q20.3", "source": "xc-qm-2024", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:23Z"}
+{"id": "biology.xc-qm.2024.q17.1", "source": "xc-qm-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:23Z"}
+{"id": "biology.xc-qm.2024.q17.3", "source": "xc-qm-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:23Z"}
+{"id": "biology.xc-qm.2024.q2", "source": "xc-qm-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:21Z"}
+{"id": "biology.xc-qm.2024.q21.4", "source": "xc-qm-2024", "page": 40, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:22Z"}
+{"id": "biology.xc-qm.2024.q5", "source": "xc-qm-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:22Z"}
+{"id": "biology.xc-qm.2024.q16.1", "source": "xc-qm-2024", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:23Z"}
+{"id": "biology.xc-qm.2024.q16.4", "source": "xc-qm-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:26Z"}
+{"id": "biology.xc-qm.2024.q11", "source": "xc-qm-2024", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:26Z"}
+{"id": "biology.xc-qm.2024.q17.4", "source": "xc-qm-2024", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:29Z", "first_problems": ["缺少排序用的选项：A. 光呼吸增强使得光合产物未爆发式增加；B. 光合产物可以及时运输到籽粒；C. G酶表达量的动态变化，使中午进入GMA途径的乙醇酸未显著增加。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2024.q19.3", "source": "xc-qm-2024", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T17:02:25Z"}
