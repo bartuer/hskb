@@ -3,22 +3,21 @@
  "retagger": "claude-sonnet-5-5",
  "n": 30,
  "agree": 30,
- "mean_jaccard": 0.667,
- "first_equal": 25,
+ "mean_jaccard": 0.652,
+ "first_equal": 27,
  "rows": [
   {
-   "id": "physics.tb-jk-bx3.2.8.1",
+   "id": "physics.tb-jk-bx2.4.2.1",
    "tagger": [
-    "physics.K.3.2.5",
-    "physics.K.3.2.2",
-    "physics.K.3.2.1"
+    "physics.K.2.2.2",
+    "physics.K.1.2.2"
    ],
    "retagger": [
-    "physics.K.3.2.5",
-    "physics.K.3.2.2",
-    "physics.K.3.2.1"
+    "physics.K.2.2.2",
+    "physics.K.1.2.4",
+    "physics.K.1.2.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -32,36 +31,38 @@
    "retagger": [
     "physics.K.5.2.5",
     "physics.K.5.1.1",
-    "physics.K.5.2.2"
-   ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "physics.tb-jk-xb3.1.3.1",
-   "tagger": [
-    "physics.K.6.1.1"
-   ],
-   "retagger": [
-    "physics.K.6.1.1",
-    "physics.K.6.2.1"
-   ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "physics.xc-qm.2024.q11",
-   "tagger": [
-    "physics.K.3.1.10",
-    "physics.K.3.1.8"
-   ],
-   "retagger": [
-    "physics.K.3.1.10",
-    "physics.K.3.1.8"
+    "physics.K.2.2.2"
    ],
    "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "physics.tb-jk-xb1.4.5.2",
+   "tagger": [
+    "physics.K.4.3.4"
+   ],
+   "retagger": [
+    "physics.K.4.3.4",
+    "physics.K.4.3.9"
+   ],
+   "jaccard": 0.5,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "physics.xc-em.2023.q13",
+   "tagger": [
+    "physics.K.1.2.13",
+    "physics.K.1.2.6",
+    "physics.K.2.2.6"
+   ],
+   "retagger": [
+    "physics.K.1.2.13",
+    "physics.K.1.2.8",
+    "physics.K.2.2.6"
+   ],
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -97,18 +98,17 @@
    "agree": true
   },
   {
-   "id": "physics.tb-pep-xb1.4.4.3",
+   "id": "physics.tb-pep-bx3.13.3.4",
    "tagger": [
-    "physics.K.4.3.9",
-    "physics.K.4.3.4",
-    "physics.K.1.1.9"
+    "physics.K.3.3.3",
+    "physics.K.3.3.2"
    ],
    "retagger": [
-    "physics.K.4.3.9",
-    "physics.K.4.3.4",
-    "physics.K.1.1.9"
+    "physics.K.3.3.3",
+    "physics.K.3.3.2",
+    "physics.K.3.3.1"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -129,29 +129,33 @@
    "agree": true
   },
   {
-   "id": "physics.tb-jk-xb1.4.5.2",
+   "id": "physics.tb-jk-xb1.1.0.9",
    "tagger": [
-    "physics.K.4.3.4"
+    "physics.K.4.1.3",
+    "physics.K.2.2.5",
+    "physics.K.4.1.4"
    ],
    "retagger": [
-    "physics.K.4.3.4",
-    "physics.K.4.3.9"
+    "physics.K.4.1.3",
+    "physics.K.2.2.5",
+    "physics.K.4.1.4"
    ],
-   "jaccard": 0.5,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "physics.tb-pep-xb3.3.3.1",
+   "id": "physics.tb-pep-xb2.3.2.5",
    "tagger": [
-    "physics.K.3.4.1"
+    "physics.K.5.3.2",
+    "physics.K.3.2.5"
    ],
    "retagger": [
-    "physics.K.3.4.1",
-    "physics.K.3.4.2",
-    "physics.K.6.3.3"
+    "physics.K.5.3.2",
+    "physics.K.3.2.5",
+    "physics.K.5.3.1"
    ],
-   "jaccard": 0.333,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -163,21 +167,21 @@
    ],
    "retagger": [
     "physics.K.3.1.9",
-    "physics.K.3.1.3",
-    "physics.K.1.2.6"
+    "physics.K.1.2.6",
+    "physics.K.3.1.3"
    ],
    "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "physics.tb-pep-bx3.13.4.2",
+   "id": "physics.tb-pep-bx3.9.4.1",
    "tagger": [
-    "physics.K.5.4.2"
+    "physics.K.3.1.4"
    ],
    "retagger": [
-    "physics.K.5.4.2",
-    "physics.K.3.3.4"
+    "physics.K.3.1.4",
+    "physics.K.3.1.1"
    ],
    "jaccard": 0.5,
    "first_equal": true,
@@ -191,12 +195,12 @@
     "physics.K.2.2.2"
    ],
    "retagger": [
-    "physics.K.3.1.9",
     "physics.K.4.1.2",
-    "physics.K.4.1.1"
+    "physics.K.2.2.5",
+    "physics.K.2.2.2"
    ],
    "jaccard": 0.5,
-   "first_equal": false,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -229,28 +233,31 @@
    "agree": true
   },
   {
-   "id": "physics.tb-pep-bx1.3.1.4",
+   "id": "physics.tb-jk-xb3.3.0.4",
    "tagger": [
-    "physics.K.1.2.1"
+    "physics.K.6.3.2"
    ],
    "retagger": [
-    "physics.K.1.2.1",
-    "physics.K.1.2.4",
-    "physics.K.1.2.2"
+    "physics.K.6.3.2",
+    "physics.K.6.3.1",
+    "physics.K.6.1.4"
    ],
    "jaccard": 0.333,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "physics.tb-jk-xb3.5.3.2",
+   "id": "physics.tb-jk-xb2.4.2.2",
    "tagger": [
-    "physics.K.6.5.3"
+    "physics.K.4.2.5",
+    "physics.K.5.4.2"
    ],
    "retagger": [
-    "physics.K.6.5.3"
+    "physics.K.4.2.5",
+    "physics.K.5.4.2",
+    "physics.K.3.3.4"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -278,9 +285,9 @@
    "retagger": [
     "physics.K.5.2.2",
     "physics.K.5.2.1",
-    "physics.K.5.2.5"
+    "physics.K.2.2.5"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.2,
    "first_equal": false,
    "agree": true
   },
@@ -291,39 +298,37 @@
     "physics.K.6.2.3"
    ],
    "retagger": [
-    "physics.K.6.2.3",
-    "physics.K.6.2.2"
+    "physics.K.6.2.2",
+    "physics.K.6.2.3"
    ],
    "jaccard": 1.0,
-   "first_equal": false,
-   "agree": true
-  },
-  {
-   "id": "physics.tb-pep-xb2.3.0.5",
-   "tagger": [
-    "physics.K.5.3.3"
-   ],
-   "retagger": [
-    "physics.K.5.3.3",
-    "physics.K.5.2.3",
-    "physics.K.5.3.4"
-   ],
-   "jaccard": 0.333,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "physics.tb-pep-bx1.1.4.2",
+   "id": "physics.tb-pep-xb1.2.4.3",
    "tagger": [
-    "physics.K.1.1.4",
-    "physics.K.1.1.3"
+    "physics.K.4.2.3",
+    "physics.K.4.2.1"
    ],
    "retagger": [
-    "physics.K.1.1.4",
-    "physics.K.1.1.3",
-    "physics.K.1.1.5"
+    "physics.K.4.2.3",
+    "physics.K.4.2.1"
    ],
-   "jaccard": 0.667,
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "physics.tb-jk-xb3.1.3.2",
+   "tagger": [
+    "physics.K.6.1.1"
+   ],
+   "retagger": [
+    "physics.K.6.1.1",
+    "physics.K.6.1.3"
+   ],
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -336,24 +341,21 @@
    "retagger": [
     "physics.K.3.3.3",
     "physics.K.3.3.2",
-    "physics.K.5.2.1"
+    "physics.K.3.3.1"
    ],
    "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "physics.tb-pep-xb2.5.2.2",
+   "id": "physics.tb-pep-xb1.4.5.2",
    "tagger": [
-    "physics.K.5.5.1",
-    "physics.K.5.2.4"
+    "physics.K.4.3.5"
    ],
    "retagger": [
-    "physics.K.5.5.1",
-    "physics.K.5.2.4",
-    "physics.K.5.5.2"
+    "physics.K.4.3.5"
    ],
-   "jaccard": 0.667,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
@@ -365,12 +367,12 @@
     "physics.K.5.2.2"
    ],
    "retagger": [
-    "physics.K.5.2.5",
     "physics.K.5.2.2",
-    "physics.K.5.1.1"
+    "physics.K.5.1.1",
+    "physics.K.1.2.8"
    ],
-   "jaccard": 0.5,
-   "first_equal": true,
+   "jaccard": 0.2,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -390,34 +392,30 @@
    "agree": true
   },
   {
-   "id": "physics.xc-em.2024.q16.4",
+   "id": "physics.xc-em.2016.q8",
    "tagger": [
-    "physics.K.4.1.3",
-    "physics.K.4.1.4",
-    "physics.K.4.1.6"
+    "physics.K.6.4.6"
    ],
    "retagger": [
-    "physics.K.4.1.6",
-    "physics.K.4.1.3",
-    "physics.K.4.1.4"
+    "physics.K.6.4.6",
+    "physics.K.6.4.3"
    ],
-   "jaccard": 1.0,
-   "first_equal": false,
+   "jaccard": 0.5,
+   "first_equal": true,
    "agree": true
   },
   {
-   "id": "physics.xc-em.2024.q7",
+   "id": "physics.tb-pep-xb3.5.4.3",
    "tagger": [
-    "physics.K.5.2.1",
-    "physics.K.5.2.4",
-    "physics.K.3.3.1"
+    "physics.K.6.5.4",
+    "physics.K.6.5.3"
    ],
    "retagger": [
-    "physics.K.5.2.1",
-    "physics.K.3.3.3",
-    "physics.K.3.3.1"
+    "physics.K.6.5.4",
+    "physics.K.6.5.3",
+    "physics.K.6.5.1"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -437,17 +435,18 @@
    "agree": true
   },
   {
-   "id": "physics.tb-pep-xb3.2.3.7",
+   "id": "physics.tb-pep-xb2.2.2.5",
    "tagger": [
-    "physics.K.6.2.2",
-    "physics.K.1.2.8"
+    "physics.K.5.1.2",
+    "physics.K.3.1.7",
+    "physics.K.5.5.1"
    ],
    "retagger": [
-    "physics.K.6.2.2",
-    "physics.K.1.2.4",
-    "physics.K.1.2.8"
+    "physics.K.5.1.2",
+    "physics.K.3.1.7",
+    "physics.K.5.2.2"
    ],
-   "jaccard": 0.667,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   }
