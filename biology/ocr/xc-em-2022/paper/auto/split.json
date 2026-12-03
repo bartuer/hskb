@@ -1,0 +1,569 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "乳酸在食品、化工等行业用途广泛。与乳酸菌相比，重组大肠杆菌生产乳酸效率更高。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "人类免疫缺陷病毒（HIV）主要侵染辅助性 T 细胞（Th），攻击人体免疫系统。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "针灸是中国传统医学中独具特色的疗法之一，可通过针刺身体特定部位调节机体的生理状态从而达到治疗疾病的目的。\n\n![](images/32b4d7df83b34d959ac5a56596377ded7380049c488c9715c302001a51d1222f.jpg)"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答（1）\\~（4）题。\n\n植原体与“僵尸植物”\n\n植原体是无细胞壁的原核生物，生活于植物韧皮部筛管细胞中，主要靠叶蝉、飞虱等从韧皮部取食的昆虫传播。植原体能危害上千种植物，枣疯病、泡桐丛枝病、水稻黄萎病等均由植原体侵染所致。植原体病害的显著特征是被感染植物常出现花变叶（花芽异常发育成叶状体）、丛枝症（芽和枝条过度增殖）等典型形态改变，导致植物无法正常生长繁殖而沦为植原体滋生和虫媒传播的温床。“僵尸植物”就是用以形容被植原体侵染的植物。\n\nSPL 和 GATA 这两类蛋白是植物生长发育的重要调控因子，可抑制植株分枝形成，调节叶片和花的发育。研究发现植原体效应因子P05 能特异识别SPL 和GATA 并使之降解，导致植物不断产生叶片和败育小枝但不衰老，呈现“僵尸”状态。通常情况下，细胞内的一些错误折叠蛋白、不再需要的蛋白与泛素（Ub）结合，这些被Ub 标记的蛋白最终被蛋白酶体识别并降解（图1），70%的蛋白降解依赖这种泛素化过程。有意思的是，植原体的 P05 通过“劫持”蛋白酶体上的泛素受体 R10，形成 P05-R10-SPL/GATA 异源三聚体，直接介导目标蛋白在蛋白酶体降解（图 2），该过程并不需要 Ub 的参与。\n\n![](images/a1e16df010f67da63b1fce7942ef103ffbb131cc0a3a5c580e7e4a5718bccaba.jpg)\n图1\n\n![](images/1599fae15b7e9d82bf60a9d787c1bfaa00bacbdad7a9b81bfd5c450666010334.jpg)\n图2\n\n植原体也可以侵染叶蝉、飞虱等昆虫，但对昆虫宿主一般无害。科学家通过比对动、植物体内的 R10 序列，发现二者有 2 个氨基酸的差异，正是这种小小的差异造成 P05 并不结合昆虫的 R10。植原体 P05 作用机理的研究为精细调控作物生长、靶向蛋白降解、防治虫媒病害提供了全新的思路。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "达尔文认为所有生物来源于共同的祖先，其不同的适应性特征是自然选择的结果，有大量的证据从长时间尺度（几十万年到几百万年）确认了该理论的正确性。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "人类视网膜上有分辨红、绿色的视锥细胞，若编码红、绿色觉（感光色素）的基因表达异常则会出现色弱或色盲。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "《中国居民膳食指南》对糖、脂的摄入提出“控量”的建议，下列叙述不合理的是（ ）",
+   "choices": [
+    "A. 糖类是人体的主要能源物质",
+    "B. 人体很难消化纤维素所以要避免摄入",
+    "C. 脂质激素调节人体生理活动",
+    "D. 适量摄入糖、脂同时合理运动利于健康"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "投弹手甲虫有精妙的防身系统（如图），其腹部储存室中储备过氧化氢（ $\\mathrm { ( H } _ { 2 } \\mathrm { O } _ { 2 } )$ ）和氢醌（HQ）。当有捕食者靠近时，储存室收缩，储存室和燃烧室间的隔膜打开， $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 和HQ 流至燃烧室，被过氧化氢酶和过氧化物酶催化，反应如下：\n\n过氧化氢酶\n2H2O2 →2H₂O+O2过氧化物酶\nHQ+H2O2 →对苯+H₂O\n\n在极短时间内导致爆炸，同时喷射出灼热难闻的对苯醌，攻击并吓退捕食者。叙述错误的是（ ）\n\n![](images/b035e2b01cbd31d939581cee13497b42dfb768a816057c526f1241af9ba42933.jpg)",
+   "choices": [
+    "A. 内质网和高尔基体与两种酶的加工、运输有关",
+    "B. 投弹手甲虫迅速喷射灼热气体依赖酶的高效性",
+    "C. 燃烧室爆炸与热及 $\\mathrm { O } _ { 2 }$ 大量产生导致气压增大有关",
+    "D. 甲虫精妙的防身系统使自然界中不可能有其天敌"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图是细胞生命活动及相互关系示意图，下列叙述错误的是（ ）\n\n![](images/1bd77a77c85e3abd9e70be0c8b5adea9d1c239987566b40e58ec640a7f0ab1cd.jpg)",
+   "choices": [
+    "A. 细胞增殖与基因的表达有关",
+    "B. 细胞分化涉及细胞信号转导过程",
+    "C. 细胞凋亡是所有细胞最终的命运",
+    "D. 细胞增殖、分化、衰老、凋亡是生物体发育的基础"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "遗传学家用香豌豆所做的部分杂交实验及结果如下表，判断正确的是（ ）\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>杂交亲本组合</td><td rowspan=1 colspan=1>F1表型</td><td rowspan=1 colspan=1>$F2表型及数量</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>白花品种甲×红花</td><td rowspan=1 colspan=1>全为红花</td><td rowspan=1 colspan=1>红花182、白花59</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>白花品种甲×白花品种乙</td><td rowspan=1 colspan=1>全为红花</td><td rowspan=1 colspan=1>红花1832、白花1413</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>紫花、长花粉粒×红花、圆花粉粒</td><td rowspan=1 colspan=1>均为紫长</td><td rowspan=1 colspan=1>紫长4831、紫圆390、红长393、红圆1338</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>紫花、圆花粉粒×红花、长花粉粒</td><td rowspan=1 colspan=1>均为紫长</td><td rowspan=1 colspan=1>紫长226、紫圆95、红长97、红圆1</td></tr></table>",
+   "choices": [
+    "A. 红花、白花性状由一对等位基因控制",
+    "B. 第 2 组 $\\mathrm { F } _ { 2 }$ 代白花的基因型只有 $1$ 种",
+    "C. 第 3 组和第 4 组 $\\mathrm { F } _ { 1 }$ 的基因型相同",
+    "D. 第 3、4 组两对性状遗传遵循自由组合定律"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "基因 E 编码玉米花青素合成途径的关键蛋白，其等位基因 $\\mathrm { E }$ '通过某种机制加速 $\\mathrm { E }$ 基因的 mRNA 降解，导致花青素产量减少。对下列实验结果的分析，正确的是（ ）\n\n![](images/285f0e6dcb4dda9299b73b473e0b795005fe9de10b14e6a15698ae1a28cdf476.jpg)",
+   "choices": [
+    "A. E'基因对 E 基因为隐性",
+    "B. $\\mathrm { F } _ { 1 }$ 个体的基因型为 E'E'",
+    "C. E'基因影响 E 基因的转录",
+    "D. E'对 E 的影响可传递给子代"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "甲、乙是某生物（ $2 \\mathrm { n } { = } 2$ ）细胞分裂过程中染色体分离示意图。下列叙述正确的是（ ）\n\n![](images/be8a6d0603ff67ac1c21ecdbb192b67f586fe6b08eae6e119e102d4274c2cace.jpg)",
+   "choices": [
+    "A. 甲示减数分裂Ⅰ后期同源染色体分离",
+    "B. 甲图母源与父源染色体上有等位基因",
+    "C. 乙会发生非同源染色体的自由组合",
+    "D. 该生物有性生殖过程中不能发生基因重组"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将纤细单冠菊（ $2 \\mathrm { n } { = } 4$ ）根尖细胞放在含 $^ 3 \\mathrm { H }$ -胸腺嘧啶和秋水仙素的培养液中连续培养，取生长到第2 代（DNA 复制 1 次为 1 代）的中期细胞，观察到每个细胞中有 8 条染色体，每条染色体含 2 个单体。下列叙述错误的是（ ）",
+   "choices": [
+    "A. 纤细单冠菊染色体数目少适合用于观察有丝分裂",
+    "B. 间期细胞利用胸腺嘧啶为原料进行 DNA 复制",
+    "C. 中期细胞有 8 条染色体是秋水仙素作用的结果",
+    "D. 每个第 2 代中期细胞中有 8 条单体含 $^ 3 \\mathrm { H }$ 标记"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "野生猴面花有粉色（粉龙头）和红色（红龙头）两种。它们起源于同一祖先种，分布区域有重叠，粉龙头由黄蜂授粉，红龙头由蜂鸟授粉。利用基因工程技术改变两种猴面花的花色，统计传粉者访花率，数据如下表。叙述错误的是（ ）\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>黄蜂访花率</td><td rowspan=1 colspan=1>蜂鸟访花率</td></tr><tr><td rowspan=1 colspan=1>野生粉龙头 (开粉花)</td><td rowspan=1 colspan=1>15.40</td><td rowspan=1 colspan=1>0.02</td></tr><tr><td rowspan=1 colspan=1>变异粉龙头 (开红花)</td><td rowspan=1 colspan=1>2.63</td><td rowspan=1 colspan=1>1.44</td></tr><tr><td rowspan=1 colspan=1>野生红龙头 (开红花)</td><td rowspan=1 colspan=1>0.15</td><td rowspan=1 colspan=1>189</td></tr><tr><td rowspan=1 colspan=1>变异红龙头 (开粉花)</td><td rowspan=1 colspan=1>10.90</td><td rowspan=1 colspan=1>168</td></tr></table>\n\n注：访花率是指单位时间每朵花传粉者的到访次数",
+   "choices": [
+    "A. 源于同一祖先的两种猴面花种群基因库相同",
+    "B. 黄蜂与蜂鸟的访花采蜜行为存在生态位分化",
+    "C. 花色不是传递给传粉者访花的唯一信息",
+    "D. 野生粉龙头和红龙头可能存在生殖隔离"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一氧化氮（NO）可参与神经调节（如图）。突触前膜释放的谷氨酸（Glu）与后膜上的受体结合，促进$\\mathrm { N a ^ { + } }$ 和 $\\boldsymbol { \\mathrm { C a } ^ { 2 + } }$ 内流。突触后神经元 $\\boldsymbol { \\mathrm { C a } ^ { 2 + } }$ 浓度升高会促进 NO 合成，NO 进入突触前神经元引起 Glu 持续释放。\n\n下列叙述错误的是（ ）\n\n![](images/9f1ec168f5294c44ae0f3b9cf31ee640d69dade3d2238ed6494168f585d58c13.jpg)",
+   "choices": [
+    "A. 兴奋在神经元之间通过突触传递",
+    "B. $\\mathrm { C a } ^ { 2 + }$ 浓度升高可激活NOS 的活性",
+    "C. NO 和 Glu 以相同的方式运出细胞",
+    "D. Glu 持续释放是正反馈调节的结果"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "冬奥会赛场的环境温度通常在- $. 5 \\sim 8 ^ { \\circ } \\mathrm { C }$ 之间，尽管越野滑雪等项目比赛时间长达 2h，但运动员仍能维持正常体温。相关叙述错误的是（ ）",
+   "choices": [
+    "A. 冷觉感受器接受低温刺激产生动作电位",
+    "B. 下丘脑是体温调节中枢和冷觉感觉中枢",
+    "C. 甲状腺、肾上腺等内分泌腺参与体温调节",
+    "D. 冷空气流经运动员体表会使散热量增加"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细胞分裂素（CTK）可被氧化酶降解，其信号强度与根的生长关系如图所示。将拟南芥CTK 的3 个受体基因全部敲除获得“CTK 不敏感”植株，其根的生长被严重抑制。只敲除某个CTK 受体基因的“CTK部分不敏感”植株根的生长却明显增强。下列分析错误的是（ ）\n\n![](images/660559c2b51b9b4d0ec8cac14aac3c13d3d193736074bbb3c72bac37872319fd.jpg)",
+   "choices": [
+    "A. 该实验可选野生型拟南芥根的生长做对照",
+    "B. 不敏感植株因为 CTK 浓度过高而抑制根生长",
+    "C. CTK 信号强度与其浓度、受体含量有关",
+    "D. 野生型拟南芥的 CTK 浓度可能高于最适浓度"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "我国古诗文中常闪现出前人的生态学智慧，下列诗词与体现的生态学原理不匹配的是（ ）",
+   "choices": [
+    "A. “野火烧不尽，春风吹又生”只体现了生态系统的抵抗力稳定性",
+    "B. “落红不是无情物，化作春泥更护花”体现生态系统的物质循环",
+    "C. “不知细叶谁裁出，二月春风似剪刀”体现生态系统的信息传递",
+    "D. “种豆南山下，草盛豆苗稀”体现生物群落中的种间竞争关系"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "为筛选高效抑制苹果树腐烂病菌生长的芽孢杆菌，取直径为3mm 的果树腐烂病菌菌落转移至A 处，B处接种芽孢杆菌（图1）。培养若干天，实验组与对照组的结果如图2 所示。下列抑菌率的计算公式正确的是（ ）\n\n![](images/3335c6aae451becee54a43f3d53ca11eb6eee01e11b0784c417087bf0b153d49.jpg)\n图1\n\n![](images/4ce0006ab7f2365907b2be3a8ac7728ee051222bb1a09e480370965186890a10.jpg)\n图2",
+   "choices": [
+    "D-d00%\\$ D -d00%\\$ A. D",
+    "B. D- d- 3 D- d- 3 ×100% ×100%",
+    "C. D",
+    "D. D- 3"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科学家尝试将经过基因修饰的猪心脏移植到人体，下列叙述错误的是（ ）",
+   "choices": [
+    "A. 器官移植中的免疫排斥主要由细胞免疫引起",
+    "B. 供体猪需敲除其参与免疫识别的相关基因",
+    "C. 猪心移植可能缓解器官移植中供体短缺问题",
+    "D. 由于种间差异无需担心供体携带的病毒基因"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于高中生物学实验或调查的叙述，正确的是（ ）",
+   "choices": [
+    "A. 外植体的消毒和接种均需在无菌环境中操作",
+    "B. 利用离心法在滤纸条上分离出四种光合色素",
+    "C. 通过调节冷光源的距离研究温度对光合速率的影响",
+    "D. 给眼科门诊病人随机发放问卷调查青少年近视的发病率"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "大肠杆菌以培养基中的葡萄糖为 ，通过图 $1$ 所示细胞呼吸的第一阶段将其分解为[A]_ （填 A 的名称），进而发酵产生乳酸，同时还有乙酸、琥珀酸等副产物。\n\n![](images/96665c899600e94172fd2e8425d6728745f842a09d692d85ce753b45fbe1896d.jpg)\n图1",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 碳源 $\\textcircled{2}$ . 丙酮酸",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究人员从野生型大肠杆菌中筛选到菌株甲，利用重组片段和特定技术敲除甲拟核上的 F 酶基因，进一步获得菌株乙，过程如图 2 所示（图中只显示与基因敲除有关的片段）。\n\n![](images/77fb2b2a7811244fc3349e11e801e15d35c91b1bfa49caec80cad5ff0215559f.jpg)\n图2\n\n重组片段上庆大霉素抗性基因（ $\\mathrm { ^ { \\prime } G m ^ { \\mathrm { r } } }$ ）的作用是 。实际发酵使用的菌株乙要将引入的 $\\mathrm { G m ^ { r } }$ 去除，试分析原因",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 作为标记基因，用于筛选出 F 基因敲除突变菌株 $\\textcircled{2}$ . 菌株的 $\\mathrm { G m ^ { r } }$ 基因表达需要消耗物质和能量，造成浪费（发酵产品中含有抗生素会引发安全性问题）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "用相同方法获得 F 酶、T 酶双基因敲除菌株丙。将等量乙、丙分别接种于 7L 的发酵罐中，当菌体浓度在 $6 0 0 \\mathrm { n m }$ 的吸光度达到 30 时，调整发酵条件，使体系从好氧生长阶段进入厌氧发酵阶段。\n\n$\\textcircled{1}$ 两阶段发酵过程需调整发酵罐的 （填选项前字母）。\n\nA．通气量 B．搅拌叶轮的转速 C．pH D．温度$\\textcircled{2}$ 当发酵罐葡萄糖耗尽时结束发酵，乙、丙菌株两阶段发酵过程各产物的变化如图3 所示。实践生产中进入厌氧发酵阶段后，随时监测并及时添加营养物质保证连续发酵。综合图3 结果和生产实践，你认为哪种菌株更适合做生产菌种并阐述理由。\n\n![](images/606a49c24b824cdffa32dec2887ae3f27e5219b376c45a1ed21cf6b0d5067f43.jpg)\n图3",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . ABCD $\\textcircled{2}$ . 菌株丙。厌氧发酵阶段生产乳酸的速率快，琥珀酸和乙酸的产量低。",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "如图 1 所示，HIV 侵染 Th 时，包膜蛋白 gp120 与 Th 细胞膜表面的 _结合，使 gp41 的 N端嵌入细胞膜，依赖膜的 _性使病毒包膜与细胞膜融合，HIV 进入细胞内部。\n\n![](images/0b1700635e61e7f4997ac382c121a34091426e6ea61c967f4200606ec590ccb7.jpg)\n图1",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . (1) CD4 和 CCR5 (特异性受体) $\\textcircled{2}$ . 流动",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "我国科研人员设计出能与 gp41 结合的脂肽药物 LP-98，以多只感染 SHIV（HIV 和猴免疫缺陷病毒 SIV 嵌合形成）的恒河猴为实验对象，测定在两轮定期注射适量 LP-98 后血浆中病毒的相对含量，结果如$\\textcircled{1}$ 感染 SHIV 后，恒河猴能通过 _免疫反应使血浆中病毒含量降低，但难以彻底清除 SHIV。\n\n![](images/a5649da584957eb84edf50231ab847ea542774610ef1898639bc06cd17dda076.jpg)\n图 2 所示。\n图2\n\n$\\textcircled{2}$ 结果显示，注射 LP-98 期间，猴血浆中病毒含量均 _。停止注射后，部分猴血浆病毒含量仍处于较低水平未反弹，达到了治疗后控制效应（简称 PTC）。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 特异性(体液免疫和细胞免疫) $\\textcircled{2}$ .  下降",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "在此基础上，将另 20 只恒河猴平分为四组，甲、乙、丙组分别在感染 SHIV 前 2 小时、前 $1$ 周和前 2周注射 LP-98，丁组注射缓冲液。检测结果如图 3 所示。请从甲、乙、丙中任选一组解释各指标变化的原因 （用文字或流程图均可）。\n\n![](images/84e99f515f0ef79dfbd7817487053c4dfad9abda8509d0f58d7d4376e3896c2a.jpg)\n图3",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "综合分析上述所有实验结果，说法正确的有",
+   "choices": [
+    "A. LP-98 对 SHIV 感染有一定的治疗效果",
+    "B. 对 PTC 的深入研究有助于药物的合理使用",
+    "C. HIV 感染者使用 LP-98 后不需要终身服药",
+    "D. LP-98 可用于感染 HIV 高风险群体的紧急保护"
+   ],
+   "passage": "p2",
+   "answer": "ABD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "针灸或电针刺激足三里（ST36）穴位，可引起肾上腺分泌去甲肾上腺素（NA）、肾上腺素（A）和多巴胺（DA）增加，该应答反应属于 _反射。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "非条件",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "细菌内毒素（LPS）可与免疫细胞表面 TLR4 结合，介导免疫细胞分泌炎症因子 TNF，引发小鼠全身炎症反应。为了揭示针灸疗法缓解炎症反应的生理机制，研究人员构建P 受体感觉神经元缺失的模型小鼠P'。分别给正常小鼠和 P'小鼠注射 LPS，之后用 0.5mA 电针刺激小鼠 ST36，检测 TNF 含量。据如图结果可知，电针刺激小鼠 ST36，可缓解 LPS 引发的炎症反应，该作用效果依赖于具有 $\\mathrm { P }$ 受体的感觉神经元，做出判断的依据是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "正常鼠 0.5mA 电针刺激组 TNF 含量低于未受刺激组，模型鼠 $\\mathrm { P ^ { \\prime } 0 . 5 m A }$ 电针刺激组和未受刺激组 TNF 含量基本相当",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "膈下迷走神经作为传出神经参与P 受体感觉神经元介导的缓解炎症反应。科研人员构建了光敏蛋白高表达于 P 受体感觉神经元的小鼠 PC（光敏蛋白接受光刺激后 $\\boldsymbol { \\mathrm { C a } ^ { 2 + } }$ 内流引起神经元兴奋）。为进一步证实抗炎症反应依赖 P 受体感觉神经元且与迷走神经有关，请从 a\\~i 中选择合适字母填入下表 $\\textcircled{1} \\sim \\textcircled{4}$ 中并预期实验结果。膈下迷走神经作为传出神经参与 $\\mathrm { P }$ 受体感觉神经元介导的缓解炎症反应。科研人员构建了光敏蛋白高表达于 P 受体感觉神经元的小鼠 PC（光敏蛋白接受光刺激后 $\\mathrm { C a } ^ { 2 + }$ 内流引起神经元兴奋）。为进一步证实抗炎症反应依赖 P 受体感觉神经元且与迷走神经有关，请从 a\\~i 中选择合适字母填入下表 $\\textcircled{1} \\sim \\textcircled{4}$ 中并预期实验结果。\n\n<table><tr><td colspan=\"1\" rowspan=\"1\">组</td><td colspan=\"1\" rowspan=\"1\">实验材</td><td colspan=\"1\" rowspan=\"1\">处</td><td colspan=\"1\" rowspan=\"1\">检测迷走神经动作电位</td><td colspan=\"1\" rowspan=\"1\">处理2</td><td colspan=\"1\" rowspan=\"1\">处理3</td><td colspan=\"1\" rowspan=\"1\">检</td></tr><tr><td colspan=\"1\" rowspan=\"1\">别</td><td colspan=\"1\" rowspan=\"1\">料</td><td colspan=\"1\" rowspan=\"1\">理1</td><td colspan=\"1\" rowspan=\"1\">频率</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\">测</td></tr><tr><td colspan=\"1\" rowspan=\"2\">甲组</td><td colspan=\"1\" rowspan=\"2\">正常小鼠</td><td colspan=\"1\" rowspan=\"2\">①</td><td colspan=\"1\" rowspan=\"2\">极低</td><td colspan=\"1\" rowspan=\"1\">甲1：②</td><td colspan=\"1\" rowspan=\"1\">注射LPS后，再进行同②的处理</td><td colspan=\"1\" rowspan=\"4\">TNF含量</td></tr><tr><td colspan=\"1\" rowspan=\"1\">甲2：假手术</td><td colspan=\"1\" rowspan=\"1\">注③射，其他处理同上</td></tr><tr><td colspan=\"1\" rowspan=\"2\">乙组</td><td colspan=\"1\" rowspan=\"2\">④</td><td colspan=\"1\" rowspan=\"2\">同上</td><td colspan=\"1\" rowspan=\"2\">高</td><td colspan=\"1\" rowspan=\"1\">乙1:同甲1组</td><td colspan=\"1\" rowspan=\"1\">同甲1组</td></tr><tr><td colspan=\"1\" rowspan=\"1\">乙2:同甲2组</td><td colspan=\"1\" rowspan=\"1\">同甲2组</td></tr></table>\n\na．正常小鼠 b．P' c．PC d．电刺激 ST36 e．光照刺激 ST36\n\nf．切断迷走神经 g．破坏神经中枢 h．LPS i．生理盐水实验结果：",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{2}$ . f $\\textcircled{3}$ . h $\\textcircled{4}$ . c\n\n$\\textcircled{5}$ . 预期结果：乙 2 组 TNF 含量低，甲 1、乙 $1$ 与甲 2 无显著差异，均高于乙 2 组",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "其他研究表明，NA、A、DA 在免疫细胞表面有两种类型的受体，α2-AR 介导促进炎症反应，β2-AR介导抑制炎症反应。请根据上述实验结果，在图中补全针灸缓解炎症反应的调节过程\n\n![](images/2dccc32bbe685e6ec956eb0d47df3f3389629f02a7232454e2a5c1b59e5790fd.jpg)",
+   "choices": [],
+   "passage": "p3",
+   "answer": "![](images/be0a1c4ffd3cf3fcb68a2ecee6a48b5fd6d1c335d8a5eeae59141ee26a7b30cd.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "植原体细胞生存与增殖必需的结构或物质包括 （填选项前字母），其与“僵尸植物”的种间关系为\n\nA．细胞壁 B．细胞膜 C．细胞核 D．核糖体 E．核酸\n\n# F．酶",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ . BDEF $\\textcircled{2}$ . 寄生",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "阐释植原体通过“操纵”植物细胞内蛋白酶体如何实现利己不利宿主的机制。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ P05 识别并结合 SPL 和 GATA，直接介导代谢所需正常蛋白在蛋白酶体的降解，导致花变叶、分枝的形成，植物不能繁殖，同时为植原体提供更多营养； $\\textcircled{2}$ 植物衰老延迟，增加昆虫取食的次数，有利于植原体通过昆虫传播； $\\textcircled{3}$ P05 “劫持”蛋白酶体上的 R10，使得被泛素标记的、本该降解的蛋白依然存在，影响植物正常生长发育。",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "下列哪些实验可为“僵尸植物”产生机制提供证据 -0",
+   "choices": [
+    "A. 将 P05 基因导入拟南芥，观察植株的形态变化",
+    "B. 用蛋白酶体抑制剂处理被植原体侵染的拟南芥，检测 SPL 和 GATA 的含量",
+    "C. 敲除拟南芥的 $\\mathtt { R 1 0 }$ 基因，用植原体侵染，检测 SPL 和 GATA 的含量",
+    "D. 用 P05 基因敲除的植原体侵染拟南芥，观察植株表型变化"
+   ],
+   "passage": "p4",
+   "answer": "ABCD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "综合本文信息，利用现代生物技术设计预防枣疯病发生的基本操作程序。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "定点突变或基因编辑植物R10 基因，使其编码的两个氨基酸序列突变成动物 R10.上对应编码的氨基酸序列( 获取动物的R10 基因) 构建含突变R10 基因的表达载体 导入枣树细胞，进行组织培养→检测和鉴定再生枣树中的突变RI0 基因(植原体侵染并观察枣树表型变化)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "从长时间尺度为生物进化提供的最直接的证据是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "化石",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "有些生物体在受到环境压力胁迫时，会产生适应性性状并遗传给后代，使后代不经历环境胁迫即可获得这些性状。中国科学家以线虫为研究对象，进行相关机制的研究。\n\n$\\textcircled{1}$ 对线虫神经系统施加胁迫信号，线虫多种组织细胞线粒体出现应激反应（ ${ \\bf { R } } ^ { \\mathrm { { m t } } ) }$ ）。科研人员将 $\\mathbb { R } ^ { \\mathrm { m t } }$ 个体连续自交，在未施加环境胁迫信号时检测子代是否出现 $\\mathbf { R } ^ { \\mathrm { m t } }$ 。该实验的目的是\n\n$\\textcircled{2}$ 线虫的性别类型有雌雄同体（，可自体交配产生子代）和雄性（♂），gfp 为绿色荧光蛋白基因。出现Rmt的细胞中 $\\mathrm { h }$ 基因高表达，科研人员构建用 h-gfp 融合基因标记的 Rmt线虫（T），将 T 和野生型线虫（N）进行如下图的正反交实验，正反交的父本均用咽部特异性表达的 m-gfp 融合基因标记。实验结果说明 $\\mathbf { R } ^ { \\mathrm { m t } }$ 的遗传特点是 。用 m-gfp 融合基因标记父本的目的是用于筛选 -0\n\n![](images/3aec12ce40e69ef59269a72eff7c54167ab5906ea0107052279670a40b6f6087.jpg)\n\n$\\textcircled{3}$ 检测发现，对线虫神经系统施加胁迫信号，Rmt 个体神经细胞线粒体 DNA（mtDNA）拷贝数明显增加，但细胞核 DNA（nDNA）拷贝数未改变，导致线粒体中的 mtDNA 编码蛋白与 nDNA 编码蛋白比例失衡，继而引发 Rmt并遗传给子代。请将下列科研人员推测的 Rmt遗传机制补充完整 -0\n\n胁迫 Rmt个体神经细胞 子代组织细胞 子代组织细胞信号 mtDNA拷贝数增加 mtDNA拷贝数增加 出现Rmt",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ . 研究 $\\mathbf { R } ^ { \\mathrm { m t } }$ 是由遗传物质改变引起的还是由环境条件改变引起的（Rmt是否可遗传） $\\textcircled{2}$ . 由母亲遗传给子代（母系遗传） $\\textcircled{3}$ . 杂交子代 $\\textcircled{4}$ . 卵细胞 mtDNA 拷贝数增加（使 mtDNA 拷贝数增加的信号增加）并传递给子代",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "检测线虫的耐热、抗菌、抗百草枯毒素的能力，发现 Rmt线虫抗逆能力比野生型强，寿命更长，但发育迟缓、生殖力下降。试从适应与进化角度阐述 $\\mathbb { R } ^ { \\mathrm { m t } }$ 遗传的意义。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "无环境压力选择时，Rmt线虫因发育迟缓、生殖力下降在群体中的比例将很快下降避并逐渐消失；当遇到类似祖辈经历的压力胁迫时，展现出的抗逆能力增强，寿命更长有竞争优势，种群得以延续。",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "编码红、绿感光色素的基因位于X 染色体上，其遗传和性别相关联的现象称为 _。图 1是一个红绿色盲家族系谱图，Ⅲ-2 和Ⅲ-3 是一对同卵双胞胎。判断该家系的遗传是否符合典型的伴 X 染色体隐性遗传病的特点并写出判断依据",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ . 伴性遗传 $\\textcircled{2}$ . 不符合，Ⅲ-2 色盲，IV-1、 IV-3 正常",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "研究发现，红、绿色觉基因起源于同一祖先色觉基因，二者编码的蛋白有 $9 6 \\%$ 的氨基酸序列相同。\n\n![](images/4fdbd2f3f45f30a6602390478583fe0899abbd464aa8a4a198396da046c0985e.jpg)\n图1\n图2\n\n正常情况下，X 染色体上有一个红色觉基因和一个或多个绿色觉基因，只有完整的红色觉基因和距离红色觉基因最近的绿色觉基因才能在视网膜中表达，因二者高度同源，可发生片段交换形成嵌合基因，影响色觉，机理如图2 所示。\n\n$\\textcircled{1}$ 检测发现Ⅱ-1 的色觉基因组成为 ，其父母均为色觉正常的纯合子，请推测Ⅱ-1 患病的原因 o\n\n$\\textcircled{2}$ Ⅲ-2 的色觉基因组成为 ，据图判断其色觉（辨别红、绿颜色）的具体表现为_",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ . I-2 减数分裂时X 染色体上的红、绿色觉基因发生片段交换重组形成嵌合基因并传递给Ⅱ-1，嵌合基因不能正常表达，影响色觉 $\\textcircled{2}$ . 红色觉正常，绿色盲或绿色弱",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "检测发现Ⅲ-2 和Ⅲ-3 的色觉基因及相关基因（DXS）序列并无差异。扩增二人 X 染色体上的 DXS，用限制酶 PstⅠ 处理结果相同（图 $3$ 中 $\\mathrm { P }$ 组所示），用限制酶 HapⅡ 和 PstⅠ 混合处理（ $_ \\mathrm { H }$ 组）结果有差异（图 3）。已知 HapⅡ 对甲基化的 DNA 无效，推测Ⅲ-2 和Ⅲ-3 这对双胞胎色觉表现差异的原因-0\n\n![](images/32558fe542519038491296eb7f586bfe01c37fa7c5bd947200f19b502a4de2a8.jpg)\n图3",
+   "choices": [],
+   "passage": "p6",
+   "answer": "Ⅲ-2 来自父方的 DXS 甲基化，Ⅲ-3 来自母方的 DXS 甲基化，甲基化的 DXS 使同一条染色体上的色觉基因表达（Ⅲ-2 表达来自父方的色觉基因，Ⅲ-3 表达来自母方的色觉基因），因此Ⅲ-2 患红绿色盲而Ⅲ-3 色觉正常",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "请根据该色盲家系所揭示的研究结果，阐释你对“基因控制生物性状”的理解。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "基因结构的改变、基因的修饰、相关基因的调控均影响基因编码的蛋白质，进而影响生物的性状",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}
