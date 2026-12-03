@@ -3,16 +3,20 @@
  "retagger": "claude-sonnet-5-5",
  "n": 30,
  "agree": 30,
- "mean_jaccard": 0.639,
+ "mean_jaccard": 0.611,
  "first_equal": 26,
  "rows": [
   {
-   "id": "biology.hd-ym.2022.q17.1",
+   "id": "biology.hd-ym.2021.q16.4",
    "tagger": [
-    "biology.K.4.3.1"
+    "biology.K.5.3.5",
+    "biology.K.5.1.2",
+    "biology.K.5.4.1"
    ],
    "retagger": [
-    "biology.K.4.3.1"
+    "biology.K.5.3.5",
+    "biology.K.5.1.2",
+    "biology.K.5.4.1"
    ],
    "jaccard": 1.0,
    "first_equal": true,
@@ -34,30 +38,30 @@
    "agree": true
   },
   {
-   "id": "biology.hd-ym.2025.q16.3",
+   "id": "biology.hd-ym.2024.q16.3",
    "tagger": [
-    "biology.K.4.2.2",
-    "biology.K.2.4.2"
+    "biology.K.4.2.1",
+    "biology.K.4.3.4"
    ],
    "retagger": [
-    "biology.K.4.2.2",
+    "biology.K.4.3.4",
     "biology.K.4.2.1",
-    "biology.K.2.4.5"
+    "biology.K.1.5.8"
    ],
-   "jaccard": 0.25,
-   "first_equal": true,
+   "jaccard": 0.667,
+   "first_equal": false,
    "agree": true
   },
   {
-   "id": "biology.xc-em.2018.q31.1",
+   "id": "biology.xc-em.2016.q4",
    "tagger": [
-    "biology.K.1.2.3",
-    "biology.K.1.5.4"
+    "biology.K.4.2.5",
+    "biology.K.4.2.1"
    ],
    "retagger": [
-    "biology.K.1.2.3",
-    "biology.K.1.1.5",
-    "biology.K.1.5.4"
+    "biology.K.4.2.5",
+    "biology.K.4.2.1",
+    "biology.K.4.1.2"
    ],
    "jaccard": 0.667,
    "first_equal": true,
@@ -84,24 +88,23 @@
    ],
    "retagger": [
     "biology.K.2.4.2",
-    "biology.K.2.1.7",
-    "biology.K.1.5.9"
+    "biology.K.2.4.3",
+    "biology.K.3.5.4"
    ],
-   "jaccard": 0.25,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb1.u2.3.1",
+   "id": "biology.tb-pep-xb1.u1.2.8",
    "tagger": [
-    "biology.K.3.2.2"
+    "biology.K.3.1.3"
    ],
    "retagger": [
-    "biology.K.3.2.2",
-    "biology.K.3.2.4",
-    "biology.K.3.2.5"
+    "biology.K.3.1.3",
+    "biology.K.3.1.2"
    ],
-   "jaccard": 0.333,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -119,29 +122,30 @@
    "agree": true
   },
   {
-   "id": "biology.hd-ym-2023-var6-10.q17",
+   "id": "biology.hd-ym-2023-var16-18.u19.3",
    "tagger": [
-    "biology.K.3.2.4",
-    "biology.K.3.2.6"
+    "biology.K.3.4.2",
+    "biology.K.3.4.3"
    ],
    "retagger": [
-    "biology.K.3.2.4",
-    "biology.K.3.2.6",
-    "biology.K.3.2.1"
+    "biology.K.3.4.2",
+    "biology.K.3.4.3",
+    "biology.K.3.4.1"
    ],
    "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb2.u2.3.1",
+   "id": "biology.tb-pep-xb1.u5.4.temperature.3",
    "tagger": [
-    "biology.K.4.2.5"
+    "biology.K.3.5.4"
    ],
    "retagger": [
-    "biology.K.4.2.5"
+    "biology.K.3.5.4",
+    "biology.K.3.5.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -160,14 +164,15 @@
    "agree": true
   },
   {
-   "id": "biology.tb-pep-bx2.u6.2.10",
+   "id": "biology.tb-pep-bx2.u5.3.7",
    "tagger": [
-    "biology.K.2.4.2"
+    "biology.K.2.3.6"
    ],
    "retagger": [
-    "biology.K.2.4.2"
+    "biology.K.2.3.6",
+    "biology.K.2.3.1"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -179,12 +184,12 @@
     "biology.K.5.3.2"
    ],
    "retagger": [
-    "biology.K.2.1.7",
     "biology.K.2.2.1",
-    "biology.K.2.3.5"
+    "biology.K.2.1.7",
+    "biology.K.2.1.5"
    ],
    "jaccard": 0.5,
-   "first_equal": true,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -219,32 +224,27 @@
    "agree": true
   },
   {
-   "id": "biology.tb-pep-bx1.u5.1.3-137",
+   "id": "biology.tb-pep-bx1.u4.1.1-97",
    "tagger": [
-    "biology.K.1.1.8",
-    "biology.K.1.5.1"
+    "biology.K.1.4.1"
    ],
    "retagger": [
-    "biology.K.1.5.1",
-    "biology.K.1.1.8",
-    "biology.K.1.1.6"
+    "biology.K.1.4.5",
+    "biology.K.1.4.1"
    ],
-   "jaccard": 0.667,
+   "jaccard": 0.5,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-bx1.u3.3.1",
+   "id": "biology.tb-pep-bx1.u2.4.3",
    "tagger": [
-    "biology.K.1.2.5",
-    "biology.K.2.1.7"
+    "biology.K.1.1.6"
    ],
    "retagger": [
-    "biology.K.1.2.5",
-    "biology.K.5.2.5",
-    "biology.K.2.1.7"
+    "biology.K.1.1.6"
    ],
-   "jaccard": 0.667,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
@@ -289,29 +289,29 @@
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb1.u3.review.2-123",
+   "id": "biology.tb-pep-xb1.u2.5.2",
    "tagger": [
-    "biology.K.3.3.2"
+    "biology.K.3.2.6"
    ],
    "retagger": [
-    "biology.K.3.3.2",
-    "biology.K.3.1.2"
+    "biology.K.3.2.6"
    ],
-   "jaccard": 0.5,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-bx1.u4.1.3-99",
+   "id": "biology.tb-pep-bx1.u3.1.2-59",
    "tagger": [
-    "biology.K.1.3.3"
+    "biology.K.1.2.2",
+    "biology.K.1.4.2"
    ],
    "retagger": [
-    "biology.K.1.3.3",
-    "biology.K.1.2.6",
-    "biology.K.1.3.1"
+    "biology.K.1.2.2",
+    "biology.K.1.4.2",
+    "biology.K.1.4.1"
    ],
-   "jaccard": 0.333,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -332,16 +332,17 @@
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb1.u5.2.discussion.1",
+   "id": "biology.tb-pep-xb1.u4.3.2",
    "tagger": [
-    "biology.K.3.5.2",
-    "biology.K.3.5.1"
+    "biology.K.3.4.4",
+    "biology.K.3.4.2",
+    "biology.K.3.4.3"
    ],
    "retagger": [
-    "biology.K.3.5.2",
-    "biology.K.3.5.1"
+    "biology.K.3.4.4",
+    "biology.K.3.4.1"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
@@ -367,37 +368,35 @@
     "biology.K.1.1.6"
    ],
    "retagger": [
-    "biology.K.3.5.2",
     "biology.K.1.2.2",
-    "biology.K.1.1.6"
+    "biology.K.1.1.6",
+    "biology.K.2.1.7"
    ],
    "jaccard": 0.667,
-   "first_equal": false,
+   "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb3.u3.3.6",
+   "id": "biology.tb-pep-xb3.u2.3.1",
    "tagger": [
-    "biology.K.5.3.2",
-    "biology.K.5.3.5"
+    "biology.K.5.2.6"
    ],
    "retagger": [
-    "biology.K.5.3.5",
-    "biology.K.5.3.2",
-    "biology.K.1.5.1"
+    "biology.K.5.2.6",
+    "biology.K.2.2.5"
    ],
-   "jaccard": 0.667,
-   "first_equal": false,
+   "jaccard": 0.5,
+   "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb3.u3.1.9",
+   "id": "biology.tb-pep-xb3.u2.2.9",
    "tagger": [
-    "biology.K.5.3.1"
+    "biology.K.5.2.4"
    ],
    "retagger": [
-    "biology.K.5.3.1",
-    "biology.K.1.5.1"
+    "biology.K.5.2.4",
+    "biology.K.3.4.2"
    ],
    "jaccard": 0.5,
    "first_equal": true,
@@ -412,23 +411,22 @@
    "retagger": [
     "biology.K.3.5.1",
     "biology.K.3.5.4",
-    "biology.K.2.1.7"
+    "biology.K.3.5.2"
    ],
-   "jaccard": 0.667,
+   "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "biology.tb-pep-xb2.u1.2.2",
+   "id": "biology.tb-pep-xb1.u5.3.research.1",
    "tagger": [
-    "biology.K.4.1.3",
-    "biology.K.4.1.5"
+    "biology.K.3.5.3"
    ],
    "retagger": [
-    "biology.K.4.1.3",
-    "biology.K.4.1.5"
+    "biology.K.3.5.3",
+    "biology.K.3.5.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   }

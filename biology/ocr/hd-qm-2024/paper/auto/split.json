@@ -1,0 +1,602 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "土壤中存在细菌、真菌和线虫等生物，它们的关系十分复杂。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "科研人员获得一株小麦突变体，其籽粒灌浆期叶片绿色时间延长、籽粒重量大。为研究相关机理进行了系列实验。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "F 因子是一种主要由肝细胞分泌的蛋白质，在脂肪等多种组织中表达，对调节血糖有重要作用，科研人员对相关机制进行了研究。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答（1）\\~（5）题。\n\n# 水稻抗褐飞虱研究——虫高一尺稻高一丈\n\n水稻是我国重要的粮食作物。褐飞虱是专食水稻的害虫，它将针管状的口器刺入水稻，可直达韧皮部的筛管吸食汁液（图 1）。取食过程中褐飞虱分泌唾液，唾液中降解细胞壁的酶类使得口针更容易穿刺，此外，唾液中的 $\\alpha \\cdot$ -淀粉酶和麦芽糖酶可以促进淀粉水解。\n\nB 蛋白是褐飞虱唾液中的一种蛋白质，随褐飞虱取食进入水稻体内，可抑制易感水稻的基础防御反应。水稻也有相应机制来抵抗褐飞虱。抗虫水稻中存在 $_ \\mathrm { N }$ 基因，其编码免疫应答受体 $_ \\mathrm { N }$ 蛋白。N 蛋白可识别并能与B 蛋白结合形成复合体进入细胞核，从而调控下游基因的表达，引发防御反应。例如，通过调节胼胝质合成酶基因与筛管中胼胝质水解酶基因的表达，控制筛板上筛孔（图 2）边缘胼胝质的合成，从而抵御褐飞虱吸食筛管中的汁液。\n\n![](images/548a2a1d9ad57f840bda78b5b2441c83d9282edb3ec0f3283eecbbedd83df289.jpg)\n图1\n\n![](images/52315f5a260f833b8a210def9fce6329e013fad8069083fd5c0edb16751ed94d.jpg)\n图2\n\n研究发现利用转基因技术在抗虫水稻中持续高表达B 蛋白可提高转基因水稻的抗虫性，但植株矮小，产量低。自然界中，抗虫水稻可及时清除 B 蛋白以避免过度的抗虫反应。B 蛋白进入水稻细胞被 $_ \\mathrm { N }$ 蛋白识别后，除激活抗虫信号通路之外，也激活了细胞自噬。细胞自噬是一种依赖溶酶体和液泡的蛋白质降解途径。B 蛋白可与细胞自噬受体结合，且 $_ \\mathrm { N }$ 蛋白促进二者的结合，自噬受体可与自噬体结合，最终将B 蛋白拖入液泡并将其降解。由于B 蛋白-N 蛋白-自噬受体三者互作激活细胞自噬，降解B 蛋白，水稻细胞内B 蛋白的量被严格控制在适当的水平。当褐飞虱取食终止时，水稻细胞中已无残留的 B 蛋白，故可快速恢复正常生长发育。\n\n目前水稻育种中已获得应用的抗褐飞虱基因非常少，因此发掘和利用水稻中多种不同抗性机制的基因，将它们聚合利用，是形成抗褐飞虱的长效机制。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "为提高基因编辑的精准性，减少脱靶，科研人员尝试对基因编辑系统进行改造。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "粳稻和籼稻的杂交种具有产量高的优势，但杂交种的部分花粉不育。科研人员对花粉不育的遗传机理展开研究。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在 $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ 存在的条件下，己糖激酶可催化 ATP 分子的磷酸基团转移到葡萄糖分子上，生成 6-磷酸葡萄糖。\n\n下列关于己糖激酶的叙述正确的是（ ）",
+   "choices": [
+    "A. 基本单位是葡萄糖",
+    "B. 组成元素仅含 C、H、O、P",
+    "C. 可提供化学反应所需的活化能",
+    "D. 催化活性受 $\\mathbf { M } \\mathbf { g } ^ { 2 + }$ 影响"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "哺乳动物断奶后，乳腺中的某些死亡细胞会被周围的吞噬细胞消化清除，据此推测吞噬细胞中比较发达的细胞器是（ ）",
+   "choices": [
+    "A. 中心体",
+    "B. 内质网",
+    "C. 核糖体",
+    "D. 溶酶体"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "图 $1$ 和图 2 分别为电镜下观察到的正常细胞和癌细胞的线粒体结构，据此分析癌细胞不具有的是（\n\n![](images/cec91817da7c3088620b6ea1030d1a2345e1cc0f3fb5f49a4c93688a1b2ee69e.jpg)\n图1\n\n![](images/11ef922d1b63c1650593ee894f82f5c23496695e2786aeb81f3c6ecf9d14f464.jpg)\n图2",
+   "choices": [
+    "A. 线粒体缺少凸起的嵴",
+    "C. 无氧呼吸强，产生大量乳酸"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图是甲、乙两种单基因遗传病系谱图，4 号不携带甲病致病基因，其双亲均携带一个单碱基替换导致的乙病基因，且突变位点不同。对家庭部分成员一对同源染色体上控制乙病的基因进行测序，非模板链测序结果见下表。不考虑 X、Y 染色体的同源区段，以下分析不正确的是（ ）\n\n![](images/6feff7838e327983066ade2204e955f1c7bcd98dee305b2028efafdcc52d4e1e.jpg)\n\n<table><tr><td>家庭成 员</td><td>1</td><td>2</td><td>4</td><td>5</td></tr><tr><td rowspan=\"5\">测序结 果</td><td>……G……</td><td>……G……</td><td rowspan=\"5\"></td><td>……G……</td></tr><tr><td>A…</td><td>A…</td><td>A…</td></tr><tr><td>……A.…</td><td>……G……</td><td>……G……</td></tr><tr><td>A.…</td><td>G…</td><td>A…</td></tr><tr><td>第412位第</td><td>第412位第</td><td>第412位第</td></tr><tr><td rowspan=\"2\"></td><td>420位</td><td>420位</td><td></td><td>420位</td></tr><tr><td></td><td></td><td></td><td></td></tr></table>",
+   "choices": [
+    "A. 无法判断甲病的显隐性",
+    "B. 乙病基因位于 X 染色体……G……G……",
+    "C. 4 号控制乙病的基因测序结果为 ……A……A……第412位第420位",
+    "D. 1 号和 2 号生一个不患乙病孩子的概率是 3/4"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "用拟南芥 C 株系与野生型杂交，可使受精卵发育过程中一方亲本染色体消失，子代可获得单倍体。受精后不同温度下进行实验，统计杂交子代染色体组成，结果如图。下列叙述不正确的是（ ）\n\n![](images/fb4bb7a585bd21a8c499be620d654af3fab11ac2a9062ac2e6309109540e0aed.jpg)",
+   "choices": [
+    "A. 该方法与获得单倍体的传统途径原理不同",
+    "B. 此方法获得的子代绝大部分为单倍体",
+    "C. 单倍体细胞内的染色体为非同源染色体",
+    "D. $2 5 \\mathrm { { ^ \\circ C } }$ 比 $2 2 ^ { \\circ } \\mathrm { C }$ 更利于获得单倍体"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "联会复合体是减数分裂中配对的两条同源染色体之间形成的一种蛋白复合结构。D 蛋白可促进联会复合体中蛋白质的降解，其功能可被蛋白酶体抑制剂抑制。荧光标记联会复合体的骨架蛋白，显微镜下观察野生型水稻和 $_ \\mathrm { D }$ 蛋白缺失突变体处于减数分裂同一时期的花粉母细胞，结果如图。下列叙述合理的是（）\n\n# D蛋白缺失突变体\n\n![](images/07486b7290c4d39d0072e1bcf291110c7f9fe138365cca6ab7f7f85144425623.jpg)\n野生型",
+   "choices": [
+    "A. 图中所示的细胞处于减数第一次分裂的后期",
+    "B. D 蛋白缺失突变体的染色体正常发生基因重组",
+    "C. 用蛋白酶体抑制剂处理野生型细胞可能产生类似突变体的结果",
+    "D. 图中野生型存在同源染色体，不存在姐妹染色单体"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "小鼠受到社交挫败刺激后，通过下图所示的调节过程改变睡眠时间及激素分泌，从而在一定程度上缓解焦虑。下列分析不正确的是（ ）\n\n![](images/116cb8f137c801d48fa5b14346f6a70b5ffd647e8245da694729d94be9049d21.jpg)\n\n注：(-)表示抑制； $\\left( + \\right)$ 表示促进",
+   "choices": [
+    "A. 若 LH 区神经元异常兴奋，会导致睡眠时间缩短",
+    "B. 人为抑制 VTA 区神经元活性，可能导致小鼠焦虑行为无法得到缓解",
+    "C. VTA 区神经元通过垂体分泌的促肾上腺激素使肾上腺皮质激素分泌增加",
+    "D. 应对社交挫败刺激的调节过程中，下丘脑存在效应器"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "B7 是细胞表面一种黏附分子，肿瘤细胞表面缺乏 B7 分子。科研人员将 B7 基因导入肿瘤细胞，发现细胞毒性 T 细胞对肿瘤细胞的杀伤力显著增强。下列相关叙述，正确的是（ ）",
+   "choices": [
+    "A. 机体主要通过非特异性免疫清除体内的肿瘤细胞",
+    "B. 肿瘤细胞表面缺乏 B7 分子是其逃逸免疫监视的一种途径",
+    "C. 细胞毒性 $\\mathrm { T }$ 细胞识别并裂解靶细胞的过程与 B7 分子无关",
+    "D. 过量表达移植器官的 B7 分子有利于减弱排异反应"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一氧化氮（NO）引发IAA17 蛋白的亚硝基化修饰，修饰后的IAA17 蛋白与生长素受体结合受到抑制，而不易被降解，阻碍生长素信号转导。下列叙述不正确的是（ ）",
+   "choices": [
+    "A. 生长素是植物体内产生的一种微量有机物",
+    "B. 亚硝基化修饰导致 IAA17 蛋白的氨基酸序列改变",
+    "C. NO 可能抑制植物细胞的伸长生长",
+    "D. 亚硝基化修饰可能改变了 IAA17 蛋白的空间结构"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "冰碛层是冰川融化后形成的裸地，冰碛层上的群落演替要经历上百年的时间。下表为冰碛层演替过程中优势植物的替代情况及部分阶段土壤的 $\\mathrm { p H }$ 。下列叙述不正确的是（ ）\n\n<table><tr><td rowspan=2 colspan=1>演替过程</td><td rowspan=2 colspan=1>冰川退去后的裸地</td><td rowspan=2 colspan=1>苔藓→草本植物→柳树</td><td rowspan=1 colspan=3>赤杨</td><td rowspan=1 colspan=1>云杉、铁杉</td></tr><tr><td rowspan=1 colspan=1>第9年</td><td rowspan=1 colspan=1>第18年</td><td rowspan=1 colspan=1>第35~50年</td><td rowspan=1 colspan=1>第80~100年</td></tr><tr><td rowspan=1 colspan=1>土壤的pH</td><td rowspan=1 colspan=1>7.9~8.0</td><td rowspan=1 colspan=1>7.5~7.8</td><td rowspan=1 colspan=1>7.2</td><td rowspan=1 colspan=1>6.5</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>4.8</td></tr></table>",
+   "choices": [
+    "A. 冰碛层上的群落演替属于初生演替",
+    "B. 演替过程中土壤 pH 的变化主要与草本植物有关",
+    "C. 云杉和铁杉成为优势种可能与土壤的酸化有关",
+    "D. 群落的发展变化是生物与环境间相互作用的结果"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "我国长江口水域生态系统能量流动简图如下，图中数字为能量数值，单位 $\\mathrm { t } / $ （ $( \\mathrm { k m } ^ { 2 } { \\cdot } \\mathrm { a } )$ ），据图判断以下分析正确的是（ ）\n\n![](images/c4fafa4c4fcfd23f396d4703ff363f2b4687e1364053a101bb98198339334314.jpg)",
+   "choices": [
+    "A. 此生态系统中生产者固定的总能量为 $9 1 1 . 6 \\mathrm { t } /$ （ $( \\mathrm { k m } ^ { 2 } \\cdot \\mathrm { a } ^ { \\cdot }$ ）",
+    "B. 第三营养级输出的 $6 0 . 7 7 \\mathrm { { t } }$ （ $( \\mathrm { k m } ^ { 2 } { \\cdot } \\mathrm { a } )$ ）能量中包含有第三营养级生物粪便中的能量",
+    "C. 第三营养级到第四营养级的能量传递效率约为 $9 . 6 \\%$",
+    "D. 长江口水域生态系统已达到相对稳定状态"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "嗜盐单胞菌可利用海水合成聚羟基脂肪酸酯（PHA，一种新型生物塑料），在细胞内形成由膜包裹的不溶性颗粒。科研人员从海水中分离得到一株嗜盐单胞菌，在非灭菌、高盐、高 $\\mathrm { p H }$ 的发酵液中连续发酵生产 PHA，其流程如下图所示。下列相关叙述不正确的是（ ）\n\n![](images/966191082d08ba7fbe0bf51921ddeeb8c066c143cc70455cccf6ebd1194eed7a.jpg)\n非灭菌连续开放发酵",
+   "choices": [
+    "A. 利用含 PHA 的选择培养基筛选嗜盐单胞菌",
+    "B. 高盐、高 $\\mathrm { p H }$ 的发酵液抑制了杂菌生长",
+    "C. 培养液上清循环利用，有利于节约物质和能量",
+    "D. 发酵完成后收集沉淀的菌体以得到PHA"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究人员将 PCR 扩增得到的毒物诱导型启动子 S（箭头表示转录方向）插入图中载体 P 区，构建表达载体，转入大肠杆菌，获得能够检测水中毒物的大肠杆菌。下列叙述不正确的是（ ）\n\n![](images/f1d2309f35da7aa5e0c7889c92bb701db46de3711195181de9c8712325077f50.jpg)",
+   "choices": [
+    "A. PCR 扩增启动子 S 时，图中引物 I、Ⅱ分别加入 BamHI、XhoI 识别序",
+    "B. 用 $\\mathrm { C a } ^ { 2 + }$ 处理大肠杆菌以便于转入构建好的表达载体",
+    "C. 使用添加氨苄青霉素的培养基筛选转入载体的菌株",
+    "D. 可通过转基因大肠杆菌的荧光情况判断水中是否含毒物"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "紫花苜蓿营养价值高，百脉根耐酸性强。研究者欲通过植物体细胞杂交的方法培育兼具二者优良性状的杂交种，相关分析正确的是（ ）",
+   "choices": [
+    "A. 加入胰蛋白酶酶解以制备原生质体",
+    "B. 用灭活病毒诱导法可促进细胞融合",
+    "C. 融合的细胞即为杂交细胞",
+    "D. 杂交细胞不一定具备双亲的优良性状"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列与动物细胞培养有关的叙述，不正确的是（ ）",
+   "choices": [
+    "A. 动物细胞培养的原理是细胞的全能性",
+    "B. $\\mathrm { C O } _ { 2 }$ 的作用是维持细胞培养液 $\\mathrm { p H }$ 的相对稳定",
+    "C. 动物细胞培养需要添加一定量的动物血清",
+    "D. 可以用体外培养的人体细胞培养病毒"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）细菌、真菌和线虫等生活环境中的全部生物共同构成了 _。线虫可以细菌为食，真菌可产生菌丝陷阱包裹并杀死线虫。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "生物群落",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）富含尿素的土壤中能检测出较多的菌丝陷阱，研究者推测尿素可诱导菌丝陷阱的形成。为研究尿素诱导菌丝陷阱形成的机制，研究者利用尿素及其分解产物氨分别处理野生型真菌和尿素分解酶基因功能丧失的真菌突变体，检测菌丝陷阱的数量，结果如图所示。结合上述信息，推测 _，从而诱导菌丝陷阱的产生。\n\n![](images/72aa35d60e37b4c202feff66b770cae39a01cbe9589033184462e0c1ae7d063d.jpg)",
+   "choices": [],
+   "passage": "p1",
+   "answer": "真菌利用尿素分解酶将尿素分解为氨",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）线虫产生蛔甙作为 信号以调节自身生长发育和行为。真菌可感应该信号，从而形成菌丝陷阱，由此可见，信息可以 _，进而维持生态系统的平衡与稳定。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 化学 $\\textcircled{2}$ . 调节种间关系",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）土壤中细菌的精氨酸酶（可催化尿素产生的酶）表达量与线虫取食频率成正比。综合上述信息，通过分析细菌、真菌和线虫之间的关系，解释线虫数量相对稳定的机制：",
+   "choices": [],
+   "passage": "p1",
+   "answer": "线虫对细菌的捕食增加时，细菌合成更多的尿素，被真菌分解为氨，线虫分泌蛔甙增加，诱导真菌形成更多菌丝陷阱，反馈调节线虫数量。",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.5",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（5）自然界中不乏类似于上述土壤微生物与线虫间的关系。下列事例与上述机制最相似的是 -0",
+   "choices": [
+    "a．食草昆虫啃食植物叶片后，植物产生挥发性物质吸引肉食性昆虫",
+    "b．白蚁在巢穴中通过排出粪便供养细菌，从而抑制寄生真菌的生存和传播",
+    "c．虫媒传粉的植物，花朵中蜜腺分泌含糖量较高的蜜露吸引昆虫来进行传粉"
+   ],
+   "passage": "p1",
+   "answer": "a",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）光合作用的光反应在叶绿体的 上进行，其上的P 蛋白等与 _形成光合复合体（PS）吸收、传递并转化光能。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 类囊体膜 $\\textcircled{2}$ . 光合色素",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）P 蛋白对PS 具有保护作用，缺失P 蛋白的PS 为[PS]。科研人员检测灌浆期野生型和突变体叶片中PS、[PS]含量，结果如图 1，结果显示 。灌浆期检测两种小麦的叶绿素含量，结果如图2。据图 1 及图 2 结果结合所学知识分析，突变体在灌浆期 ，因而叶片向籽粒运输有机物总量高，籽粒增重。\n\n![](images/8d98dfa9795ed51d9993ed4b2b8600965f2afccb224f720357855dc00372f4d6.jpg)\n图1\n\n![](images/eaae02519a21a9e5f5358a94396fa0413006370f24b162b10f2cf5dd21c13437.jpg)\n图2",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 突变体的 PS 含量高于野生型，而[PS]含量两者基本相同 $\\textcircled{2}$ . 叶绿素含量较高、PS 较多，光反应速率较高，光合速率较高",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）进一步发现突变体中编码A 蛋白的A 基因突变，产生了突变的A 蛋白。A 蛋白是叶绿体中的一种蛋白酶。\n\n$\\textcircled{1}$ 为研究 $\\mathtt { A }$ 蛋白的功能，科研人员提取野生型小麦叶片蛋白，加入图 3 所示试剂，处理不同时间后检测 P蛋白含量，结果如图 3 所示，推测在小麦体内 A 蛋白的作用是\n\n$\\textcircled{2}$ 制备图4 所示的三种与His（一种短肽，常作为蛋白检测标签）融合的蛋白，分别结合于特定介质上，加入等量的突变体小麦叶片蛋白提取液。孵育一段时间，除去未结合在介质上的蛋白，分离出介质上结合的蛋白进行电泳，使用抗原-抗体杂交检测，结果如图 4。结合图 3、图 4 结果推测，突变体中 A 蛋白突变导致功能丧失，突变的A 蛋白与P 蛋白 _，因而产生相关表型。\n\n![](images/24275943829898da16c3773522b145c8ddba95a46c7ad1d753bb67e9cf10dcb5.jpg)\n图3\n\n![](images/db76a16390e43ef7a90e1c23f26d346d308399fddfda8c20c85ea3aafb600eca.jpg)\n图4",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 催化 P 蛋白降解 $\\textcircled{2}$ . 结合但不降解 P 蛋白",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）研究发现 P 蛋白减少导致缺少保护的 PS 在吸收光能后释放活性氧，诱发细胞死亡，从而抑制小麦条锈菌生长。结合上述研究，说明 A 蛋白对小麦生存的意义",
+   "choices": [],
+   "passage": "p2",
+   "answer": "A 蛋白的存在催化 P 蛋白降解，使得 P 蛋白减少，P 蛋白减少导致缺少保护的 PS 在吸收光能后释放活性氧，诱发细胞死亡，从而抑制小麦条锈菌生长，有利于小麦的生存",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）与标准饮食相比，高脂饮食使机体摄入更多能量，引起血糖升高。肝和 可将葡萄糖转变为非糖物质，引发肥胖，导致细胞对胰岛素敏感性降低。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "脂肪组织",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员以野生型小鼠（WT）和 $\\mathrm { F }$ 因子合成基因敲除小鼠（KO）为材料，给予不同饮食，一段时间内检测 $\\mathrm { F }$ 因子及皮下脂肪含量，结果如图 1 和图 2。\n\n![](images/851a4140c212e5de746dc85e09d3b1d2397b29227df8f24578bf400fae5d0991.jpg)\n图1\n\n![](images/c78c27cbcd5cbf908234fb0802794e2392b61225b3407aa9799acdcecaa90444.jpg)\n图2\n\n$\\textcircled{1}$ 据图 1 可知，高脂饮食可\n\n$\\textcircled{2}$ 结合图 $1$ 和图 2 结果推测 F 因子",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 提高血浆中 F 因子含量 $\\textcircled{2}$ . 促进高脂饮食诱发的皮下脂肪积累",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为研究高脂饮食条件下F 因子通过皮下脂肪影响胰岛素敏感性从而调节血糖的机制，科研人员对给予高脂饮食饲喂一段时间后的不同小鼠进行了皮下脂肪移植手术，一段时间后检测相关指标，实验设计及检测结果如下表所示。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>供体小鼠</td><td rowspan=1 colspan=1>受体小鼠</td><td rowspan=1 colspan=1>葡萄糖输注速率(mg·kg-1·min-1)</td><td rowspan=1 colspan=1>皮下脂肪AKT蛋白含量</td><td rowspan=1 colspan=1>注射胰岛素后皮下脂肪pAKT含量</td></tr><tr><td rowspan=1 colspan=1>组1</td><td rowspan=1 colspan=1>WT</td><td rowspan=1 colspan=1>KO</td><td rowspan=1 colspan=1>I</td><td rowspan=1 colspan=1>+++</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1>组2</td><td rowspan=1 colspan=1>KO</td><td rowspan=1 colspan=1>KO</td><td rowspan=1 colspan=1>Ⅱ</td><td rowspan=1 colspan=1>+++</td><td rowspan=1 colspan=1>无</td></tr><tr><td rowspan=1 colspan=1>组3</td><td rowspan=1 colspan=2>WT假手术</td><td rowspan=1 colspan=1>Ⅲ</td><td rowspan=1 colspan=1>+++</td><td rowspan=1 colspan=1>++</td></tr><tr><td rowspan=1 colspan=1>组4</td><td rowspan=1 colspan=2>KO假手术</td><td rowspan=1 colspan=1>V</td><td rowspan=1 colspan=1>+++</td><td rowspan=1 colspan=1>无</td></tr></table>\n\n注：“+”越多代表含量越高；AKT 蛋白是胰岛素信号通路关键蛋白；pAKT 是磷酸化的 AKT 蛋白。\n\n$\\textcircled{1}$ 将上述受体及假手术小鼠禁食 6h 后，输注等量葡萄糖，之后同时输注等量胰岛素和不等量的葡萄糖，以维持正常血糖水平。计算一段时间内葡萄糖输注速率，以反映细胞对胰岛素的敏感性。据表中结果可知F因子增加了胰岛素敏感性，则表中 I\\~ I Ⅳ 处的数据应为 （选填“4”、“4”、“8”、“9.5”）。\n\n![](images/e764eec1cb0ba9b2eb7bb8e79c9182394d3094d9035c0d2a169f5db7163e1756.jpg)\n\n$\\textcircled{2}$ AKT 蛋白在胰岛素信号转导过程中的作用如图3 所示，据表中结果结合图3 推测F 因子对血糖调节的机制： -0",
+   "choices": [],
+   "passage": "p3",
+   "answer": "①. 8、4、9.5、4 $\\textcircled{2}$ . 高脂饮食下，F 因子促进皮下脂肪组织中 AKT 磷酸化，进而促进囊泡中葡萄糖载体转运至细胞膜上，增加细胞对葡萄糖的摄取，维持血糖稳态",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）脂联素是一种主要由脂肪细胞分泌的蛋白质，可增加胰岛素敏感性。为证明 F 因子通过调控脂肪细胞分泌脂联素增加胰岛素敏感性，还需进一步检测并比较 WT 和 KO 小鼠的",
+   "choices": [],
+   "passage": "p3",
+   "answer": "皮下脂肪组织中脂联素的含量",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）褐飞虱唾液中的 酶可以水解植物细胞壁，便于口针穿刺植物组织，同时分泌的 $\\alpha$ -淀粉酶和麦芽糖酶将淀粉分解为 _进而吸收。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ . 纤维素酶和果胶 $\\textcircled{2}$ . 葡萄糖",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）水稻 N 蛋白调节胼胝质合成酶与胼胝质水解酶的表达（如下图），是对抗褐飞虱的有效策略。\n\n![](images/06b75d3304b52cdbded703754b10f89fc8db9dfefd099e6ee91838e82fc8a615.jpg)\n\n褐飞虱取食水稻汁液时 $\\mathrm { I } { \\sim } \\mathrm { I V }$ 应分别为 （选填选项前字母）。\n\na．促进 b．抑制 c．上升 d．下降 e．阻塞 f．畅通",
+   "choices": [],
+   "passage": "p4",
+   "answer": "abce",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（3）根据文中信息，下列关于 B 蛋白在植物体内作用的叙述，正确的是 -0",
+   "choices": [
+    "a．将 B 基因转入抗虫水稻并持续表达，可提高转基因水稻抗虫性",
+    "b．水稻细胞中长期存在 $\\mathrm { B }$ 蛋白可激发防御反应，利于植株生长",
+    "c．B 蛋白在易感与抗虫水稻中引发的效应相同",
+    "d．抗褐飞虱水稻通过细胞自噬途径来清除 B 蛋白"
+   ],
+   "passage": "p4",
+   "answer": "ad",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）从稳态与平衡的角度，分析抗虫水稻精细调控进入体内的B 蛋白以实现抗虫反应与生长发育之间平衡的机制 c",
+   "choices": [],
+   "passage": "p4",
+   "answer": "褐飞虱取食水稻时，B 蛋白与 N 蛋白结合，调控胼胝质合成酶与水解酶等下游基因表达，引发防御反应；过量 B 蛋白引发细胞自噬，及时清除 B 蛋白，水稻恢复正常生长发育",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）虽然水稻通过 $_ \\mathrm { N }$ 蛋白可以对抗褐飞虱的侵害，但在水稻育种中单一应用此机制可能有失效的风险。\n\n请结合文中信息，推测存在这种风险的原因",
+   "choices": [],
+   "passage": "p4",
+   "answer": "褐飞虱群体中部分个体 B 基因突变，产生对水稻防御机制的抗性，经抗虫水稻的选择后，突变 B 基因频率上升，使水稻对褐飞虱的防御失效",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）CRISPR-Cas9 是被普遍应用的基因编辑系统，由人工设计的 sgRNA 靶向目标基因，Cas9 蛋白在sgRNA 引导下切割目标基因的双链DNA，使其断裂，促使细胞启动自然的DNA 修复过程，断口处可能产生碱基错配，从而使目标基因产生突变或缺失等。Cas9 蛋白与sgRNA 所形成的复合物的功能与基因操作工具中 的功能类似，但长期存在于细胞核中的 Cas9 蛋白也可能产生对非目标 DNA 的切割，从而造成脱靶。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "限 制 酶",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）热纤梭菌中 Co 和 Do 蛋白能以高亲和力相互作用，形成复合物。科研人员将 Cas9 蛋白的 N 端和 C 端两个片段分别与 Co 和 Do 蛋白融合，构建 Cas9（N）-Co 复合物和 Cas9（C）-Do 复合物，这两个复合物在细胞中相遇时，Cas9 可恢复全酶活性。科研人员构建图 1 所示的表达载体，导入受体细胞。\n\n![](images/2a518051efc6da768b4ab0bc56a7e3586efc44cb857838b57caae293315b8f5b.jpg)\n图1\n\n注：核定位序列和核外运序列分别引导蛋白质定位于细胞核和细胞质\n\n启动子 $1$ 为远红光诱导型启动子，启动子2 为持续表达启动子。据此分析，在没有远红光照射时，受体细胞中 Cas9（N）、Cas9（C）和 Cas9 蛋白的存在状态及位置是 。与持续表达 Cas9 全酶相比，上述方法的优势是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ . 无 Cas9（N）、Cas9（C）存在于细胞质、无 Cas9 $\\textcircled{2}$ . 仅在远红光诱导时才有全酶进入细胞核，减少 Cas9 全酶长时间在细胞核中对非目标 DNA 的切割",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）为检测上述基因编辑系统治疗肿瘤的效果，科研人员在小鼠皮下移植肿瘤制作荷瘤小鼠。将构建好的上述载体注射到荷瘤小鼠的肿瘤部位，实验组一段时间内定期用远红光照射荷瘤小鼠。\n\n![](images/5e1d1b8d0373dea269fabeeced679cf5ab1f00e1195c06568089831a05a9d678.jpg)\n图2\n\n$\\textcircled{1}$ 检测本系统对目标基因 PLK（一种肿瘤标志基因，可促进细胞分裂）的编辑效果。实验过程如下：提取不同组别小鼠肿瘤细胞的 DNA，PCR 扩增 PLK 基因片段，所得 PCR 产物热变性后降温复性。用 T 酶（可识别含错配碱基的 DNA 并在错配处切割）酶切复性后的 PCR 产物，电泳检测结果如图 2 所示。\n\n据图 2 核酸电泳分离的 DNA 分子大小可知此系统对目标基因进行了编辑，理由是 -0\n\n$\\textcircled{2}$ 实验组小鼠的肿瘤明显小于对照组，分析原因是 -0",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ . 与黑暗组相比，远红光组增加了两条更小的条带，说明 PCR 产物被酶切 $\\textcircled{2}$ . 远红光诱导 使 Cas9 恢 复 全 酶 活 性 ， PLK 基 因 产 生 突 变 ， 抑 制 肿 瘤 细 胞 的 增 殖",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）科研人员希望利用本编辑系统对多个基因在不同时间进行可控编辑，思路是 -0",
+   "choices": [],
+   "passage": "p5",
+   "answer": "构建多个不同表达载体 3 导入细胞，不同的表达载体 3 含不同的 sgRNA 基因与不同的诱导型启动子",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）将纯合粳稻和纯合籼稻杂交，获得 $\\mathrm { F } _ { 1 }$ ， $\\mathrm { F } _ { 1 }$ 自交获得 $\\mathrm { F } _ { 2 , \\bullet }$ 。统计发现， $\\mathrm { F } _ { 2 }$ 仅有粳-籼杂交种和籼稻，且二者比例接近 1：1。显微镜下观察发现两个亲本花粉均正常，但 $\\mathrm { F } _ { 1 }$ 产生的花粉中近一半的花粉粒形态异常（败育），可判断含有 （选填“粳稻”或“籼稻”）染色体的花粉粒败育，使其基因无法传递给后代。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "粳稻",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）经过精细定位，科研人员将导致花粉败育的基因定位于 12 号染色体上的 $\\mathrm { R }$ 区（区域内的基因不发生交换）。粳稻和籼稻 R 区 DNA 片段上的基因如下图。\n\n粳稻12号染色体的R区 R区 \\$\\$稻12号染色体的R区 A \\$Brc}\\$ \\$CDB\\$注：粳稻12号染色体上无B、C、D的等位基因。\n\n$\\textcircled{1}$ 科研人员将 $\\mathrm { F } _ { 1 }$ 杂种植株中 $\\mathrm { A } { \\sim } \\mathrm { E }$ 基因分别单独敲除，得到 A、B、C、E 的单基因敲除植株，在显微镜下观察这些敲除植株的花粉粒形态。科研人员推测其中的 C 基因导致一半花粉败育，其他基因不影响花粉育性，支持这一推测的显微镜观察证据是\n\n$\\textcircled{2} \\textcircled{2} \\textcircled{1}$ 杂种植株单独敲除 D 基因，其花粉均不育，C、D 基因双敲除植株花粉均可育。推测 C 基因编码的蛋白具有毒害作用，D 基因编码的蛋白可\n\n$\\textcircled{3}$ 为验证以上推测，科研人员将 D 基因转入 $\\mathrm { F } _ { 1 }$ ，获得转入了单拷贝 D 基因的转基因植株（T0）。检测发现$\\mathrm { { T _ { 0 } } }$ 中转入的 D 基因并未在 12 号染色体上。若 $\\mathrm { T } _ { 0 }$ 自交，仅检测 12 号染色体的 R 区，统计子代中分别与粳稻、粳-籼杂交种和籼稻 R 区相同的个体比例为 _，则支持上述推测。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ . A、B、E 单基因敲除植株的花粉粒近一半形态异常，C 基因敲除植株的花粉板全部正常 $\\textcircled{2}$ . 在花粉中解除 C 基因编码蛋白的毒害作用 ③. 1 3 2 ∶ ∶",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）研究发现，C 基因编码的毒素靶向线粒体中的一种细胞色素氧化酶，导致毒害作用，这导致C、D 基因的基因频率易于升高，形成基因驱动效应。请结合上述机制，解释基因驱动效应的形成原因。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "R 区的基因不发生交换，杂合子产生的花粉均含有C 蛋白，其中不含D 基因的花粉因能量供应异常（或“毒害作用)败育，导致仅含C、D 基因的R 区内基因才能随雄配子传递给子代，使其基因频率均升高",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  }
+ ]
+}

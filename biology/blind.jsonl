@@ -1344,3 +1344,43 @@
 {"id": "biology.hd-qm.2025.q19.3", "source": "hd-qm-2025", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:33Z"}
 {"id": "biology.hd-qm.2025.q17.3", "source": "hd-qm-2025", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:33Z"}
 {"id": "biology.hd-qm.2025.q18.3", "source": "hd-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:33Z"}
+{"id": "biology.hd-qm.2024.q8", "source": "hd-qm-2024", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:54Z"}
+{"id": "biology.hd-qm.2024.q20.4", "source": "hd-qm-2024", "page": 40, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:54Z"}
+{"id": "biology.hd-qm.2024.q3", "source": "hd-qm-2024", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:54Z", "first_problems": ["缺少选项B：线粒体基质中产生大量丙酮酸。", "缺少选项D：葡萄糖的消耗量大。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q18.2", "source": "hd-qm-2024", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:52Z"}
+{"id": "biology.hd-qm.2024.q18.4", "source": "hd-qm-2024", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:53Z"}
+{"id": "biology.hd-qm.2024.q6", "source": "hd-qm-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:55Z"}
+{"id": "biology.hd-qm.2024.q17.3", "source": "hd-qm-2024", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:54Z"}
+{"id": "biology.hd-qm.2024.q19.3", "source": "hd-qm-2024", "page": 35, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:56Z", "first_problems": ["题干末尾的“-0”为乱码，原文为“正确的是________。”"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q21.3", "source": "hd-qm-2024", "page": 44, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:56Z"}
+{"id": "biology.hd-qm.2024.q20.2", "source": "hd-qm-2024", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:58Z"}
+{"id": "biology.hd-qm.2024.q7", "source": "hd-qm-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:57Z"}
+{"id": "biology.hd-qm.2024.q13", "source": "hd-qm-2024", "page": 17, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:58Z", "first_problems": ["选项A末尾缺少“列”字：原图为“识别序列”，记录为“识别序”。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q17.4", "source": "hd-qm-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:59Z"}
+{"id": "biology.hd-qm.2024.q1", "source": "hd-qm-2024", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:39:58Z"}
+{"id": "biology.hd-qm.2024.q16.3", "source": "hd-qm-2024", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:02Z"}
+{"id": "biology.hd-qm.2024.q17.2", "source": "hd-qm-2024", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:00Z"}
+{"id": "biology.hd-qm.2024.q9", "source": "hd-qm-2024", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:01Z"}
+{"id": "biology.hd-qm.2024.q5", "source": "hd-qm-2024", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:00Z"}
+{"id": "biology.hd-qm.2024.q16.4", "source": "hd-qm-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:02Z"}
+{"id": "biology.hd-qm.2024.q2", "source": "hd-qm-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:02Z"}
+{"id": "biology.hd-qm.2024.q15", "source": "hd-qm-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:02Z"}
+{"id": "biology.hd-qm.2024.q21.2", "source": "hd-qm-2024", "page": 43, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:05Z", "first_problems": ["图示文字被乱码替代：记录中的“\\$\\$稻12号染色体的R区 A \\$Brc}\\$ \\$CDB\\$”与原图不符。原图下行为“籼稻12号染色体的R区”，标注基因为A、B、C、D、E；上行标注为A、E。", "第②小题开头原文为“②F₁杂种植株单独敲除D基因”，记录误为“②②①杂种植株单独敲除D基因”，缺失并错识了“F₁”。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q21.1", "source": "hd-qm-2024", "page": 43, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:06Z", "first_problems": ["“F₁自交获得”后的“F₂”被误录为“F_{2,\\bullet}”，多出逗号和圆点。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q16.5", "source": "hd-qm-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:11Z"}
+{"id": "biology.hd-qm.2024.q17.1", "source": "hd-qm-2024", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:04Z"}
+{"id": "biology.hd-qm.2024.q20.1", "source": "hd-qm-2024", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:06Z"}
+{"id": "biology.hd-qm.2024.q12", "source": "hd-qm-2024", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:06Z"}
+{"id": "biology.hd-qm.2024.q19.1", "source": "hd-qm-2024", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:06Z"}
+{"id": "biology.hd-qm.2024.q19.4", "source": "hd-qm-2024", "page": 35, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:07Z", "first_problems": ["题干末尾多出字母“c”，原文为“平衡的机制________。”", "记录包含配图，但原页第（4）题无配图。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q18.1", "source": "hd-qm-2024", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:08Z"}
+{"id": "biology.hd-qm.2024.q16.1", "source": "hd-qm-2024", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:09Z"}
+{"id": "biology.hd-qm.2024.q11", "source": "hd-qm-2024", "page": 15, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:12Z", "first_problems": ["A项单位有误：原图为 t/(km²·a)，记录在 a 后多出上标点，且括号不完整。", "B项单位缺少除号：原图为 60.77t/(km²·a)，记录为 60.77t（km²·a）。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q20.3", "source": "hd-qm-2024", "page": 39, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:12Z"}
+{"id": "biology.hd-qm.2024.q19.2", "source": "hd-qm-2024", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:11Z"}
+{"id": "biology.hd-qm.2024.q18.3", "source": "hd-qm-2024", "page": 30, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:18Z", "first_problems": ["表格中组4的葡萄糖输注速率标记应为“Ⅳ”，记录误为“V”。", "①末句原文为“则表中Ⅰ～Ⅳ处的数据应为”，记录中的“I\\~ I Ⅳ”多出了一个“I”。", "记录末尾的②及所引用的图3未出现在所提供的两页图片中，无法核对；提供的图片仅有图1、图2和实验数据表。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q10", "source": "hd-qm-2024", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:12Z"}
+{"id": "biology.hd-qm.2024.q4", "source": "hd-qm-2024", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:14Z", "first_problems": ["B项多出“……G……G……”，原图B项仅为“乙病基因位于X染色体”。", "C项测序结果缺少上排“……G……G……”，原图C项包含上排G、G和下排A、A两条序列。", "题干表格中4号成员的测序结果原图标有“？”，记录中为空白。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2024.q16.2", "source": "hd-qm-2024", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:13Z"}
+{"id": "biology.hd-qm.2024.q14", "source": "hd-qm-2024", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:40:14Z"}
+{"id": "biology.hd-qm.2024.q19.5", "source": "hd-qm-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:42:07Z"}
