@@ -1,0 +1,428 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "15",
+   "text": "已知函数 $f ( x ) = \\cos { \\left( 2 x - \\frac { \\pi } { 6 } \\right) } +$ 2sin xcos x."
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "10月1日，某品牌的两款最新手机（记为W型号，T型号）同时投放市场，手机厂商为了解这两款手机的销售情况，在10月1日当天，随机调查了5个手机店中这两款手机的销量（单位：部），得到下表.\n<table><tr><td rowspan=1 colspan=1>手机店</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>E</td></tr><tr><td rowspan=1 colspan=1>W型号手机销量</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>11</td></tr><tr><td rowspan=1 colspan=1>T型号手机销量</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>4</td></tr></table>"
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "如图 $\\textcircled{1}$ ，在平行四边形ABCD中， $E , F$ 分别为 $A D , A B$ 中点， $\\scriptstyle A D = 4 , A B = 4 { \\sqrt { 2 } }$ , $\\angle A = 4 5 ^ { \\circ } .$ 将$\\triangle A E F$ 沿 $E F$ 折起到 $\\triangle A _ { 1 } E F$ 位置，使得平面 $A _ { 1 } E F \\bot$ 平面BCDEF，如图 $\\textcircled{2} .$ 记 $A _ { 1 } C$ 的中点为 $M$\n![](images/3a4d55ff63e490edb7e9d1ec91eb1ef36f2ebdfc8a2c23943676403992513015.jpg)"
+  },
+  {
+   "pid": "p4",
+   "title": "18",
+   "text": "已知函数 $f ( x ) { = } x ( \\ln x { + } 1 )$ ."
+  },
+  {
+   "pid": "p5",
+   "title": "19",
+   "text": "已知抛物线 $W$ $y ^ { 2 } = 2 p x$ 的准线方程为 $x = - 1$ ，焦点为 $F , A$ 为抛物线上异于原点 $O$ 的一点."
+  },
+  {
+   "pid": "p6",
+   "title": "20",
+   "text": "对于向量 $X _ { 0 } = ( a _ { 0 } , b _ { 0 } , c _ { 0 } )$ ,若 $a _ { 0 } , b _ { 0 } , c _ { 0 }$ 三数互不相等，令向量 $X _ { i + 1 } = ( a _ { i + 1 } , b _ { i + 1 } , c _ { i + 1 } )$ ，其中$a _ { i + 1 } = \\mid a _ { i } - b _ { i } \\mid , b _ { i + 1 } = \\mid b _ { i } - c _ { i } \\mid , c _ { i + 1 } = \\mid c _ { i } - a _ { i } \\mid , i = 0 , 1 ,$ ,2,3,…."
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知集合 $A { = } \\{ x { | \\frac { 1 } { x } { > } 1 \\} } , B { = } \\{ - 2 , { \\frac { 1 } { 2 } } , 3 \\}$ ，则 $A \\cap B =$ C",
+   "choices": [
+    "A. $\\left\\{ - 2 , { \\frac { 1 } { 2 } } \\right\\}$ (i",
+    "$\\mathrm { B } . \\left\\{ { \\frac { 1 } { 2 } } \\right\\}$",
+    "$\\left\\{ { \\frac { 1 } { 2 } } , 3 \\right\\}$ (i",
+    "D.△"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "若复数 $z { = } \\mathrm { i } \\cdot ( a { - } \\mathrm { i } )$ 满足 $| z | \\geqslant 2$ ，则实数 $a$ 的取值范围是）",
+   "choices": [
+    "A.[√ , $+ \\infty )$",
+    "B.[−1,1]",
+    "C. $( - \\infty , \\sqrt { 3 } ] \\cup [ \\sqrt { 3 } , + \\infty )$",
+    "D.(—∞,-1]U[1, $+ \\infty )$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "执如图所的程序框图，则输出的 $S$ 值等于 ( )\n开始 ↓ k=1,S=1 [cid:) $S { = } S { + } \\frac { 1 } { k }$ cid:) ↓ id $k { = } k { + } 1$ id 是 k<8 否 输出S ↓ 结束",
+   "choices": [
+    "A. $1 + { \\frac { 1 } { 2 } } + { \\frac { 1 } { 3 } } + \\cdots + { \\frac { 1 } { 8 } }$",
+    "B $\\cdot 1 + \\frac { 1 } { 2 } + \\frac { 1 } { 3 } + \\cdots + \\frac { 1 } { 7 }$",
+    "$C . 1 + 1 + \\frac { 1 } { 2 } + \\frac { 1 } { 3 } + \\cdots + \\frac { 1 } { 8 }$",
+    "$\\mathrm { D } . 1 + 1 + \\frac { 1 } { 2 } + \\frac { 1 } { 3 } + \\cdots + \\frac { 1 } { 7 }$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在极坐标系中，直线pcos $\\scriptstyle { \\theta = 2 }$ 与圆 $\\rho { = } 4 \\mathrm { c o s } \\ \\theta$ 交于 $A , B$ 两点，则 $| A B |$ 的值是 ( )",
+   "choices": [
+    "A.4 (id",
+    "$\\mathrm { B } , 2 { \\sqrt { 3 } }$ (id",
+    "C.2",
+    "D. $\\sqrt { 3 }$"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "设函数 $f ( x )$ 的定义域为 $\\mathbf { R }$ ，则“函数 $y = \\vert f ( x )$ 的图象关于 $_ y$ 轴对称”是“函数 $f ( x )$ 为奇函数”的 ( ）",
+   "choices": [
+    "A.充分而不必要条件",
+    "B.必要而不充分条件",
+    "C.充分必要条件",
+    "D.既不充分也不必要条件"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "若实数 $x , y , z$ 互不相等，且满足 $2 ^ { x } = 3 ^ { y } = \\log _ { 4 } z$ ，则（）",
+   "choices": [
+    "A. $_ { z > x > y }$",
+    "B. $z > y > x$",
+    "$\\therefore z > x , z > y$",
+    "D.以上三个答案都不正确"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知正四面体ABCD的棱长为1，平面 $\\alpha$ 与该正四面体相交，对于实数 $d ( 0 < d < 1 )$ ，记正四面体ABCD的四个顶点中到平面 $\\alpha$ 的距离等于 $d$ 的点的个数为 $m$ ,那么下列结论中正确的是 （ )",
+   "choices": [
+    "A. $_ m$ 不可能等于2",
+    "B. $_ m$ 不可能等于3",
+    "C. $_ { m }$ 不可能等于4",
+    "D.以上三个答案都不正确"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "设 $f$ 是平面直角坐标系 $x O y$ 到自身的一个映射，点 $P ( x$ ,$_ y )$ 在映射 $f$ 下的象为点 $Q \\left( { - \\frac { y } { 2 } , \\frac { x } { 2 } } \\right)$ ，记作 $Q { = } f ( P )$ ,已知 $P _ { 1 } ( 1 6 , 8 ) , P _ { n + 1 } = f ( P _ { n } )$ ，其中 $n { = } 1 , 2 , 3 , \\cdots$ ，那么对于任意的正整数 $_ n$ , （ )",
+   "choices": [
+    "A.存在点 $M$ ，使得 $| M P _ { n } | { \\leqslant } 1 0$",
+    "B.不存在点 $M$ 使得 $| M P _ { n } | { \\leqslant } 5 { \\sqrt { 5 } }$",
+    "C.存在无数个点 $M$ 使得 $| M P _ { n } | { \\leqslant } 6 { \\sqrt { 5 } }$",
+    "D.存在唯一的点 $M$ 使得 $| M P _ { n } | { \\leqslant } 8 { \\sqrt { 5 } }$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在二项式 $( 1 - x ) ^ { 5 }$ 的展开式中， $x ^ { 2 }$ 的系数是",
+   "choices": [],
+   "passage": null,
+   "answer": "10",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "以椭圆 $C : \\frac { x ^ { 2 } } { 5 } + \\frac { y ^ { 2 } } { 4 } = 1$ 在 $_ x$ 轴上的顶点和焦点分别为焦点和顶点的双曲线方程为 ；此双曲线的渐近线方程为",
+   "choices": [],
+   "passage": null,
+   "answer": "$x ^ { 2 } - \\frac { y ^ { 2 } } { 4 } = 1 y = \\pm 2 x$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在△ABC中，若 $a = { \\sqrt { 2 } } b , b = { \\sqrt { 2 } } c$ ，则三个内角中最大角的余弦值为",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\therefore \\cos A = { \\frac { b ^ { 2 } + c ^ { 2 } - a ^ { 2 } } { 2 b c } } = { \\frac { b ^ { 2 } + { \\frac { 1 } { 2 } } b ^ { 2 } - 2 b ^ { 2 } } { 2 b \\times { \\frac { \\sqrt { 2 } } { 2 } } b } } = { \\frac { - { \\frac { 1 } { 2 } } b ^ { 2 } } { { \\sqrt { 2 } } b ^ { 2 } } } = - { \\frac { \\sqrt { 2 } } { 4 } } .$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "某三棱锥的三视图如图所，则在该三棱锥表的四个三角形中，等腰三角形的个数为\n![](images/d5e24b9973fba4a9e08ae487cb38eeb9ad757dc6f7aa491551ca423e27cfa8dd.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "2",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "能说明“设数列 $\\left\\{ a _ { n } \\right\\}$ 的前 $_ n$ 项和为 $S _ { n }$ ，对于任意的 $n \\in$ $\\mathbf { N } ^ { * }$ ,若 $a _ { n + 1 } > a _ { n }$ ，则 $S _ { n + 1 } > S _ { n } ^ { \\ }$ '为假命题的个等差数列是 .（写出数列的通项公式）",
+   "choices": [],
+   "passage": null,
+   "answer": "$a _ { n } = n - 2 ($ 答案不唯）",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "因市场战略储备的需要，某公司1月1日起，每月1日购买了相同金额的某种物资，连续购买了4次.由于市场变化，51该公司不得不将此物资全部卖出.已知该物资的购买和卖出都是以份为计价单位进行交易，且该公司在买卖的过程中没有亏本，那么下面三个折线图中反映了这种物资每份价格（单位：万元）的可能变化情况是 .（写出所有正确的图标序号）\n万元/份 1.25 1.00 0.75 0.50 0.2501月1日2月1日3月1日4月1日5月1日日期①↑万元/份 1.25 1.00 0.75 0.50 0.2501月1日2月1日3月1日4月1日5月1日日期②万元/份 1.25- 1.00 0.75 0.50 0.2501月1日2月1日3月1日4月1日5月1日日期$\\textcircled{3}$ (id",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\textcircled{1} \\textcircled{3}$",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)求函数 $f ( x )$ 的最小正周期；",
+   "choices": [],
+   "passage": "p1",
+   "answer": "所以函数 $f ( x )$ 的最正周期 $T = { \\frac { 2 \\pi } { 2 } } { = } \\pi .$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)将函数 $f ( x )$ 的图象向左平移 $\\frac { \\pi } { 3 }$ 个单位长度，得到的图象对应的函数解析式为 $g ( x )$ ,求 $g ( x )$ 的单调递增区间.",
+   "choices": [],
+   "passage": "p1",
+   "answer": "所以 $g ( x )$ 的单调增区间为 $[ - { \\frac { 2 \\pi } { 3 } } + k \\pi , - { \\frac { \\pi } { 6 } } + k \\pi ] , k \\in \\mathbf { Z }$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)若在10月1日当天，从A，B这两个手机店售出的新款手机中随机抽取1部，求被抽取的2部手机中至少有1部为W型号手机的概率；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "即抽取的2部手机中至少有1部为W型号手机的概率为 $\\frac { 3 } { 5 }$",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2）现从这5个手机店中任选3个举行促销活动，用 $X$ 表示其中W型号手机销量超过T型号手机销量的手机店的个数，求随机变量 $X$ 的分布列和数学期望；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "故 $X$ 的所有可能取值为0，1,2. 且 $P ( X = 0 ) = \\frac { \\mathrm { C } _ { 2 } ^ { 0 } \\cdot \\mathrm { C } _ { 3 } ^ { 3 } } { \\mathrm { C } _ { 5 } ^ { 3 } } = \\frac { 1 } { 1 0 } , P ( X = 1 ) = \\frac { \\mathrm { C } _ { 2 } ^ { 1 } \\cdot \\mathrm { C } _ { 3 } ^ { 2 } } { \\mathrm { C } _ { 5 } ^ { 3 } } = \\frac { 3 } { 5 } ,$ $P ( X = 2 ) = \\frac { \\mathbf { C } _ { 2 } ^ { 2 } \\cdot \\mathbf { C } _ { 3 } ^ { 1 } } { \\mathbf { C } _ { 5 } ^ { 3 } } = \\frac { 3 } { 1 0 } .$ 故 $E ( X ) = 0 \\times \\frac { 1 } { 1 0 } + 1 \\times \\frac { 3 } { 5 } + 2 \\times \\frac { 3 } { 1 0 } = \\frac { 6 } { 5 } .$",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3)经测算，W型号手机的销售成本 $\\eta$ （单位：百元）与销量（单位：部）满足关系 $\\eta = 3 \\xi + 4 .$ 若表中W型号手机销量的差 $S _ { 0 } ^ { 2 } { = } m ( m { > } 0 )$ ，试求表中5个手机店的W型号机销售成本的方差 $S ^ { 2 }$ 的值.（结论用 $_ m$ 表示，不要求证明）",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$( 3 ) S ^ { 2 } { = } 9 m .$",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)求证 $: A _ { 1 } E \\bot C D _ { \\cdot }$",
+   "choices": [],
+   "passage": "p3",
+   "answer": "在题图 $\\textcircled{1}$ 中，由 $A E { = } 2 , A F { = } 2 { \\sqrt { 2 } }$ , $\\angle A = 4 5 ^ { \\circ }$ ，得$A E \\bot E F .$ i所以在题图 $\\textcircled{2}$ 中 $A _ { 1 } E \\bot E F .$ 因为平面 $A _ { 1 } E F \\bot$ 平面BCDEF，且平面 $A _ { 1 } E F$ ∩平面BC-$D E F { = } E F$ ,所以 $A _ { 1 } E \\bot$ 平面BCDEF.又因为 $C D \\subset$ 平面BCDEF，所以 $A _ { 1 } E \\bot C D .$",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)求二面角 $M { - } D B { - } C$ 的大小.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "所以二面角 $M { - } B D { - } C$ 的大小为 $4 5 ^ { \\circ } .$",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3）设 $N$ 为线段 $A _ { 1 } D$ 上的一点，试给出点 $N$ 满足的一个条件，使得平面NEF//平面MBD，并证明你的结论.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "当 $N$ 为线段 $A _ { 1 } D$ 的中点（注：表述不唯一）时，平面NEF//平面MBD. 证明如下：由 $N$ 为线段 $A _ { 1 } D$ 的中点，得 $N ( 0 , 1 , 1 )$ . 所以 $\\stackrel { \\triangledown } { \\vec { E } { \\tilde { N } } } = ( 0 , 1 , 1 )$ ,又因为 $\\overrightarrow { E F } = ( 2 , 0 , 0 )$ , 设平面NEF的法向量为 $\\pmb { u } = ( a , b , c )$ , 由 $\\scriptstyle u \\cdot { \\overrightarrow { E N } } = 0 , u \\cdot { \\overrightarrow { E F } } = 0$ 得 $\\begin{array} { r } { \\left\\{ { { b + c = } } \\atop { 2 a = 0 } , \\right.} \\end{array} $ 令 $c { = } 1$ ，得 $\\pmb { u } = ( 0 , - 1 , 1 )$ . 又因为平面MBD的法向量为 $\\pmb { m } = ( 0 , 1 , - 1 )$ , 所以 $\\scriptstyle { m = - u }$ 即 $m / / u$ , 所以平面NEF//平面MBD.",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)若曲线 $y { = } f ( x )$ 在点 $( x _ { 0 } , f ( x _ { 0 } ) )$ 处的切线的斜率小于1，求 $x _ { 0 }$ 的取值范围；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "解得 $0 { < } x _ { 0 } { < } \\mathrm { e } ^ { - 1 }$ .",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)设整数 $k$ 使得 $f ( x ) \\mathop { \\geq } k \\left( x { - } \\frac { 1 } { 2 } \\right)$ 对 $x \\in ( 0 , + \\infty )$ 恒成立，求整数 $k$ 的最大值.",
+   "choices": [],
+   "passage": "p4",
+   "answer": "所以整数 $k$ 的最大值是2.",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)若 $| A F | = 5$ ，求以线段 $O A$ 为直径的圆的方程.",
+   "choices": [],
+   "passage": "p5",
+   "answer": "故以 $O A$ 为直径的圆的方程为 $( x - 2 ) ^ { 2 } + ( y - 2 ) ^ { 2 } = 8$ 或$( x - 2 ) ^ { 2 } + ( y + 2 ) ^ { 2 } = 8 .$",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)设过点 $F$ 且平行于 $O A$ 的直线 $\\mathbf { \\xi } _ { l }$ 交抛物线W于 $B , C$ 两点，判断四边形OABC能否为等腰梯形？若能，求直线 $l$ 的方程；若不能，请说明理由.",
+   "choices": [],
+   "passage": "p5",
+   "answer": "结论：四边形OABC不可能为等腰梯形.",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)当 $X _ { 0 } = ( 5 , 2 , 1 )$ 时,试写出向量 $X _ { 1 0 0 }$",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\pmb { 1 } X _ { 1 0 0 } = ( 1 , 1 , 0 )$ .",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)证明:对于任意的 $i \\in \\mathbf { N }$ ，向量 $X _ { i }$ 中的三个数 $a _ { i } , b _ { i } , c _ { i }$ 至多有一个为0.",
+   "choices": [],
+   "passage": "p6",
+   "answer": "所以对于任意的 $i \\in \\mathbf { N } , a _ { i } , b _ { i } , c _ { i }$ 三个数中至多有一个数为0.",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3)若 $a _ { 0 } , b _ { 0 }$ , $c _ { 0 } \\in \\mathbf { N }$ ,证明：存在实数 $t .$ 使得 $X _ { t } { = } X _ { t + 3 }$",
+   "choices": [],
+   "passage": "p6",
+   "answer": "综上，存在正整数 $t \\cdot$ 使得 $X _ { t } = X _ { t + 3 }$ .",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  }
+ ]
+}
