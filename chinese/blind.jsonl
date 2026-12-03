@@ -1135,3 +1135,32 @@
 {"id": "chinese.xc-em.2022.q23", "source": "xc-em-2022", "page": 39, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:51Z"}
 {"id": "chinese.xc-em.2022.q18", "source": "xc-em-2022", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:53Z"}
 {"id": "chinese.xc-em.2022.q2", "source": "xc-em-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:51Z"}
+{"id": "chinese.hd-ym.2025.q5", "source": "hd-ym-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:23Z"}
+{"id": "chinese.hd-ym.2025.q6", "source": "hd-ym-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:26Z"}
+{"id": "chinese.hd-ym.2025.w1", "source": "hd-ym-2025", "page": 43, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:22Z"}
+{"id": "chinese.hd-ym.2025.q14.2", "source": "hd-ym-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:25Z"}
+{"id": "chinese.hd-ym.2025.q8", "source": "hd-ym-2025", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:26Z"}
+{"id": "chinese.hd-ym.2025.q12", "source": "hd-ym-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:31Z"}
+{"id": "chinese.hd-ym.2025.q1", "source": "hd-ym-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:29Z"}
+{"id": "chinese.hd-ym.2025.q10", "source": "hd-ym-2025", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:29Z"}
+{"id": "chinese.hd-ym.2025.q20.2", "source": "hd-ym-2025", "page": 37, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:32Z"}
+{"id": "chinese.hd-ym.2025.q19", "source": "hd-ym-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:32Z"}
+{"id": "chinese.hd-ym.2025.q9", "source": "hd-ym-2025", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:35Z", "first_problems": ["B项多出“的”字：原图为“以‘伐’方式用兵”，记录为“以‘伐’的方式用兵”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2025.q14.1", "source": "hd-ym-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:36Z"}
+{"id": "chinese.hd-ym.2025.q13", "source": "hd-ym-2025", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:35Z"}
+{"id": "chinese.hd-ym.2025.q2", "source": "hd-ym-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:35Z"}
+{"id": "chinese.hd-ym.2025.q20.1", "source": "hd-ym-2025", "page": 37, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:39Z"}
+{"id": "chinese.hd-ym.2025.q15.1", "source": "hd-ym-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:38Z"}
+{"id": "chinese.hd-ym.2025.q18", "source": "hd-ym-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:38Z"}
+{"id": "chinese.hd-ym.2025.q21", "source": "hd-ym-2025", "page": 39, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:41Z"}
+{"id": "chinese.hd-ym.2025.q17", "source": "hd-ym-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:43Z"}
+{"id": "chinese.hd-ym.2025.q11", "source": "hd-ym-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:43Z"}
+{"id": "chinese.hd-ym.2025.q16", "source": "hd-ym-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:46Z"}
+{"id": "chinese.hd-ym.2025.q15.2", "source": "hd-ym-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:45Z"}
+{"id": "chinese.hd-ym.2025.q23", "source": "hd-ym-2025", "page": 41, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:48Z"}
+{"id": "chinese.hd-ym.2025.q3", "source": "hd-ym-2025", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:51Z", "first_problems": ["D项中“①一甲”的“一”应为连接符“—”，原文为“①—甲”。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2025.q14.3", "source": "hd-ym-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:49Z"}
+{"id": "chinese.hd-ym.2025.q22", "source": "hd-ym-2025", "page": 40, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:50Z"}
+{"id": "chinese.hd-ym.2025.q4", "source": "hd-ym-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:52Z"}
+{"id": "chinese.hd-ym.2025.q7", "source": "hd-ym-2025", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:50:55Z", "first_problems": ["D项第一句原图为“为制之命举”，记录为“是为制之命举”，多了“是”字。"], "fixed_tried": true}
+{"id": "chinese.hd-ym.2025.w2", "source": "hd-ym-2025", "page": 46, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:57:26Z"}
