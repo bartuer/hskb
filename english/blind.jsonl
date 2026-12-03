@@ -1270,3 +1270,17 @@
 {"id": "english.hd-em.2022.q38", "source": "hd-em-2022-7x5", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:15:59Z"}
 {"id": "english.hd-em.2022.q39", "source": "hd-em-2022-7x5", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:15:59Z"}
 {"id": "english.hd-em.2022.w1", "source": "hd-em-2022-writing", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:16:21Z"}
+{"id": "english.hd-em.2022.q24", "source": "hd-em-2022-reading", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:49Z"}
+{"id": "english.hd-em.2022.q28", "source": "hd-em-2022-reading", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:49Z"}
+{"id": "english.hd-em.2022.q26", "source": "hd-em-2022-reading", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:49Z"}
+{"id": "english.hd-em.2022.q22", "source": "hd-em-2022-reading", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:49Z"}
+{"id": "english.hd-em.2022.q23", "source": "hd-em-2022-reading", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:49Z"}
+{"id": "english.hd-em.2022.q21", "source": "hd-em-2022-reading", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:49Z"}
+{"id": "english.hd-em.2022.q31", "source": "hd-em-2022-reading", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:49Z"}
+{"id": "english.hd-em.2022.q30", "source": "hd-em-2022-reading", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:51Z"}
+{"id": "english.hd-em.2022.q27", "source": "hd-em-2022-reading", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:52Z"}
+{"id": "english.hd-em.2022.q33", "source": "hd-em-2022-reading", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:52Z"}
+{"id": "english.hd-em.2022.q25", "source": "hd-em-2022-reading", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:53Z", "first_problems": ["Choice A: the page says \"help Hoffman to become a master violin player\"? The page actually says \"help Hoffman to become a master violin player\"."], "fixed_tried": true}
+{"id": "english.hd-em.2022.q32", "source": "hd-em-2022-reading", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:52Z"}
+{"id": "english.hd-em.2022.q34", "source": "hd-em-2022-reading", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:17:52Z"}
+{"id": "english.hd-em.2022.q29", "source": "hd-em-2022-reading", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:18:21Z"}
