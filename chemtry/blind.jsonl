@@ -1103,3 +1103,18 @@
 {"id": "chemtry.hd-ym.2018.q9.2", "source": "hd-ym-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:18Z"}
 {"id": "chemtry.hd-ym.2018.q9.1", "source": "hd-ym-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:18Z"}
 {"id": "chemtry.hd-ym.2018.q5", "source": "hd-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:19Z"}
+{"id": "chemtry.hd-qm.2025.q9", "source": "hd-qm-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:22Z"}
+{"id": "chemtry.hd-qm.2025.q17.1", "source": "hd-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:23Z"}
+{"id": "chemtry.hd-qm.2025.q2", "source": "hd-qm-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:12Z"}
+{"id": "chemtry.hd-qm.2025.q16.3", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:22Z"}
+{"id": "chemtry.hd-qm.2025.q15.2", "source": "hd-qm-2025", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:21Z"}
+{"id": "chemtry.hd-qm.2025.q17.3", "source": "hd-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:22Z"}
+{"id": "chemtry.hd-qm.2025.q18.2", "source": "hd-qm-2025", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:21Z"}
+{"id": "chemtry.hd-qm.2025.q17.4", "source": "hd-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:21Z"}
+{"id": "chemtry.hd-qm.2025.q19.3", "source": "hd-qm-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:17Z"}
+{"id": "chemtry.hd-qm.2025.q1", "source": "hd-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:21Z"}
+{"id": "chemtry.hd-qm.2025.q14", "source": "hd-qm-2025", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:24Z"}
+{"id": "chemtry.hd-qm.2025.q8", "source": "hd-qm-2025", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:24Z"}
+{"id": "chemtry.hd-qm.2025.q19.1", "source": "hd-qm-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:27Z"}
+{"id": "chemtry.hd-qm.2025.q16.2", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:26Z"}
+{"id": "chemtry.hd-qm.2025.q19.5", "source": "hd-qm-2025", "page": 33, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但原页该题仅有文字和填空线，无对应插图。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:28Z", "first_problems": ["记录标注了配图，但原页该小题没有配图。"], "fixed_tried": true}
