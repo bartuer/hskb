@@ -759,6 +759,32 @@
 {"id": "chemtry.xc-em.2016.q9.4", "source": "xc-em-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:19:01Z"}
 {"id": "chemtry.xc-em.2016.q11.2", "source": "xc-em-2016", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:18:47Z", "first_problems": ["原文为“保护了Fe²⁺，因为……”，记录将“2+”错置到题干末尾。", "缺少补全实验的表格内容：“操作”“现象”“取____，加____，观察。”以及“与实验Ⅰ中(NH₄)₂Fe(SO₄)₂溶液现象相同。”"], "fixed_tried": true}
 {"id": "chemtry.xc-em.2016.q9.2", "source": "xc-em-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:18:40Z"}
+{"id": "chemtry.hd-em.2018.q27.4", "source": "hd-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:01Z"}
+{"id": "chemtry.hd-em.2018.q27.1", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:01Z", "first_problems": ["题干与原图不符。原图没有“用铅精矿火法炼铅”的题目；第26题（1）为天然气重整法制氢，要求填写“天然气重整法制氢总反应的热化学方程式”。"], "fixed_tried": true}
+{"id": "chemtry.hd-em.2018.q25.5", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:24:58Z"}
+{"id": "chemtry.hd-em.2018.q9", "source": "hd-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:02Z"}
+{"id": "chemtry.hd-em.2018.q28.3", "source": "hd-em-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:24:59Z"}
+{"id": "chemtry.hd-em.2018.q12", "source": "hd-em-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:02Z"}
+{"id": "chemtry.hd-em.2018.q28.1", "source": "hd-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:01Z"}
+{"id": "chemtry.hd-em.2018.q10", "source": "hd-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:27Z"}
+{"id": "chemtry.hd-em.2018.q11", "source": "hd-em-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:05Z"}
+{"id": "chemtry.hd-em.2018.q26.3", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:06Z"}
+{"id": "chemtry.hd-em.2018.q27.5", "source": "hd-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:08Z"}
+{"id": "chemtry.hd-em.2018.q25.4", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:08Z"}
+{"id": "chemtry.hd-em.2018.q25.6", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:08Z"}
+{"id": "chemtry.hd-em.2018.q27.2", "source": "hd-em-2018", "page": 4, "exact": false, "first_exact": false, "problems": ["两张原图中均无记录所述“火法炼铅的废气中含低浓度SO₂……反应的离子方程式”题干，无法与页面对应。", "记录关联了图片，但原图中没有与该题干对应的图。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:09Z", "first_problems": ["两张原页分别为第25题有机合成和第26题制氢，均无记录所述“火法炼铅的废气中含低浓度SO₂……”题干。", "记录声明有配图，但原页没有与该废气处理题对应的图。"], "fixed_tried": true}
+{"id": "chemtry.hd-em.2018.q25.7", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:37Z"}
+{"id": "chemtry.hd-em.2018.q26.1", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:13Z"}
+{"id": "chemtry.hd-em.2018.q25.3", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:13Z"}
+{"id": "chemtry.hd-em.2018.q25.2", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:16Z"}
+{"id": "chemtry.hd-em.2018.q7", "source": "hd-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:16Z"}
+{"id": "chemtry.hd-em.2018.q8", "source": "hd-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:46Z"}
+{"id": "chemtry.hd-em.2018.q28.4", "source": "hd-em-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:14Z"}
+{"id": "chemtry.hd-em.2018.q25.8", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:22Z"}
+{"id": "chemtry.hd-em.2018.q28.2", "source": "hd-em-2018", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:30Z", "first_problems": ["表格中实验iii的溶液X，原图为“5滴10% NaOH溶液和5滴氨水”，记录误为“5滴10% NaOH溶液和5滴蒸馏水”。", "第②小题原图为“实验ii中白色沉淀的主要成分”，记录误为“实验ii中白色浑浊的主要成分”。"], "fixed_tried": true}
+{"id": "chemtry.hd-em.2018.q27.3", "source": "hd-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:21Z"}
+{"id": "chemtry.hd-em.2018.q25.1", "source": "hd-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:25Z"}
+{"id": "chemtry.hd-em.2018.q26.2", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:25:27Z", "first_problems": ["②中记录为“累积产氢量”，原图为“累计产氢量”。"], "fixed_tried": true}
 {"id": "chemtry.hd-em.2016.q27.3", "source": "hd-em-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:53Z"}
 {"id": "chemtry.hd-em.2016.q27.2", "source": "hd-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:54Z"}
 {"id": "chemtry.hd-em.2016.q25.1", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:54Z"}
