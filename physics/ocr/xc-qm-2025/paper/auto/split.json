@@ -1,0 +1,463 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "15",
+   "text": "电流传感器可以像电流表一样测量电流，它可以和计算机相连，能画出电流与时间的变化图像。某同学利用电流传感器设计了甲图所示的电路来观察电容器充、放电过程。当他将开关 S 接 1 时，待充电完成后，把开关S 再与2 接通，电容器通过电阻 $R$ 放电，电流传感器将电流信息传入计算机，显示出电流随时间变化的 $I - t$ 图像如图乙所示。请根据以上操作回答：\n\n![](images/a97386432c418270de14bdb37deab4b0462d0cea6d5139b31c1f254baca17790.jpg)"
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "实验：用如图 1 所示的装置探究加速度 $a$ 与 $F$ 力的关系，带滑轮的长木板水平放置，弹簧测力计固定在墙上。\n\n![](images/6ab6592c40d1217748cf5fbf63249f64d811a2f74b338aa38edc5f27f808bfac.jpg)\n图1\n\n![](images/42efbe594b4d5cbb847cb5b3b11d3f20ed27dccc6ebef52a63b92a9fca6d86a0.jpg)\n图2"
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "起重机把质量为 $5 0 0 \\mathrm { k g }$ 重物由静止开始匀加速提升了 3.2m，动能增加了 $6 4 0 { \\mathrm { J } } ( g )$ 取 $1 0 \\mathrm { m } / \\mathrm { s } ^ { 2 } )$ )，求"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "如图甲，线圈 A（图中实线，共 100 匝）的横截面积为 $0 . 3 \\mathbf { m } ^ { 2 }$ ，总电阻 $r = 2 \\Omega$ ， $\\mathtt { A }$ 右侧所接电路中，电阻 ， ， $R _ { 3 } = 3 \\Omega$ ，其 中 与一个理想二极管串联，开关 闭合。A 中有横截面积为$0 . 2 \\mathbf { m } ^ { 2 }$ 的区域 $D$ （图中虚线）， $D$ 内有按图乙所示规律变化的磁场； $t = 0$ 时刻，闭合开关 ，此时磁场方向垂直于线圈平面向外，求：\n\n![](images/3be5bc9d0281c984ea888c541882c6ee2bfac2a93afbd0175b80b0799ea1172e.jpg)\n甲\n\n![](images/70fb637435ec3f57c91af3cf42147b8670065056bfc9e837c7852c0cd18ca8e8.jpg)\n乙"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "建立物理模型是解决实际问题的重要方法。\n\n![](images/4c38e205e677f95bf4361bc248ca2539ed1e440c5bb32e4cba18bdacbe2a72b3.jpg)"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "近年来我国新能源纯电动汽车技术发展迅速。某型号电动汽车在一次刹车测试中，初速度为 $2 4 \\mathrm { m } / \\mathrm { s }$ ，经 4s 时间停止运动。若将该过程视为匀减速直线运动，则该汽车刹车 3s 后的速度为（　　）",
+   "choices": [
+    "A. 0",
+    "B. 6m/s",
+    "C. 12m/s",
+    "D. 18m/s"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "近年在我国，垂钓运动正成为休闲和体育馆合的新时尚。鱼漂是垂钓时反映鱼儿咬钩讯息的工具。如图甲所示，当鱼漂静止时， $P$ 点恰好在水面处。将鱼漂缓慢向下压，松手后，鱼漂在竖直方向上做简谐运动，其振动图像如图乙，取竖直向上为位移的正方向，则（　　）\n\n![](images/b05352e16b7db3abe01c51ae9df584149e5a6da25a55070cec839557b5aefdde.jpg)",
+   "choices": [
+    "A. 在 $t = 0 . 3 \\mathrm { s }$ 时刻，鱼漂的速度方向竖直向下",
+    "B. 在 $t = 0 . 3 \\mathrm { s }$ 时刻，鱼漂的加速度方向竖直向下",
+    "C. 该鱼漂的振动频率为",
+    "D. 该鱼漂在振动的过程中，存在速度和加速度均减小的时间段"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，悬挂在 $O$ 点的一根不可伸长的绝缘细线下端挂有一个带电荷量不变的小球 A。在两次实验中，均缓慢移动另一带同种电荷的小球 B。当 B 到达悬点 $O$ 的正下方并与 A 在同一水平线上，A 处于受力平衡时，悬线偏离竖直方向的角度为 θ。若两次实验中 $\\mathrm { B }$ 的电荷量分别为 $q _ { 1 }$ 和 $q _ { 2 }$ ， $\\theta$ 分别为 $4 5 ^ { \\circ }$ 和 $6 0 ^ { \\circ }$ ，则 $q _ { 1 } { : } q _ { 2 }$ 为（ ）\n\n![](images/a52f5e8defed09c69b51cc0bd9cfbf98afce523591722efb6f76d3d8a0779e30.jpg)",
+   "choices": [
+    "A. 1:2",
+    "B. 2:3",
+    "C. 1:3",
+    "D. 2:3"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图甲所示，理想变压器原、副线圈的匝数比是 $5 0 : 1 , \\ P$ 是原线圈的中心抽头，图中电表均为理想的交流电表，定值电阻 $R = 1 0 \\Omega$ ，其余电阻不计．从某时刻开始在原线圈 c、d 两端加上如图乙所示的正弦交变电压．下列说法正确的是（ ）\n\n![](images/172fe4ee71025890329c1e28cbd7e2d7e86f901ed62b562a14d8a8488818eede.jpg)\n甲\n\n![](images/f728c40739ff6b60006d4cd06ecfa20f95d2b3ed1b4af5e686fbf2c704435c5d.jpg)\n乙",
+   "choices": [
+    "A. 单刀双掷开关与 $a$ 连接，电压表的示数为 4.4V",
+    "B. 单刀双掷开关与 $a$ 连接， $t = 0 . 0 1 s$ 时，电流表示数为零",
+    "C. 单刀双掷开关由 $a$ 拨向 $^ { b }$ ，原线圈的输入功率变小",
+    "D. 单刀双掷开关由 $a$ 拨向 $^ { b }$ ，副线圈输出电压的频率变为 25Hz"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示为北京冬奥会比赛中一位跳台滑雪运动员从平台末端 $a$ 点以某一初速度水平滑出，在空中运动一段时间后落在斜坡上 $^ { b }$ 点，不计空气阻力，对运动员下列说法正确的是（　　）\n\n![](images/b45824f6790570359fb0557fa86d731f7dc645455ad86d41fbe6e7884c75282b.jpg)",
+   "choices": [
+    "A. 在相等的时间间隔内，动能的改变量总是相同的",
+    "B. 在相等的时间间隔内，动量的改变量总是相同的",
+    "C. 在下落相等的高度的过程中，速度的改变量总是相同的",
+    "D. 若增大初速，则运动员落在斜坡上时速度方向与水平方向的夹角变大"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "地球赤道上的物体重力加速度为 $g$ ，物体在赤道上随地球自转的向心加速度为 $a$ ，要使赤道上的物体“飘”起来，则地球转动的角速度应为原来的（　　）",
+   "choices": [
+    "A. $\\sqrt { \\frac { a } { g } }$",
+    "B. $\\sqrt { \\frac { g + a } { a } }$",
+    "C. $\\sqrt { \\frac { g - a } { a } }$",
+    "D. a}\\$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "市面上有一种自动计数的智能呼拉圈深受女士们喜爱。如图甲，腰带外侧带有轨道，轨道内有一滑轮，滑轮与细绳连接，细绳的另一端连接配重，其模型简化如图乙所示。已知配重质量0.5kg，绳长为 $0 . 4 \\mathrm { m }$ ，悬挂点到腰带中心的距离为 0.2m，水平固定好腰带，通过人体微小扭动，使配重在水平面内做匀速圆周运动，计数器显示在 1min 内圈数为 120，此时绳子与竖直方向夹角为 $\\theta$ ，配重运动过程中腰带可看作不动，$g { = } 1 0 \\mathrm { m } / \\mathrm { s } ^ { 2 }$ ， $\\sin 3 7 ^ { \\circ } { = } 0 . 6$ ， $\\cos 3 7 ^ { \\circ } { = } 0 . 8$ ，下列说法正确的是（　　）\n\n![](images/df6fa915172b20388b26efa1de1586ae2d6ad40f7dbbeac2f45d7f627821ba16.jpg)",
+   "choices": [
+    "A. 匀速转动时，配重受到的合力恒定不变",
+    "B. 配重的角速度是 240πrad/s",
+    "C. 若增大转速，θ 保持不变",
+    "D. 若增大转速，细绳拉力变大"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "图甲为磁流体发电机的原理图，将一束等离子体连续以速度v 垂直于磁场方向喷入磁感应强度大小为 $B$ 的匀强磁场中，可在相距为d、正对面积为 $S$ 的两平行金属板间产生电压。图乙为速度选择器的原理图，电场强度 $E$ 和磁感应强度 B 相互垂直。一带电粒子（重力不计）从左端以速度 $\\nu$ 沿虚线射入后做直线运动。下列说法正确的是 （　　）\n\n![](images/275e15c51868518d49e6d67e3febf06f70a4e2da502df1da30458b4abc2585ae.jpg)",
+   "choices": [
+    "A. 磁流体发电机上板 A 为正极，下板 B 为负极",
+    "B. 稳定时， 磁流体发电机的 A、B 两板间电压 ${ \\cal U } { = } { \\cal B } { \\cal S } v$",
+    "C. 速度选择器中沿虚线射入后做直线运动的一定带正电",
+    "D. 速度选择器中沿虚线射入后做直线运动的粒子速度为 $\\nu = \\frac { E } { B }$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "两名质量相等的滑冰人甲和乙都静止在光滑的水平冰面上。现在其中一人向另一人抛出一个篮球，另一人接球后再抛回。如此反复几次之后，甲和乙最后的速率关系是（ ）",
+   "choices": [
+    "A. 若甲最先抛球，则一定是",
+    "B. 若乙最后接球，则一定是",
+    "C. 若甲最后接球，则一定是",
+    "D. 无论怎样抛球和接球，都是"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某区域的电场线分布如图所示，一带电粒子仅在电场力作用下，沿图中虚线所示的轨迹从 $A$ 点运动到 $B$ 点。下列说法正确的是（　　）\n\n![](images/e326d43b8304aa5215bc63c1911034aa9aff4e9cb78c3d4e0f19a704bb4bccd1.jpg)",
+   "choices": [
+    "A. 粒子带正电",
+    "B. 粒子在 $A$ 点的加速度小于在 $B$ 点的加速度",
+    "C. 粒子在A 点的速率大于在 $B$ 点的速率",
+    "D. 粒子在 $A$ 点的电势能大于在 $B$ 点的电势能"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将一总电阻为 1Ω，匝数 $\\mathrm { n } { = } 4$ 的线圈放在匀强磁场中，已知磁场方向垂直于线圈平面，从某时刻其穿过线圈的磁通量按图示规律变化，则正确的是（　　）\n\n![](images/c0f6759078812f35c4cf1ed8fa25961334c82c7f05d7549e5da567fb9f7fbc54.jpg)",
+   "choices": [
+    "A. 在 $0 \\sim 8 s$ 内与 $8 s \\sim 1 0 s$ 内线圈内的电流方向相同",
+    "B. 在 $0 \\sim 8 s$ 内通过线圈导线截面的电荷量为 8C",
+    "C. 在 $8 s \\sim 1 0 s$ 线圈中感应电动势为 1V",
+    "D. 现象中产生交变电流的有效值为 2A"
+   ],
+   "passage": null,
+   "answer": "BD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示的电路中， $\\mathrm { L } _ { 1 }$ 、 $\\mathrm { L } _ { 2 }$ 是两个不同的小灯泡，a、 $^ { b }$ 间有恒定的电压，它们都正常发光，当滑动变阻器的滑片向右滑动时，发生的现象是（　　）\n\n![](images/0d58584aee8513ce3e5d3b7a0247e687f691c8053f5a2cbf68d333bf98d6c1d4.jpg)",
+   "choices": [
+    "A. $\\mathrm { L } _ { 1 }$ 亮度不变， $\\mathrm { L } _ { 2 }$ 变暗",
+    "B. $\\mathrm { L } _ { 1 }$ 变暗， $\\mathrm { L } _ { 2 }$ 变亮",
+    "C. 电路消耗的总功率变小",
+    "D. 流过滑动变阻器的电流变大"
+   ],
+   "passage": null,
+   "answer": "BC",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，物体A、B 通过细绳及轻质弹簧连接在轻滑轮两侧，物体A、B 的质量分别为2m、 $m$ 。开始时细绳伸直，物体 B 静止在桌面上，用手托着物体 A 使弹簧处于原长且 A 与地面的距离为 h。放手后物体 A 下落，着地时速度大小为 v，此时物体 B 对桌面恰好无压力。不计一切摩擦及空气阻力，重力加速度大小为 $g$ 。下列说法正确的是（ ）\n\n![](images/862f533252dca7877b5553d27dd8ab319426ac4073e4db69adcff2fa28366a0f.jpg)",
+   "choices": [
+    "A. 物体A 下落过程中，物体A 的机械能守恒2mg",
+    "B. 弹簧的劲度系数为",
+    "C. 物体 A 着地时的加速度大小为",
+    "D. 物体A 着地时弹簧的弹性势能为2mgh－mv2"
+   ],
+   "passage": null,
+   "answer": "CD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "B 超是一种超声技术，探头发射超声波扫描人体，通过接收和处理载有人体组织或结构性质特征信息的回波形成图像。某血管探头沿 $x$ 轴正方向发射简谐超声波，如图所示， $t = 0$ 时刻波恰好传到质点 M。已知此超声波的频率为 $1 . 0 { \\times } 1 0 ^ { 7 } \\mathrm { H z }$ ，下列说法正确的是（　　）\n\n![](images/399c4e9c095a5eec4389e1b3e9bebf81dcf476768fe60efb36ef07e642e6a7b1.jpg)",
+   "choices": [
+    "A. 超声波在血管中的传播速度为 $1 4 0 0 \\mathrm { m } / s$",
+    "B. ${ \\displaystyle t = 4 . 0 \\times 1 0 ^ { - 7 } } { \\mathrm { s } }$ 时，质点 $_ \\mathrm { N }$ 恰好第二次处于波峰",
+    "C. 超声波属于电磁波，能发生干涉、衍射等现象",
+    "D. 迎着血流方向发射超声波，血液流速越快，探头接收到的反射波频率越高"
+   ],
+   "passage": null,
+   "answer": "AD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）电容器充电完毕后，上极板带 （选填“正电荷”或“负电荷”）",
+   "choices": [],
+   "passage": "p1",
+   "answer": "正电荷",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）电容器放电时，通过电阻 $R$ 的电流方向是 （选填“由 a 到 $b ^ { \\prime \\prime }$ 或“由 $^ { b }$ 到 $\\boldsymbol { a ^ { \\prime \\prime } }$ ）",
+   "choices": [],
+   "passage": "p1",
+   "answer": "由 $^ { b }$ 到 a",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）根据图像估算出电容器全部放电过程中释放的电荷量为 _C；若该同学使用的电源电动势为 6V，该电容器电容为 _F。（均保留 2 位有效数字）",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$2 . 8 \\times 1 0 ^ { - 3 }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（1）本实验采用的物理思想方法是（ ）",
+   "choices": [
+    "A．等效替代法",
+    "B．控制变量法",
+    "C．直接比较法",
+    "D．理想模型法"
+   ],
+   "passage": "p2",
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（2）实验时，一定要进行的操作是 （填选项前的字母）",
+   "choices": [
+    "A．小车靠近打点计时器，先接通电源，再释放小车，打出一条纸带，根据纸带的数据求出加速度 $a$ ，同时记录弹簧测力计的示数 $F$",
+    "B．改变小车的质量，打出几条纸带",
+    "C．用天平测出沙和沙桶的总质量",
+    "D．为减小误差，实验中一定要保证沙和沙桶的总质量远小于小车的质量"
+   ],
+   "passage": "p2",
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）在实验中，有同学得到一条打点的纸带，取打点清晰部分做如下标记，如图2 所示，已知相邻计数点间还有4 个点没有画出来，打点计时器的电源频率为 $5 0 \\mathrm { H z }$ ，则小车加速度的大小为 $a = \\_ { \\mathrm { ~ \\bf ~ m } / \\mathrm { ~ s ~ } ^ { 2 } }$ （结果保留 3 位有效数字）",
+   "choices": [],
+   "passage": "p2",
+   "answer": "1.93",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（4）实验时，某同学由于疏忽，遗漏了平衡摩擦力这一步骤，他测量得到的 $a - F$ 图象，可能是 0\n\n![](images/ffe7399dbd09fa578cf8751e6d711ffab1e6caf96eb865b2fdbb697864160458.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)重物达到 $3 . 2 \\mathrm { m }$ 处的速度大小",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\nu { = } 1 . 6 \\mathrm { m } / \\mathrm { s } \\qquad ( 2 ) \\ W = 1 6 6 4 0 \\mathrm { J }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)起重机对重物做的功",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$W = 1 6 6 4 0 \\mathrm { J }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3)在此过程中，起重机对重物做功的最大功率",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "如图所示，在 xOy 平面内，y≥0 的区域有垂直于 $x O y$ 平面向里的匀强磁场，磁感应强度为 B，一质量为 m、带电荷量的绝对值为 $q$ 的粒子从原点 $O$ 沿与 $x$ 轴正方向成 $6 0 ^ { \\circ }$ 角方向以 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ 射入，粒子的重力不计，求带电粒子在磁场中运动的时间和带电粒子离开磁场时的位置。\n\n![](images/e608b4f0a4ec41eeffad5bac6ec51fd88ee3a4df8a1366fe7f26bc93ba09af6e.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\frac { 4 \\pi m } { 3 q B }$ 、 或 、 $( \\frac { \\sqrt { 3 } m \\nu _ { 0 } } { q B } , 0 )$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1） $t = 2 \\mathsf { s }$ 时 $a$ 、 $^ { b }$ 两点的电势差 Uab .",
+   "choices": [],
+   "passage": "p4",
+   "answer": "-8V",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "R2（2）前6s 内通过 的电量。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "1.6C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）如图所示，圆和椭圆是分析卫星运动时常用的模型。已知，地球质量为M，半径为R，万有引力常量为 G。卫星在近地轨道Ⅰ上围绕地球的运动，可视作匀速圆周运动，轨道半径近似等于地球半径。求卫星在近地轨道Ⅰ上的运行速度大小 v。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\nu = { \\sqrt { \\frac { G M } { R } } } ,$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）在科幻电影《流浪地球》中有这样一个场景：地球在木星的强大引力作用下，加速向木星靠近、当地球与木星球心之间的距离小于某个值 $d$ 时，地球表面物体就会被木星吸走，进而导致地球可能被撕裂，这个临界距离 $d$ 被称为“洛希极限”。\n\n已知，木星和地球的密度分别为 和 ，木星和地球的半径分别 为 和 。且 。请据此近似推导木星使地球产生撕裂危险的临界距离 $d$ ——“洛希极限”的表达式。\n\n【提示：当 $x$ 很小时， 。】",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$d = R _ { 0 } \\sqrt [ 3 ] { \\frac { 2 \\rho _ { 0 } } { \\rho } }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}
