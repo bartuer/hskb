@@ -1,0 +1,5298 @@
+[
+    {
+        "type": "text",
+        "text": "西城区高三模拟测试",
+        "text_level": 1,
+        "bbox": [
+            374,
+            61,
+            623,
+            86
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英语试题",
+        "text_level": 1,
+        "bbox": [
+            442,
+            115,
+            556,
+            140
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共11 页，120 分。考试时长100 分钟。考生务必将答案写在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            85,
+            168,
+            899,
+            247
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分：知识运用（共两节，45 分）",
+        "bbox": [
+            87,
+            273,
+            431,
+            294
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一节 语法填空（共 10 小题；每小题 1.5 分，共 15 分）",
+        "bbox": [
+            85,
+            323,
+            579,
+            343
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A ",
+        "bbox": [
+            489,
+            363,
+            509,
+            380
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "阅读下列短文，根据短文内容填空。在未给提示词的空白处仅填写 1 个适当的单词，在给出提示词的空白处用括号内所给词的正确形式填空。",
+        "bbox": [
+            85,
+            399,
+            907,
+            474
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "During a trip to New York City, Alabama woman Mary Anderson ___1___ (notice) a trolley driver couldn’t see well when it was snowing. At that point, drivers had to open the window ___2___ (clear) it, letting snow and rain into the vehicle. As a solution, Anderson designed and patented wood and rubber arms ___3___ would push rain and snow off the window at the pull of a lever (控制杆). But she was told her ___4___ (invent) was distracting and impractical, and she never profited from her design. ",
+        "bbox": [
+            84,
+            492,
+            904,
+            650
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】1. noticed",
+        "text_level": 1,
+        "bbox": [
+            95,
+            668,
+            238,
+            684
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. to clear   \n3. that/which   \n4. invention ",
+        "bbox": [
+            87,
+            706,
+            189,
+            774
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            794,
+            154,
+            810
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【分析】这是一篇记叙文。该段落主要描写了 Mary Anderson 发明汽车挡风玻璃雨刮器，但被认为是不切",
+        "bbox": [
+            95,
+            840,
+            909,
+            859
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            327,
+            40
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "实际的发明。",
+        "bbox": [
+            87,
+            65,
+            186,
+            82
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【1 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            111,
+            188,
+            129
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "考查时态。句意：在去纽约的旅途中，阿拉巴马州的妇女玛丽·安德森注意到一名电车司机在下雪时看不清东西。根据前一句“During a trip to New York City,在去纽约的路上…”可知 notice 这个动作是过去发生的，要使用一般过去时。故填noticed。",
+        "bbox": [
+            85,
+            155,
+            919,
+            290
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【2 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            317,
+            188,
+            335
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "考查不定式。句意：就在那时，司机不得不打开窗户去清理它。根据句意可知，打开窗户的目的是“清理”，即使用不定式做目的状语。故填to clear。",
+        "bbox": [
+            85,
+            365,
+            910,
+            439
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【3 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            468,
+            188,
+            486
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "考查定语从句。句意：作为解决方法，Anderson 设计了一个木质的橡胶手臂并申请专利，这个手臂可以通过控制杆将车窗上的雨和雪推掉。该句为定语从句，先行词为 wood and rubber arms，并在从句中做主语，应由关系代词 that\\which 引导。故填 that\\which.",
+        "bbox": [
+            85,
+            514,
+            907,
+            645
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【4 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            675,
+            188,
+            693
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "考查名词。句意：但是她被告知她的发明会分散司机注意力，不切实际。本题中 invite 前为形容词性物主代词 her，其后要接名词，所以将 invent 变为 invention。故填 invention。",
+        "bbox": [
+            85,
+            721,
+            910,
+            795
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "B ",
+        "text_level": 1,
+        "bbox": [
+            489,
+            816,
+            509,
+            832
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "阅读下列短文，根据短文内容填空。在未给提示词的空白处仅填写 $1$ 个适当的单词，在给出提示词的空白",
+        "bbox": [
+            84,
+            852,
+            909,
+            871
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "处用括号内所给词的正确形式填空。",
+        "bbox": [
+            87,
+            64,
+            363,
+            82
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "The red-crowned crane (鹤) is one of the ___5___ (large) cranes in the world, standing at about $1 5 0 \\mathrm { c m }$ tall. Its feathers are as white as snow, except for some black ones on its face, neck and wings. Its unique feature, from which it gets its name, is the bright red skin on the top of its head. The red-crowned crane ___6___ (find) in China, Russia, Mongolia, Japan and the Korean Peninsula (半岛). In China, it spends the warmer months in the rivers and wetlands in the north-east. the weather gets cold, it migrates to east-central China. The red-crowned crane is a symbol of long life and good luck in Chinese culture. ",
+        "bbox": [
+            85,
+            110,
+            909,
+            305
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】5. largest",
+        "bbox": [
+            95,
+            323,
+            233,
+            340
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "6. is found/has been found ",
+        "bbox": [
+            87,
+            361,
+            284,
+            376
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "7. When/As【解析】",
+        "bbox": [
+            89,
+            387,
+            181,
+            401
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            423,
+            154,
+            439
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【分析】本文是说明文。介绍了丹顶鹤的外观，栖息地和象征意义。",
+        "bbox": [
+            94,
+            469,
+            611,
+            488
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【5 题详解】",
+        "bbox": [
+            100,
+            517,
+            183,
+            535
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "考查最高级。此处是 one of 句型，表示“最……之一”，其中形容词用最高级。故填 largest。",
+        "bbox": [
+            89,
+            564,
+            793,
+            583
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【6 题详解】",
+        "bbox": [
+            95,
+            612,
+            188,
+            630
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "考查被动语态。句中主语 The red-crowned crane 是单数，和动词 find 是被动关系。此处表示丹顶鹤在中国、俄罗斯、蒙古、日本和朝鲜半岛被发现，既可表示过去发生的事，也可以指到现在为止在这些地方被发现 ，",
+        "bbox": [
+            94,
+            659,
+            917,
+            677
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            714,
+            921,
+            734
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "用现在完成时。故填 is found/has been found。 ",
+        "bbox": [
+            87,
+            771,
+            430,
+            789
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【7 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            819,
+            186,
+            837
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "考查连词。句意：当天气变冷时，它迁移到中国的中东部。此处表示“当……时候”，引导时间状语从句，",
+        "bbox": [
+            85,
+            865,
+            917,
+            884
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "故填 When/As。",
+        "bbox": [
+            87,
+            65,
+            203,
+            80
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "C ",
+        "text_level": 1,
+        "bbox": [
+            487,
+            102,
+            509,
+            117
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "阅读下列短文，根据短文内容填空。在未给提示词的空白处仅填写1 个适当的单词，在给出提示词的空白处用括号内所给词的正确形式填空。",
+        "bbox": [
+            85,
+            137,
+            907,
+            212
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Nearly two decades have passed since China sent the first Beidou satellite into space in 2000. During that time, more Beidou satellites were sent into orbit (轨道), ___8___ (form) the Beidou Navigation Satellite System (BDS). In late 2012, it began providing positioning, navigation, timing and messaging ___9___ (service) to people in China and other parts of the Asia-Pacific region. At the end of 2018, BDS started to serve users worldwide. Now with two more Beidou satellites ____10____ (launch) on Dec 16, 2019, BDS has 53 satellites in orbit. ",
+        "bbox": [
+            85,
+            231,
+            904,
+            388
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】8. forming",
+        "bbox": [
+            95,
+            406,
+            243,
+            423
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "9. services ",
+        "bbox": [
+            87,
+            445,
+            171,
+            460
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "10. launched【解析】",
+        "bbox": [
+            89,
+            470,
+            189,
+            486
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            506,
+            154,
+            524
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【分析】这是一篇说明文。主要介绍了自 2000 年中国将第一颗北斗卫星送入太空以来，已经过去了近 20年。在此期间，更多的北斗卫星被送入轨道，形成北斗导航卫星系统。文章还说明了从 2012 年底到 2019年期间，北斗系统能提供的功能和完善情况。",
+        "bbox": [
+            87,
+            552,
+            914,
+            684
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【8 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            712,
+            188,
+            730
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "考查非谓语动词。句意：在此期间，更多的北斗卫星被送入轨道，形成北斗导航卫星系统。分析句子结构 ，form 与其逻辑主语 Beidou satellites 之间是主动关系，用现在分词作结果状语。故填 forming。",
+        "bbox": [
+            87,
+            759,
+            921,
+            834
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【9 题详解】",
+        "bbox": [
+            95,
+            863,
+            186,
+            881
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "考查名词的数。句意：2012 年底，该公司开始向中国和亚太地区其他地区的用户提供定位、导航、定时和短信服务。service 为可数名词，根据上文 positioning, navigation, timing and messaging 可知此处服务不止一种，故应用名词复数形式。故填services。",
+        "bbox": [
+            84,
+            64,
+            912,
+            193
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【10 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            222,
+            198,
+            241
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "考查 with 复合结构。句意：2019 年 12 月 16 日，北斗系统又发射了两颗北斗卫星，现有 53 颗在轨卫星。",
+        "bbox": [
+            89,
+            271,
+            902,
+            288
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "这里是 with 复合结构，因为“北斗卫星”和“发射”之间是被动关系，所以用 with + n + 过去分词结构，所以填 launched。",
+        "bbox": [
+            85,
+            325,
+            910,
+            399
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "第二节 完形填空（共 20 小题；每小题 1.5 分，共 30 分）",
+        "bbox": [
+            85,
+            429,
+            579,
+            449
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "阅读下面短文，掌握其大意，从每题所给的A、B、C、D 四个选项中，选出最佳选项，并在答题卡上将该项涂黑。",
+        "bbox": [
+            85,
+            476,
+            905,
+            554
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "My Boxing Experience ",
+        "text_level": 1,
+        "bbox": [
+            411,
+            574,
+            588,
+            590
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "This year I joined boxing class. My friend Lea and I were the only ____11____ in the class. We got to throw our first punches (拳击) and learned how we should stand. I still didn’t know how to do it well, but I felt that choosing the boxing class was the right decision. Mr. Vernon, our boxing teacher, made us work hard and sweat. ",
+        "bbox": [
+            85,
+            599,
+            900,
+            701
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "The boxing pads (拳击护具) were my favorite, but my punches weren’t ____12____ enough. ",
+        "bbox": [
+            87,
+            727,
+            759,
+            746
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "After participating in more practices, we had learned how to punch in six different ways. The boys were   \nimproving a lot on their strength, and Lea with her speed, and me? Well, I had a hard time seeing the _ _13   \nMr. Vernon would always tell me that practice would make me stronger, and this is what helped motivate me to _14_ ",
+        "bbox": [
+            85,
+            768,
+            904,
+            868
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Each practice there was at least one boy who would ____15____ me and say, “Oh you’re too short to box. Mr. ",
+        "bbox": [
+            117,
+            877,
+            907,
+            894
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Vernon has to ____16____ down when you are on the boxing pads; oh you’re not strong enough; you punch like a mouse.” ",
+        "bbox": [
+            87,
+            54,
+            904,
+            98
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "I know those comments were not to ${ \\underline { { - 1 7 } } } { \\underline { { \\mathbf { m e } } } }$ , but just to have fun. It’s true, I’m a small and short person and I did lack confidence; but hearing those comments can either bring you __ _18____, or make you feel motivated to show them they are ____19____. In my case, they started to discourage me. I didn’t have the strength to think they were wrong, and a part of me thought that they were speaking the ____20____. I hid it inside my heart because I thought that showing that I was ____21____ myself would make it worse. ",
+        "bbox": [
+            85,
+            108,
+            909,
+            237
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "I remember one particular practice where I was mad and angry, and my punches suddenly felt stronger and faster. I was ____22____, yet I had a feeling in me that it was there all along. I just didn’t have that ____23_ in me. After practice, Mr. Vernon pointed out that I was getting stronger and better, which really made me feel more _24____ and showed me that what the others were saying about me was wrong. I had ____25____ found the strength I needed. The following practices, Mr. Vernon was impressed with my hooks and uppercuts, because they were getting ____26_ ",
+        "bbox": [
+            85,
+            246,
+            909,
+            401
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "This experience taught me that boxing requires a lot of work and effort, but it also taught me not to feel __27____ about what people say. If you focus on your strong points and improve on your ____28__ ones, there is no reason for you to feel disappointed. Boxing taught me how to fight, and defend myself physically and mentally, and show that short girls can do anything if they have the ____29____ to prove people wrong. Being short doesn’t ____30_ __ me and definitely does not limit me from doing things that tall or stronger people can do. ",
+        "bbox": [
+            87,
+            410,
+            890,
+            564
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "11. A. girls B. boys C. teenagers D. adults   \n12. A. large B. strong C. accurate D. quick   \n13. A. difference B. grade C. point D. judgement   \n14. A. relax B. change C. return D. continue   \n15. A. wave goodbye to B. take advantage of C. pay attention to D. make fun of   \n16. A. look B. sit C. bend D. turn   \n17. A. teach B. hurt C. amuse D. warn   \n18. A. down B. back C. along D. in   \n19. A. rude B. wrong C. funny D. simple   \n20. A. result B. word C. truth D. reason   \n21. A. fooling B. doubting C. convincing D. criticizing   \n22. A. surprised B. worried C. moved D. disappointed   \n23. A. relief B. fear C. anger D. interest   \n24. A. regretful B. comfortable C. embarrassed D. confident   \n25. A. eagerly B. finally C. gradually D. gratefully   \n26. A. normal B. reliable C. harmful D. powerful   \n27. A. discouraged B. ashamed C. annoyed D. confused   \n28. A. small B. old C. weak D. shining   \n29. A. experience B. curiosity C. attention D. motivation   \n30. A. want B. help C. define D. forgive ",
+        "bbox": [
+            84,
+            573,
+            821,
+            908
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            41
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            53,
+            805,
+            228
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【答案】11. A 12. B 13. A 14. D 15. D 16. C 17. B 18. A 19. B 20. C 21. B ",
+        "bbox": [
+            94,
+            243,
+            905,
+            261
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "22. A 23. C 24. D 25. B 26. D 27. A 28. C 29. D 30. C ",
+        "bbox": [
+            85,
+            280,
+            690,
+            298
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            318,
+            154,
+            335
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【分析】这是一篇记叙文。记叙了作者学习拳击的经历，作者因为个子矮，拳击不够有力，一开始每天至少会有一个男孩子取笑作者个子矮，作者也对此感到沮丧。到后来作者终于变得越来越强大，明白了矮个子女孩只要有动力去证明别人是错的，她们就能做任何事情。个子矮并不能定义作者，也绝对不能限制作者去做那些高个或强壮的人能做的事情。",
+        "bbox": [
+            85,
+            363,
+            909,
+            551
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【11 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            579,
+            198,
+            596
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "考查名词词义辨析。句意：我的朋友 Lea 和我是班上仅有的女孩。A. girls 女孩；B. boys 男孩；C. teenagers",
+        "bbox": [
+            85,
+            626,
+            909,
+            645
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "青少年；D. adults 成年人。根据最后一段中 and show that short girls can do anything 可知班上只有作者和 Lea",
+        "bbox": [
+            84,
+            682,
+            910,
+            700
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "是女孩。故选 A。",
+        "bbox": [
+            87,
+            739,
+            220,
+            756
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【12 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            785,
+            198,
+            803
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "考查形容词词义辨析。句意：拳击护具是我的最爱，但我的拳击不够有力。A. large 大的；B. strong 有力的，",
+        "bbox": [
+            87,
+            833,
+            919,
+            852
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网www.zxxk.com 20卷通组券系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "强壮的；C. accurate 精确的；D. quick 快的。根据第二段中 Mr. Vernon would always tell me that practice ",
+        "bbox": [
+            87,
+            64,
+            909,
+            82
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "would make me stronger 可知作者的拳击还不够有利。故选 B。 ",
+        "bbox": [
+            87,
+            120,
+            559,
+            137
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【13 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            167,
+            198,
+            185
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "考查名词词义辨析。句意：嗯，我很难看出其中的区别。A. difference 区别，差异；B. grade 成绩；C. point",
+        "bbox": [
+            85,
+            214,
+            909,
+            233
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "要点；D. judgement 判断。根据上文 The boys were improving a lot on their strength, and Lea with her speed, ",
+        "bbox": [
+            87,
+            269,
+            910,
+            287
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "and me? Well, I had a hard time seeing the 可知其他人都有了不同的变化，而作者还很难看到自己和以前的区 ",
+        "bbox": [
+            85,
+            325,
+            909,
+            344
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "别。故选 A。",
+        "bbox": [
+            87,
+            382,
+            184,
+            399
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【14 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            429,
+            198,
+            447
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "考查动词词义辨析。句意：Vernon 先生总是告诉我，练习会让我变得更强，而这正是我继续坚持下去的动",
+        "bbox": [
+            85,
+            476,
+            909,
+            495
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "力。A. relax 放松；B. change 改变；C. return 返回；D. continue 继续。结合上文 Mr. Vernon would always tell ",
+        "bbox": [
+            87,
+            532,
+            909,
+            550
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "me that practice would make me stronger, and this is what helped motivate me to 可知 Vernon 先生的话激励作者 ",
+        "bbox": [
+            84,
+            587,
+            910,
+            605
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "继续下去。故选 D。",
+        "bbox": [
+            87,
+            644,
+            238,
+            661
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【15 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            690,
+            198,
+            708
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "考查动词短语辨析。句意：每次练习都至少有一个男孩会取笑我说:“哦，你太矮了，打不了拳击。”A.",
+        "bbox": [
+            87,
+            738,
+            909,
+            757
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "wave goodbye to 挥手告别；B. take advantage of 利用；C. pay attention to 注意；D. make fun of 取笑。根据下",
+        "bbox": [
+            89,
+            794,
+            910,
+            812
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "一段中 but just to have fun.可知男孩子会取笑作者。故选 D。 ",
+        "bbox": [
+            87,
+            850,
+            542,
+            869
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【16 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            64,
+            198,
+            82
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "考查动词词义辨析。句意：当你在拳击场上时，Vernon 先生不得不弯下腰。A. look 看；B. sit 坐下；C.",
+        "bbox": [
+            85,
+            111,
+            910,
+            129
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "bend 弯曲；D. turn 转弯。结合上文 Oh you’re too short to box.可知对方取笑作者太矮了，坐在拳击护具上时，",
+        "bbox": [
+            94,
+            166,
+            919,
+            185
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Vernon 先生不得不弯下腰。bend down“弯腰”。故选 C。",
+        "bbox": [
+            87,
+            222,
+            521,
+            240
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【17 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            271,
+            198,
+            288
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "考查动词词义辨析。句意：我知道那些话不是要伤害我，只是为了找乐子。 A. teach 教；B. hurt 伤害；C.",
+        "bbox": [
+            85,
+            317,
+            910,
+            336
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "amuse 娱乐；D. warn 警告。根据后文 but just to have fun.可知男孩子取笑作者的身高，并不是为了要伤害作",
+        "bbox": [
+            89,
+            373,
+            910,
+            391
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "者，只是为了找乐子。故选 B。",
+        "bbox": [
+            87,
+            429,
+            326,
+            447
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【18 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            476,
+            198,
+            494
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "考查副词辨析。句意：没错，我个子又小又矮，我确实缺乏自信；但是，听到这些评论，要么会让你失望 ，要么会让你有动力向他们证明他们是错的。A. down 向下；B. back 回去；C. along 沿着；D. in 在里面。根据最后一段中 there is no reason for you to feel disappointed.可知这些评论，要么会让你失望，要么会让你有动力向他们证明他们是错的。短语 bring sb. down“让某人失望”。故选 A。",
+        "bbox": [
+            84,
+            523,
+            917,
+            709
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【19 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            738,
+            198,
+            756
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "考查形容词词义辨析。句意：没错，我个子又小又矮，我确实缺乏自信;但是，听到这些评论，要么会让你 失望，要么会让你有动力向他们证明他们是错的。A. rude 粗鲁的；B. wrong 错误的；C. funny 有趣的；D. ",
+        "bbox": [
+            85,
+            785,
+            912,
+            860
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "simple 简单的。根据后文 I didn’t have the strength to think they were wrong 可知此处指有动力向他们证明他 们是错的。故选 B。 ",
+        "bbox": [
+            85,
+            64,
+            912,
+            139
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【20 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            167,
+            198,
+            185
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "考查名词词义辨析。句意：我没有勇气去认为他们是错的，我内心有一部分认为他们说的是事实。A.",
+        "bbox": [
+            87,
+            214,
+            909,
+            233
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "result 结果；B. word 话语；C. truth 事实；D. reason 理由。根据上文 It’s true, I’m a small and short person and ",
+        "bbox": [
+            85,
+            269,
+            910,
+            288
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "I did lack confidence 可知作者知道自己是个个子矮的人，所有听了这些男孩子的话，内心有一部分认为他们说的是事实。故选 C。",
+        "bbox": [
+            85,
+            324,
+            912,
+            400
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【21 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            429,
+            198,
+            447
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "考查动词词义辨析。句意：我把它藏在心里，因为我觉得表现出对自己的怀疑只会让事情变得更糟。A.",
+        "bbox": [
+            85,
+            476,
+            910,
+            495
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "fooling 愚弄；B. doubting 怀疑；C. convincing 说服；D. criticizing 批评。结合后文 myself would make it ",
+        "bbox": [
+            85,
+            532,
+            909,
+            550
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "worse.可知作者内心有一部分认为男孩子说的是事实，但是藏在心里，因为表现出对自己的怀疑只会让事情变得更糟。故选B。",
+        "bbox": [
+            85,
+            587,
+            910,
+            662
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【22 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            690,
+            198,
+            708
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "考查形容词词义辨析。句意：我很惊讶，但我有一种感觉，它一直在我心里。A. surprised 惊讶的；B.",
+        "bbox": [
+            85,
+            738,
+            909,
+            757
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "worried 担心的；C. moved 感动的；D. disappointed 失望的。结合上文 I remember one particular practice ",
+        "bbox": [
+            85,
+            794,
+            909,
+            813
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "where I was mad and angry, and my punches suddenly felt stronger and faster.可知作者发觉生气时拳头突然变得 ",
+        "bbox": [
+            82,
+            848,
+            910,
+            868
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "更有力更快了，这让作者感觉惊讶。故选 A。",
+        "bbox": [
+            87,
+            64,
+            433,
+            82
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【23 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            111,
+            198,
+            129
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "考查名词词义辨析。句意：我只是没有那么愤怒了。A. relief 减轻；B. fear 恐惧；C. anger 愤怒；D. interest",
+        "bbox": [
+            87,
+            159,
+            909,
+            177
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "兴趣。根据上文 I was mad and angry 可知指愤怒。故选 C。 ",
+        "bbox": [
+            87,
+            215,
+            534,
+            233
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【24 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            262,
+            198,
+            280
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "考查形容词词义辨析。句意：训练结束后，Vernon 先生指出我变得越来越强壮，越来越好，这真的让我感",
+        "bbox": [
+            87,
+            310,
+            909,
+            328
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "到更加自信，也让我明白别人对我的评价是错误的。A. regretful 遗憾的；B. comfortable 舒服的；C.",
+        "bbox": [
+            87,
+            365,
+            909,
+            384
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "embarrassed 尴尬的；D. confident 自信的。根据第四段中 It’s true, I’m a small and short person and I did lack ",
+        "bbox": [
+            84,
+            420,
+            910,
+            438
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "confidence 可知作者一开始并不自信，Vernon 指出作者有进步后，作者感觉更加自信了。故选 D。",
+        "bbox": [
+            89,
+            476,
+            835,
+            495
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【25 题详解】",
+        "text_level": 1,
+        "bbox": [
+            100,
+            524,
+            193,
+            542
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "考查副词词义辨析。句意：我终于找到了我需要的力量。A. eagerly 急切地；B. finally 终于；C. gradually ",
+        "bbox": [
+            85,
+            571,
+            909,
+            589
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "逐渐地；D. gratefully 感谢地。根据后文 found the strength I needed.可知作者从一开始拳击不够有力，到如 ",
+        "bbox": [
+            87,
+            626,
+            910,
+            644
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "今获得了 Vernon 先生的认可，作者终于找到了自己需要的力量。故选 B。",
+        "bbox": [
+            89,
+            682,
+            650,
+            701
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【26 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            731,
+            198,
+            749
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "考查形容词词义辨析。句意：通过接下来的练习，Vernon 先生对我的勾拳和上勾拳印象深刻，因为它们变",
+        "bbox": [
+            85,
+            777,
+            909,
+            796
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "得越来越有力。A. normal 正常的；B. reliable 可靠的；C. harmful 有害的；D. powerful 有力的，强大的。结",
+        "bbox": [
+            80,
+            833,
+            910,
+            851
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "合上文 Mr. Vernon pointed out that I was getting stronger and better 可知作者的拳击变得越来越有力了。故选 D。 ",
+        "bbox": [
+            84,
+            64,
+            912,
+            137
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【27 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            167,
+            198,
+            185
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "考查形容词词义辨析。句意：这段经历让我明白，拳击需要付出很多努力和艰辛，但也让我明白，不要对别人说的话感到气馁。 A. discouraged 气馁的，灰心的；B. ashamed 羞愧的；C. annoyed 恼怒的；D.confused 困惑的。根据倒数第三段中 In my case, they started to discourage me.可知作者明白了不要对别人说的话感到气馁。故选 A。",
+        "bbox": [
+            84,
+            208,
+            912,
+            400
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【28 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            429,
+            198,
+            447
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "考查形容词词义辨析。句意：如果你专注于自己的优点，改进自己的缺点，你就没有理由感到失望。A.",
+        "bbox": [
+            85,
+            476,
+            910,
+            495
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "small 小的；B. old 老的；C. weak 弱的，虚弱的；D. shining 光亮的。根据上文 If you focus on your strong",
+        "bbox": [
+            87,
+            532,
+            907,
+            550
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "points and improve on your 可知作者认为要专注于自己的优点，改进自己的缺点，就没有理由感到失望了。",
+        "bbox": [
+            84,
+            587,
+            902,
+            606
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "故选 C。",
+        "bbox": [
+            87,
+            644,
+            147,
+            661
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【29 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            690,
+            198,
+            708
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "考查名词词义辨析。句意：拳击教会了我如何战斗，如何在身体上和精神上保护自己，也告诉我矮个子女孩只要有动力去证明别人是错的，她们就能做任何事情。A. experience 经历；B. curiosity 好奇心；C.attention 注意力；D. motivation 动机。根据倒数第三段中 or make you feel motivated to show them 可知此处",
+        "bbox": [
+            84,
+            737,
+            910,
+            870
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "指有动力去证明别人是错的。故选 D。",
+        "bbox": [
+            87,
+            64,
+            379,
+            82
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【30 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            111,
+            198,
+            129
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "考查动词词义辨析。句意：矮个子并不能定义我，也绝对不能限制我做那些高个或强壮的人能做的事情。",
+        "bbox": [
+            87,
+            159,
+            897,
+            177
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "A. want 想要；B. help 帮助；C. define 定义；D. forgive 原谅。结合后文 me and definitely does not limit me ",
+        "bbox": [
+            89,
+            215,
+            907,
+            233
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "from doing things that tall or stronger people can do.可知个子矮并不能定义作者，也绝对不能限制作者去做那 ",
+        "bbox": [
+            85,
+            269,
+            909,
+            288
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "些高个或强壮的人能做的事情。故选 C。",
+        "bbox": [
+            87,
+            326,
+            396,
+            343
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第二部分：阅读理解（共两节，40 分）",
+        "bbox": [
+            87,
+            373,
+            430,
+            393
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第一节（共 15 小题；每小题 2 分，共 30 分）",
+        "bbox": [
+            87,
+            422,
+            478,
+            441
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "阅读下列短文，从每题所给的 A、B、C、D 四个选项中，选出最佳选项，并在答题卡上将该项涂黑。",
+        "bbox": [
+            85,
+            470,
+            905,
+            548
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "A ",
+        "text_level": 1,
+        "bbox": [
+            489,
+            568,
+            509,
+            582
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "THE OLYMPIC STUDIES CENTRE ",
+        "text_level": 1,
+        "bbox": [
+            356,
+            593,
+            642,
+            609
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "YOUR SOURCE OF REFERENCE FOR OLYMPIC KNOWLEDGE ",
+        "text_level": 1,
+        "bbox": [
+            122,
+            619,
+            652,
+            636
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "The IOC Olympic Studies Centre is the world source of reference for Olympic knowledge. Our mission is to share this knowledge with professionals and researchers through providing information, giving access to our unique collections, enabling research and stimulating intellectual exchange. ",
+        "bbox": [
+            85,
+            645,
+            909,
+            718
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "As part of the IOC, we are uniquely placed to collect and share the most up-to-date and accurate information on Olympism. Our collections include the IOC archives (档案), the official publications of the IOC and the Organizing Committee of the Olympic Games as well as books, articles and journals. ",
+        "bbox": [
+            87,
+            727,
+            899,
+            826
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "HERE TO HELP ",
+        "text_level": 1,
+        "bbox": [
+            122,
+            837,
+            258,
+            851
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Whatever your interest in the Olympic Movement—academic or professional—we will help you find the information you need, quickly and easily. We’re here to: ",
+        "bbox": [
+            87,
+            863,
+            870,
+            906
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "Answer your questions: share factual and historical information, Games results and statistics ",
+        "bbox": [
+            121,
+            55,
+            793,
+            71
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Give personalized guidance: help you find what you need in our extensive library and archives ",
+        "bbox": [
+            126,
+            80,
+            860,
+            97
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Lend you books and publications, even internationally ",
+        "bbox": [
+            124,
+            107,
+            526,
+            122
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Give you online access: to our electronic documents ",
+        "bbox": [
+            124,
+            133,
+            502,
+            147
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Award research grants: to PhD students and established researchers ",
+        "bbox": [
+            124,
+            158,
+            618,
+            173
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Connect you to our network: of academic experts in Olympic studies ",
+        "bbox": [
+            122,
+            184,
+            626,
+            199
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Join the academic community interested in Olympic studies ",
+        "text_level": 1,
+        "bbox": [
+            124,
+            210,
+            578,
+            225
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "One of our key roles is to facilitate communication and cooperation between the IOC and the international academic community in order to promote research and stimulate intellectual exchange. ",
+        "bbox": [
+            87,
+            235,
+            880,
+            279
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "This worldwide community is mainly composed of over 40 Olympic Studies Centers and hundreds of individual scholars and university students working on academic projects related to the field of Olympic studies. ",
+        "bbox": [
+            87,
+            288,
+            885,
+            332
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Thanks to this regular exchange and the work conducted by the academics, we enrich the world’s Olympic knowledge, share new analysis on key topics related to the Olympic Movement and can provide guidance to universities wishing to launch initiatives on Olympic studies. ",
+        "bbox": [
+            87,
+            342,
+            882,
+            414
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Join our academic mailing list ",
+        "text_level": 1,
+        "bbox": [
+            124,
+            424,
+            354,
+            439
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "University professors and researchers are invited to join our academic mailing list to be informed about our future activities and other updates concerning Olympic studies initiatives. To join, email us with a brief description of your academic status and your full contact details. ",
+        "bbox": [
+            85,
+            449,
+            902,
+            520
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "VISIT US ",
+        "text_level": 1,
+        "bbox": [
+            122,
+            531,
+            201,
+            546
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "You’ll find us next door to the Olympic Museum in Lausanne, Switzerland. We’re open Monday to Friday, 9am to 5pm, except on public holidays and on Christmas. You don’t need an appointment to use the library and the study rooms. If you would like to see the historical archives or need personal guidance to find your way around our collections, please fill out our visitor request form. ",
+        "bbox": [
+            87,
+            556,
+            890,
+            656
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "31. The Olympic Studies Center mainly aims to ",
+        "bbox": [
+            87,
+            665,
+            515,
+            682
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "A. give personalized guidance B. provide resources on the Olympics C. receive Olympic fans across the world D. update information on Olympism for officials ",
+        "bbox": [
+            87,
+            692,
+            440,
+            787
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "32. What can be learned about the academic community? ",
+        "bbox": [
+            87,
+            795,
+            504,
+            810
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "A. It is organized by Olympic officials.   \nB. It launches projects at universities.   \nC. It promotes academic exchanges. ",
+        "bbox": [
+            87,
+            821,
+            369,
+            889
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 60 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "D. It provides electronic documents. ",
+        "bbox": [
+            89,
+            55,
+            351,
+            71
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "33. If you want to visit the center, you have to ",
+        "bbox": [
+            87,
+            80,
+            502,
+            97
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "A. fill out a visitor request form B. enter the Olympic Museum C. make an appointment D. arrive on workdays ",
+        "bbox": [
+            89,
+            107,
+            719,
+            149
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【答案】31. B 32. C 33. D",
+        "bbox": [
+            97,
+            166,
+            347,
+            184
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            216,
+            154,
+            233
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【分析】这是一篇说明文。文章介绍奥林匹克研究中心。",
+        "bbox": [
+            94,
+            262,
+            524,
+            280
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【31 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            310,
+            198,
+            328
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "细节理解题。根据第一段第一句 The IOC Olympic Studies Centre is the world source of reference for Olympic ",
+        "bbox": [
+            85,
+            356,
+            909,
+            374
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "knowledge.“国际奥委会奥林匹克研究中心是世界奥林匹克知识的参考来源。”由此可知，奥林匹克研究中",
+        "bbox": [
+            85,
+            412,
+            910,
+            431
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "心的主要目标是提供有关奥林匹克的资源。故选 B。",
+        "bbox": [
+            85,
+            468,
+            485,
+            487
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【32 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            516,
+            198,
+            533
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "细节理解题。根据 Join the academic community interested in Olympic studies 中 One of our key roles is to ",
+        "bbox": [
+            85,
+            563,
+            909,
+            581
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "facilitate communication and cooperation between the IOC and the international academic community in order to ",
+        "bbox": [
+            87,
+            600,
+            910,
+            617
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "promote research and stimulate intellectual exchange.“我们的主要作用之一是促进国际奥委会和国际学术界之",
+        "bbox": [
+            84,
+            646,
+            909,
+            665
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "间的交流与合作，以促进研究和促进智力交流。”由此可知，关于学术界，它促进学术交流。故选C。",
+        "bbox": [
+            87,
+            702,
+            877,
+            721
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【33 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            750,
+            198,
+            768
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "推理判断题。根据 VISIT US 中 You’ll find us next door to the Olympic Museum in Lausanne, Switzerland. ",
+        "bbox": [
+            87,
+            797,
+            909,
+            815
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "We’re open Monday to Friday, 9am to 5pm, except on public holidays and on Christmas“我们就在瑞士洛桑奥林 ",
+        "bbox": [
+            87,
+            853,
+            910,
+            870
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "匹克博物馆隔壁。我们周一至周五上午9 点至下午5 点营业，公众假期和圣诞节除外。”由此可知，如果你想参观这个中心，你必须在工作日到达。故选D。",
+        "bbox": [
+            85,
+            64,
+            910,
+            139
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "B ",
+        "text_level": 1,
+        "bbox": [
+            489,
+            158,
+            509,
+            173
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "A struggling Waffle House employee who was trying to serve nearly 30 people by himself after midnight got a full serving of kindness when some customers jumped behind the counter to help him. ",
+        "bbox": [
+            87,
+            185,
+            907,
+            229
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Ethan Crispo, 24, witnessed the inspiring scene in the early hours of Nov. 3 at a Waffle House in Birmingham, Alabama. ",
+        "bbox": [
+            89,
+            239,
+            905,
+            281
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Crispo told TODAY’s Kerry Sanders that he had come to the 24-hour restaurant from a friend’s birthday party and saw the struggling employee, identified only as Ben, trying to cook the food, serve it, bus tables and wash dishes while more than 25 people were waiting to eat. ",
+        "bbox": [
+            87,
+            291,
+            902,
+            363
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "“The look on his face was just confusion,” Crispo told Sanders. ",
+        "bbox": [
+            122,
+            373,
+            574,
+            390
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "An unidentified male customer then decided to help him out, grabbing an apron and going behind the counter to wash dishes. ",
+        "bbox": [
+            87,
+            399,
+            900,
+            443
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Another customer, Alison Stanley, went behind the counter to make some coffee—still dressed from a night out on the town. ",
+        "bbox": [
+            87,
+            453,
+            892,
+            495
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "“I don’t think it’s anything special,” Stanley told Sanders. “He needed help, so I got up and helped out.” ",
+        "bbox": [
+            121,
+            506,
+            862,
+            523
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Crispo took some photos of the scene as multiple customers worked to bus tables and wash dishes while Ben focused on taking orders and preparing the food. ",
+        "bbox": [
+            87,
+            532,
+            897,
+            576
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Waffle House told TODAY that Ben was left to support himself due to a scheduling issue. ",
+        "bbox": [
+            121,
+            585,
+            761,
+            601
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "“We had two associates scheduled to leave, however, due to a communication mix-up, their relief did not show up on time,” Waffle House director of PR Pat Warner said in a statement. “That left Ben, our cook, alone in the restaurant with hungry customers. He worked the grill (烤架) and got the orders out.” ",
+        "bbox": [
+            85,
+            611,
+            907,
+            702
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "The company was also thankful for the customers who joined in and helped Ben out. ",
+        "bbox": [
+            121,
+            724,
+            726,
+            740
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "“We are grateful that many of our customers feel like they are part of our Waffle House family,” Warner said. “There is a sense of community in each and every one of our restaurants, and we appreciate the fact that they consider our associates like family.” ",
+        "bbox": [
+            87,
+            749,
+            895,
+            821
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "“We are also very thankful for Ben, who kept the restaurant open. He is a representative of our Waffle House culture by always putting the customers first.” ",
+        "bbox": [
+            89,
+            831,
+            895,
+            875
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Crispo had his usual order, double plain waffle, as he took in the scene of strangers helping out Ben on his ",
+        "bbox": [
+            110,
+            884,
+            878,
+            901
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "shift. ",
+        "bbox": [
+            87,
+            55,
+            126,
+            70
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "“Humanity truly isn’t good, it’s great!” he said. ",
+        "bbox": [
+            122,
+            80,
+            460,
+            97
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "34. Ben was left to work alone during his midnight shift because ",
+        "bbox": [
+            87,
+            107,
+            635,
+            122
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "A. his associates asked for a leave B. there was a scheduling mistake C. few customers needed to be served D. the restaurant was scheduled to close ",
+        "bbox": [
+            87,
+            131,
+            788,
+            174
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "35. Some customers helped Ben out by ",
+        "bbox": [
+            87,
+            184,
+            453,
+            200
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "A. washing dishes B. taking photos C. taking orders D. cooking food ",
+        "bbox": [
+            87,
+            210,
+            621,
+            252
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "36. Why did the customers lend a helping hand according to Pat Warner? ",
+        "bbox": [
+            87,
+            261,
+            616,
+            278
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "A. They shared the same community spirit. B. They were family members of Ben.   \nC. They wanted to serve themselves. D. They were too hungry to wait. ",
+        "bbox": [
+            87,
+            287,
+            774,
+            329
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "37. How did Crispo feel as a witness of the scene? ",
+        "bbox": [
+            87,
+            340,
+            455,
+            355
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "A. Lucky and excited. B. Moved and inspired.   \nC. Relieved and hopeful. D. Content and unbelievable. ",
+        "bbox": [
+            87,
+            365,
+            705,
+            407
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【答案】34. B 35. A 36. A 37. B",
+        "bbox": [
+            95,
+            424,
+            413,
+            442
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            474,
+            154,
+            492
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【分析】本文是一篇新闻报道，主要讲述了一家华夫饼屋由于人员安排的失误，导致只剩一名员工招待顾客，鉴于此，顾客们纷纷主动帮助员工。",
+        "bbox": [
+            87,
+            520,
+            910,
+            595
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【34 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            624,
+            198,
+            642
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "推理判断题。由第十段“We had two associates scheduled to leave, however, due to a communication mix-up, their relief did not show up on time,” Waffle House director of PR Pat Warner said in a statement. “That left Ben, our cook, alone in the restaurant with hungry customers. He worked the grill (烤架) and got the orders out.”可知， 华夫饼屋公关总监帕特·沃纳在一份声明中称:“我们有两名员工计划离开，但由于沟通失误，他们换班着没 有及时出现。这就剩下我们的厨师本和饥饿的顾客们在餐厅里。他既要负责烤架还要负责订单了。”由此 判断出，因为换班人员的安排出了问题，导致 Ben 一个人在工作，故选 B 项。 ",
+        "bbox": [
+            82,
+            669,
+            910,
+            888
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            64,
+            689,
+            82
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【35 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            111,
+            198,
+            129
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "细节理解题。由第五段“An unidentified male customer then decided to help him out, grabbing an apron and ",
+        "bbox": [
+            85,
+            159,
+            909,
+            175
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "going behind the counter to wash dishes.”和第八段“Crispo took some photos of the scene as multiple customers ",
+        "bbox": [
+            85,
+            214,
+            909,
+            231
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "worked to bus tables and wash dishes while Ben focused on taking orders and preparing the food.”可知，“一位 ",
+        "bbox": [
+            85,
+            269,
+            910,
+            286
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "身份不明的男性顾客决定帮他一把，抓起围裙，跑到柜台后面洗盘子。”“克里斯波拍下了现场的一些照",
+        "bbox": [
+            84,
+            325,
+            909,
+            344
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "片，当时许多顾客都在清理桌子和洗碗，而本则在专心点单和准备食物”。由此可见，一些顾客帮忙洗盘",
+        "bbox": [
+            87,
+            381,
+            907,
+            400
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "子，收拾桌子。故选 A 项。",
+        "bbox": [
+            87,
+            437,
+            295,
+            455
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【36 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            485,
+            198,
+            502
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "推理判断题。由第十二段“ We are grateful that many of our customers feel like they are part of our Waffle House family,” Warner said. “There is a sense of community in each and every one of our restaurants, and we appreciate the fact that they consider our associates like family.”可知，“很多顾客觉得自己是我们华夫饼屋的 一份子，对此我们很感激，”华纳说。“我们的每一家餐厅都有一种社区意识，我们很感激他们把我们的 员工当成家人。”由此可见，店里的顾客将自己视为华夫饼屋的成员，大家都有一种社区意识，彼此互相 帮忙。故选 A 项。 ",
+        "bbox": [
+            82,
+            530,
+            910,
+            803
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【37 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            831,
+            198,
+            848
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "推理判断题。由第二段“Ethan Crispo, 24, witnessed the inspiring scene in the early hours of ",
+        "bbox": [
+            82,
+            876,
+            910,
+            895
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Nov. 3 at a Waffle House in Birmingham, Alabama.”11 月 3 日凌晨，24 岁的克里斯波在阿拉巴马州伯明翰的一家华夫饼屋目睹了这令人振奋的一幕。最后一段“Humanity truly isn’t good, it’s great!”可知，克里斯波认为：人性不是好，是伟大！由此判断出他目睹了这一切，被感动，被激励，发出了对人性的感叹。故选B 项。",
+        "bbox": [
+            84,
+            63,
+            909,
+            249
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "【点睛】细节理解题顾名思义要抓住细节，将原文的细节信息跟题目和题干进行比对，选出正确选项。例如第 2 题，题目问：一些顾客怎样帮助本？由第五段“An unidentified male customer then decided to helppreparing the food.”可知，“一位身份不明的男性顾客决定帮他一把，抓起围裙，跑到柜台后面洗盘子。”",
+        "bbox": [
+            94,
+            278,
+            909,
+            297
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            334,
+            909,
+            351
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            473,
+            904,
+            492
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "“克里斯波拍下了现场的一些照片，当时许多顾客都在清理桌子和洗碗，而本则在专心点单和准备食物” 。",
+        "bbox": [
+            92,
+            529,
+            912,
+            548
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "由此可见，一些顾客帮忙洗盘子，收拾桌子。故选 A 项。",
+        "bbox": [
+            87,
+            585,
+            526,
+            602
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "C ",
+        "text_level": 1,
+        "bbox": [
+            489,
+            621,
+            509,
+            638
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Chicken is America’s most popular meat. Many people assume chicken follows a simple rule-of-thumb: Pink chicken turned white means “done.” It’s similar to how we cook other meats. But is this true? To study how cooks at home follow safety recommendations, researchers filmed 75 households in five European countries. From a random but nonrepresentative sample, they also conducted an online survey of nearly 4,000 households in the same countries that say they cook chicken. ",
+        "bbox": [
+            85,
+            649,
+            905,
+            777
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "Worried that chicken would dry out, most home cooks determined doneness by color and texture (口感) inside the meat, they found. Few bothered with thermometers (温度计), claiming they took too much time, were too complicated to use, didn’t fit in the chicken or weren’t necessary (although easy-to-use thermometers are ",
+        "bbox": [
+            85,
+            795,
+            900,
+            907
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "inexpensive and widely available). ",
+        "bbox": [
+            87,
+            55,
+            336,
+            71
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "In additional lab experiments, the scientists injected raw chicken breast with bacteria (细菌), which cause millions of sicknesses, thousands of hospitalizations and hundreds of deaths each year in the United States. They cooked the breasts until they reached core temperatures ranging from 122 to 158 Fahrenheit, and they discovered something surprising. At 158 degrees, but not lower, bacteria inside the chickens’ cores was reduced to safe levels, and when cut open its flesh appeared dull and fibrous, not shiny like raw chicken. But meat began changing from pink to white far below this, and most color change occurred below 131 degrees Fahrenheit. Sometimes, the chicken’s core would be safely cooked, but unsafe levels of bacteria still existed on surfaces that hadn’t touched the grill plate. ",
+        "bbox": [
+            85,
+            89,
+            905,
+            310
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "So what are you supposed to do? ",
+        "bbox": [
+            122,
+            319,
+            359,
+            336
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "Dr. Bruno Goussault, a scientist and chef, recommends buying and cooking breasts and legs separately. Bring the breast’s core to 165 degrees Fahrenheit, he said, and the leg to between 168.8 and 172.4 Fahrenheit. If you really want to safely measure temperature for a whole chicken, insert a pop-up thermometer into the thickest part of the leg before roasting it, Dr. Goussault suggests. By the time it pops, the breasts will have long cooked. They will likely be dry and far from his standards of culinary (烹饪的) perfection. But you’ll be sure to, as Dr. Goussault says in French, “dormir sur ses deux oreilles,” or, figuratively, “sleep peacefully.” ",
+        "bbox": [
+            85,
+            346,
+            910,
+            447
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            474,
+            909,
+            529
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "38. Why didn’t home cooks measure temperature with a thermometer? ",
+        "bbox": [
+            87,
+            538,
+            600,
+            554
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "A. They could not afford it. B. It affected the taste of the meat.   \nC. It was not available in supermarkets. D. They thought it was too much trouble. ",
+        "bbox": [
+            87,
+            563,
+            798,
+            606
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "39. In lab experiments, when the temperature reached 158 Fahrenheit, the meat . ",
+        "bbox": [
+            87,
+            615,
+            702,
+            632
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "A. was free of bacteria B. still remained pink C. appeared to dry out D. was reduced in size ",
+        "bbox": [
+            87,
+            642,
+            662,
+            683
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "40. What can be learned from the last paragraph? ",
+        "bbox": [
+            87,
+            694,
+            447,
+            709
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "A. The meat does not taste best when bacteria free.   \nB The leg becomes fully cooked before the breast.   \nC. A whole chicken requires a higher temperature.   \nD. The thermometer should be placed inside the breast. ",
+        "bbox": [
+            87,
+            719,
+            484,
+            814
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "41. What is the passage mainly about? ",
+        "bbox": [
+            87,
+            822,
+            369,
+            838
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "A. Food safety. B. Simple lifestyle. C. Cooking skills. D. Kitchen equipment 【答案】38. D 39. C 40. A 41. A ",
+        "bbox": [
+            85,
+            848,
+            653,
+            890
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            97,
+            63,
+            413,
+            80
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            112,
+            154,
+            129
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【分析】这是一篇说明文，文章通过描述科学家所做的鸡胸和鸡腿的烹饪温度的测量实验，说明如何烹饪鸡肉才是安全的。",
+        "bbox": [
+            87,
+            158,
+            910,
+            234
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【38 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            262,
+            200,
+            280
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "细节理解题。由文章第二段 Few bothered with thermometers (温度计), claiming they took too much time, were ",
+        "bbox": [
+            87,
+            310,
+            909,
+            328
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "too complicated to use,didn’t fit in the chicken or weren’t necessary.很少有人为温度计费心，宣称他们花费了太 ",
+        "bbox": [
+            87,
+            365,
+            910,
+            382
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "多的时间，太复杂而不能使用，不适合鸡肉也没必要。可知，人们会觉得用温度计比较麻烦，与选项 D 内容相符，故选 D 项。",
+        "bbox": [
+            85,
+            420,
+            914,
+            495
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【39 题详解】",
+        "text_level": 1,
+        "bbox": [
+            100,
+            524,
+            193,
+            542
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "细节理解题。由文章第三段 At 158 degrees, but not lower, bacteria inside the chickens’ cores was reduced to safe ",
+        "bbox": [
+            90,
+            571,
+            912,
+            588
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "levels, and when cut open its flesh appeared dull and fibrous, not shiny like raw chicken.在 158 度时，但不是更低， ",
+        "bbox": [
+            85,
+            626,
+            915,
+            644
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "鸡核心的细菌降到了安全水平，当被切开时，鸡肉显得枯燥和纤维状，不像生鸡肉肉质那么光滑。可知，",
+        "bbox": [
+            85,
+            682,
+            904,
+            701
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "到了 158 度时，鸡肉会显得干燥和纤维状，与选项 C 内容相符，故选 C 项。",
+        "bbox": [
+            85,
+            738,
+            673,
+            757
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【40 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            785,
+            198,
+            803
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "推理判断题。由最后一段 Bring the breast’s core to 165 degrees Fahrenheit, he said, and the leg to between 168.8and 172.4 Fahrenheit.鸡胸的核心温度要达到 165 度，他说，鸡腿的温度要达到 168.8 度和 172.4 度之间。和They will likely be dry and far from his standards of culinary (烹饪的) perfection.他们可能会干燥，而且与完美的烹饪标准也相去甚远。可知，鸡胸和鸡腿的安全烹饪温度分别为 165 度，168.8 度和 172.4 度之间，这时细菌几乎被杀死了，所以食用是比较安全的，但此时口感和味道却不那么好了。与选项 A 内容相符，故选A 项。",
+        "bbox": [
+            85,
+            833,
+            909,
+            851
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            327,
+            41
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            60,
+            915,
+            306
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "【41 题详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            334,
+            198,
+            351
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "主旨大意题。由文章第一段 To study how cooks at home follow safety recommendations, researchers filmed 75 ",
+        "bbox": [
+            87,
+            381,
+            909,
+            398
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "households in five European countries.为了研究在家烹饪如何遵守安全的建议，研究者们在 5 个欧洲国家拍",
+        "bbox": [
+            84,
+            436,
+            910,
+            456
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "摄了75 个家庭的烹饪情况。可知，文章讲述的是在家烹饪时的食品安全问题，与选项 A 内容相符，故选",
+        "bbox": [
+            85,
+            492,
+            910,
+            512
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "A 项。",
+        "bbox": [
+            89,
+            550,
+            131,
+            565
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "【点睛】主旨大意题是阅读理解的常见题型，做这类题时，一般会有如下思路：1.关注首段或是最后一段，",
+        "bbox": [
+            95,
+            595,
+            915,
+            614
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "这两个位置往往会有体现文章主旨的句子。2.如没有主旨句，要通读全文，自己概括出文章大意。例如小",
+        "bbox": [
+            90,
+            651,
+            912,
+            670
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "题 4 就依据第一个思路，由第一段 To study how cooks at home follow safety recommendations, researchers",
+        "bbox": [
+            84,
+            707,
+            910,
+            725
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "filmed 75 households in five European countries. 为了研究在家烹饪如何遵守安全的建议，研究者们在 5 个欧",
+        "bbox": [
+            82,
+            763,
+            910,
+            782
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "洲国家拍摄了75 个家庭的烹饪情况。再结合文章的描述，可知本文讲述的是在家烹饪时食品安全的问题，故选 $\\mathtt { A }$ 项。",
+        "bbox": [
+            82,
+            818,
+            904,
+            894
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            7,
+            326,
+            41
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "D ",
+        "text_level": 1,
+        "bbox": [
+            489,
+            55,
+            509,
+            70
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Upskilling is the future—but it must work for everyone ",
+        "text_level": 1,
+        "bbox": [
+            287,
+            82,
+            709,
+            98
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Automation and job replacement will be one of the most significant challenges for the global economy of the coming decades. A 2017 Mckinsey report established that 375 million workers will need to switch occupational categories by 2030. The World Economic Forum suggests that by 2022, automation will replace 75 million jobs globally—but create 133 million new ones. ",
+        "bbox": [
+            85,
+            107,
+            897,
+            206
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Research into the likelihood that a job will be impacted by digitization has largely focused on the “automatability” of the role and the following economic regional and political effects of this. What this research doesn’t take into account is something more important for the millions of taxi drivers and retail workers across the globe: their likelihood of being able to change to another job that isn’t automatable. Recent research suggests that the answer to this may be that the skills that enable workers to move up the ladder to more complex roles within their current areas might be less important than broader skills that will enable workers to change across divisions. ",
+        "bbox": [
+            87,
+            216,
+            900,
+            372
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "In July, Amazon announced that it would spend $\\$ 700$ million retraining around $3 0 \\%$ of its 300,000 US workforce. While praiseworthy, it will be interesting to see the outcome. In the UK, the National Retraining Scheme has largely been led by employers, meaning that those on zero-hours contracts and part-time workers— often low-skilled—will miss out. Governance will be a crucial element of ensuring that such schemes focus on individuals and life-long learning, rather than upskilling workers into roles that will soon also face automation. ",
+        "bbox": [
+            87,
+            381,
+            890,
+            510
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "According to the Mckinsey report, “growing awareness of the scale of the task ahead has yet to translate into action. Public spending on labour-force training and support has fallen for years in most member countries of the Organisation for Economic Co-Operation and Development,” which impacts more than just the low-skilled and poorly compensated. ",
+        "bbox": [
+            87,
+            519,
+            897,
+            618
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "The global impact of automation is also put into relief by research demonstrating that, between 1988 and 2015, income inequality increased throughout the world. Billions of people do not have the essentials of life as defined by the UN Sustainable Development goals. ",
+        "bbox": [
+            87,
+            627,
+            907,
+            700
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Alongside climate change, automation is arguably tech’s biggest challenge. As with globalization, governments and employers—and us workers—ignore its potential consequences at risk to ourselves. ",
+        "bbox": [
+            87,
+            709,
+            820,
+            753
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "42. It can be known from Paragraph 2 that ",
+        "bbox": [
+            87,
+            763,
+            442,
+            778
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "A. recent research has found ways to face automation B. broad skills are of great significance in changing jobs C. regional economy can affect the automatability of a job D. it is even harder for workers to move up the social ladder ",
+        "bbox": [
+            87,
+            789,
+            524,
+            883
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "43. What is the author’s attitude towards retraining programs? ",
+        "bbox": [
+            87,
+            892,
+            537,
+            909
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "A. Supportive. B. Critical.   \nC. Skeptical. D. Sympathetic. ",
+        "bbox": [
+            84,
+            54,
+            620,
+            97
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "44. According to the author, what is one consequence of automation? ",
+        "bbox": [
+            85,
+            107,
+            588,
+            123
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "A. Less spending on training. B. A slowdown of globalization.   \nC. Social unrest and instability. D. An increase in income inequality. ",
+        "bbox": [
+            87,
+            131,
+            763,
+            174
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "45. The passage is written to ",
+        "bbox": [
+            89,
+            184,
+            344,
+            200
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "A. argue the urgency of creating new jobs B. compare globalization with automation C. analyze the automatability of certain jobs D. stress the importance of upskilling workers ",
+        "bbox": [
+            87,
+            210,
+            831,
+            253
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【答案】42. B 43. C 44. D 45. D",
+        "bbox": [
+            95,
+            269,
+            416,
+            288
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            319,
+            154,
+            336
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【分析】这是一篇说明文。文章主要说明了自动化和就业替代将是未来几十年全球经济面临的最重大挑战之一，而要应对这一趋势，当务之急是提高自身技能，尤其是跨部门跳槽所需的广泛技能。文章说明了再培训项目存在的问题，指出除了气候变化，自动化可以说是科技面临的最大挑战。就像全球化一样，政府和雇主——以及美国工人——忽视了全球化对我们自身的潜在影响。",
+        "bbox": [
+            85,
+            365,
+            910,
+            552
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【42 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            580,
+            198,
+            599
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "细节理解题。根据第二段中 Recent research suggests that the answer to this may be that the skills that enable workers to move up the ladder to more complex roles within their current areas might be less important than broader skills that will enable workers to change across divisions.可知最近的研究表明，这个问题的答案可能是 使工人能够在其目前的领域内晋升到更复杂的角色的技能，可能不如使工人能够跨部门转换的更广泛的技 能重要。由此可知，广泛的技能在换工作中是非常重要的。故选 B。 ",
+        "bbox": [
+            84,
+            626,
+            912,
+            843
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【43 题详解】",
+        "bbox": [
+            95,
+            870,
+            198,
+            888
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "推 理 判 断 题 。 根 据 第 三 段 中 In the UK, the National Retraining Scheme has largely been led by employers,meaning that those on zero-hours contracts and part-time workers—often low-skilled—will miss out. 可知在英国，国家再培训计划在很大程度上是由雇主主导的，这意味着那些签订零时合同的人和兼职工人——往往技能低下——将会错过机会。由此可推知，作者对再培训计划持怀疑态度。故选 C。",
+        "bbox": [
+            90,
+            64,
+            909,
+            80
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            118,
+            919,
+            136
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            174,
+            914,
+            193
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            230,
+            700,
+            249
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【44 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            278,
+            198,
+            296
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "推 理 判 断 题 。 根 据 倒 数 第 二 段 中 The global impact of automation is also put into relief by research",
+        "bbox": [
+            84,
+            325,
+            907,
+            343
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "demonstrating that, between 1988 and 2015, income inequality increased throughout the world. 可知研究表明， ",
+        "bbox": [
+            84,
+            381,
+            907,
+            398
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "1988 年至2015 年期间，世界各地的收入不平等现象加剧，这也让自动化对全球的影响得到了缓解。由此",
+        "bbox": [
+            84,
+            436,
+            910,
+            456
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "可推知，作者认为自动化的一个后果是收入不平等加剧。故选 D。",
+        "bbox": [
+            87,
+            492,
+            591,
+            511
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【45 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            541,
+            198,
+            558
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "推理判断题。根据文章标题 Upskilling is the future—but it must work for everyone(技能提升是未来的趋势，但它必须适用于每个人)结合文章主要说明了自动化和就业替代将是未来几十年全球经济面临的最重大挑战之一，而要应对这一趋势，当务之急是提高自身技能，尤其是跨部门跳槽所需的广泛技能。文章说明了再培训项目存在的问题，指出除了气候变化，自动化可以说是科技面临的最大挑战。就像全球化一样，政府和雇主——以及工人——忽视了全球化对我们自身的潜在影响。由此可推知，这篇文章是为了强调提高工",
+        "bbox": [
+            85,
+            587,
+            904,
+            605
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            643,
+            909,
+            663
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            699,
+            909,
+            718
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            755,
+            909,
+            774
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            810,
+            907,
+            829
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "人技能的重要性。故选 D。",
+        "bbox": [
+            87,
+            866,
+            292,
+            884
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "第二节（共 5 小题；每小题 2 分，共 10 分）",
+        "bbox": [
+            85,
+            64,
+            468,
+            84
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "根据短文内容，从短文后的七个选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+        "bbox": [
+            85,
+            111,
+            902,
+            189
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "The world is full of distractions. Unfortunately, the world also requires us to work. Coping with the first while still doing enough of the second is … sorry, where am I? ",
+        "bbox": [
+            85,
+            209,
+            905,
+            253
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "Ah, yes, the world is full of distractions. If you work in an office, it might be emails, phone calls or colleagues with questions to ask. If you are at home, it might be the contents of the fridge or a sudden fixation on dust mites (尘螨) under the sofa. Sometimes it takes even less. If you are sitting and doing work and someone near you says something particularly interesting, that can pull your focus. ___46_ ",
+        "bbox": [
+            85,
+            262,
+            904,
+            391
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "So, how can we stay focused in our wandering minds? ____47____ And put your smartphone and other irrelevant screens away—they attract our attention even if they are off. If you tend to pop on headphones and use music to shut out distractions, avoid listening to anything familiar. Knowing the words or tune well will distract you even more. ",
+        "bbox": [
+            87,
+            399,
+            892,
+            498
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "_48___ If you are doing something repetitive like stuffing envelopes or laying bricks, being distracted by listening to music or a podcast or engaging in a conversation with a co-worker can ultimately boost productivity. _49 __ Jihae Shin, now at the university of Wisconsin-Madison, has found that when people played Minesweeper for five minutes before coming up with new business ideas, they were more creative than those who didn’t play. ",
+        "bbox": [
+            87,
+            507,
+            897,
+            636
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "_50___ In general, this is the enemy of productivity: it encourages mistakes, stops us from completing things, promotes forgetfulness and lowers the quality of writing. But when we are trying to come up with creative solutions, task-switching distractions can help prevent \"cognitive fixation\" on ineffective approaches. So if you are a creative type, try lining up two or more tasks and spend your day switching between them. Or if that doesn’t work, just go play with your phone. ",
+        "bbox": [
+            85,
+            645,
+            904,
+            774
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "A. Not all distractions are bad, however.   \nB. Switching between tasks can also help.   \nC. Creativity can benefit from distraction too.   \nD. Switching off email or messaging services helps.   \nE. But you are not good at dealing with distractions. F. If you have trouble concentrating, I suggest you try the following ideas.   \nG. If you are not careful, you will end up your day with nothing accomplished. ",
+        "bbox": [
+            87,
+            783,
+            463,
+            903
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            54,
+            652,
+            97
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【答案】46. G 47. D 48. A 49. C 50. B",
+        "bbox": [
+            95,
+            114,
+            485,
+            131
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            164,
+            154,
+            181
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【分析】这是一篇说明文。这个世界充满了干扰。不幸的是，世界也需要我们工作。文章就如何在走神的时候保持专注提出了一些建议。",
+        "bbox": [
+            87,
+            210,
+            909,
+            285
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【46 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            313,
+            198,
+            331
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "根据上文 If you work in an office, it might be emails, phone calls or colleagues with questions to ask. If you are at home, it might be the contents of the fridge or a sudden fixation on dust mites under the sofa. Sometimes it takes even less. If you are sitting and doing work and someone near you says something particularly interesting, that can ",
+        "bbox": [
+            85,
+            361,
+            909,
+            444
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "pull your focus.可知如果你在办公室工作，可能会通过电子邮件、电话或同事提出问题。如果你在家，可能",
+        "bbox": [
+            85,
+            473,
+            909,
+            492
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "是冰箱里的东西或沙发下突然粘上了尘螨。有时甚至只需更少的事物就能转移你的注意力。如果你正坐着",
+        "bbox": [
+            87,
+            527,
+            912,
+            548
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "满了让人分心的事情，如果你一不小心被这些东西转移了注意力，那么你的一天就会一事无成。故 ${ \\bf G }$ 选项",
+        "bbox": [
+            89,
+            639,
+            907,
+            658
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "“如果你一不小心，你这一天就会一事无成”符合上下文语境，故选 G。",
+        "bbox": [
+            97,
+            695,
+            645,
+            713
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【47 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            743,
+            198,
+            760
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "根据后文 And put your smartphone and other irrelevant screens away—they attract our attention even if they are ",
+        "bbox": [
+            85,
+            790,
+            909,
+            807
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "off.可知把你的智能手机和其他不相关的屏幕放在一边——即使它们处于关闭状态，它们也会吸引我们的",
+        "bbox": [
+            84,
+            846,
+            910,
+            864
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            41
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "注意力。由此可知，此处是在说明关闭有网络通讯的电子产品或将这些产品放在一边，能够有助于在走神",
+        "bbox": [
+            87,
+            64,
+            907,
+            83
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "的时候保持专注。故D 选项“关闭电子邮件或信息服务会有所帮助”符合上下文语境，故选D。",
+        "bbox": [
+            85,
+            118,
+            825,
+            137
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【48 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            167,
+            198,
+            185
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "根 据 后 文 If you are doing something repetitive like stuffing envelopes or laying bricks, being distracted by ",
+        "bbox": [
+            87,
+            214,
+            909,
+            231
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "listening to music or a podcast or engaging in a conversation with a co-worker can ultimately boost productivity.可 ",
+        "bbox": [
+            85,
+            269,
+            910,
+            287
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "知如果你在做一些重复性的事情，比如装信封或砌砖，那么听音乐、听播客或和同事聊天会让你分心，这",
+        "bbox": [
+            85,
+            325,
+            910,
+            344
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "最终会提高工作效率。由此可知，此处是在说明并不是所有的分心都是不好的，有些分心会提高工作效率 。",
+        "bbox": [
+            85,
+            380,
+            912,
+            400
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "故 A 选项“然而，并不是所有的分心都是不好的”符合上下文语境，故选 A。",
+        "bbox": [
+            87,
+            436,
+            682,
+            456
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【49 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            485,
+            198,
+            502
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "根 据 后 文 Jihae Shin, now at the university of Wisconsin-Madison, has found that when people played Minesweeper for five minutes before coming up with new business ideas, they were more creative than those who didn’t play.可知威斯康星大学麦迪逊分校的 Jihae Shin 发现，当人们在想出新商业点子前玩《扫雷》五分钟 时，他们比不玩的人更有创造力。由此可知，分散注意力对创造力也有好处。后文中 creative“创造性的” 可对应到 C 选项中 Creativity“创造力”。故 C 选项“分散注意力对创造力也有好处”符合上下文语境，故 选 C。 ",
+        "bbox": [
+            82,
+            530,
+            910,
+            802
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【50 题详解】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            831,
+            198,
+            847
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "根据后文 But when we are trying to come up with creative solutions, task-switching distractions can help prevent ",
+        "bbox": [
+            82,
+            877,
+            909,
+            895
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "\"cognitive fixation\" on ineffective approaches. So if you are a creative type, try lining up two or more tasks and ",
+        "bbox": [
+            90,
+            55,
+            907,
+            71
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "spend your day switching between them.可知但当我们试图想出创造性的解决方案时，任务转换的干扰可以帮 ",
+        "bbox": [
+            87,
+            101,
+            909,
+            120
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "助防止对无效方法的“认知固着”。所以，如果你是一个有创造力的人，试着把两个或更多的任务排列起",
+        "bbox": [
+            85,
+            156,
+            910,
+            174
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "来，然后花一天的时间在它们之间切换。由此可知，本段是在建议在不同的任务之间切换，可以有助于保",
+        "bbox": [
+            85,
+            211,
+            909,
+            230
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "持专注。故 $\\mathrm { B }$ 选项“在不同任务之间切换也会有所帮助”符合上下文语境，故选 B。",
+        "bbox": [
+            85,
+            268,
+            732,
+            286
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "第三部分：书面表达（共两节，35 分）",
+        "bbox": [
+            87,
+            315,
+            428,
+            335
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "第一节（15 分）",
+        "text_level": 1,
+        "bbox": [
+            87,
+            365,
+            226,
+            384
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "51. 假设你是红星中学高三学生李华。你的英国朋友 Jim 询问你高考之后对大学生活和学习会有哪些准备。",
+        "bbox": [
+            89,
+            413,
+            905,
+            431
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "请你给他回邮件，内容包括：",
+        "bbox": [
+            87,
+            469,
+            312,
+            487
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "1.对大学生活和学习的准备；",
+        "bbox": [
+            89,
+            517,
+            307,
+            535
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "2.进行这些准备的理由。",
+        "bbox": [
+            87,
+            564,
+            272,
+            582
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "注意: 1.词数不少于 50；",
+        "bbox": [
+            87,
+            612,
+            267,
+            630
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "2.开头和结尾已给出，不计入总词数。",
+        "bbox": [
+            87,
+            659,
+            376,
+            677
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "Dear Jim, 【答案】Dear Jim, ",
+        "bbox": [
+            89,
+            699,
+            159,
+            713
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "Li Hua ",
+        "bbox": [
+            857,
+            888,
+            910,
+            902
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "Yours, ",
+        "bbox": [
+            862,
+            862,
+            909,
+            876
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            65,
+            230,
+            80
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "I would very much like to share my holiday plans with you. Last week, you asked about how I was preparing for my future college life. Now, I’d like to tell you. ",
+        "bbox": [
+            87,
+            102,
+            900,
+            146
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "As for my future life at university, I’ve decided to take gardening as my major and hope to be admitted to China Agricultural University. Because I’m very interested in planting flowers and have been taught by my mother how to take care of them, I want to learn more in the future. This vacation, I plan to read some books about botany to equip myself with more knowledge. I will also work in Beijing Botanical Garden as a volunteer to learn about landscape architecture. All of these preparations will definitely enrich my horticulture experience, which will make my college studies much more enjoyable. ",
+        "bbox": [
+            85,
+            155,
+            907,
+            311
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "I wonder what you will do this holiday. Maybe you’d like to share your plans with me in the next email. ",
+        "bbox": [
+            115,
+            321,
+            862,
+            337
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Yours, ",
+        "bbox": [
+            862,
+            348,
+            909,
+            361
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Li Hua【解析】",
+        "bbox": [
+            857,
+            373,
+            910,
+            387
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            409,
+            154,
+            425
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "【分析】本篇书面表达属于应用文，要求写一封电子邮件【详解】第 1 步：根据提示可知，本篇为一封电子邮件：假设你是红星中学高三学生李华。你的英国朋友",
+        "bbox": [
+            94,
+            455,
+            536,
+            473
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            94,
+            502,
+            909,
+            520
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "Jim 询问你高考之后对大学生活和学习会有哪些准备。请你给他回邮件，内容包括：1.对大学生活和学习的",
+        "bbox": [
+            89,
+            557,
+            910,
+            576
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "准备；2.进行这些准备的理由。",
+        "bbox": [
+            87,
+            613,
+            326,
+            632
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "第 2 步：根据写作要求，确定关键词（组），如：share my holiday plans with you（和你分享假日计划）；",
+        "bbox": [
+            85,
+            661,
+            894,
+            678
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "As for my future life at university,（至于我未来的大学生活，）；how to take care of them（如何照顾它们）；",
+        "bbox": [
+            89,
+            717,
+            907,
+            734
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "等。",
+        "bbox": [
+            87,
+            774,
+            115,
+            789
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "第 3 步：根据提示及关键词（组）进行遣词造句，注意主谓一致和时态问题。",
+        "bbox": [
+            85,
+            820,
+            680,
+            838
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "第 4 步：连句成文，注意使用恰当的连词进行句子之间的衔接与过渡，书写一定要规范清晰，保持整洁美",
+        "bbox": [
+            87,
+            868,
+            907,
+            887
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "观的卷面是非常重要的。",
+        "bbox": [
+            87,
+            65,
+            275,
+            82
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "高的驾驭英语的能力。同时文中使用高级句子。As for my future life at university, I’ve decided to take gardening as my major and hope to be admitted to China Agricultural University.动词不定式作宾语；Because ",
+        "bbox": [
+            85,
+            167,
+            855,
+            184
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            222,
+            887,
+            239
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "I’m very interested in planting flowers and have been taught by my mother how to take care of them, I want to learn more in the future.句中使用原因状语从句和现在完成时态的被动语态；All of these preparations will definitely enrich my horticulture experience, which will make my college studies much more enjoyable.非限制性 ",
+        "bbox": [
+            87,
+            259,
+            878,
+            275
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            306,
+            877,
+            324
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            361,
+            897,
+            378
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "定语从句用在句中。",
+        "bbox": [
+            87,
+            418,
+            240,
+            435
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "第二节（20 分）",
+        "text_level": 1,
+        "bbox": [
+            87,
+            466,
+            226,
+            485
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "52. 假设你是红星中学高三学生李华。端午节将至，上周末你和父母去看望爷爷奶奶，并学习了包粽子。",
+        "bbox": [
+            89,
+            514,
+            892,
+            532
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "请根据以下四幅图的先后顺序，为校刊“英语角”投稿，记述整个过程。",
+        "bbox": [
+            87,
+            570,
+            645,
+            588
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "注意：词数不少于 60。",
+        "bbox": [
+            87,
+            618,
+            262,
+            634
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/7aa5734f328dbaaeb214dc561ec8a23094761bcc0bd4306ee041daa65adfb2e4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            90,
+            655,
+            477,
+            891
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            60,
+            904,
+            183
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【答案】With the Dragon Boat Festival right around the corner, last weekend, my parents and I went to see my grandparents. We enjoyed our family time together. ",
+        "bbox": [
+            87,
+            200,
+            909,
+            254
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "Before going to my grandparents’ home, we went shopping in the nearby supermarket for groceries. We bought some of my grandparents’ favorite food as well as sticky rice and bamboo leaves—ingredients to make the traditional food that we eat during Dragon Boat Festival, Zongzi. ",
+        "bbox": [
+            87,
+            263,
+            904,
+            336
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "Carrying all our purchases, we went to my grandparents’. Not having seen one another for some time, we were all very happy for the get-together. My grandparents had missed us very much. ",
+        "bbox": [
+            87,
+            346,
+            907,
+            390
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "After a pleasant chitchat, exchanging the latest news in our lives, I asked my grandma to teach me how to make Zongzi. Grandma then began showing me the “standard procedure” in Zongzi making—soaking the sticky rice and bamboo leaves and washing the red dates. Seeing the bowls and plates of different sizes, I was almost overwhelmed. I had never realized it would take so much delicate handwork to make a Zongzi. However, my grandma proved a great teacher, and I a quick learner. ",
+        "bbox": [
+            87,
+            399,
+            889,
+            527
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "After making the Zongzi, we sat down to a full table of family traditional dishes that my parents had cooked. Not only did we enjoy the delicious meal, but also the funny stories that were told around the dinner table. It’s true, laughter is the best medicine. ",
+        "bbox": [
+            87,
+            536,
+            905,
+            607
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "I was so happy that my whole family praised my Zongzi and to see their smiling faces after taking the first bite, it really made my day. I’ll always remember this day. For sure, nothing beats quality time together with family. ",
+        "bbox": [
+            87,
+            617,
+            909,
+            663
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            681,
+            154,
+            697
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【分析】本篇书面表达属于图画作文。",
+        "bbox": [
+            95,
+            727,
+            381,
+            746
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【详解】第一步：根据提示可知，假设你是红星中学高三学生李华。端午节将至，上周末你和父母去看望爷爷奶奶，并学习了包粽子。请根据以下四幅图的先后顺序，为校刊“英语角”投稿，记述整个过程。",
+        "bbox": [
+            89,
+            774,
+            907,
+            851
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "第二步：根据图片确定文章内容和关键词语，第一幅图要表达看望爷爷奶奶之前，去超市买礼物和包粽子的材料；第二幅图表达见到爷爷奶奶的高兴之情；第三幅图表达全家人一起包粽子，作者学包粽子；第四幅图表达全家一起进餐、吃粽子、谈笑。关键词语有：went shopping, sticky rice and bamboo leaves, get-together, Zongzi making, traditional dishes, laughter.",
+        "bbox": [
+            84,
+            877,
+            904,
+            897
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            87,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            64,
+            904,
+            82
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            120,
+            885,
+            173
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "第三步：根据提示和关键词（组）进行遣词造句，注意主谓一致和时态问题。本文用一般过去时。",
+        "bbox": [
+            87,
+            192,
+            842,
+            210
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "第四步：连句成文，注意使用恰当的连词进行句子之间的衔接和过渡，书写一定要规范清晰，保持整洁美观的卷面是非常重要的。",
+        "bbox": [
+            84,
+            239,
+            909,
+            313
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "【点睛】范文内容完整，语言规范，语篇连贯，词数适当。作者在范文中使用了较多高级表达方式，如",
+        "bbox": [
+            92,
+            343,
+            890,
+            361
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "Carrying all our purchases 和 Not having seen one another for some time 运用了非谓语动词；ingredients to make the traditional food that we eat during Dragon Boat Festival, Zongzi.和 we sat down to a full table of family traditional dishes that my parents had cooked.运用了定语从句；I had never realized it would take so much delicate handwork to make a Zongzi.运用了宾语从句；Not only did we enjoy the delicious meal, but also the funny stories that were told around the dinner table.运用了倒装句和定语从句。全文中没有中国式英语的句式， 显示了很高的驾驭英语的能力。文章思路清晰，层次分明，上下句转换自然，为文章增色添彩。 ",
+        "bbox": [
+            87,
+            398,
+            909,
+            414
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            454,
+            862,
+            470
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            510,
+            862,
+            527
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            564,
+            877,
+            582
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            620,
+            907,
+            639
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            676,
+            825,
+            695
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxk.com zujuan.xkw.com",
+        "bbox": [
+            87,
+            7,
+            326,
+            40
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "试卷相关说明",
+        "text_level": 1,
+        "bbox": [
+            154,
+            66,
+            299,
+            86
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "本试卷的题干、答案和解析均由组卷网（http://zujuan.xkw.com）专业教师团队编校出品。",
+        "bbox": [
+            122,
+            120,
+            867,
+            139
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "登录组卷网可对本试卷进行单题组卷、细目表分析、布置作业、举一反三等操作。",
+        "bbox": [
+            117,
+            156,
+            781,
+            175
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "试卷地址：在组卷网浏览本卷",
+        "bbox": [
+            122,
+            215,
+            369,
+            233
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "组卷网（http://zujuan.xkw.com）是学科网旗下智能题库，拥有小初高全学科超千万精品试题。",
+        "bbox": [
+            115,
+            302,
+            902,
+            321
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网www.zxxk.com 卷通组卷系统",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            346,
+            334,
+            536,
+            469
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "钱老师 QQ：537008204 曹老师 QQ：713000635",
+        "bbox": [
+            122,
+            618,
+            564,
+            634
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "学科网长期征集全国最新统考试卷、名校试卷、原创题，赢取丰厚稿酬，欢迎合作。",
+        "bbox": [
+            117,
+            580,
+            800,
+            599
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "微信关注组卷网，了解更多组卷技能",
+        "bbox": [
+            344,
+            488,
+            650,
+            505
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "image",
+        "img_path": "images/127504321304303257c6cb8407372af5388ff198306972343d2d87260b009d88.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            267,
+            434,
+            455,
+            568
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "扫码关注 ",
+        "text_level": 1,
+        "bbox": [
+            267,
+            580,
+            460,
+            617
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "可免费领取180套PPT教学模版",
+        "bbox": [
+            265,
+            623,
+            702,
+            649
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "海量教育资源触即达新鲜活动资讯即时上线",
+        "bbox": [
+            265,
+            731,
+            621,
+            788
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 60 组卷网www.zxxk.com 26卷通组卷系统",
+        "bbox": [
+            146,
+            40,
+            388,
+            74
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "学利网",
+        "bbox": [
+            707,
+            900,
+            813,
+            917
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "学科网中小学资源库",
+        "bbox": [
+            267,
+            398,
+            531,
+            423
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            257,
+            212,
+            547,
+            323
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            848,
+            78,
+            902,
+            914
+        ],
+        "page_idx": 34
+    }
+]
