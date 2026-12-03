@@ -1,0 +1,689 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究者将不同拷贝数量的反义基因导入牵牛花细胞，产生的反义 RNA 能与正常 mRNA 互补结合，使牵牛花细胞中花青素合成酶的表达量降低，花青素不同程度减少，花色由紫红变为粉白相间或全白色。下列叙述正确的是（ ）",
+   "choices": [
+    "A. 反义基因干扰了花青素合成酶的转录",
+    "B. 导入的反义基因数量可影响花青素含量",
+    "C. 反义基因和反义 RNA 的核苷酸种类相同",
+    "D. 这体现出生物的性状不完全由基因决定"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "miRNA 是一类真核生物中广泛存在的单链非编码 RNA 分子．成熟的 miRNA 与 AGO 家族蛋白结合形成沉默复合体，该复合体可通过识别和结合靶基因转录出的 mRNA 并对其进行剪切或抑制其翻译过程，从而调控生物性状。下列相关分析正确的是（ ）",
+   "choices": [
+    "A. miRNA 基因的表达包括转录和翻译两个阶段",
+    "B. 沉默复合体发挥作用的场所是细胞核",
+    "C. 利用 PCR 技术可检测靶基因转录出的 mRNA 的相对含量",
+    "D. 沉默复合体通过碱基互补配对的方式识别靶基因并抑制其表达"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现，当细胞中缺乏氨基酸时，负载 tRNA（携带氨基酸的RNA）会转化为空载tRNA（没有携带氨基酸的 tRNA）进而抑制转录和翻译过程。空载 tRNA 和负载 tRNA 都是“三叶草形”的空间结构，下列关于这两类 tRNA 的说法，错误的是（ ）",
+   "choices": [
+    "A. 负载 tRNA 和空载 tRNA 都是单链构成",
+    "B. 负载 tRNA 和空载 tRNA 均含多个氢键",
+    "C. 空载 tRNA 可能会使 mRNA 的数量减少",
+    "D. 空载 tRNA 会导致细胞损失更多的能量"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "EPO 是一类多肽类激素，可以使造血干细胞定向分化生成红细胞。当机体缺氧时，低氧诱导因子（HIF）与 EPO 基因的低氧应答元件结合，使 EPO 基因表达加快，促进 EPO 的合成，过程如右图所示。\n\n下列说法正确的是（ ）\n\n![](images/b87a031772655c3dc16fb8d3830b2cf949c23e4cea5f70aa309f50e5c20ee3ce.jpg)",
+   "choices": [
+    "A. 过程 $\\textcircled{1}$ 需要解旋酶、RNA 聚合酶、核糖核苷酸",
+    "B. EPO 作用于红细胞膜上受体，促进成熟红细胞增殖和分化",
+    "C. HIF 从翻译水平调控 EPO 基因的表达，从而影响基因与核糖体结合",
+    "D. 肿瘤细胞 HIF 基因的表达活跃，可刺激机体产生更多红细胞，为肿瘤提供更多氧气和养分"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "环状 RNA 是细胞内的一类特殊的非编码的呈封闭环状结构的 RNA 分子，是 RNA 领域的研究热点。环状 RNA 具有多个 microRNA 的结合位点，发挥着像海绵那样吸收 microRNA 的作用，而 microRNA 能与mRNA 结合从而参与基因表达的调控。下列叙述错误的是（ ）",
+   "choices": [
+    "A. 环状 RNA 分子也是基因转录的产物",
+    "B. 环状 RNA 可能参与基因表达转录水平上的调控",
+    "C. 环状 RNA 数量和基因表达效率成正相关关系",
+    "D. microRNA 与 mRNA 结合遵循碱基互补配对原则"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "真核生物基因中编码蛋白质的序列（外显子）被一些不编码蛋白质的序列（内含子）隔开。基因的模板链在转录过程中会将外显子与内含子都转录在一条前体mRNA 中，前体mRNA 由内含子转录的片段被剪切后，再重新将其余片段拼接起来成为成熟的 mRNA。下列叙述正确的是（　　）",
+   "choices": [
+    "A. 前体 mRNA 合成的模板是外显子与内含子的两条链",
+    "B. 成熟的 mRNA 只含有起始密码子不含有终止密码子",
+    "C. 以成熟 mRNA 为模板反转录的 DNA 片段中无内含子",
+    "D. 将模板链与成熟 mRNA 结合不能检测内含子的位置"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "RNA 剪接是真核细胞基因表达中非常重要的一个过程，是从 DNA 转录出的 RNA 前体中除去内含子编码序列，并将外显子编码序列连接起来形成一个新的 RNA 分子的过程，它对生物的发育及进化至关重要。\n\n下图是某基因的表达过程，下列分析错误的是（ ）\n\n![](images/451040d795a5f5e38c5247d1040cc72e5afe719abf8986ae8a0eb6f52b75956a.jpg)",
+   "choices": [
+    "A. $\\textcircled{1}$ 过程发生的碱基互补配对方式和 $\\textcircled{3}$ 过程不完全相同",
+    "B. $\\textcircled{2}$ 过程中既有磷酸二酯键的形成，也有磷酸二酯键的断裂",
+    "C. $\\textcircled{3}$ 过程中需要多种转运 RNA，转运 RNA 不同所携带的氨基酸也不相同",
+    "D. $\\textcircled{4}$ 过程可有效阻止异常蛋白的合成，有助于维持生命活动的相对稳定"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "真核生物的基因中既含有编码蛋白质的序列，称为外显子；又含有不编码蛋白质的序列，称为内含子。\n\nDNA 转录时，外显子和内含子都可进行转录，细胞核内刚刚转录而来的 RNA 为前体 mRNA，前体mRNAk 中由内含子部分转录的片段在 RNA 自身以及其他蛋白复合物的作用下被剪切，形成 mRNA，运出细胞核。如图为前体 mRNA 的剪切示意图，相关叙述不正确的是（ ）\n\n![](images/7ec4a741fc0ce858fc986bf824e17442c40341500edf39f98ca21d1ec1749ca1.jpg)",
+   "choices": [
+    "A. 图中的 a、c 为外显子转录部分，b 为内含子转录部分",
+    "B. 前体 mRNA 不能与核糖体结合进行翻译",
+    "C. 蛋白质复合物具有识别特定脱氧核苷酸序列的功能",
+    "D. 前体 mRNA 加工形成 mRNA 的过程发生在细胞核"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科学家对我国北方地区距今3.3 万年 $\\sim 3 4 0 0$ 年的25 个古东亚人的基因组数据进行分析，发现突变基因E最早出现在距今 1.9 万年前，这是距今最近的极寒时期末期。该突变基因使东亚人具有更多的汗腺等体征。下列叙述不正确的是（ ）",
+   "choices": [
+    "A. 该地区古东亚人化石也可为进化提供证据",
+    "B. 突变基因 E 使个体更能适应温暖环境",
+    "C. 环境改变导致 E 基因突变并且频率改变",
+    "D. 现代人的 E 基因频率可能高于古东亚人"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某地区少数人的一种免疫细胞的表面受体 CCR5 的编码基因发生突变，导致受体 CCR5 结构改变，使得 HIV-1 病毒入侵该免疫细胞的几率下降。随时间推移，该突变基因频率逐渐增加。下列有关叙述错误的是（ ）",
+   "choices": [
+    "A. 由于该突变基因为 CCR5 编码基因的等位基因，因此该地区人群基因库未改变",
+    "B. 该突变基因的出现可能与 DNA 复制发生错误有关，但与自然选择无关",
+    "C. 通过药物干扰 HIV-1 病毒与受体 CCR5 的结合可抑制 HIV-1 病毒的增殖",
+    "D. 该突变基因频率的增加可使人群感染 HIV-1 病毒的几率下降"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在对雷公山某植物种群进行调查时，发现基因型为 AA 和 aa 的植株所占比例分别为 $1 6 \\%$ 和 $6 4 \\%$ ，假定各种基因型个体的生存能力相同。第二年对该植物种群进行调查，发现基因型为 AA 和aa 的植株所占比例分别为 $8 \\%$ 和 $56 \\%$ 。下列相关叙述正确的是（ ）",
+   "choices": [
+    "A. 该种群一个个体所含有的全部基因构成该种群的基因库",
+    "B. 第二年该种群中 $\\mathtt { A }$ 和 a 的基因频率分别为 $2 0 \\%$ 和 $8 0 \\%$",
+    "C. 种群中基因型为 Aa 的植株由 $2 0 \\%$ 变为 $3 6 \\%$ ，说明该种群发生了进化",
+    "D. 现代生物进化理论认为自然选择会导致种群基因频率发生定向改变"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某农业害虫的抗药性（基因 A 控制）对不抗药性（基因 a 控制）为显性。现对一块农田进行调查发现，该害虫种群中基因型为 Aa 的个体占 $3 0 \\%$ ，基因型为 aa 的个体占 $5 0 \\%$ ，之后用药物处理使该害虫种群中无抗药性的个体不能存活。下列叙述正确的是（ ）",
+   "choices": [
+    "A. 该害虫抗药性个体的出现是该害虫根据环境条件主动产生适应性变异的结果",
+    "B. 用药物处理前，该害虫种群中基因a 频率是基因A 频率的两倍",
+    "C. 用药物处理使无抗药性的个体不能存活不利于该害虫种群的进化",
+    "D. 用药物处理这段时间，该害虫种群自由交配一代产生的存活个体中AA 个体占7/13"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某公司对即将上市的杀虫剂产品做预期调查，下表是对不同地区家蝇种群的杀虫剂抗性的调查结果。\n\n该抗药性的出现是由于家蝇的神经细胞膜上某通道蛋白结构改变。根据以上信息，下列说法不正确的是（）\n\n<table><tr><td rowspan=1 colspan=1>家蝇种群来源</td><td rowspan=1 colspan=1>敏感型纯合子(%)</td><td rowspan=1 colspan=1>抗性杂合子(%)</td><td rowspan=1 colspan=1>抗性纯合子(%)</td></tr><tr><td rowspan=1 colspan=1>甲地区</td><td rowspan=1 colspan=1>78</td><td rowspan=1 colspan=1>20</td><td rowspan=1 colspan=1>2</td></tr><tr><td rowspan=1 colspan=1>乙地区</td><td rowspan=1 colspan=1>64</td><td rowspan=1 colspan=1>32</td><td rowspan=1 colspan=1>4</td></tr><tr><td rowspan=1 colspan=1>丙地区</td><td rowspan=1 colspan=1>84</td><td rowspan=1 colspan=1>15</td><td rowspan=1 colspan=1>1</td></tr></table>",
+   "choices": [
+    "A. 家蝇种群间的基因交流可能会使杀虫剂逐渐失效",
+    "B. 依据以上数据推测乙地区使用该产品效果最差",
+    "C. 具有抗性基因的家蝇可以分解该杀虫剂使其失活",
+    "D. 由于选择作用，丙地区敏感性基因的基因频率最高"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "甲、乙、丙三岛之间相互隔绝，甲岛上某种昆虫的一部分个体被人为地迁移到乙岛和丙岛上。这种昆虫体色受 A（黑色）、a（白色）、 ${ \\bf a } _ { 1 }$ （灰色）控制，分别统计 3 年和 20 年后相关的基因频率或基因型频率，其中甲岛基因频率一直不变，乙、丙岛数据如下表。下列说法正确的是（ ）\n\n<table><tr><td rowspan=3 colspan=1>甲岛A60%a40%</td><td rowspan=1 colspan=1>3年后</td><td rowspan=1 colspan=1>20年后</td></tr><tr><td rowspan=1 colspan=1>乙岛AA(40%)Aa(40%)aa(20%)</td><td rowspan=1 colspan=1>乙岛AA(36%)Aa(48%)aa(16%)</td></tr><tr><td rowspan=1 colspan=1>丙岛AA(9%)Aa(10%)aa(81%)</td><td rowspan=1 colspan=1>丙岛A(5%)a(40%)a(55%)</td></tr></table>",
+   "choices": [
+    "A. 这 20 年间，乙、丙两岛昆虫都一定发生了进化",
+    "B. 丙岛这种昆虫全部个体的 A、a、 ${ \\bf a } _ { 1 }$ 基因构成了该种群的基因库",
+    "C. 三个岛上生物多样性的形成是指新物种不断形成的过程",
+    "D. a 基因来源于基因突变，a1基因频率升高可能是自然选择的结果"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现，生物中某些大分子的进化速度（蛋白质中的氨基酸或核酸中的核苷酸在一定时间内的替换率）恒定，可通过比较代表性基因的差异判断物种的亲缘关系，这就是“分子钟”假说。用于比较物种亲缘关系的代表性蛋白质或基因就是“分子钟”，如细胞色素 C、人类线粒体 DNA（mtDNA）、原核生物核糖体 RNA 基因等。考古学家从岩土沉积物中提取 DNA 检测，通过比较古生物遗骸中 DNA 和现代基因库的材料来研究物种起源及进化。下列说法错误的是（ ）",
+   "choices": [
+    "A. 研究人员可使用 DNA 分子杂交 的方法进行物种亲缘关系的鉴定第20页/共57页",
+    "B. 发菜的核糖体 RNA 基因可作为比较物种亲缘关系的“分子钟”",
+    "C. 可用现代基因库的 DNA 序列设计引物对古生物遗骸中 DNA 序列进行扩增",
+    "D. 提取 mtDNA 时，研磨液有利于染色体上蛋白质与 mtDNA 分离"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "F—statistics(Fixation indices)是衡量种群中基因型实际频率偏离遗传平衡理论频率的差值，Hp 是指杂合子的基因型频率。野兔的体毛深色(D)对浅色(d)为完全显性，毛色与环境差异大则易被天敌捕食，现将一较大的处于遗传平衡的家兔种群(D 和d 的初始基因频率均为0.5)随机平均分成2 份，分别放在深色熔岩床区和浅色岩区，70 年后调查不同区域中野兔的深色表型频率并计算基因频率，结果如图所示，下列说法错误的是（ ）\n\n![](images/372488cf4880c6b6378f6b1f541665fd103c70563ebe3588246ac98da31a96b0.jpg)",
+   "choices": [
+    "A. 深色熔岩床区中浅色野兔的 F-statistics 比浅色岩区的小",
+    "B. 理论上家兔种群 $\\mathrm { H p }$ 值最初时最大，70 年后深色熔岩床区 $\\mathrm { H p }$ 值比浅色岩区高",
+    "C. 天敌的捕食可以使浅色岩区野兔的 $\\mathrm { H p }$ 值下降，但理论上不会降至 0",
+    "D. 两个调查区域野兔的 F-statistics 和 $\\mathrm { H p }$ 值不同，表明两个种群产生了生殖隔离"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员给小鼠持续注射可卡因，获得毒品成瘾模型鼠。停止可卡因注射后，分别检测不同小鼠大脑皮层运动区部分神经元的突触数量，结果如下图所示。\n\n![](images/180f2d3a5d010ad556311004416ee4faaa5aa29cc7d0bfc54d135a7343288641.jpg)\n\n下列相关分析不正确的是（　　）",
+   "choices": [
+    "A. 突触前神经元借助化学信号向树突传递信息",
+    "B. 成瘾时维持大脑兴奋需摄入的可卡因将减少",
+    "C. 运动可能通过恢复突触新生来减弱毒品依赖",
+    "D. 该研究结果可为运动戒毒提供一定的实验依据"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2022 年 10 月 10 日是第 31 个世界精神卫生日，今年中国的主题为“营造良好环境，共助心理健康”。抑郁症是最常见的精神疾病之一，女性产后易得抑郁症的概率可达到 $1 0 \\% { \\sim } 1 5 \\%$ 。抑郁症的发病原因与中枢神经系统的某些部位 5-羟色胺（5-HT，一种抑制性神经递质）相对或绝对的不足或缺乏有关。下列相关叙述正确的是（ ）",
+   "choices": [
+    "A. 突触前膜释放 5-HT 时，实现了电信号 化学信号 电信号的转变",
+    "B. 组织液中的 5-HT 与突触后膜上的受体特异性结合后引起 Na+内流",
+    "C. 女性产后易得抑郁症，是由于女性大脑合成的 5-HT 突然减少所致",
+    "D. 抑制 5-HT 重吸收或抑制 5–HT 被相关酶分解可达到抗抑郁的效果"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现剧烈运动造成的肌肉损伤会导致神经生长因子（NGF）大量分泌，使神经元动作电位阈值（又叫临界值，指一个效应能够产生的最低值）降低，痛觉敏感性增强。该过程中 NGF 的作用可能是（）",
+   "choices": [
+    "A. 作为酶作用于细胞膜上相关受体，从而激活胞内信号通路",
+    "B. 加快胞内离子通道蛋白合成，增加膜上离子通道蛋白数量",
+    "C. 使膜上相关离子通道开放阈值升高，提高神经元的兴奋性",
+    "D. 抑制引起疼痛的神经递质的合成、释放以及与受体的结合"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20",
+   "section": "choice",
+   "type": "choice",
+   "stem": "甲图是帕金森患者脑与脊髓调节关系示意图，患者常表现为静止性震颤，脑内纹状体与黑质、之间存在调节环路，其中“-”表示抑制;乙图是某患者用药后的效果。下列说法错误的是（ ）\n\n![](images/d18d079e108a4d84f9f482792d26e371f1695cafddd5ad6e4806a1b5172bb0cf.jpg)  \n黑质  \n甲图  \n■乙酰胆碱▲多巴胺\n\n![](images/951450b94003b6ed8800735d131c6701840b4a33f791ad9a60d58bd9c240652e.jpg)  \n乙图",
+   "choices": [
+    "A. 患者常表现为静止性震颤可能是 b 神经元释放乙酰胆碱过多导致的",
+    "B. 黑质通过神经元释放的多巴胺对脊髓运动神经元起抑制作用",
+    "C. 提高脊髓运动神经元对乙酰胆碱的敏感性有助于治疗帕金森",
+    "D. 脑内纹状体和黑质之间存在相互抑制关系"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21",
+   "section": "choice",
+   "type": "choice",
+   "stem": "兴奋性神经递质多巴胺可参与动机与奖赏、学习与记忆等调控，毒品可卡因能对大脑造成不可逆的损伤。如图是突触间隙中的可卡因作用于多巴胺转运体后干扰人脑神经冲动传递的示意图（箭头越粗表示转运速率越快，反之则慢）。下列相关叙述错误的是（　　）\n\n![](images/ba749cba57392abac8c880bf5b4150545e9603ac42810c5c5ddb5b88370a6334.jpg)",
+   "choices": [
+    "A. 多巴胺属于内环境的组成成分，通常使突触后膜膜电位发生改变而产生兴奋",
+    "B. 可卡因与多巴胺转运体结合抑制了多巴胺的转运，会导致大脑皮层奖赏中枢兴奋减弱",
+    "C. 由图可知，多巴胺会通过多巴胺转运体被突触前神经元回收",
+    "D. 一旦吸食毒品就会成瘾，且多数吸毒者采用的静脉注射可引起多种感染，包括艾滋病"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "22",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现，毒品可卡因会延长大脑中与愉悦传递有关的神经递质多巴胺的作用时间，其作用及成瘾机制如下图。相关说法错误的是（ ）\n\n![](images/6c31c7361a3de222d5c52c0dcf5e404bb5616e35023cc766897ec5e3e5dd8d26.jpg)",
+   "choices": [
+    "A. 多巴胺以胞吐方式释放到突触间隙",
+    "B. 可卡因与多巴胺受体结合，导致突触后膜持续兴奋",
+    "C. 正常情况下多巴胺发挥作用后借助转运蛋白被回收",
+    "D. 突触后膜受体数目减少与可卡因成瘾有关"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "23",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现，大脑中反奖赏中心——外侧缰核（LHb）区神经元的异常活动是抑郁情绪的来源。在压力和恐惧等刺激下，LHb 神经元会簇状放电（发放连续高频的动作电位），对下游“奖赏”脑区产生抑制，从而使人出现抑郁情绪，部分机制如图所示。LHb 神经元细胞膜上的 T 型钙通道、NMDAR 通道对引发簇状放电至关重要，NMDAR 能改变细胞膜对 $\\boldsymbol { \\mathrm { C a } ^ { 2 + } }$ 的通透性。下列分析错误的是（ ）\n\n![](images/5c5c3cad7fdfa5d148edabeda5ae7497db33c660f3d6a28a506f2047cf98c199.jpg)",
+   "choices": [
+    "A. 在压力刺激下，抑郁症模型小鼠 LHb 神经元的兴奋性会增强",
+    "B. 在压力刺激下，LHb 神经元细胞膜上的 T 型钙通道的开放性增强",
+    "C. 在压力刺激下，LHb 神经元簇状放电抑制下游奖赏中心，使抑郁风险增大",
+    "D. 氯胺酮能抑制 NMDAR 通道使进入 LHb 神经元的 $\\mathbf { C a } ^ { 2 + }$ 减少，从而加重抑郁"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "24",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现，5-羟色胺（5-HT）等物质的含量降低可能会导致人患抑郁症。5-HT 是一种能使人产生愉悦情绪的神经递质，其与受体结合后，大部分通过转运蛋白（SERT）回收进入突触前神经元。如图为利用SSRI（一种抗抑郁药物）对抑郁症患者进行治疗时，随着治疗时间的延长，某些检测指标的变化情况。下列相关叙述正确的是（　　）\n\n![](images/e6fed330ff4ec6a99fe88647fdf3dab1b6f3a0b95e8b38e9db7de39dd753afdf.jpg)",
+   "choices": [
+    "A. 5- HT 发挥作用时，能使突触后膜的氯离子通道打开，引起氯离子内流",
+    "B. SSRI 发挥作用的机理可能是与 SERT 结合，抑制 5-HT 的回收",
+    "C. 图示中受体敏感性降低主要是由 SERT 的数量逐渐减少所导致的",
+    "D. 随着治疗时间的延长，SSRI 对抑郁症的临床疗效将大幅增长"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "25",
+   "section": "choice",
+   "type": "choice",
+   "stem": "甲型流感病毒侵染人体后，人体多种免疫细胞发挥免疫作用。下列相关叙述正确的是（　　）",
+   "choices": [
+    "A. 巨噬细胞和 B 淋巴细胞不具有抗原呈递功能",
+    "B. T 淋巴细胞产生抗体特异性结合甲流病毒抗原",
+    "C. 树突状细胞和巨噬细胞都参与构成第二道防线",
+    "D. B 淋巴细胞识别被感染细胞并导致其裂解死亡"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "26",
+   "section": "choice",
+   "type": "choice",
+   "stem": "免疫细胞是执行免疫功能的细胞，是免疫系统重要的组成部分。下列有关免疫细胞的说法错误的是（）",
+   "choices": [
+    "A. 免疫细胞都来自骨髓的造血干细胞",
+    "B. 巨噬细胞、树突状细胞和淋巴细胞都能摄取、处理并呈递抗原，称为抗原呈递细胞",
+    "C. B 淋巴细胞与 T 淋巴细胞成熟的部位不同",
+    "D. 巨噬细胞既能参与非特异性免疫，也能参与特异性免疫"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "27",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于免疫系统的组成和功能的叙述，错误的是（ ）",
+   "choices": [
+    "A. 骨髓、胸腺、脾等免疫器官是免疫细胞生成、成熟或集中分布的场所",
+    "B. 抗体是在巨噬细胞、B 细胞、T 细胞和浆细胞等淋巴细胞的参与下产生的",
+    "C. 免疫活性物质是由免疫细胞或者其他细胞产生的发挥免疫作用的物质",
+    "D. 树突状细胞、巨噬细胞、淋巴细胞来源于骨髓中的造血干细胞"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "28",
+   "section": "choice",
+   "type": "choice",
+   "stem": "适宜浓度的莲藕渣多糖（LRP）能促进体外培养的小鼠巨噬细胞分泌白细胞介素等细胞因子。下列有关免疫细胞的叙述中，正确的是（ ）",
+   "choices": [
+    "A. 巨噬细胞和 B 细胞等都具有吞噬、摄取、加工处理和呈递抗原的功能",
+    "B. 巨噬细胞和淋巴细胞均可分泌白细胞介素、抗体等免疫活性物质",
+    "C. 巨噬细胞和树突状细胞在保卫机体的第二、三道防线中均可发挥作用",
+    "D. 经适宜浓度的 LRP 处理的巨噬细胞识别并裂解肿瘤细胞的能力增强"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "29",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2022 年7 月23 日，世界卫生组织宣布猴痘疫情构成“国际关注的突发公共卫生事件”猴痘病毒是一种有包膜的双链 DNA 病毒，整个生命周期都发生在受感染细胞的细胞质中。下列叙述正确的是（ ）",
+   "choices": [
+    "A. 可用添加了四种脱氧核苷酸的培养基来培养猴痘病毒",
+    "B. 在预防猴痘病毒传染过程中，皮肤和黏膜起到了阻止病毒侵染的作用",
+    "C. 接种猴痘疫苗能诱导机体产生大量保护性的抗体和细胞毒性 T 细胞",
+    "D. 猴痘病毒需要将其遗传物质整合到宿主细胞的染色体上以完成复制"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "30",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究显示，中性粒细胞、吞噬细胞等与皮肤伤口的愈合有关，皮肤受伤后中性粒细胞进入受伤部位，通过吞噬和产生活性氧阻止病原微生物入侵，皮肤受伤2～3 天后，吞噬细胞聚集至伤口处，快速清除病原体及坏死的细胞，促进伤口修复。下列叙述正确的是（ ）",
+   "choices": [
+    "A. 中性粒细胞属于免疫的第一道防线，属于非特异性免疫",
+    "B. 中性粒细胞和吞噬细胞阻止病原微生物入侵的过程体现了免疫的监视功能",
+    "C. 吞噬细胞具有吞噬消化、抗原处理和呈递功能",
+    "D. 吞噬细胞的免疫功能是机体与病原体接触后获得的"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "31",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图是巨噬细胞表面部分受体，其中甘露糖受体能识别细菌或真菌细胞壁中的甘露糖，葡聚糖受体能识别细菌细胞壁的某类糖，TLR-4 能识别革兰氏阴性菌的某类脂多糖，TLR-1：TLR-2 二聚体能识别革兰氏阳性菌的某些脂肽，下列叙述不合理的是（ ）\n\n![](images/0fe296e24fceee5a12bf8b95a48e0a2561c6948ee04bc52940a3de3b531f1b2f.jpg)",
+   "choices": [
+    "A. 树突状细胞的质膜上也会有多种受体存在",
+    "B. 这些受体说明了细胞膜有信息交流的功能",
+    "C. 甘露糖受体与甘露糖之间的结合有特异性",
+    "D. 这些受体的表达使得巨噬细胞能特异性的识别抗原"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "32",
+   "section": "choice",
+   "type": "choice",
+   "stem": "白细胞介素（IL-10）和干扰素（IFN-γ）能够作用于免疫细胞而调节机体的生理活动，其部分调节机制如图所示。下列叙述正确的是（ ）\n\n![](images/5e74feb0fe7e78b8352d72f27b794bb8d4623b116f1ceed6f68ef176d93da58d.jpg)",
+   "choices": [
+    "A. 各类免疫活性物质均是由免疫细胞产生的",
+    "B. IFN-γ 的分泌会抑制巨噬细胞对抗原的摄取和加工",
+    "C. IFN-γ 和 IL-10 对巨噬细胞的活化的作用呈抗衡关系",
+    "D. 若抑制 IL-10 的产生，则机体的特异性免疫功能会减弱"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "33",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员从四川卧龙自然保护区采集到的大熊猫粪便中提取 DNA，通过 PCR 技术扩增 DNA 来区分不同大熊猫个体，进而统计大熊猫种群密度。下列叙述不正确的是（ ）",
+   "choices": [
+    "A. 野生大熊猫种群密度调查不适合用标记重捕法",
+    "B. PCR 扩增的序列应在大熊猫的不同个体间存在差异",
+    "C. 大熊猫粪便中的脱落细胞可为 PCR 提供模板 DNA",
+    "D. 不同粪便样本的 PCR 扩增结果一定存在明显差异"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "34",
+   "section": "choice",
+   "type": "choice",
+   "stem": "环境 DNA（eDNA）技术是指从环境样品（土壤、沉积物和水体等）中直接提取 DNA 片段后利用测序技术进行定性或定量分析的方法。2020 年江苏省环境监测中心使用该技术检测到某河流中鱼类有10 目14 科 32 属 46 种。下列相关叙述错误的是（ ）",
+   "choices": [
+    "A. eDNA 技术可用来进行生物多样性的评价、生物量的评估等",
+    "B. 针对目标物种设计引物，进行PCR 和凝胶电泳，可推测采样点是否存在目标物种",
+    "C. 利用该方法，外来物种可在入侵早期被检测到，降低控制成本和对生态系统的影响",
+    "D. rRNA 基因在结构和功能上较保守，适合用于比对以区分不同物种"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "35",
+   "section": "choice",
+   "type": "choice",
+   "stem": "利用 PCR 技术分析粪便已成为珍稀野生动物种群调查的有效手段。同种生物不同个体在同源染色体某些位置上 DNA 片段长度存在差异，这些片段可作为辨别不同个体的依据。下列叙述错误的是（ ）",
+   "choices": [
+    "A. 需去除粪便中微生物的 DNA 以免干扰实验结果",
+    "B. 设计 PCR 引物时需要考虑物种特异性",
+    "C. 反应体系中需加入四种脱氧核苷酸作为原料",
+    "D. PCR 获得的不同长度片段可通过电泳检测"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "36",
+   "section": "choice",
+   "type": "choice",
+   "stem": "种群数量降低、栖息地片段化是许多珍贵保护动物所面临的两大生存威胁。为了降低研究过程对野生种群的影响，研究者往往在野外拾取动物脱落毛发等非损伤性样品，从其毛囊中存留的少量细胞中提取DNA，进行 PCR 扩增后，分析碱基序列以推测各独立种群间的基因交流情况。对于从未研究过的新物种，可根据其近源物种的 DNA 序列设计 PCR 引物。下列说法正确的是（ ）",
+   "choices": [
+    "A. 毛囊细胞中线粒体数目较多，PCR 扩增线粒体中的 DNA 片段更易成功",
+    "B. 非损伤性样品不如血样含有的细胞多，所得结果不可靠，应尽量不用",
+    "C. 根据近源物种 DNA 序列设计的 PCR 引物与待研究物种的 DNA 须完全配对",
+    "D. 根据近源物种 DNA 序列设计 PCR 引物时，应选择物种特异性高的片段"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "37",
+   "section": "choice",
+   "type": "choice",
+   "stem": "现代智人起源于非洲的观点，得到更多证据的支持。人们认为，约 100 万年前，非洲的古人类（人属各成员）第一次走出非洲，在各地发展出自己的种群，例如 1856 年在德国尼安德特河谷发现的尼安德特人。约 10 万年前，人类（现代智人种）第二次走出非洲，与第一次走出非洲的人类发生有限的基因交流。之后由于目前尚在争议的原因，第一次走出非洲的人类包括尼安德特人陆续灭绝，而我们的祖先生存下来并逐渐扩散占据了全世界。2009 年瑞典科学家斯万特·帕博团队完成尼安德特人细胞核DNA 的全基因组测序工作，发现生活在非洲之外的现代人体内都有1%-4%的尼安德特人基因，现代人的线粒体和Y 染色体基因中则没有发现尼安德特人基因。帕博因在已灭绝古人类基因组和人类进化研究方面所做出的贡献，获得2022年诺贝尔生理学医学奖。下列有关叙述正确的是（ ）",
+   "choices": [
+    "A. 帕博的研究说明尼安德特人和智人发生了不同物种的远缘杂交",
+    "B. 非洲人不具有上述1%-4%的尼安德特人基因，说明他们没有共同的祖先",
+    "C. 现代人线粒体和 Y 染色体无尼安德特人基因的原因是它们分别为母系遗传和父系遗传",
+    "D. 帕博的研究依赖于 PCR 技术、DNA 测序技术、防止除古人类化石 DNA 以外的外源 DNA 污染技术"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "38",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究发现 $\\mathrm { O } _ { \\mathrm { s } } \\mathrm { C B L } 8$ 基因在提高水稻耐受非生物逆境胁迫方面具有重要作用，为研究 $\\mathrm { O } _ { \\mathrm { s } } \\mathrm { C B L } 8$ 基因的作用机理，我们需要通过 PCR 实验对该基因进行扩增，用于后续研究。关于 PCR 反应，下列叙述正确的是（）",
+   "choices": [
+    "A. 通过 PCR 获取目的基因的过程中，第三轮循环至少需要消耗 4 对引物",
+    "B. PCR 过程中Taq DNA 聚合酶催化相邻的游离dNTP 之间形成磷酸二酯键",
+    "C. PCR 产物的大小可以直接通过亚甲基蓝染色进行鉴定",
+    "D. PCR 过程中要加入缓冲液，一般添加 $\\mathrm { C u } ^ { 2 + }$ 来激活 DNA 聚合酶"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "39",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员在常规PCR 基础上发展出同时检测多种病原体的多重 PCR 技术，检测原理（a、b）及结果（c）如下图。下列叙述错误的是（ ）\n\n![](images/64b417065bd8185a731c74ce8aa77a16d568fa3c6bf1093a0cbd97cc22022bdd.jpg)",
+   "choices": [
+    "A. 需要针对不同病原体设计特异性引物和荧光探针",
+    "B. 图中 b 是 PCR 反应的复性过程",
+    "C. 多重 PCR 同时完成对 4 种病原体的检测",
+    "D. 由结果推测该检测样品中有 A 病原体的核酸"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "40",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图是利用重叠延伸 PCR 的方法在蛋白 $\\mathtt { A }$ 基因中部引入定点突变（A/T 碱基对变为 G/C）的过程。该过程需设计四种引物，其中引物 A、D 与蛋白 $\\mathtt { A }$ 基因的两端完全配对，引物 B、C 虽与蛋白 A 基因中部配对，但在欲引入突变的位置替换为突变后的碱基。通过多次独立的 PCR 达到目的。\n\n![](images/010cc74446eb4a043665a57b1dcd9560f73853c8004edeac2be0680dfdcd82a2.jpg)  \n图1\n\n![](images/9b0d20e36ae3d72a5c7a09433d5c35338e17060394c0d501e31e3804aeeef5a9.jpg)  \n注：图中 $\" \\wedge  '$ 为碱基序列变化点\n\n下列说法不正确的是（ ）",
+   "choices": [
+    "A. PCR1 所用引物应为引物 A 和 B",
+    "B. PCR2 至 PCR4 依次以 PCR1 至 PCR3 的产物为模板",
+    "C. PCR3 无需额外加入引物",
+    "D. PCR4 的作用是大量扩增突变基因"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}
