@@ -950,3 +950,18 @@
 {"id": "physics.xc-ym.2025.q20.1", "source": "xc-ym-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T18:27:42Z"}
 {"id": "physics.xc-ym.2025.q15.2", "source": "xc-ym-2025", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T18:27:57Z", "first_problems": ["原文为“左右标尺露出刻度的比值”，记录误写为“左右标尺露出长度的比值”。"], "fixed_tried": true}
 {"id": "physics.xc-ym.2025.q5", "source": "xc-ym-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T18:27:46Z"}
+{"id": "physics.xc-em.2022.q16.3", "source": "xc-em-2022", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:21Z"}
+{"id": "physics.xc-em.2022.q10", "source": "xc-em-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:06Z"}
+{"id": "physics.xc-em.2022.q18.1", "source": "xc-em-2022", "page": 27, "exact": false, "first_exact": false, "problems": ["题干缺少第（2）问：“如图2所示，若滑块A的右端、滑块B的左端均装有弹簧圈，碰后A、B将分开运动。请通过分析判断碰后A、B各自的运动方向。”"], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:25Z", "first_problems": ["题干缺少原题的公共背景：“碰撞是生活中常见的现象。在调平的气垫导轨上研究两个滑块的碰撞，让滑块A以某一速度与原来静止的滑块B发生碰撞，已知A的质量为2m，B的质量为m。”"], "fixed_tried": true}
+{"id": "physics.xc-em.2022.q8", "source": "xc-em-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:22Z"}
+{"id": "physics.xc-em.2022.q11", "source": "xc-em-2022", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:21Z"}
+{"id": "physics.xc-em.2022.q15.2", "source": "xc-em-2022", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:22Z"}
+{"id": "physics.xc-em.2022.q12", "source": "xc-em-2022", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:21Z"}
+{"id": "physics.xc-em.2022.q7", "source": "xc-em-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:22Z"}
+{"id": "physics.xc-em.2022.q4", "source": "xc-em-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:09Z"}
+{"id": "physics.xc-em.2022.q5", "source": "xc-em-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:12Z"}
+{"id": "physics.xc-em.2022.q20.2", "source": "xc-em-2022", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:17Z"}
+{"id": "physics.xc-em.2022.q9", "source": "xc-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:20Z"}
+{"id": "physics.xc-em.2022.q3", "source": "xc-em-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:24Z"}
+{"id": "physics.xc-em.2022.q19.1", "source": "xc-em-2022", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:24Z"}
+{"id": "physics.xc-em.2022.q17.2", "source": "xc-em-2022", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T00:53:25Z"}
