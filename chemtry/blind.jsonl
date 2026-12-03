@@ -1040,3 +1040,18 @@
 {"id": "chemtry.xc-ym.2023.q12", "source": "xc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:06Z"}
 {"id": "chemtry.xc-ym.2023.q9", "source": "xc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:09Z"}
 {"id": "chemtry.xc-ym.2023.q8", "source": "xc-ym-2023", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:10:13Z", "first_problems": ["A栏装置文字识别有误：原图为电流表符号、K₂、K₁及“Na₂SO₄溶液”，记录为“④K K1”及“Na2Sφ 溶液”。", "D栏“AgNO₃漆液”应为“AgNO₃溶液”；多出“上 上”，并漏掉图中的“水层”标注。", "D栏实验目的中的“Br”应为“Br⁻”。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2020.q10", "source": "xc-ym-2020", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:23Z"}
+{"id": "chemtry.xc-ym.2020.q6", "source": "xc-ym-2020", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:26Z"}
+{"id": "chemtry.xc-ym.2020.q14", "source": "xc-ym-2020", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:24Z"}
+{"id": "chemtry.xc-ym.2020.q19.5", "source": "xc-ym-2020", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:23Z"}
+{"id": "chemtry.xc-ym.2020.q18.2", "source": "xc-ym-2020", "page": 31, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:39Z", "first_problems": ["Ⅲ中原文为“加入Ag⁺后的pH比未加时大”，记录为“加入Ag⁺后的pH均比未加时大”，多了“均”字。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2020.q17.2", "source": "xc-ym-2020", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:23Z"}
+{"id": "chemtry.xc-ym.2020.q9", "source": "xc-ym-2020", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:08Z"}
+{"id": "chemtry.xc-ym.2020.q15.6", "source": "xc-ym-2020", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:23Z"}
+{"id": "chemtry.xc-ym.2020.q15.2", "source": "xc-ym-2020", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:13Z"}
+{"id": "chemtry.xc-ym.2020.q5", "source": "xc-ym-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:16Z"}
+{"id": "chemtry.xc-ym.2020.q13", "source": "xc-ym-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:22Z"}
+{"id": "chemtry.xc-ym.2020.q11", "source": "xc-ym-2020", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:25Z"}
+{"id": "chemtry.xc-ym.2020.q19.3", "source": "xc-ym-2020", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:28Z"}
+{"id": "chemtry.xc-ym.2020.q17.1", "source": "xc-ym-2020", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:28Z"}
+{"id": "chemtry.xc-ym.2020.q16.2", "source": "xc-ym-2020", "page": 25, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:29Z", "first_problems": ["④原文为“NaCl和Na₂CO₃溶解度曲线如图b”，记录多了“的”字。"], "fixed_tried": true}
