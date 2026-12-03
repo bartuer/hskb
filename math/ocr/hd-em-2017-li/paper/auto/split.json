@@ -1,0 +1,416 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "15",
+   "text": "已知函数 $f ( x ) = \\sin 2 x \\cdot \\cos { \\frac { 3 \\pi } { 5 } } -$ co $\\mathrm { ~ s ~ } 2 x \\cdot \\sin \\frac { 3 \\pi } { 5 } .$"
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "为了响应教育部颁布的《关于推进中学研学旅的意见》，某校计划开设门研学旅课程，并对全校学生的选择意向进调查（调查要求全员参与，每个学必须从门课程中选出唯门课程).本次调查结果整理成条形图如下.\n![](images/b24a729fbbb26c8a558e98b380310a1db9b04e5c721ab6aef013ddabc082add4.jpg)\n在上图中，已知课程A，B，C，D，E为人文类课程，课程F,G，H为自然科学类课程.为进一步研究学生选课意向，结合上面图表，采取分层抽样的方法从全校抽取 $1 \\%$ 的学生作为研究样本(以下简称“组M”)."
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "如图，三棱锥P-ABC，侧棱 $P A = 2$ ，底面三角形ABC为正三角形，边长为2，顶点 $P$ 在平面ABC上的射影为 $D$ ,有 $A D \\perp D B$ ，且 $D B = 1$\n![](images/393d425804193795497cbde5f2e427c76e20e1867e40ba35b00f3c4fc61189ea.jpg)"
+  },
+  {
+   "pid": "p4",
+   "title": "18",
+   "text": "已知动点 $M$ 到点 $N ( 1 , 0 )$ 和直线 $l : x =$ $- 1$ 的距离相等."
+  },
+  {
+   "pid": "p5",
+   "title": "19",
+   "text": "已知函数 $f ( x ) { = } \\mathrm { e } ^ { \\alpha x } { - } x$"
+  },
+  {
+   "pid": "p6",
+   "title": "20",
+   "text": "对于穷数列 $\\left\\{ a _ { n } \\right\\}$ ,记 $T = \\{ x \\vert x = a _ { j } -$ $\\ $ ，若数列 $\\left\\{ a _ { n } \\right\\}$ 满足：“存在 $t \\in T$ ，使得只要$a _ { m } - a _ { k } = t ( m , k \\in \\mathbf { N } ^ { * }$ 且 $m { > } k$ )，必有 $a _ { m + 1 } - a _ { k + 1 } = t ^ { \\prime \\prime }$ ，则称数列 $\\left\\{ a _ { n } \\right\\}$ 具有性质 $P ( t )$ ."
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "1.若集合 $A { = } \\{ - 2 , 0 , 1 \\} , B { = } \\{ x | x { < } - 1 $ 或 $\\scriptstyle x > 0 \\}$ ,则 $A \\cap B =$ ( )",
+   "choices": [
+    "A. $\\{ - 2 \\}$ i",
+    "B.{1}",
+    "C. $\\{ - 2 , 1 \\}$ (id",
+    "D.{−2,0,1}"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2.二项式 $\\left( x - { \\frac { 2 } { x } } \\right) ^ { 6 }$ 的展开式的第二项是",
+   "choices": [
+    "A. $6 { x } ^ { 4 }$ (id:",
+    "B.-6x",
+    "C. $1 2 x ^ { 4 }$",
+    "D.-12x\\$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$\\scriptstyle ( x - y - 1 ) \\geq 0$ , 3.已知实数 $x , y$ 满足 $x + y - 3 \\geqslant 0$ ，则 $2 x + y$ 的最小值为 (id) $. y { \\leqslant } 3$ ,",
+   "choices": [
+    "A.11",
+    "B.5",
+    "C.4",
+    "D.2"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4.圆 $x ^ { 2 } + y ^ { 2 } - 2 y = 0$ 与曲线 $y = \\left| { x } \\right| - 1$ 的公共点的个数为 ( )",
+   "choices": [
+    "A.4",
+    "B.3",
+    "C.2",
+    "D.0"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "5.已知 $\\left\\{ a _ { n } \\right\\}$ 为无穷等比数列，且公比 $q { > } 1$ ，记 $S _ { n }$ 为 $\\left\\{ a _ { n } \\right\\}$ 的前$_ n$ 项和，则下面结论正确的是 ( )",
+   "choices": [
+    "A. $a _ { 3 } > a _ { 2 }$ i",
+    "$3 . a _ { 1 } + a _ { 2 } > 0$",
+    "C. $\\left\\{ a _ { n } ^ { 2 } \\right\\}$ 是递增数列",
+    "D. $S _ { n }$ 存在最小值"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "6.已知 $f ( x )$ 是 $\\mathbf { R }$ 上的奇函数，则“ $x _ { 1 } + x _ { 2 } = 0 ^ { , }$ 是“ $f ( x _ { 1 } ) +$ $f ( x _ { 2 } ) { = } 0 ^ { 3 }$ 的 ( )",
+   "choices": [
+    "A.充分而不必要条件",
+    "B.必要而不充分条件",
+    "C.充分必要条件",
+    "D.既不充分也不必要条件"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "7.现有编号为 $\\textcircled{1}$ $\\textcircled{2}$ , $\\textcircled{3}$ 的三个三棱锥(底面平放置），俯视图分别为图 $\\textcircled{1}$ 、图 $\\textcircled{2}$ 、图 $\\textcircled{3}$ ，则至少存在一个侧面与此底面互相垂直的三棱锥的所有编号是 ( )\n![](images/fa479d0f200c572e51aa5822ccdf685f0c5c266ed93d41917b8245568c5f9968.jpg)",
+   "choices": [
+    "A. $\\textcircled{1}$ i",
+    "B. $\\textcircled{1} \\textcircled{2}$",
+    "C. $\\textcircled{2} \\textcircled{3}$",
+    "D. $\\textcircled{1} \\textcircled{2} \\textcircled{3}$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "8.已知两个半径不等的圆盘叠放在起（有轴穿过它们的圆心），两圆盘上分别有互相垂直的两条直径将其分为四个区域，圆盘上所写的实数分别记为 $x _ { 1 } , x _ { 2 } , x _ { 3 } , x _ { 4 }$ ,大圆盘上所写的实数分别记为 $y _ { 1 } , y _ { 2 } , y _ { 3 } , y _ { 4 }$ ，如图所示.将圆盘逆时针旋转 $i ( i { = } 1 , 2 , 3 , 4 )$ 次，每次转动 $9 0 ^ { \\circ }$ ，记$T _ { i } ( i { = } 1 , 2 , 3 , 4 )$ 为转动 $_ i$ 次后各区域内两数乘积之和，例如 $T _ { 1 } = x _ { 1 } y _ { 2 } + x _ { 2 } y _ { 3 } + x _ { 3 } y _ { 4 } + x _ { 4 } y _ { 1 } .$ 若 $x _ { 1 } + x _ { 2 } + x _ { 3 } + x _ { 4 } < 0$ ,$y _ { 1 } + y _ { 2 } + y _ { 3 } + y _ { 4 } < 0$ ，则以下结论正确的是 ( )\n![](images/77e2a2769e4e5fd32e9453ff579cf03e224b35a2f70a493c5c105e4e8f5f2436.jpg)",
+   "choices": [
+    "A. $T _ { 1 } , T _ { 2 } , T _ { 3 } , T _ { 4 }$ 中至少有一个为正数",
+    "B. $T _ { 1 } , T _ { 2 } , T _ { 3 } , T _ { 4 }$ 中至少有一个为负数",
+    "C. $T _ { 1 } , T _ { 2 } , T _ { 3 } , T _ { 4 }$ 中至多有一个为正数",
+    "D. $T _ { 1 } , T _ { 2 } , T _ { 3 } , T _ { 4 }$ 中至多有一个为负数"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "9.在极坐标系中，极点到直线pcos $\\theta { = } 1$ 的距离为",
+   "choices": [],
+   "passage": null,
+   "answer": "1",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "10.已知复数 $z { = } \\frac { 1 { - } \\mathrm { i } } { \\mathrm { i } }$ 则 $| z | =$ (id)",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\sqrt { 2 }$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "11.在△ABC中，角 $A , B , C$ 所对的边分别为 $a , b , c , A { = } 2 B$ ,$2 a { = } 3 b$ ，则cos $B { = } $",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\frac { 3 } { 4 }$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "12.已知函数 $f ( x ) = { \\frac { 1 } { x } } - 2 ^ { x }$ ,则 $f { \\biggl ( } { \\frac { 1 } { 2 } } { \\biggr ) }$ (id − $f ( 1 )$ （填“>”或” $< ^ { p } )$ ;若 $f ( x )$ 在区间 $\\textstyle \\left( { \\frac { n - 1 } { n } } , { \\frac { n } { n + 1 } } \\right)$ 上存在零点，则正整数 $n { = } \\_$",
+   "choices": [],
+   "passage": null,
+   "answer": "$1 2 . > 2$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "13.在四边形ABCD中， $A B { = } 2 .$ 若 $\\overrightarrow { D A } = \\frac { 1 } { 2 } ( \\overrightarrow { C A } + \\overrightarrow { C B } )$ ，则 \\$AB Dc=\\$",
+   "choices": [],
+   "passage": null,
+   "answer": "2",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "14.已知椭圆 $G : \\frac { x ^ { 2 } } { 6 } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( 0 < b < \\sqrt { 6 } )$ 的两个焦点分别为$F _ { 1 }$ 和 $F _ { 2 }$ ，短轴的两个端点分别为 $B _ { 1 }$ 和 $B _ { 2 }$ ,点 $P$ 在椭圆 $G$ 上，且满足 $\\mid P B _ { 1 } \\mid + \\mid P B _ { 2 } \\mid = \\mid P F _ { 1 } \\mid + \\mid P F _ { 2 } \\mid$ .当 $^ { b }$ 变化时，给出下列三个命题：\n$\\textcircled{1}$ 点 $P$ 的轨迹关于 $_ y$ 轴对称；\n$\\textcircled{2}$ 存在 $^ { b }$ 使得椭圆 $G$ 上满足条件的点 $P$ 仅有两个；$\\textcircled{3} | O P |$ 的最小值为2.\n其中所有正确命题的序号是",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\textcircled{1} \\textcircled{3}$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)求 $f ( x )$ 的最正周期和其图象的对称轴的程；",
+   "choices": [],
+   "passage": "p1",
+   "answer": "所以 $f ( x )$ 的最正周期 $T = { \\frac { 2 \\pi } { 2 } } { = } \\pi .$ 因为函数 $_ { y = \\sin x }$ 的图象的对称轴的方程为 $\\scriptstyle x = k \\pi + { \\frac { \\pi } { 2 } }$ $k \\in \\mathbf { Z }$ ,所以令 $2 x - { \\frac { 3 \\pi } { 5 } } = { \\frac { \\pi } { 2 } } + k \\pi , k \\in \\mathbf { Z } ,$ ,得 $x { = } \\frac { 1 1 \\pi } { 2 0 } { + } \\frac { 1 } { 2 } k \\pi { , } k { \\in } { \\bf Z } ,$ :所以 $f ( x )$ 的图象的对称轴的方程为 $x = \\frac { 1 1 \\pi } { 2 0 } + \\frac { 1 } { 2 } k \\pi$ ,$k \\in \\mathbf { Z } ,$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)求 $f ( x )$ 在区间 $\\left[ 0 , \\frac { \\pi } { 2 } \\right]$ 上的最值.",
+   "choices": [],
+   "passage": "p1",
+   "answer": "所以当 $2 x - { \\frac { 3 \\pi } { 5 } } = - { \\frac { \\pi } { 2 } }$ 即 $x = \\frac { \\pi } { 2 0 }$ 时, $f ( x )$ 在区间 间0，\\$ac{}\\$ 上取得最小值，为一1.",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1)在“组M”中，选择人类课程和自然科学类课程的数各有多少?",
+   "choices": [],
+   "passage": "p2",
+   "answer": "选择人文类课程的人数为 $( 1 0 0 + 2 0 0 + 4 0 0 + 2 0 0 +$ $3 0 0 ) \\times 1 \\% = 1 2$ ,选择自然科学类课程的人数为 $( 3 0 0 + 2 0 0 + 3 0 0 ) \\times 1 \\% = 8 .$",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)为参加某地举办的然科学营活动，从“组M”所有选择然科学类课程的同学中随机抽取4名同学前往，其中选择课程F或课程H的同学参加本次活动，费用为每人1500元，选择课程G的同学参加本次活动，费用为每人2000元.\n$\\textcircled{1}$ 设随机变量 $X$ 表示选出的4名同学中选择课程G的人数，求随机变量 $X$ 的分布列；\n$\\textcircled{2}$ 设随机变量Y表选出的4名同学参加然科学营的费用总和，求随机变量 $Y$ 的期望.",
+   "choices": [],
+   "passage": "p2",
+   "answer": "依题意可知，随机变量 $X$ 的所有可能取值为0，1，2.$P ( X { = } 0 ) { = } \\frac { \\mathrm { C } _ { 6 } ^ { 4 } \\mathrm { C } _ { 2 } ^ { 0 } } { \\mathrm { C } _ { 8 } ^ { 4 } } { = } \\frac { 3 } { 1 4 } , P ( X { = } 1 ) { = } \\frac { \\mathrm { C } _ { 6 } ^ { 3 } \\mathrm { C } _ { 2 } ^ { 1 } } { \\mathrm { C } _ { 8 } ^ { 4 } } { = } \\frac { 4 } { 7 } , P ( X { = } 2 ) { = }$ $\\frac { \\mathrm { C } _ { 6 } ^ { 2 } \\mathrm { C } _ { 2 } ^ { 2 } } { \\mathrm { C } _ { 8 } ^ { 4 } } { = } \\frac { 3 } { 1 4 } .$\n$$\nE ( Y ) = 6 0 0 0 \\times \\frac { 3 } { 1 4 } + 6 5 0 0 \\times \\frac { 4 } { 7 } + 7 0 0 0 \\times \\frac { 3 } { 1 4 } = 6 5 0 0 .\n$$",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)求证：AC//平面PDB.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "因为 $A D \\perp D B$ ，且 $D B = 1 , A B = 2$ ，所以 $A D =$ ${ \\sqrt { 3 } } , \\angle D B A = 6 0 ^ { \\circ } .$ 因为 $\\triangle A B C$ 为正三角形，所以 $\\angle C A B { = 6 0 ^ { \\circ } }$ ,所以DB//AC.因为AC平面PDB，DBC平面PDB，所以AC//平面PDB.",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)求二面角P-AB- $C$ 的余弦值.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "所以二面角P-AB-C的余弦值为 $- \\frac { \\sqrt { 2 1 } } { 7 }$",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3)线段 $P C$ 上是否存在点 $E$ ，使得PC⊥平面ABE?如果存在，求 $\\frac { C E } { C P }$ 的值；如果不存在，请说明理由.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "不存在.理由如下：\n假设线段 $P C$ 上存在点 $E _ { i }$ 使得PC⊥平面ABE，又因为ABC平面ABE，所以PC⊥AB.\n由(2）可得 $\\begin{array} { r } { \\overline { { A } } \\overline { { B } } = ( 1 , - \\sqrt { 3 } , 0 ) , \\overline { { P } } \\overline { { C } } = ( 2 , \\sqrt { 3 } , - 1 ) . } \\end{array}$\n因为 ${ \\overrightarrow { P C } } \\cdot { \\overrightarrow { A B } } = ( 2 , { \\sqrt { 3 } } , - 1 ) \\cdot ( 1 , - { \\sqrt { 3 } } , 0 ) = - 1 \\neq 0 ,$ 所以 $P C$ 与AB不垂直，与假设矛盾，所以 $P C$ 与平面ABE不垂直，所以在线段 $P C$ 上不存在点 $E$ ，使得 $P C \\bot$ 平面ABE.",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)求动点 $M$ 的轨迹 $E$ 的方程.",
+   "choices": [],
+   "passage": "p4",
+   "answer": "所以轨迹 $E$ 的方程为 $y ^ { 2 } { = } 4 x$",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)已知不与 $l$ 垂直的直线 $l ^ { \\prime }$ 与曲线 $E$ 有唯一公共点A，且与直线 $l$ 的交点为 $P$ ，以 $A P$ 为直径作圆C.判断点$N$ 和圆 $C$ 的位置关系，并证明你的结论.",
+   "choices": [],
+   "passage": "p4",
+   "answer": "点 $N$ 在以 $P A$ 为直径的圆 $C$ 上，证明如下：\n由题意，可设直线 ${ \\mathbf { } } { \\mathbf { } } { \\mathbf { } } { \\mathbf { } } { \\mathbf { } } ^ { \\prime }$ 的方程为 $x { = } m y { + } n ( m { \\neq } 0 )$ .\n由 $\\left\\{ { \\begin{array} { l } { x = m y + } \\\\ { y ^ { 2 } = 4 x , } \\end{array} } \\right.$ 得 $y ^ { 2 } - 4 m y - 4 n = 0 ( \\ast ) .$\n因为直线 ${ \\mathbf { } } { \\mathbf { } } { \\mathbf { } } { \\mathbf { } } { \\mathbf { } } { \\mathbf { } } ^ { \\prime }$ 与曲线 $E$ 有唯一公共点 $A$ ,\n所以 $\\Delta = 1 6 m ^ { 2 } + 1 6 n = 0$ ，即 $n { = } { - } m ^ { 2 }$ ,\n所以 $^ { \\prime } \\star$ )可化简为 $y ^ { 2 } - 4 m y + 4 m ^ { 2 } = 0$ ,\n所以 $A ( m ^ { 2 } , 2 m )$ .\n令 $x { = } { - } 1$ ，得 $P { \\Big ( } { - } 1 , { - } { \\frac { 1 + n } { m } } { \\Big ) }$\n因为 $n { = } { - } m ^ { 2 }$ ,\n所以 $\\overrightarrow { N A } \\cdot \\overrightarrow { N P } = ( m ^ { 2 } - 1 , 2 m ) \\cdot \\Big ( - 2 , - \\frac { 1 + n } { m } \\Big ) = - 2 m ^ { 2 } +$ $2 - 2 - 2 n = 0$ ,\n所以 $N A \\perp N P$ ,\n所以点 $N$ 在以PA为直径的圆 $C$ 上.",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)若曲线 $y = f ( x )$ 在点 $( 0 , f ( 0 )$ )处的切线 $\\mathbf { \\xi } _ { l }$ 与直线 $x + 2 y + 3 = 0$ 垂直，求 $a$ 的值.",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$a = 3 ,$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)当 $a \\neq 1$ 时，求证：存在实数 $x _ { 0 }$ ，使 $f ( x _ { 0 } ) { < } 1$",
+   "choices": [],
+   "passage": "p5",
+   "answer": "方法1：当 $\\alpha { \\leqslant } 0$ 时，显然有 $f ( 1 ) = \\mathrm { e } ^ { a } - 1 { \\leqslant } 0 { < } 1$ ,即存在实数 $x _ { 0 }$ ,使 $f ( x _ { 0 } ) { < } 1 ,$\n当 $a { > } 0 .$ 且 $a \\neq 1$ 时，由 $f ^ { \\prime } ( x ) { = } 0$ ，得 $\\scriptstyle x = { \\frac { 1 } { a } } \\ln { \\frac { 1 } { a } }$\n所以当 $x \\in \\left( - \\infty , \\frac { 1 } { \\alpha } \\ln \\frac { 1 } { \\alpha } \\right)$ 时， $f ^ { \\prime } ( x ) { < } 0$ ，所以函数 $f ( x )$ 在 $\\left( - \\infty , { \\frac { 1 } { a } } \\ln { \\frac { 1 } { a } } \\right)$ 上单调递减.当 $x \\in \\left( \\frac { 1 } { a } \\ln \\frac { 1 } { a } , + \\infty \\right)$ 时， $f ^ { \\prime } \\left( x \\right) > 0$ ，所以函数 $f ( x )$ 在$\\left( \\frac { 1 } { a } \\ln { \\frac { 1 } { a } } , + \\infty \\right)$ 上单调递增，\n所以 $f { \\biggl ( } { \\frac { 1 } { a } } \\ln { \\frac { 1 } { a } } { \\biggr ) } = { \\frac { 1 } { a } } ( 1 + \\ln a )$ 是 $f ( x )$ 的极小值.\n由函数 $f ( x ) = \\mathrm { e } ^ { a x } - x$ ，可得 $f ( 0 ) { = } 1$ ,\n由 $\\alpha \\neq 1$ ，可得 $\\frac { 1 } { a } \\ln \\frac { 1 } { a } \\neq 0$ ,\n所以 $f { \\biggl ( } { \\frac { 1 } { a } } \\ln { \\frac { 1 } { a } } { \\biggr ) } < f ( 0 ) = 1 .$\n综上，若 $a \\neq 1$ ，则存在实数 $x _ { 0 }$ ，使 $f ( x _ { 0 } ) { < } 1$ .",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)若数列 $\\left\\{ a _ { n } \\right\\}$ 满足 $a _ { n } = { \\binom { 2 n , n \\leqslant 2 , } { 2 n - 5 , n \\geqslant 3 } }$ 判断：数列 $\\left\\{ a _ { n } \\right\\}$ 是,否具有性质 $P ( 2 ) ?$ 是否具有性质 $P ( 4 )$ ?",
+   "choices": [],
+   "passage": "p6",
+   "answer": "数列 $\\left\\{ a _ { n } \\right\\}$ 不具有性质 $P ( 2 )$ ，但具有性质 $P ( 4 )$ .",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)求证：“ $T$ 是有限集”是“数列 $\\left\\{ a _ { n } \\right\\}$ 具有性质 $P ( 0 )$ ”的必要而不充分条件.",
+   "choices": [],
+   "passage": "p6",
+   "answer": "（不充分性）对于周期数列 $1 , 1 , 2 , 2 , 1 , 1 , 2 , 2$ ,$\\cdots , T { = } \\{ - 1 , 0 , 1 \\}$ 是有限集，因为 $a _ { 2 } - a _ { 1 } = 0 , a _ { 3 } - a _ { 2 } = 1$ ,所以不具有性质 $P ( 0 )$ .（必要性）因为数列 $\\left\\{ a _ { n } \\right\\}$ 具有性质 $P ( 0 )$ ,所以一定存在一组最小的 $m , k \\in \\mathbf { N } ^ { * }$ 且 $m { > } k$ ，满足 $a _ { m } - a _ { k }$ $= 0$ ，即 $a _ { m } = a _ { k }$ .\n由性质 $P \\left( 0 \\right)$ 的含义可得 $a _ { m + 1 } = a _ { k + 1 } , a _ { m + 2 } = a _ { k + 2 } , \\cdots$ ,$a _ { 2 m - k - 1 } = a _ { m - 1 } , a _ { 2 m - k } = a _ { m } , \\cdots ,$\n所以数列 $\\{ a _ { n } \\ \\}$ 中，从第 $k$ 项开始的各项呈现周期性规律，i: $a _ { k } , a _ { k + 1 } , \\cdots , a _ { m - 1 }$ 为一个周期中的各项，\n所以数列 $\\left\\{ a _ { n } \\right\\}$ 中最多有 $m - 1$ 个不同的项，\n所以 $T$ 最多有 $C _ { m - 1 } ^ { 2 }$ 个元素，即 $T$ 是有限集.",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3)已知 $\\left\\{ a _ { n } \\right\\}$ 是各项为正整数的数列，且 $\\left\\{ a _ { n } \\right\\}$ 既具有性质$P ( 2 )$ ，又具有性质 $P ( 5 )$ ，求证：存在整数 $N$ ，使得 $a _ { N }$ ,$a _ { N + 1 } , a _ { N + 2 } , \\cdots , a _ { N + k }$ ,…是等差数列.",
+   "choices": [],
+   "passage": "p6",
+   "answer": "取 $N { = } M { + } 5 .$ 对于 $/ \\ k \\in \\mathbf { N }$ ,\n若 $k$ 是偶数，则 $a _ { N + k } = a _ { N } + k$ ;\n若 $k$ 是奇数，则 $\\alpha _ { N + k } = \\alpha _ { N + 5 + ( k - 5 ) } = \\alpha _ { N + 5 } + ( k - 5 ) = \\alpha _ { N } +$ $5 + ( k - 5 ) = a _ { N } + k$ ,\n所以 $\\forall k \\in \\mathbf { N } , \\alpha _ { N + k } = \\alpha _ { N } + k$ ,\n所以 $a _ { N } , a _ { N + 1 } , a _ { N + 2 } , \\cdots , a _ { N + k }$ …是公差为 $1$ 的等差数列.",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  }
+ ]
+}
