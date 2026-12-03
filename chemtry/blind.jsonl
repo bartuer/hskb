@@ -969,3 +969,44 @@
 {"id": "chemtry.hd-ym.2026.q18.4", "source": "hd-ym-2026", "page": 33, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:49:47Z"}
 {"id": "chemtry.hd-ym.2026.q18.5", "source": "hd-ym-2026", "page": 33, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:49:47Z"}
 {"id": "chemtry.hd-ym.2026.q19.6", "source": "hd-ym-2026", "page": 36, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:51:29Z", "note": "audit: q19.6 spans pp.36-37; row 2-3 and sub-questions ①②③ are on p.37 (docx text confirms); pH=14 / pH=12 for 2-1 / 2-2 read from the MathType equation images in the docx cells (2026-12-03)"}
+{"id": "chemtry.hd-ym.2024.q17.6", "source": "hd-ym-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:32Z"}
+{"id": "chemtry.hd-ym.2024.q18.3", "source": "hd-ym-2024", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:32Z"}
+{"id": "chemtry.hd-ym.2024.q15.2", "source": "hd-ym-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:32Z"}
+{"id": "chemtry.hd-ym.2024.q6", "source": "hd-ym-2024", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:36Z", "first_problems": ["D项实验示意图中用铜与浓硝酸制备气体，记录漏掉了“铜”。"], "fixed_tried": true}
+{"id": "chemtry.hd-ym.2024.q17.4", "source": "hd-ym-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:32Z"}
+{"id": "chemtry.hd-ym.2024.q19.1", "source": "hd-ym-2024", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:32Z"}
+{"id": "chemtry.hd-ym.2024.q17.7", "source": "hd-ym-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:32Z"}
+{"id": "chemtry.hd-ym.2024.q17.2", "source": "hd-ym-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:35Z"}
+{"id": "chemtry.hd-ym.2024.q15.3", "source": "hd-ym-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:35Z"}
+{"id": "chemtry.hd-ym.2024.q2", "source": "hd-ym-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:35Z"}
+{"id": "chemtry.hd-ym.2024.q16.3", "source": "hd-ym-2024", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:35Z"}
+{"id": "chemtry.hd-ym.2024.q7", "source": "hd-ym-2024", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:37Z"}
+{"id": "chemtry.hd-ym.2024.q17.3", "source": "hd-ym-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:35Z"}
+{"id": "chemtry.hd-ym.2024.q18.4", "source": "hd-ym-2024", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:39Z"}
+{"id": "chemtry.hd-ym.2024.q1", "source": "hd-ym-2024", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:37Z"}
+{"id": "chemtry.hd-ym.2024.q12", "source": "hd-ym-2024", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:41Z"}
+{"id": "chemtry.hd-ym.2024.q13", "source": "hd-ym-2024", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:38Z"}
+{"id": "chemtry.hd-ym.2024.q19.7", "source": "hd-ym-2024", "page": 37, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:38Z"}
+{"id": "chemtry.hd-ym.2024.q10", "source": "hd-ym-2024", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:39Z"}
+{"id": "chemtry.hd-ym.2024.q15.5", "source": "hd-ym-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:40Z"}
+{"id": "chemtry.hd-ym.2024.q15.4", "source": "hd-ym-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:40Z"}
+{"id": "chemtry.hd-ym.2024.q3", "source": "hd-ym-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:41Z"}
+{"id": "chemtry.hd-ym.2024.q17.1", "source": "hd-ym-2024", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:41Z"}
+{"id": "chemtry.hd-ym.2024.q9", "source": "hd-ym-2024", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:42Z"}
+{"id": "chemtry.hd-ym.2024.q17.5", "source": "hd-ym-2024", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:41Z"}
+{"id": "chemtry.hd-ym.2024.q14", "source": "hd-ym-2024", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:44Z"}
+{"id": "chemtry.hd-ym.2024.q19.8", "source": "hd-ym-2024", "page": 37, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:43Z"}
+{"id": "chemtry.hd-ym.2024.q4", "source": "hd-ym-2024", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:43Z"}
+{"id": "chemtry.hd-ym.2024.q18.1", "source": "hd-ym-2024", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:45Z"}
+{"id": "chemtry.hd-ym.2024.q19.2", "source": "hd-ym-2024", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:43Z"}
+{"id": "chemtry.hd-ym.2024.q11", "source": "hd-ym-2024", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:44Z"}
+{"id": "chemtry.hd-ym.2024.q16.2", "source": "hd-ym-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:45Z"}
+{"id": "chemtry.hd-ym.2024.q19.6", "source": "hd-ym-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:45Z"}
+{"id": "chemtry.hd-ym.2024.q8", "source": "hd-ym-2024", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:47Z"}
+{"id": "chemtry.hd-ym.2024.q18.2", "source": "hd-ym-2024", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:46Z"}
+{"id": "chemtry.hd-ym.2024.q19.5", "source": "hd-ym-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:47Z"}
+{"id": "chemtry.hd-ym.2024.q5", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:47Z"}
+{"id": "chemtry.hd-ym.2024.q15.1", "source": "hd-ym-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:47Z"}
+{"id": "chemtry.hd-ym.2024.q16.1", "source": "hd-ym-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:23Z"}
+{"id": "chemtry.hd-ym.2024.q19.3", "source": "hd-ym-2024", "page": 34, "exact": false, "first_exact": false, "problems": ["表中ⅲ的加入试剂，原图仅为“4mL饱和碘水”，记录额外写入了“0.66g KI固体（溶液中KI约1mol·L⁻¹）”。", "所给页面未显示记录中的ⅳ行及末尾提问，无法核对这些内容。"], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:25Z"}
+{"id": "chemtry.hd-ym.2024.q19.4", "source": "hd-ym-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:22Z"}
