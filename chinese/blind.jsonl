@@ -1095,3 +1095,23 @@
 {"id": "chinese.xc-ym.2025.q8", "source": "xc-ym-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:45Z"}
 {"id": "chinese.xc-ym.2025.q5", "source": "xc-ym-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:46Z"}
 {"id": "chinese.xc-ym.2025.q15.1", "source": "xc-ym-2025", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:27:47Z"}
+{"id": "chinese.hd-em.2021.q13", "source": "hd-em-2021", "page": 37, "exact": false, "first_exact": false, "problems": ["D项“属櫜缚绔”中的“绔”与原图不符，原图为“袴”（属櫜缚袴）。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:14Z", "first_problems": ["D项中记录为“属櫜缚裤”，原图为“属櫜缚绔”，“裤”应为“绔”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2021.q21", "source": "hd-em-2021", "page": 58, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:00Z"}
+{"id": "chinese.hd-em.2021.q22.1", "source": "hd-em-2021", "page": 60, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:01Z"}
+{"id": "chinese.hd-em.2021.q6", "source": "hd-em-2021", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:01Z"}
+{"id": "chinese.hd-em.2021.q18", "source": "hd-em-2021", "page": 52, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:09Z", "first_problems": ["D项段落序号不一致：图片中为“第□段”（序号显示为方框），记录为“第⑬段”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2021.q17", "source": "hd-em-2021", "page": 50, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:01Z"}
+{"id": "chinese.hd-em.2021.q22.2", "source": "hd-em-2021", "page": 62, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:00Z"}
+{"id": "chinese.hd-em.2021.q12", "source": "hd-em-2021", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:03Z"}
+{"id": "chinese.hd-em.2021.q10", "source": "hd-em-2021", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:06Z"}
+{"id": "chinese.hd-em.2021.q11", "source": "hd-em-2021", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:04Z"}
+{"id": "chinese.hd-em.2021.w2", "source": "hd-em-2021", "page": 71, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:06Z", "first_problems": ["记录多出第（2）题整段内容（从“每个人心中都有一个最想去的地方”到“将题目抄在答题纸上”）；所提供的两张原图均未出现这部分文字。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2021.q19", "source": "hd-em-2021", "page": 54, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:10Z"}
+{"id": "chinese.hd-em.2021.q5", "source": "hd-em-2021", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:05Z"}
+{"id": "chinese.hd-em.2021.q20", "source": "hd-em-2021", "page": 56, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:07Z"}
+{"id": "chinese.hd-em.2021.q1", "source": "hd-em-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:08Z"}
+{"id": "chinese.hd-em.2021.q16.3", "source": "hd-em-2021", "page": 43, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:11Z"}
+{"id": "chinese.hd-em.2021.q4", "source": "hd-em-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:09Z"}
+{"id": "chinese.hd-em.2021.q7", "source": "hd-em-2021", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:17Z", "first_problems": ["A项“欧冶子熟视镤曰”中的“镤”应为“璞”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2021.q15", "source": "hd-em-2021", "page": 41, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:10Z"}
+{"id": "chinese.hd-em.2021.q16.2", "source": "hd-em-2021", "page": 43, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:11Z"}
