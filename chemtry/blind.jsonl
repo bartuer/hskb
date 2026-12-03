@@ -1055,3 +1055,29 @@
 {"id": "chemtry.xc-ym.2020.q19.3", "source": "xc-ym-2020", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:28Z"}
 {"id": "chemtry.xc-ym.2020.q17.1", "source": "xc-ym-2020", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:28Z"}
 {"id": "chemtry.xc-ym.2020.q16.2", "source": "xc-ym-2020", "page": 25, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:40:29Z", "first_problems": ["④原文为“NaCl和Na₂CO₃溶解度曲线如图b”，记录多了“的”字。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2018.q11.1", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:13Z"}
+{"id": "chemtry.xc-ym.2018.q10.3", "source": "xc-ym-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:16Z"}
+{"id": "chemtry.xc-ym.2018.q11.7", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:14Z"}
+{"id": "chemtry.xc-ym.2018.q8.3", "source": "xc-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:15Z"}
+{"id": "chemtry.xc-ym.2018.q9.4", "source": "xc-ym-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:17Z"}
+{"id": "chemtry.xc-ym.2018.q9.5", "source": "xc-ym-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:19Z"}
+{"id": "chemtry.xc-ym.2018.q5", "source": "xc-ym-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:19Z"}
+{"id": "chemtry.xc-ym.2018.q7", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:22Z"}
+{"id": "chemtry.xc-ym.2018.q4", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:20Z"}
+{"id": "chemtry.xc-ym.2018.q8.1", "source": "xc-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:22Z"}
+{"id": "chemtry.xc-ym.2018.q3", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:23Z"}
+{"id": "chemtry.xc-ym.2018.q2", "source": "xc-ym-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:24Z"}
+{"id": "chemtry.xc-ym.2018.q1", "source": "xc-ym-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:27Z"}
+{"id": "chemtry.xc-ym.2018.q9.2", "source": "xc-ym-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:26Z"}
+{"id": "chemtry.xc-ym.2018.q11.5", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:29Z"}
+{"id": "chemtry.xc-ym.2018.q11.8", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:28Z"}
+{"id": "chemtry.xc-ym.2018.q10.1", "source": "xc-ym-2018", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:32Z"}
+{"id": "chemtry.xc-ym.2018.q9.3", "source": "xc-ym-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:31Z"}
+{"id": "chemtry.xc-ym.2018.q11.3", "source": "xc-ym-2018", "page": 16, "exact": false, "first_exact": false, "problems": ["题干原文为“1个羧基”，记录误写为“1个羟基”。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:39Z", "first_problems": ["题干中“1个羧基”与原图不符，原图为“1个羟基”。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2018.q8.2", "source": "xc-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:32Z"}
+{"id": "chemtry.xc-ym.2018.q9.1", "source": "xc-ym-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:36Z"}
+{"id": "chemtry.xc-ym.2018.q11.2", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:35Z"}
+{"id": "chemtry.xc-ym.2018.q6", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:36Z"}
+{"id": "chemtry.xc-ym.2018.q11.6", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:39Z"}
+{"id": "chemtry.xc-ym.2018.q11.4", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:39Z"}
+{"id": "chemtry.xc-ym.2018.q10.2", "source": "xc-ym-2018", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:42Z"}

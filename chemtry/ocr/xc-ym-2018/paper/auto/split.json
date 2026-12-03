@@ -1,0 +1,381 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "8",
+   "text": "为消除燃煤烟气中含有的 ${ \\mathsf { S O } } _ { 2 }$ 、 $\\mathrm { N O } _ { x }$ ，研究者提出了若干烟气“脱硫” “ 、 脱硝”的方法。"
+  },
+  {
+   "pid": "p2",
+   "title": "9",
+   "text": "以铝土矿（主要成分为 $\\mathrm { { A l } _ { 2 } \\mathrm { { O } _ { 3 } } }$ ）为原料，用真空氯化亚铝（AlCl）歧化法，无需进行分离提纯，直接制备金属 Al。其反应过程主要由两步组成，如下图：\n\n![](images/3c3723747f03c21ae5bef6f1404f1d7c407613e1668ac4766a786bdf068037fd.jpg)"
+  },
+  {
+   "pid": "p3",
+   "title": "10",
+   "text": "某小组研究溶液中 $\\mathrm { F e } ^ { 2 + }$ 与 $\\mathrm { N O } _ { 2 } ^ { - }$ 、 ${ \\mathrm { N O } } _ { 3 } { } ^ { - }$ 的反应。资料： $[ \\mathrm { F e ( N O ) } ] ^ { 2 + }$ 在溶液中呈棕色。\n\n<table><tr><td rowspan=1 colspan=1>实验I</td><td rowspan=1 colspan=1>滴管</td><td rowspan=1 colspan=1>试管</td><td rowspan=1 colspan=1>现象</td></tr><tr><td rowspan=2 colspan=1>N2mL</td><td rowspan=2 colspan=1>1 mol · L-FeSO溶液(pH=4)</td><td rowspan=1 colspan=1>1 mo1 · L-NaNO₂溶液(pH=8)</td><td rowspan=1 colspan=1>a.滴入1滴FeS0溶液，溶液变黄色，继续滴加，溶液变为棕色。2小时后，无明显变化</td></tr><tr><td rowspan=1 colspan=1>1 mol · L-NaNO₃溶液（加NaOH溶液至pH=8)</td><td rowspan=1 colspan=1>b.持续滴加FeSO溶液，无明显变化。</td></tr></table>"
+  },
+  {
+   "pid": "p4",
+   "title": "11",
+   "text": "![](images/4b58474d9d77b6388c280b1a6bc097b3d1a56113425503e942baacd52839f695.jpg)\n\n是牙科粘合剂， X 是高分子金属离子螯合剂，以下是两种物质的合成路线：\n\n![](images/59547a16093d693184597402af72766d533a82117ee9c737f52a50db082ae3d3.jpg)\n\n已知：R、 $\\mathrm { R } _ { 1 }$ 、 $\\mathrm { R } _ { 2 }$ 代表烃基或其他基团i，R,CH-CH₂+R₂OH特定溶剂→R,CH-CH₂OR₂0 OH\n\nii. R1CHO + R₂NH2 一定条件→R,CH=NR₂ + H₂0"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "我国出土的文物呈现了中华民族悠久的历史、灿烂的文化和当时先进的生产技术。下列文物中，主要成分属于合金的是\n\n<table><tr><td></td><td></td><td></td><td></td></tr><tr><td>A.西夏佛经纸本</td><td>B.西汉素纱禅衣</td><td>C.唐兽首玛瑙杯</td><td>D.东汉青铜奔马</td></tr></table>",
+   "choices": [
+    "A. A",
+    "B. B",
+    "C. C",
+    "D. D"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列延长食品保质期的方法中，其原理与其它几种不同的是",
+   "choices": [
+    "A. 加食盐腌制",
+    "B. 抽真空",
+    "C. 充氮气",
+    "D. 使用吸氧剂"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列事实不能用元素周期律解释的是",
+   "choices": [
+    "A. F2在暗处遇 $\\mathrm { H } _ { 2 }$ 爆炸，I2在暗处遇 $\\mathrm { H } _ { 2 }$ 几乎不反应",
+    "B. $\\mathrm { B r } _ { 2 }$ 和 NaI 溶液发生置换反应，和 NaCl 溶液不发生置换反应",
+    "C. 金属 Na 和熔融 KCl 反应置换出金属 K",
+    "D. 常温下，NaCl 溶液的 $\\mathrm { p H } = 7$ ， $\\mathrm { { A l C l } _ { 3 } }$ 溶液的 $\\mathrm { p H } < 7$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "向 $\\mathrm { C u S O _ { 4 } }$ 溶液中加入 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液，很快有大量气体逸出，同时放热，一段时间后，蓝色溶液变为红色浑浊 $\\left( \\mathrm { { C u } _ { 2 } O } \\right)$ ，继续加入 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液，红色浑浊又变为蓝色溶液，这个反应可以反复多次。下列关于上述过程的说法不正确的是",
+   "choices": [
+    "A. $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 是 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 分解反应的催化剂",
+    "B. $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 将 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 还原为 $\\mathrm { O } _ { 2 }$",
+    "C. $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 既表现氧化性又表现还原性",
+    "D. 发生了反应： $\\mathrm { C u _ { 2 } O + H _ { 2 } O _ { 2 } + } 4 \\mathrm { H ^ { + } } { = } 2 \\mathrm { C u ^ { 2 + } } { + } 3 \\mathrm { H _ { 2 } O }$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "我国学者研制了一种纳米反应器，用于催化草酸二甲酯(DMO)和氢气反应获得 EG。反应过程示意图如图：\n\n![](images/92ce11da29f9b2b8e8fd458d562eddd31e7a8a89aa704caec61b69cc6b536f90.jpg)\n\n下列说法不正确的是( )",
+   "choices": [
+    "A. Cu 纳米颗粒将氢气解离成氢原子",
+    "B. DMO 分子中只有碳氧单键发生了断裂",
+    "C. 反应过程中生成了 MG 和甲醇",
+    "D. EG 和甲醇不是同系物"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "(2018·北京市西城区 4 月一模)下列解释事实的方程式书写正确的是",
+   "choices": [
+    "A. $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液处理水垢中的 $\\mathrm { C a S O _ { 4 } }$ ： $\\mathrm { C a ^ { 2 + } + C O _ { 3 } ^ { 2 - } \\ = = C a C O _ { 3 } \\downarrow }$",
+    "B. ${ \\bf N a } _ { 2 } { \\bf O } _ { 2 }$ 作呼吸面具的供氧剂： $2 \\mathrm { N a _ { 2 } O _ { 2 } } + 2 \\mathrm { C O _ { 2 } } = = 2 \\mathrm { N a _ { 2 } C O _ { 3 } } + \\mathrm { O _ { 2 } }$",
+    "C. 稀 $\\mathrm { H N O } _ { 3 }$ 洗涤做过银镜反应的试管： $\\mathrm { A g } + 2 \\mathrm { H } ^ { + } + \\mathrm { N O _ { 3 } } ^ { - } = = \\mathrm { A g } ^ { + } + \\mathrm { N O _ { 2 } } \\uparrow + \\mathrm { H _ { 2 } O }$",
+    "D. $\\mathrm { F e C l _ { 3 } }$ 溶液腐蚀线路板： $\\mathrm { F e ^ { 3 + } + C u = = F e ^ { 2 + } + C u ^ { 2 + } }$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某同学向 $\\mathrm { S O } _ { 2 }$ 和 $\\mathrm { C l } _ { 2 }$ 的混合气体中加入品红溶液，振荡，溶液褪色，将此无色溶液分成三份，依次进行实验，实验操作和实验现象记录如下：\n\n<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>①</td><td rowspan=1 colspan=1>②</td><td rowspan=1 colspan=1>③</td></tr><tr><td rowspan=1 colspan=1>实验操作</td><td rowspan=1 colspan=1>□ 湿润的淀粉-KI试纸国加热</td><td rowspan=1 colspan=1>□ 蘸有碘水的纸国加热</td><td rowspan=1 colspan=1>BaCl2溶液</td></tr><tr><td rowspan=1 colspan=1>实验现象</td><td rowspan=1 colspan=1>溶液不变红，试纸不变蓝</td><td rowspan=1 colspan=1>溶液不变红，试纸褪色</td><td rowspan=1 colspan=1>生成白色沉淀</td></tr></table>\n\n下列实验分析中，不正确的是",
+   "choices": [
+    "A. $\\textcircled{1}$ 说明 $\\mathrm { C l } _ { 2 }$ 被完全消耗",
+    "B. $\\textcircled{2}$ 中试纸褪色的原因是： $\\mathrm { S O _ { 2 } } \\ + \\mathrm { I _ { 2 } } \\ + 2 \\mathrm { H _ { 2 } O } = = \\mathrm { H _ { 2 } S O _ { 4 } } \\ + 2 \\mathrm { H I }$",
+    "C. $\\textcircled{3}$ 中若将 $\\mathrm { B a C l } _ { 2 }$ 溶液换成 $\\mathrm { B a } ( \\mathrm { N O } _ { 3 } ) _ { 2 }$ 溶液，也能说明 $\\mathrm { S O } _ { 2 }$ 被 $\\mathrm { C l } _ { 2 }$ 氧化 ${ \\mathsf { S } } { \\mathsf { O } } _ { 4 } ^ { 2 - }$",
+    "D. 实验条件下，品红溶液和 $\\mathrm { S O } _ { 2 }$ 均被氧化"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）向燃煤中加入适量石灰石，高温时将 $\\mathrm { S O } _ { 2 }$ 转化为 $\\mathrm { C a S O _ { 4 } }$ 的化学方程式是 。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$2 \\mathrm { C a C O _ { 3 } } { + } 2 \\mathrm { S O _ { 2 } } { + } \\mathrm { O _ { 2 } }$ 高温 2CaSO4+2CO2",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）选择性催化还原法（SCR）“脱硝”。在催化剂的作用下，选取还原剂将烟气中的 NO 进行无害化处理。 $\\mathrm { N H } _ { 3 }$ 还原 NO 的化学方程式是 o",
+   "choices": [],
+   "passage": "p1",
+   "answer": "4NH3+6NO $5 \\mathrm { N } _ { 2 } \\mathrm { + } 6 \\mathrm { H } _ { 2 } \\mathrm { O }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）以 NaClO 溶液作为吸收剂进行一体化“脱硫” “ 、 脱硝”。控制溶液的 $\\mathrm { p H } = 5 . 5$ ，将烟气中的 ${ \\mathsf { S O } } _ { 2 }$ 、NO 转化为 ${ \\mathrm { S O } } _ { 4 } ^ { 2 - }$ 、 $\\mathrm { N O _ { 3 } } ^ { - }$ ，均为放热反应。\n\n$\\textcircled{1}$ 在如图中画出“放热反应”的反应过程中的能量变化示意图。\n\n![](images/cb45a598584ce98d457782a5fa89471b9f83c96ada2963c3f258d8d7227215d0.jpg)\n\n$\\textcircled{2}$ NaClO 溶液吸收烟气中 $\\mathrm { S O } _ { 2 }$ 的离子方程式是 o$\\textcircled{3}$ 一定时间内，温度对硫、硝脱除率的影响曲线如图， $\\mathrm { S O } _ { 2 }$ 的脱除率高于 NO，可能的原因是 （写出1 种即可）。\n\n![](images/7e4df881e6f7d596f008625e5f7b623126fbba96260900698e25794e4b5c0c75.jpg)\n\n$\\textcircled{4}$ 烟气中 $\\mathrm { S O } _ { 2 }$ 和 NO 的体积比为 $4 : 1$ ， $5 0 ^ { \\circ } \\mathrm { C }$ 时的脱除率见图 2，则此吸收液中烟气转化生成的 $\\mathrm { N O _ { 3 } } ^ { - }$ 和Cl−的物质的量之比为",
+   "choices": [],
+   "passage": "p1",
+   "answer": "![](images/d77e8d75c78e463f20b1f7c7f16487a3c6d8c387d2acd7e456b76a068da27fab.jpg)\n\n$\\mathrm { S O _ { 2 } + C l O ^ { - } + H _ { 2 } O = = S O _ { 4 } ^ { 2 - } + C l ^ { - } + 2 H ^ { + } }$\n\n2 13 ∶",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)已知：\n\n$\\begin{array} { r } { \\mathrm { A l _ { 2 } O _ { 3 } } \\left( s \\right) + 3 \\mathrm { C } \\left( s \\right) \\ \\Longrightarrow \\quad 2 \\mathrm { A l } \\left( \\mathrm { l } \\right) + 3 \\mathrm { C O } \\left( \\mathrm { g } \\right) \\Delta \\mathrm { H } = + 1 3 4 6 \\ \\mathrm { k J } \\cdot \\mathrm { m o l } ^ { - 1 } } \\end{array}$ 3 ${ \\mathrm { ; A l C l ~ ( g ) } } \\ \\Longleftrightarrow \\ { \\mathrm { ~ A l C l } } _ { 3 } \\quad { \\mathrm { ( g ) } } + 2 { \\mathrm { A l ~ ( l ) } } \\quad \\quad { \\mathrm { \\Delta A H = - 1 } } 4 0 \\ { \\mathrm { k J } } { \\cdot } { \\mathrm { m o l } } ^ { - 1 }$ $\\textcircled{1}$ 第一步反应的热化学方程式是 o\n\n$\\textcircled{2}$ 第二步 AlCl 分解反应的化学平衡常数 K 随温度升高而_____（填“增大” “ 、 不变”或“减小”）。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\mathrm { { \\underline { { 1 } } } . \\mathrm { { \\mit ~ A l _ { 2 } O _ { 3 } ( s ) } } + 3 C ( s ) + A l C l _ { 3 } ( g ) = 3 A l C l ( g ) + 3 C O ( g ) } $ $\\Delta \\mathrm { H } = + 1 4 8 6 ~ \\mathrm { k J } { \\cdot } \\mathrm { m o l } ^ { - 1 }$ $\\textcircled{2}$ .  减小",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)第一步是可逆反应，选择在接近真空条件下进行，其原因是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "第一步反应是气体分子数增加的反应，降低压强，利于生成 AlCl",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)第二步反应制备的 Al 中含有少量 C，可能的原因是 _（不考虑未反应的 C，写出 1 种即可）。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "CO 与 Al 或 AlCl 反应生成 $\\mathrm { { A l } _ { 2 } \\mathrm { { O } _ { 3 } } }$ 和 C、CO 在 Al 或 AlCl 作用下生成 $\\mathrm { C O } _ { 2 }$ 和 C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "![](images/8cfa898702f6f4693f44ae5103da088c1aa80f2c6e847dedc99fe8726860f5b8.jpg)\n\n(4)图为真空 AlCl 歧化法制备 Al 的实验装置示意图，控制 $\\mathrm { { A l C l } _ { 3 } }$ 的凝华装置、Al 的生成装置和 AlCl的制备装置的温度分别为 $\\mathrm { T } _ { 1 } .$ 、 $\\mathrm { T } _ { 2 }$ 、 $\\mathrm { T } _ { 3 }$ ，其由高到低的顺序是 o",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\mathrm { T } _ { 3 } { > } \\mathrm { T } _ { 2 } { > } \\mathrm { T } _ { 1 }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(5)制备 Al 的整个过程中可循环利用的物质是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\mathrm { { A l C l } _ { 3 } }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）研究现象 a 中的黄色溶液。\n\n$\\textcircled{1}$ 用_ _溶液检出溶液中含有 $\\mathrm { F e } ^ { 3 + }$ 。\n\n$\\textcircled{2}$ 甲认为是 $\\mathrm { O } _ { 2 }$ 氧化了溶液中的 $\\mathrm { F e } ^ { 2 + }$ 。乙认为 $\\mathrm { O } _ { 2 }$ 不是主要原因，理由是 o$\\textcircled{3}$ 进行实验Ⅱ，装置如图。左侧烧杯中的溶液只变为黄色，不变为棕色，右侧电极上产生无色气泡，经检验该气体为 NO。\n\n![](images/1a0cebedd70f6a0f3659b6f252497ddf7a3b733e814b3938485821ba9e5d4097.jpg)\n\n产生 NO 的电极反应式是 实验Ⅱ的目的是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "KSCN $\\textcircled{2}$ .  两个实验过程均有 $\\mathrm { O } _ { 2 }$ 但 ${ \\bf N a N O } _ { 3 }$ 溶液中无明显变化 $\\textcircled{3}$ . $\\mathrm { N O _ { 2 } } ^ { - } { ^ { + } \\mathrm { e } } ^ { - }$ $+ \\mathrm { H _ { 2 } O = = }$ NO↑+2OH− $\\textcircled{4}$ . 证实 $\\mathrm { F e ^ { 2 + } }$ 被 $\\mathrm { N O } _ { 2 } ^ { - }$ 氧化生成 $\\mathrm { F e ^ { 3 + } }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究现象 a 中的棕色溶液。\n\n$\\textcircled{1}$ 综合实验Ⅰ和实验Ⅱ，提出假设：现象 a 中溶液变为棕色可能是 NO 与溶液中的 $\\mathrm { F e } ^ { 2 + }$ 或 $\\mathrm { F e } ^ { 3 + }$ 发生了反应。\n\n进行实验Ⅲ，证实溶液呈棕色只是因为 $\\mathrm { F e } ^ { 2 + }$ 与 NO 发生了反应。实验Ⅲ的操作和现象是 $\\textcircled{2}$ 加热实验Ⅰ中的棕色溶液，有气体逸出，该气体在接近试管口处变为红棕色，溶液中有红褐色沉淀生成。\n\n解释产生红褐色沉淀的原因是 。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "将 NO 通入 $\\mathrm { F e S O _ { 4 } }$ 溶液中溶液由浅绿色变黄色最后变棕色将 NO 通入 $\\mathrm { F e _ { 2 } ( S O _ { 4 } ) _ { 3 } }$ 溶液中无明显变化 $\\textcircled{6}$ . 棕色溶液中的 $[ \\mathrm { F e ( N O ) } ] ^ { 2 + }$ 受热生成$\\mathrm { F e ^ { 2 + } }$ 加热有利于 $\\mathrm { F e ^ { 2 + } }$ 被氧化为 $\\mathrm { F e ^ { 3 + } }$ 促进 $\\mathsf { F e } ^ { 3 + }$ 水解产生 $\\mathrm { F e ( O H ) _ { 3 } }$ 沉淀",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究酸性条件下，溶液中 $\\mathrm { F e } ^ { 2 + }$ 与 $\\mathrm { N O } _ { 2 } ^ { - }$ 、 ${ \\mathrm { N O } } _ { 3 } { } ^ { - }$ 的反应。\n\n<table><tr><td colspan=\"1\" rowspan=\"1\">序号</td><td colspan=\"1\" rowspan=\"1\">操作</td><td colspan=\"1\" rowspan=\"1\">现象</td></tr><tr><td colspan=\"1\" rowspan=\"1\">i</td><td colspan=\"1\" rowspan=\"1\">取1 mol·L-1的NaNO2溶液，加醋酸至pH=3，加入1mol·L-1FeSO4溶液</td><td colspan=\"1\" rowspan=\"1\">溶液立即变为棕色</td></tr><tr><td colspan=\"1\" rowspan=\"1\">ii</td><td colspan=\"1\" rowspan=\"1\">取1mol·L-1的NaNO3溶液，加醋酸至pH=3，加入1mol·L-1FeSO4溶液</td><td colspan=\"1\" rowspan=\"1\">无明显变化</td></tr><tr><td colspan=\"1\" rowspan=\"1\">ii</td><td colspan=\"1\" rowspan=\"1\">分别取0.5mL1mol·L−1     NaNO3溶液与1 mol·L-¹的</td><td colspan=\"1\" rowspan=\"1\">液体分为两层，稍后，在两层液体界面上出现棕色环</td></tr><tr><td></td><td>FeSO4溶液，混合， 小心加入0.5mL浓</td><td></td></tr><tr><td>硫酸</td><td></td><td></td></tr></table>\n\n$\\textcircled{1}$ ⅰ中溶液变为棕色的离子方程式是 $\\textcircled{2}$ ⅲ中出现棕色的原因是\n\n实验结论：本实验条件下，溶液中 $\\mathrm { N O } _ { 2 } ^ { - }$ 、 $\\mathrm { N O _ { 3 } } ^ { - }$ 的氧化性与溶液的酸碱性等有关。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\mathrm { \\textcircled { 1 } F e ^ { 2 + } \\mathrm { + N O _ { 2 } \\bar { \\Psi } + 2 C H _ { 3 } C O O H = } } =$ Fe3++NO↑+H2O+2CH3COO− $\\textcircled{8}$ . $\\mathrm { F e ^ { 2 + } { + } N O { = } { = } }$ [Fe(NO)]2+ $\\textcircled{9}$ . 两层液体界面上 $\\mathrm { H ^ { + } N O _ { 3 } ^ { - } }$ 与 $\\mathrm { F e ^ { 2 + } }$ 反应生成棕色的[Fe(NO)]2+",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）A 为烯烃，B 中所含官能团名称是 __， $\\mathbf { A } \\to \\mathbf { B }$ 的反应类型是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "碳 碳 双 键 、 氯 原 子 $\\textcircled{2}$ . 取 代 反 应",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2） $\\mathbf { C }  \\mathbf { D }$ 的反应条件是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "NaOH/H2O 、 △",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）E 分子中有 2 个甲基和 1 个羧基， $\\mathrm { E }  \\mathrm { F }$ 的化学方程式是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4） $\\mathrm { D } { + } \\mathrm { F } \\to \\mathrm { K }$ 的化学方程式是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$$\n\\begin{array} { r l r } {  { \\mathrm { C H _ { 2 } - C H - C H _ { 2 } O H + C H _ { 2 } - C - C O O H \\frac { \\sqrt { \\sharp } \\mathrm { A H _ { 2 } S O _ { 4 } } } { \\triangle } C H _ { 2 } - C - C - C H _ { 2 } C H - C H _ { 2 } + H _ { 2 } O } } } \\\\ & { \\bigcirc } & { C H _ { 3 } \\qquad \\mathrm { C H _ { 3 } } } \\end{array}\n$$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.5",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（5）下列关于 J 的说法正确的是",
+   "choices": [
+    "a．可与 $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液反应",
+    "b．1 mol J 与饱和溴水反应消耗 8 mol $\\mathrm { B r } _ { 2 }$",
+    "c．可发生氧化、消去和缩聚反应"
+   ],
+   "passage": "p4",
+   "answer": "a",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.6",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（6）G 分子中只有 $1$ 种氢原子， $G \\to \\mathrm { J }$ 的化学方程式是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "![](images/4c08b0ddb1100f2362bac2c22c5cf37e889ec8b24a3e078953be6fc79df52fef.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.7",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（7）N 的结构简式是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "![](images/e7b3203b11325ddeb07b0b19bd8b4a1e6526c484bc807535e6381cbe341c25a9.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.8",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（8） $\\mathrm { Q + Y \\to X }$ 的化学方程式是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "![](images/b528340244b7cdb11fabf28b50d7fd0a2d5028abed7c61854b32435bd931719f.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}

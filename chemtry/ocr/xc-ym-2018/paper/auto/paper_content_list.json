@@ -1,0 +1,3054 @@
+[
+    {
+        "type": "text",
+        "text": "2018 年届高三 4 月一模理综化学试卷",
+        "text_level": 1,
+        "bbox": [
+            265,
+            63,
+            731,
+            87
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 我国出土的文物呈现了中华民族悠久的历史、灿烂的文化和当时先进的生产技术。下列文物中，主要成",
+        "bbox": [
+            94,
+            117,
+            912,
+            136
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "分属于合金的是",
+        "text_level": 1,
+        "bbox": [
+            87,
+            173,
+            216,
+            191
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "table",
+        "img_path": "images/9f4efb9ff6ef99bd4dbc6b1bd43acefce216b4f012daa256a057873db9be32c8.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td></td><td></td><td></td><td></td></tr><tr><td>A.西夏佛经纸本</td><td>B.西汉素纱禅衣</td><td>C.唐兽首玛瑙杯</td><td>D.东汉青铜奔马</td></tr></table>",
+        "bbox": [
+            89,
+            209,
+            773,
+            393
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. A B. B C. C D. D ",
+        "bbox": [
+            89,
+            419,
+            749,
+            436
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            455,
+            176,
+            473
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            504,
+            154,
+            520
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．西夏佛经纸本主要成分 是纤维素，不属于合金，故 A 不符合题意；B．西汉素纱禅衣是丝绸的一种，主要成分是蛋白质，不属于合金，故 $\\mathrm { B }$ 不符合题意；C．唐兽首玛瑙杯主要成分是二氧化硅，属于无机非金属材料，不属于合金，故 C 不符合题意；D．东汉青铜奔马式铜合金，主要成分属于合金，故 D 符合题意；答案选 D。",
+        "bbox": [
+            85,
+            549,
+            820,
+            760
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. 下列延长食品保质期的方法中，其原理与其它几种不同的是",
+        "bbox": [
+            85,
+            787,
+            578,
+            807
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. 加食盐腌制 B. 抽真空 C. 充氮气 D. 使用吸氧剂",
+        "bbox": [
+            87,
+            838,
+            823,
+            856
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A",
+        "bbox": [
+            95,
+            887,
+            176,
+            903
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            65,
+            154,
+            82
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【详解】加食盐腌制能破坏细菌微生物赖以生存繁殖的环境，达到减慢食品的腐败，延长其保质期的目的；抽真空、充氮气、使用吸氧剂均是使食品与氧气隔绝或减小接触，减少氧化延长保质期。答案选A。",
+        "bbox": [
+            87,
+            111,
+            919,
+            187
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3. 下列事实不能用元素周期律解释的是",
+        "bbox": [
+            89,
+            214,
+            401,
+            235
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. F2在暗处遇 $\\mathrm { H } _ { 2 }$ 爆炸，I2在暗处遇 $\\mathrm { H } _ { 2 }$ 几乎不反应B. $\\mathrm { B r } _ { 2 }$ 和 NaI 溶液发生置换反应，和 NaCl 溶液不发生置换反应C. 金属 Na 和熔融 KCl 反应置换出金属 KD. 常温下，NaCl 溶液的 $\\mathrm { p H } = 7$ ， $\\mathrm { { A l C l } _ { 3 } }$ 溶液的 $\\mathrm { p H } < 7$ ",
+        "bbox": [
+            85,
+            263,
+            578,
+            426
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            455,
+            176,
+            473
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            504,
+            154,
+            520
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．非金属性 $\\mathrm { F } > \\mathrm { I }$ ，故氟气与氢气化合较容易，可以利用元素周期律解释，选项 A 正确；B.溴的非金属性强于碘但弱于氯， $\\mathrm { B r } _ { 2 }$ 和NaI 溶液发生置换反应，和NaCl 溶液不发生置换反应，可以利用元素周期律解释，选项 B 正确；C. 钾金属性强于钠，金属 Na 和熔融 KCl 反应置换出金属 K 是因为钾的沸点较低，不可以利用元素周期律解释，选项C 不正确；D. 钠的金属性强于铝，氯化钠为强酸强碱盐，氯化铝为强酸弱碱盐，故常温下，NaCl 溶液的 $\\mathrm { p H } = 7$ ， $\\mathrm { { A l C l } _ { 3 } }$ 溶液的pH＜7，可以利用元素周期律解释，选项D 正确。答案选 C。",
+        "bbox": [
+            85,
+            549,
+            917,
+            848
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4. 向 $\\mathrm { C u S O _ { 4 } }$ 溶液中加入 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液，很快有大量气体逸出，同时放热，一段时间后，蓝色溶液变为红色浑浊 $\\left( \\mathrm { { C u } _ { 2 } O } \\right)$ ，继续加入 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液，红色浑浊又变为蓝色溶液，这个反应可以反复多次。下列关于上述过程的说法不正确的是",
+        "bbox": [
+            87,
+            876,
+            904,
+            895
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            64,
+            909,
+            140
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 是 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 分解反应的催化剂  \nB. $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 将 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 还原为 $\\mathrm { O } _ { 2 }$   \nC. $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 既表现氧化性又表现还原性  \nD. 发生了反应： $\\mathrm { C u _ { 2 } O + H _ { 2 } O _ { 2 } + } 4 \\mathrm { H ^ { + } } { = } 2 \\mathrm { C u ^ { 2 + } } { + } 3 \\mathrm { H _ { 2 } O }$ ",
+        "bbox": [
+            85,
+            166,
+            447,
+            329
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】【分析】",
+        "bbox": [
+            95,
+            357,
+            176,
+            375
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            406,
+            154,
+            423
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            453,
+            156,
+            470
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．向 $\\mathrm { { C u S O _ { 4 } } }$ 溶液中加入 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液，很快有大量气体逸出，同时放热，说明 $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 是 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 分解反应的催化剂，A 正确；  \nB． $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 变为 $\\mathrm { O } _ { 2 }$ ，氧元素化合价从-1 变为 0 价，化合价升高，失去电子发生氧化反应； $\\mathrm { C u } ^ { 2 + } .$ 将 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 氧化为$\\mathrm { O } _ { 2 }$ ，B 错误；  \nC．根据“蓝色溶液变为红色浑浊( $\\mathrm { { C u _ { 2 } O } ) }$ ”，说明 $+ 2$ 价的 $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 被还原成 $+ 1$ 价， $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 表现了还原性；继续加入$\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液，红色浑浊又变为蓝色溶液，说明发生了反应 $\\mathrm { C u _ { 2 } O + H _ { 2 } O _ { 2 } + } 4 \\mathrm { H ^ { + } } { = } 2 \\mathrm { C u ^ { 2 + } } { + } 3 \\mathrm { H _ { 2 } O }$ ， $\\mathrm { C u _ { 2 } O }$ 中 $^ { + 1 }$ 价 Cu 被氧化成 $+ 2$ 价 $\\mathrm { C u } ^ { 2 + }$ ， $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 又表现了氧化性，C 正确；  \nD．红色浑浊又变为蓝色溶液， $\\mathrm { C u _ { 2 } O }$ 中 $+ 1$ 价 Cu 被氧化成 $^ + 2$ 价 ${ \\mathrm { C u } } ^ { 2 + }$ ，发生反应为： $\\mathrm { C u _ { 2 } O + H _ { 2 } O _ { 2 } + 4 H ^ { + } } { = } 2 \\mathrm { C u ^ { 2 + } }$ ",
+        "bbox": [
+            84,
+            500,
+            909,
+            887
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "$+ 3 \\mathrm { H } _ { 2 } \\mathrm { O }$ ，D 正确；",
+        "bbox": [
+            89,
+            65,
+            216,
+            82
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "故合理选项是 B。",
+        "bbox": [
+            87,
+            112,
+            218,
+            129
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5. 我国学者研制了一种纳米反应器，用于催化草酸二甲酯(DMO)和氢气反应获得 EG。反应过程示意图如",
+        "bbox": [
+            87,
+            159,
+            907,
+            178
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "图：",
+        "bbox": [
+            87,
+            216,
+            117,
+            233
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/92ce11da29f9b2b8e8fd458d562eddd31e7a8a89aa704caec61b69cc6b536f90.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            99,
+            253,
+            789,
+            434
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "下列说法不正确的是( )",
+        "bbox": [
+            90,
+            455,
+            299,
+            475
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A. Cu 纳米颗粒将氢气解离成氢原子B. DMO 分子中只有碳氧单键发生了断裂C. 反应过程中生成了 MG 和甲醇D. EG 和甲醇不是同系物",
+        "bbox": [
+            85,
+            505,
+            413,
+            667
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            695,
+            176,
+            713
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            744,
+            154,
+            760
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【分析】由图可知，草酸二甲酯(DMO)和氢气反应获得 EG 的反应机理为 Cu 纳米颗粒将氢气解离成氢原子，氢原子与草酸二甲酯(DMO)反应生成乙二醇(EG)和甲醇。",
+        "bbox": [
+            85,
+            789,
+            917,
+            865
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "详解】A．根据图中信息可知，Cu 纳米颗粒将氢气解离成氢原子，故A 正确；B．根据图中信息可知，DMO 分子反应后生成甲醇和 $\\mathrm { H O C H _ { 2 } C H _ { 2 } O H }$ ，故有碳氧单键和碳氧双键发生了断裂，故 B 错误；C．根据图中信息可知，反应过程中生成了 MG 和甲醇，故 C 正确；D．结构相似，类别相同，在分子组成上相差一个或多个“ $\" { \\mathrm { - C H } } _ { 2 } .$ -”原子团 的有机物互为同系物，EG 为乙二醇，乙二醇是二元醇，甲醇为一元醇，二者-OH 数目不同，结构不相似，不是同系物，故 D 正确；答案选B",
+        "bbox": [
+            84,
+            64,
+            904,
+            386
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "6. (2018·北京市西城区 4 月一模)下列解释事实的方程式书写正确的是",
+        "bbox": [
+            87,
+            413,
+            628,
+            431
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A. $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液处理水垢中的 $\\mathrm { C a S O _ { 4 } }$ ： $\\mathrm { C a ^ { 2 + } + C O _ { 3 } ^ { 2 - } \\ = = C a C O _ { 3 } \\downarrow }$ B. ${ \\bf N a } _ { 2 } { \\bf O } _ { 2 }$ 作呼吸面具的供氧剂： $2 \\mathrm { N a _ { 2 } O _ { 2 } } + 2 \\mathrm { C O _ { 2 } } = = 2 \\mathrm { N a _ { 2 } C O _ { 3 } } + \\mathrm { O _ { 2 } }$ C. 稀 $\\mathrm { H N O } _ { 3 }$ 洗涤做过银镜反应的试管： $\\mathrm { A g } + 2 \\mathrm { H } ^ { + } + \\mathrm { N O _ { 3 } } ^ { - } = = \\mathrm { A g } ^ { + } + \\mathrm { N O _ { 2 } } \\uparrow + \\mathrm { H _ { 2 } O }$ D. $\\mathrm { F e C l _ { 3 } }$ 溶液腐蚀线路板： $\\mathrm { F e ^ { 3 + } + C u = = F e ^ { 2 + } + C u ^ { 2 + } }$ ",
+        "bbox": [
+            85,
+            460,
+            690,
+            621
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            651,
+            176,
+            668
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            699,
+            154,
+            717
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【详解】A. $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液处理水垢中的 $\\mathrm { C a S O _ { 4 } }$ ，发生反应的离子方程式为 $\\mathrm { C a S O _ { 4 } + C O _ { 3 } ^ { 2 - } \\ = = C a C O _ { 3 } \\downarrow + S O \\ _ { 4 } }$ 2−，选项 A 错误；B. ${ \\bf N a } _ { 2 } { \\bf O } _ { 2 }$ 作呼吸面具的供氧剂，发生反应的化学方程式为： $\\mathrm { 2 N a _ { 2 } O _ { 2 } + 2 C O _ { 2 } \\ = = 2 N a _ { 2 } C O _ { 3 } + }$ $\\mathrm { O } _ { 2 }$ ，选项 B 正确；C. 稀 $\\mathrm { H N O } _ { 3 }$ 洗涤做过银镜反应的试管，发生反应的离子方程式为： $3 ~ \\mathrm { A g } + ~ 4 ~ \\mathrm { H } ^ { + } +$ $\\mathrm { N O _ { 3 } ^ { - } \\ = = \\ 3 \\ A g ^ { + } + N O \\uparrow + \\ 2 \\ H _ { 2 } O }$ ，选项 C 错误；D. FeCl3溶液腐蚀线路板，发生反应的离子方程式为：2$\\mathrm { F e ^ { 3 + } + C u } = = \\textnormal { 2 F e } ^ { 2 + } + \\mathrm { C u } ^ { 2 + }$ ，选项 D 错误。答案选 B。",
+        "bbox": [
+            85,
+            744,
+            915,
+            877
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第5页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            65,
+            905,
+            82
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            118,
+            500,
+            137
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "7. 某同学向 $\\mathrm { S O } _ { 2 }$ 和 $\\mathrm { C l } _ { 2 }$ 的混合气体中加入品红溶液，振荡，溶液褪色，将此无色溶液分成三份，依次进行",
+        "bbox": [
+            78,
+            167,
+            905,
+            209
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "实验，实验操作和实验现象记录如下：",
+        "bbox": [
+            87,
+            224,
+            381,
+            241
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/9610023278335406dd37f5b55f953131566bae01b08f4e278669878f3a98e0e7.jpg",
+        "table_caption": [],
+        "table_footnote": [
+            "下列实验分析中，不正确的是"
+        ],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>①</td><td rowspan=1 colspan=1>②</td><td rowspan=1 colspan=1>③</td></tr><tr><td rowspan=1 colspan=1>实验操作</td><td rowspan=1 colspan=1>□ 湿润的淀粉-KI试纸国加热</td><td rowspan=1 colspan=1>□ 蘸有碘水的纸国加热</td><td rowspan=1 colspan=1>BaCl2溶液</td></tr><tr><td rowspan=1 colspan=1>实验现象</td><td rowspan=1 colspan=1>溶液不变红，试纸不变蓝</td><td rowspan=1 colspan=1>溶液不变红，试纸褪色</td><td rowspan=1 colspan=1>生成白色沉淀</td></tr></table>",
+        "bbox": [
+            87,
+            260,
+            734,
+            609
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A. $\\textcircled{1}$ 说明 $\\mathrm { C l } _ { 2 }$ 被完全消耗  \nB. $\\textcircled{2}$ 中试纸褪色的原因是： $\\mathrm { S O _ { 2 } } \\ + \\mathrm { I _ { 2 } } \\ + 2 \\mathrm { H _ { 2 } O } = = \\mathrm { H _ { 2 } S O _ { 4 } } \\ + 2 \\mathrm { H I }$   \nC. $\\textcircled{3}$ 中若将 $\\mathrm { B a C l } _ { 2 }$ 溶液换成 $\\mathrm { B a } ( \\mathrm { N O } _ { 3 } ) _ { 2 }$ 溶液，也能说明 $\\mathrm { S O } _ { 2 }$ 被 $\\mathrm { C l } _ { 2 }$ 氧化 ${ \\mathsf { S } } { \\mathsf { O } } _ { 4 } ^ { 2 - }$   \nD. 实验条件下，品红溶液和 $\\mathrm { S O } _ { 2 }$ 均被氧化",
+        "bbox": [
+            85,
+            669,
+            714,
+            832
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【答案】C",
+        "bbox": [
+            95,
+            859,
+            176,
+            877
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.CoM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "第6页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            65,
+            154,
+            82
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【详解】A. $\\textcircled{1}$ 加热后溶液不变红，湿润的淀粉碘化钾试纸不变蓝，说明没有氯气，则 $\\mathrm { C l } _ { 2 }$ 被完全消耗，选项A 正确；B. 当二氧化硫过量，加热后二氧化硫与碘发生氧化还原反应 $\\mathrm { S O _ { 2 } } \\ + \\mathrm { I _ { 2 } } \\ + 2 \\mathrm { H _ { 2 } O } = = \\mathrm { H _ { 2 } S O _ { 4 } } \\ + 2 \\mathrm { H I } \\ $ ，$\\textcircled{2}$ 中试纸褪色，选项 B 正确；C. 硝酸根离子能将亚硫酸根离子氧化，故 $\\textcircled{3}$ 中若将 $\\mathrm { B a C l } _ { 2 }$ 溶液换成 $\\mathrm { B a } ( \\mathrm { N O } _ { 3 } ) _ { 2 }$ 溶液，不能说明 ${ \\mathsf { S O } } _ { 2 }$ 被 $\\mathrm { C l } _ { 2 }$ 氧化为 ${ \\mathrm { S O } } _ { 4 } ^ { 2 - }$ ，选项 C 不正确；D. 实验条件下，品红溶液和 ${ \\mathsf { S O } } _ { 2 }$ 均被氧化，故加",
+        "bbox": [
+            97,
+            112,
+            910,
+            130
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            167,
+            909,
+            186
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            223,
+            909,
+            241
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            279,
+            910,
+            297
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "热后溶液不恢复红色，选项正确。答案选 C。",
+        "bbox": [
+            87,
+            335,
+            433,
+            353
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "点睛：本题考查二氧化硫和氯气的漂白性及还原性和氧化性。注意分清两者漂白性的区别，易错点为选项C，硝酸根离子能将亚硫酸根离子氧化，故 $\\textcircled{3}$ 中若将 $\\mathrm { B a C l } _ { 2 }$ 溶液换成 $\\mathrm { B a } ( \\mathrm { N O } _ { 3 } ) _ { 2 }$ 溶液，不能说明 ${ \\mathsf { S O } } _ { 2 }$ 被 $\\mathrm { C l } _ { 2 }$ 氧化为 ${ \\mathsf { S } } { \\mathsf { O } } _ { 4 } ^ { 2 - }$ 。",
+        "bbox": [
+            85,
+            381,
+            905,
+            511
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "8. 为消除燃煤烟气中含有的 ${ \\mathsf { S O } } _ { 2 }$ 、 $\\mathrm { N O } _ { x }$ ，研究者提出了若干烟气“脱硫” “ 、 脱硝”的方法。",
+        "bbox": [
+            87,
+            541,
+            764,
+            558
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1）向燃煤中加入适量石灰石，高温时将 $\\mathrm { S O } _ { 2 }$ 转化为 $\\mathrm { C a S O _ { 4 } }$ 的化学方程式是 。",
+        "bbox": [
+            97,
+            588,
+            739,
+            606
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（2）选择性催化还原法（SCR）“脱硝”。在催化剂的作用下，选取还原剂将烟气中的 NO 进行无害化处",
+        "bbox": [
+            90,
+            636,
+            902,
+            653
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "理。 $\\mathrm { N H } _ { 3 }$ 还原 NO 的化学方程式是 o",
+        "bbox": [
+            89,
+            692,
+            411,
+            709
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）以 NaClO 溶液作为吸收剂进行一体化“脱硫” “ 、 脱硝”。控制溶液的 $\\mathrm { p H } = 5 . 5$ ，将烟气中的 ${ \\mathsf { S O } } _ { 2 }$ 、NO",
+        "bbox": [
+            90,
+            739,
+            904,
+            757
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "转化为 ${ \\mathrm { S O } } _ { 4 } ^ { 2 - }$ 、 $\\mathrm { N O _ { 3 } } ^ { - }$ ，均为放热反应。",
+        "bbox": [
+            87,
+            795,
+            376,
+            812
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 在如图中画出“放热反应”的反应过程中的能量变化示意图。",
+        "bbox": [
+            85,
+            843,
+            576,
+            859
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第7页/共23页",
+        "bbox": [
+            442,
+            970,
+            556,
+            985
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/cb45a598584ce98d457782a5fa89471b9f83c96ada2963c3f258d8d7227215d0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            53,
+            273,
+            158
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ NaClO 溶液吸收烟气中 $\\mathrm { S O } _ { 2 }$ 的离子方程式是 o$\\textcircled{3}$ 一定时间内，温度对硫、硝脱除率的影响曲线如图， $\\mathrm { S O } _ { 2 }$ 的脱除率高于 NO，可能的原因是 （写出1 种即可）。",
+        "bbox": [
+            85,
+            183,
+            502,
+            200
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            230,
+            910,
+            304
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/7e4df881e6f7d596f008625e5f7b623126fbba96260900698e25794e4b5c0c75.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            318,
+            356,
+            448
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{4}$ 烟气中 $\\mathrm { S O } _ { 2 }$ 和 NO 的体积比为 $4 : 1$ ， $5 0 ^ { \\circ } \\mathrm { C }$ 时的脱除率见图 2，则此吸收液中烟气转化生成的 $\\mathrm { N O _ { 3 } } ^ { - }$ 和Cl−的物质的量之比为 ",
+        "bbox": [
+            84,
+            470,
+            873,
+            544
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1}$ . $2 \\mathrm { C a C O _ { 3 } } { + } 2 \\mathrm { S O _ { 2 } } { + } \\mathrm { O _ { 2 } }$ 高温 2CaSO4+2CO2 . ② 4NH3+6NO $5 \\mathrm { N } _ { 2 } \\mathrm { + } 6 \\mathrm { H } _ { 2 } \\mathrm { O }$ ",
+        "bbox": [
+            92,
+            568,
+            904,
+            593
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3}$ . ",
+        "bbox": [
+            87,
+            705,
+            114,
+            719
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/d77e8d75c78e463f20b1f7c7f16487a3c6d8c387d2acd7e456b76a068da27fab.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            132,
+            655,
+            324,
+            756
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\mathrm { S O _ { 2 } + C l O ^ { - } + H _ { 2 } O = = S O _ { 4 } ^ { 2 - } + C l ^ { - } + 2 H ^ { + } }$ ",
+        "bbox": [
+            87,
+            776,
+            349,
+            791
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wwW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "第8页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "率大于 NO",
+        "bbox": [
+            87,
+            866,
+            178,
+            884
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "$\\mathrm { S O } _ { 2 }$ 在水中的溶解度大于 NO $\\textcircled{4}$ . $\\mathrm { S O } _ { 2 }$ 在溶液中的还原性强于 NO $\\textcircled{5}$ . $\\mathrm { S O } _ { 2 }$ 与 NaClO 溶液的反应速",
+        "bbox": [
+            85,
+            810,
+            909,
+            829
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2 13 ∶【解析】",
+        "bbox": [
+            87,
+            55,
+            136,
+            70
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            91,
+            154,
+            108
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）向燃煤中加入适量石灰石，高温时石灰石、氧气和 ${ \\mathsf { S O } } _ { 2 }$ 转化为 $\\mathrm { C a S O _ { 4 } }$ 的化学方程式是高温2CaCO3+2SO2+O2 $2 \\mathrm { C a S O } _ { 4 } + 2 \\mathrm { C O } _ { 2 }$ ；（2） $\\mathrm { N H } _ { 3 }$ 还原 NO 生成氮气和水，反应的化学方程式是4NH3+6NO 催化剂 $5 \\mathrm { N } _ { 2 } \\mathrm { + } 6 \\mathrm { H } _ { 2 } \\mathrm { O }$ ；（3） $\\textcircled{1}$ “放热反应”的反应过程中反应物总能量大于生成物总能量，",
+        "bbox": [
+            84,
+            136,
+            912,
+            271
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "故能量变化示意图如下 ：",
+        "bbox": [
+            87,
+            379,
+            289,
+            397
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/e14dd7baaff48a60caa0225cd85e0127aa43b1d0b5c9707abdb4a9bb075ea5a9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            307,
+            330,
+            500,
+            431
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "； $\\textcircled{2}$ NaClO 溶液吸收烟气中 $\\mathrm { S O } _ { 2 }$ ，发生氧化还原反",
+        "bbox": [
+            510,
+            379,
+            912,
+            398
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "应生成硫酸钠和盐酸，反应的离子方程式是 $\\mathrm { S O _ { 2 } + C l O ^ { - } + H _ { 2 } O = = S O _ { 4 } ^ { 2 - } + C l ^ { - } + 2 H ^ { + } }$ ； $\\textcircled{3}$ 一定时间内，温度对硫、硝脱除率的影响曲线如图， $\\mathrm { S O } _ { 2 }$ 的脱除率高于 NO，可能的原因是 $\\mathrm { S O } _ { 2 }$ 在水中的溶解度大于 NO、 $\\mathrm { S O } _ { 2 }$ 在溶液中的还原性强于 NO、 ${ \\mathsf { S O } } _ { 2 }$ 与 NaClO 溶液的反应速率大于 NO； $\\textcircled{4}$ 烟气中 ${ \\mathsf { S O } } _ { 2 }$ 和 NO 的体积比为 $4 : 1$ ，$5 0 ^ { \\circ } \\mathrm { C }$ 时的脱除率见图 2 分别为 $1 0 0 \\%$ 和 $8 0 \\%$ ，根据反应 $\\mathrm { S O _ { 2 } + C l O ^ { - } + H _ { 2 } O \\ = = \\ S O _ { 4 } { } ^ { 2 - } + C l ^ { - } + 2 H ^ { + } }$ 、 3ClO−$+ 2 \\mathrm { N O + H _ { 2 } O } = 2 \\mathrm { N O _ { 3 } } ^ { - } + 3 \\mathrm { C l } ^ { - } + 2 \\mathrm { H } ^ { + }$ ， 则 此 吸 收 液 中 烟 气 转 化 生 成 的 ${ \\mathrm { N O } } _ { 3 } ^ { - }$ 和 $\\mathrm { C l ^ { - } }$ 的 物 质 的 量 之 比 为$1 \\times 8 0 \\% 1 \\times \\frac { 3 } { 2 } \\times 8 0 \\% + 4 \\times 1 0 0 \\% = 2 \\cdot 1 3$ o",
+        "bbox": [
+            80,
+            470,
+            915,
+            794
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "9. 以铝土矿（主要成分为 $\\mathrm { { A l } _ { 2 } \\mathrm { { O } _ { 3 } } }$ ）为原料，用真空氯化亚铝（AlCl）歧化法，无需进行分离提纯，直接制",
+        "bbox": [
+            85,
+            825,
+            909,
+            845
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "备金属 Al。其反应过程主要由两步组成，如下图：",
+        "bbox": [
+            87,
+            881,
+            480,
+            900
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "第9页/共23页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/3c3723747f03c21ae5bef6f1404f1d7c407613e1668ac4766a786bdf068037fd.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            51,
+            475,
+            153
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(1)已知：",
+        "bbox": [
+            87,
+            184,
+            154,
+            200
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "$\\begin{array} { r } { \\mathrm { A l _ { 2 } O _ { 3 } } \\left( s \\right) + 3 \\mathrm { C } \\left( s \\right) \\ \\Longrightarrow \\quad 2 \\mathrm { A l } \\left( \\mathrm { l } \\right) + 3 \\mathrm { C O } \\left( \\mathrm { g } \\right) \\Delta \\mathrm { H } = + 1 3 4 6 \\ \\mathrm { k J } \\cdot \\mathrm { m o l } ^ { - 1 } } \\end{array}$ 3 ${ \\mathrm { ; A l C l ~ ( g ) } } \\ \\Longleftrightarrow \\ { \\mathrm { ~ A l C l } } _ { 3 } \\quad { \\mathrm { ( g ) } } + 2 { \\mathrm { A l ~ ( l ) } } \\quad \\quad { \\mathrm { \\Delta A H = - 1 } } 4 0 \\ { \\mathrm { k J } } { \\cdot } { \\mathrm { m o l } } ^ { - 1 }$ $\\textcircled{1}$ 第一步反应的热化学方程式是 o",
+        "bbox": [
+            87,
+            221,
+            573,
+            263
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            282,
+            398,
+            300
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 第二步 AlCl 分解反应的化学平衡常数 K 随温度升高而_____（填“增大” “ 、 不变”或“减小”）。",
+        "bbox": [
+            84,
+            330,
+            862,
+            348
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(2)第一步是可逆反应，选择在接近真空条件下进行，其原因是 (3)第二步反应制备的 Al 中含有少量 C，可能的原因是 _（不考虑未反应的 C，写出 1 种即可）。",
+        "bbox": [
+            85,
+            376,
+            621,
+            395
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/8cfa898702f6f4693f44ae5103da088c1aa80f2c6e847dedc99fe8726860f5b8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            413,
+            284,
+            552
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            580,
+            880,
+            599
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "(4)图为真空 AlCl 歧化法制备 Al 的实验装置示意图，控制 $\\mathrm { { A l C l } _ { 3 } }$ 的凝华装置、Al 的生成装置和 AlCl的制备装置的温度分别为 $\\mathrm { T } _ { 1 } .$ 、 $\\mathrm { T } _ { 2 }$ 、 $\\mathrm { T } _ { 3 }$ ，其由高到低的顺序是 o(5)制备 Al 的整个过程中可循环利用的物质是 【答案】 $\\textcircled{1}$ $\\mathrm { { \\underline { { 1 } } } . \\mathrm { { \\mit ~ A l _ { 2 } O _ { 3 } ( s ) } } + 3 C ( s ) + A l C l _ { 3 } ( g ) = 3 A l C l ( g ) + 3 C O ( g ) } $ $\\Delta \\mathrm { H } = + 1 4 8 6 ~ \\mathrm { k J } { \\cdot } \\mathrm { m o l } ^ { - 1 }$ $\\textcircled{2}$ .  减小$\\textcircled{3}$ . 第一步反应是气体分子数增加的反应，降低压强，利于生成 AlCl $\\textcircled{4}$ .  CO 与 Al 或 AlCl 反应生成 $\\mathrm { { A l } _ { 2 } \\mathrm { { O } _ { 3 } } }$ 和 C、CO 在 Al 或 AlCl 作用下生成 $\\mathrm { C O } _ { 2 }$ 和 C $\\textcircled{5}$ . $\\mathrm { T } _ { 3 } { > } \\mathrm { T } _ { 2 } { > } \\mathrm { T } _ { 1 }$ $\\textcircled{6}$ . $\\mathrm { { A l C l } _ { 3 } }$ ",
+        "bbox": [
+            82,
+            629,
+            885,
+            646
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            683,
+            605,
+            702
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            731,
+            499,
+            750
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            778,
+            910,
+            795
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            834,
+            909,
+            852
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "第10页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            64,
+            801,
+            83
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            112,
+            154,
+            129
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）已知： $\\begin{array} { r } { \\textcircled { 1 } \\mathrm { A l } _ { 2 } \\mathrm { O } _ { 3 } \\mathrm { \\Delta } ( \\mathsf { s } ) + 3 \\mathrm { C } \\mathrm { \\Delta } ( \\mathsf { s } ) \\quad \\Longrightarrow \\quad 2 \\mathrm { A l } \\mathrm { ( l ) } + 3 \\mathrm { C O } \\left( \\mathsf { g } \\right) \\qquad \\Delta H _ { l } = + 1 3 4 6 \\mathrm { \\Delta } \\mathrm { k J } { \\cdot } \\mathsf { m o l } ^ { - 1 } } \\end{array}$ $\\textcircled{1}$ 3AlCl (g) AlCl3 (g) + 2Al (l) $\\Delta H _ { 2 } { = } - 1 4 0 \\mathrm { k J { \\cdot } m o l ^ { - } } ^ { 1 }$ $\\textcircled{1}$ 第一步反应为 $\\mathrm { A l _ { 2 } O _ { 3 } ( s ) + 3 C ( s ) + A l C l _ { 3 } ( g ) = = 3 A l C l ( g ) + 3 C O ( g ) }$ ，根据盖斯定律，由 $\\textcircled{1} - \\textcircled { 2 }$ 得反应 $\\mathrm { { A l } _ { 2 } \\mathrm { { O } _ { 3 } ( s ) } }$ ",
+        "bbox": [
+            92,
+            158,
+            825,
+            177
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            205,
+            650,
+            224
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            254,
+            899,
+            272
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bbd84d9a174c8564104a34c9e8b500661db419be3ad7de9f24e8fc281e3e8bdc.jpg",
+        "text": "$$\n' 5 ) + \\mathrm { A l C l _ { 3 } ( g ) } = = 3 \\mathrm { A l C l ( g ) } + 3 \\mathrm { C O ( g ) } \\quad \\Delta H = + 1 3 4 6 \\mathrm { ~ k J } \\cdot \\mathrm { m o l ~ \\bar { ~ } l _ { - } ~ } \\left( - 1 4 0 \\mathrm { ~ k J } \\cdot \\mathrm { m o l ~ \\bar { ~ } l _ { - } ~ } ^ { - 1 } \\right) ~ = + 1 4 8 6 \\mathrm { ~ k J } \\cdot \\mathrm { m o l ~ \\bar { ~ } l _ { - } ~ } \\left( \\mathrm { k J } \\cdot \\mathrm { m o l ~ \\bar { ~ } l _ { - } ~ } ^ { - 1 } \\right) ~ .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            127,
+            309,
+            847,
+            328
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "二步 AlCl 分解反应 3AlCl (g) AlCl3 (g) + 2Al (l) $\\Delta H _ { 2 } { = } - 1 4 0 \\mathrm { k J { \\cdot } m o l ^ { - } } ^ { 1 }$ 为放热反应，升高温度，化学平衡逆向移动，故化学平衡常数 $K$ 随温度升高而减小；（2）第一步是可逆反应，选择在接近真空条件下进行，其原因是第一步反应是气体分子数增加的反应降低压强，利于生成 AlCl；（3）第二步反应制备的 Al 中含有少量 C，可能的原因是 CO 与 Al 或 AlCl 反应生成 $\\mathrm { { A l } _ { 2 } \\mathrm { { O } _ { 3 } } }$ 和 C；（4）如图为真空AlCl 歧化法制备 Al 的实验装置示意图，控制 AlCl3的凝华装置必须在较低温、Al 的生成装置和 AlCl 的制备（升华必须在较高温度）装置的温度分别为 $T _ { 1 }$ 、 $T _ { 2 }$ 、 $T _ { 3 }$ ，其由高到低的顺序是 $T _ { 3 } >$ $T _ { 2 } >$ T1；（5）AlCl3的凝华和作为反应物，故制备 Al 的整个过程中可循环利用的物质是 $\\mathrm { \\ A l C l _ { 3 _ { \\circ } } }$ 。",
+        "bbox": [
+            85,
+            365,
+            900,
+            384
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            419,
+            902,
+            721
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "10. 某小组研究溶液中 $\\mathrm { F e } ^ { 2 + }$ 与 $\\mathrm { N O } _ { 2 } ^ { - }$ 、 ${ \\mathrm { N O } } _ { 3 } { } ^ { - }$ 的反应。资料： $[ \\mathrm { F e ( N O ) } ] ^ { 2 + }$ 在溶液中呈棕色。",
+        "bbox": [
+            85,
+            746,
+            759,
+            765
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第11页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "table",
+        "img_path": "images/79e30a65188a32e10b7d70ce3f454b3cd2e72737e1580bf2dddfd180f6cc255a.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>实验I</td><td rowspan=1 colspan=1>滴管</td><td rowspan=1 colspan=1>试管</td><td rowspan=1 colspan=1>现象</td></tr><tr><td rowspan=2 colspan=1>N2mL</td><td rowspan=2 colspan=1>1 mol · L-FeSO溶液(pH=4)</td><td rowspan=1 colspan=1>1 mo1 · L-NaNO₂溶液(pH=8)</td><td rowspan=1 colspan=1>a.滴入1滴FeS0溶液，溶液变黄色，继续滴加，溶液变为棕色。2小时后，无明显变化</td></tr><tr><td rowspan=1 colspan=1>1 mol · L-NaNO₃溶液（加NaOH溶液至pH=8)</td><td rowspan=1 colspan=1>b.持续滴加FeSO溶液，无明显变化。</td></tr></table>",
+        "bbox": [
+            117,
+            63,
+            786,
+            281
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）研究现象 a 中的黄色溶液。",
+        "bbox": [
+            97,
+            313,
+            334,
+            331
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 用_ _溶液检出溶液中含有 $\\mathrm { F e } ^ { 3 + }$ 。",
+        "bbox": [
+            89,
+            361,
+            376,
+            378
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 甲认为是 $\\mathrm { O } _ { 2 }$ 氧化了溶液中的 $\\mathrm { F e } ^ { 2 + }$ 。乙认为 $\\mathrm { O } _ { 2 }$ 不是主要原因，理由是 o$\\textcircled{3}$ 进行实验Ⅱ，装置如图。左侧烧杯中的溶液只变为黄色，不变为棕色，右侧电极上产生无色气泡，经检",
+        "bbox": [
+            87,
+            409,
+            689,
+            425
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            456,
+            905,
+            473
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "验该气体为 NO。",
+        "bbox": [
+            87,
+            512,
+            215,
+            529
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/1a0cebedd70f6a0f3659b6f252497ddf7a3b733e814b3938485821ba9e5d4097.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            545,
+            478,
+            626
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "产生 NO 的电极反应式是 实验Ⅱ的目的是 （2）研究现象 a 中的棕色溶液。",
+        "bbox": [
+            87,
+            659,
+            342,
+            676
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            706,
+            275,
+            724
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            99,
+            755,
+            334,
+            771
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 综合实验Ⅰ和实验Ⅱ，提出假设：现象 a 中溶液变为棕色可能是 NO 与溶液中的 $\\mathrm { F e } ^ { 2 + }$ 或 $\\mathrm { F e } ^ { 3 + }$ 发生了反应。",
+        "bbox": [
+            85,
+            801,
+            899,
+            819
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "进行实验Ⅲ，证实溶液呈棕色只是因为 $\\mathrm { F e } ^ { 2 + }$ 与 NO 发生了反应。实验Ⅲ的操作和现象是 $\\textcircled{2}$ 加热实验Ⅰ中的棕色溶液，有气体逸出，该气体在接近试管口处变为红棕色，溶液中有红褐色沉淀生成。",
+        "bbox": [
+            84,
+            857,
+            816,
+            875
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "第12页/共23页",
+        "bbox": [
+            435,
+            970,
+            563,
+            985
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            65,
+            907,
+            83
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "解释产生红褐色沉淀的原因是 。",
+        "bbox": [
+            87,
+            120,
+            379,
+            139
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（3）研究酸性条件下，溶液中 $\\mathrm { F e } ^ { 2 + }$ 与 $\\mathrm { N O } _ { 2 } ^ { - }$ 、 ${ \\mathrm { N O } } _ { 3 } { } ^ { - }$ 的反应。",
+        "bbox": [
+            95,
+            167,
+            539,
+            185
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "table",
+        "img_path": "images/31cdc3a0792c65b8b0cde70e6166e6abf6fe3b1d90e0f89d4b735f250748084c.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td colspan=\"1\" rowspan=\"1\">序号</td><td colspan=\"1\" rowspan=\"1\">操作</td><td colspan=\"1\" rowspan=\"1\">现象</td></tr><tr><td colspan=\"1\" rowspan=\"1\">i</td><td colspan=\"1\" rowspan=\"1\">取1 mol·L-1的NaNO2溶液，加醋酸至pH=3，加入1mol·L-1FeSO4溶液</td><td colspan=\"1\" rowspan=\"1\">溶液立即变为棕色</td></tr><tr><td colspan=\"1\" rowspan=\"1\">ii</td><td colspan=\"1\" rowspan=\"1\">取1mol·L-1的NaNO3溶液，加醋酸至pH=3，加入1mol·L-1FeSO4溶液</td><td colspan=\"1\" rowspan=\"1\">无明显变化</td></tr><tr><td colspan=\"1\" rowspan=\"1\">ii</td><td colspan=\"1\" rowspan=\"1\">分别取0.5mL1mol·L−1     NaNO3溶液与1 mol·L-¹的</td><td colspan=\"1\" rowspan=\"1\">液体分为两层，稍后，在两层液体界面上出现棕色环</td></tr><tr><td></td><td>FeSO4溶液，混合， 小心加入0.5mL浓</td><td></td></tr><tr><td>硫酸</td><td></td><td></td></tr></table>",
+        "bbox": [
+            90,
+            199,
+            763,
+            865
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "第13页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "table",
+        "img_path": "",
+        "table_caption": [],
+        "table_footnote": [],
+        "bbox": [
+            89,
+            53,
+            763,
+            221
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ ⅰ中溶液变为棕色的离子方程式是 $\\textcircled{2}$ ⅲ中出现棕色的原因是 ",
+        "bbox": [
+            87,
+            231,
+            505,
+            249
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            278,
+            354,
+            297
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "实验结论：本实验条件下，溶液中 $\\mathrm { N O } _ { 2 } ^ { - }$ 、 $\\mathrm { N O _ { 3 } } ^ { - }$ 的氧化性与溶液的酸碱性等有关。",
+        "bbox": [
+            119,
+            325,
+            744,
+            344
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1}$ . KSCN $\\textcircled{2}$ .  两个实验过程均有 $\\mathrm { O } _ { 2 }$ 但 ${ \\bf N a N O } _ { 3 }$ 溶液中无明显变化 $\\textcircled{3}$ . $\\mathrm { N O _ { 2 } } ^ { - } { ^ { + } \\mathrm { e } } ^ { - }$ $+ \\mathrm { H _ { 2 } O = = }$ NO↑+2OH− $\\textcircled{4}$ . 证实 $\\mathrm { F e ^ { 2 + } }$ 被 $\\mathrm { N O } _ { 2 } ^ { - }$ 氧化生成 $\\mathrm { F e ^ { 3 + } }$ $\\textcircled{5}$ . 将 NO 通入 $\\mathrm { F e S O _ { 4 } }$ 溶液中溶液由浅绿色变黄色最后变棕色将 NO 通入 $\\mathrm { F e _ { 2 } ( S O _ { 4 } ) _ { 3 } }$ 溶液中无明显变化 $\\textcircled{6}$ . 棕色溶液中的 $[ \\mathrm { F e ( N O ) } ] ^ { 2 + }$ 受热生成$\\mathrm { F e ^ { 2 + } }$ 加热有利于 $\\mathrm { F e ^ { 2 + } }$ 被氧化为 $\\mathrm { F e ^ { 3 + } }$ 促进 $\\mathsf { F e } ^ { 3 + }$ 水解产生 $\\mathrm { F e ( O H ) _ { 3 } }$ 沉淀 $\\textcircled{7}$ . $\\mathrm { \\textcircled { 1 } F e ^ { 2 + } \\mathrm { + N O _ { 2 } \\bar { \\Psi } + 2 C H _ { 3 } C O O H = } } =$ Fe3++NO↑+H2O+2CH3COO− $\\textcircled{8}$ . $\\mathrm { F e ^ { 2 + } { + } N O { = } { = } }$ [Fe(NO)]2+ $\\textcircled{9}$ . 两层液体界面上 $\\mathrm { H ^ { + } N O _ { 3 } ^ { - } }$ 与 $\\mathrm { F e ^ { 2 + } }$ 反应生成棕色的[Fe(NO)]2+",
+        "bbox": [
+            80,
+            395,
+            914,
+            700
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            725,
+            154,
+            743
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1） $\\textcircled{1}$ 用 KSCN 溶液检出溶液中含有 $\\mathrm { F e } ^ { 3 + }$ ； $\\textcircled{2}$ 甲认为是 $\\mathrm { O } _ { 2 }$ 氧化了溶液中的 $\\mathrm { F e } ^ { 2 + }$ 。乙认为 $\\mathrm { O } _ { 2 }$ 不是主要原因，理由是两个实验过程均有 $\\mathrm { O } _ { 2 }$ 但 ${ \\bf N a N O } _ { 3 }$ 溶液中无明显变化； $\\textcircled{3}$ 产生 NO 的电极上硝酸根离子得电子产生一氧化氮，发生还原反应，其电极反应式是 $\\mathrm { N O _ { 2 } ^ { - } + e ^ { - } + H _ { 2 } O = = N O \\uparrow + 2 O H ^ { - } }$ ；实验Ⅱ的目的是证实$\\mathrm { F e } ^ { 2 + }$ 被 $\\mathrm { N O } _ { 2 } ^ { - }$ −氧化生成 $\\mathrm { F e ^ { 3 + } }$ ；（2） $\\textcircled{1}$ 进行实验Ⅲ，证实溶液呈棕色只是因为 $\\mathrm { F e } ^ { 2 + }$ 与 NO 发生了反应。实验",
+        "bbox": [
+            85,
+            771,
+            914,
+            904
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "第14页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            64,
+            909,
+            83
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Ⅲ的操作和现象是将 NO 通入 $\\mathrm { F e S O _ { 4 } }$ 溶液中溶液由浅绿色变黄色最后变棕色将 NO 通入 $\\mathrm { F e _ { 2 } ( S O _ { 4 } ) _ { 3 } }$ 溶液中无明显变化； $\\textcircled{2}$ 棕色溶液中的[Fe(NO)]2+受热生成 $\\mathrm { F e ^ { 2 + } }$ 加热有利于 $\\mathrm { F e ^ { 2 + } }$ 被氧化为 $\\mathrm { F e ^ { 3 + } }$ 促进 $\\mathrm { F e ^ { 3 + } }$ 水解产生$\\mathrm { F e ( O H ) _ { 3 } }$ 沉淀；（3） $\\textcircled{1}$ ⅰ中溶液变为棕色是因为亚铁离子被氮的氧化物氧化，发生反应的离子方程式是$\\mathrm { F e ^ { 2 + } + N O _ { 2 } ^ { - } + 2 C H _ { 3 } C O O H = F e ^ { 3 + } + N O \\uparrow + H _ { 2 } O + 2 C H _ { 3 } C O O ^ { - } , }$ $\\mathrm { F e } ^ { 2 + } { + } \\mathrm { N O { = } } \\mathrm { = }$ [Fe(NO)]2+； $\\textcircled{2}$ ⅲ中出现棕色的原因是两层液体界面上 $\\mathrm { H ^ { + } N O _ { 3 } ^ { - } }$ 与 $\\mathrm { F e } ^ { 2 + }$ 反应生成棕色的[Fe(NO)]2+。",
+        "bbox": [
+            85,
+            118,
+            910,
+            139
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            174,
+            910,
+            195
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            230,
+            909,
+            250
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            285,
+            909,
+            303
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            342,
+            556,
+            360
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "点睛：本题以硝酸与铜的反应为载体，综合考查学生实验设计和探究能力，涉及 $\\mathrm { H N O } _ { 3 }$ 的性质、物质验证性实验设计，利用对比的方法判断硝酸的性质，是对基础知识与学生综合能力的考查，理解原理与各装置作用是解题的关键。二氧化氮和水反应生成硝酸和一氧化氮，溶液浓度增大，溶液颜色加深，溶于二氧化氮的溶液呈黄色，含有铁离子的铁盐溶液为黄色，二者混合相互干扰。",
+        "bbox": [
+            82,
+            390,
+            907,
+            576
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/4b58474d9d77b6388c280b1a6bc097b3d1a56113425503e942baacd52839f695.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            587,
+            771,
+            639
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "是牙科粘合剂， X 是高分子金属离子螯合剂，以下是两种物质的合成路线：",
+        "bbox": [
+            87,
+            668,
+            672,
+            687
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/59547a16093d693184597402af72766d533a82117ee9c737f52a50db082ae3d3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            701,
+            751,
+            878
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "第15页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "已知：R、 $\\mathrm { R } _ { 1 }$ 、 $\\mathrm { R } _ { 2 }$ 代表烃基或其他基团i，R,CH-CH₂+R₂OH特定溶剂→R,CH-CH₂OR₂0 OH",
+        "bbox": [
+            122,
+            65,
+            423,
+            82
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            100,
+            98,
+            455,
+            142
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            102,
+            161,
+            357,
+            187
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "ii. R1CHO + R₂NH2 一定条件→R,CH=NR₂ + H₂0（1）A 为烯烃，B 中所含官能团名称是 __， $\\mathbf { A } \\to \\mathbf { B }$ 的反应类型是 ",
+        "bbox": [
+            100,
+            206,
+            489,
+            231
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            99,
+            263,
+            677,
+            281
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（2） $\\mathbf { C }  \\mathbf { D }$ 的反应条件是 ",
+        "bbox": [
+            99,
+            311,
+            347,
+            328
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（3）E 分子中有 2 个甲基和 1 个羧基， $\\mathrm { E }  \\mathrm { F }$ 的化学方程式是 （4） $\\mathrm { D } { + } \\mathrm { F } \\to \\mathrm { K }$ 的化学方程式是 （5）下列关于 J 的说法正确的是 a．可与 $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液反应b．1 mol J 与饱和溴水反应消耗 8 mol $\\mathrm { B r } _ { 2 }$ c．可发生氧化、消去和缩聚反应",
+        "bbox": [
+            97,
+            359,
+            620,
+            376
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            99,
+            406,
+            384,
+            423
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            99,
+            454,
+            403,
+            472
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            129,
+            500,
+            448,
+            614
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（6）G 分子中只有 $1$ 种氢原子， $G \\to \\mathrm { J }$ 的化学方程式是 ",
+        "bbox": [
+            97,
+            644,
+            569,
+            661
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（7）N 的结构简式是 （8） $\\mathrm { Q + Y \\to X }$ 的化学方程式是 ",
+        "bbox": [
+            99,
+            692,
+            317,
+            708
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            97,
+            739,
+            386,
+            756
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "【 答 案 】 $\\textcircled{1}$ . 碳 碳 双 键 、 氯 原 子 $\\textcircled{2}$ . 取 代 反 应 ③ . NaOH/H2O 、 △",
+        "bbox": [
+            97,
+            787,
+            900,
+            804
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网e卷通组卷系统wwW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "第16页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "④ . ",
+        "bbox": [
+            880,
+            789,
+            907,
+            803
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b81194ab93d3e13530e44b8867301465ffab6a4dc92f2b5c3033f7bd4266c978.jpg",
+        "text": "$$\n\\begin{array} { r l r } {  { \\mathrm { C H _ { 2 } - C H - C H _ { 2 } O H + C H _ { 2 } - C - C O O H \\frac { \\sqrt { \\sharp } \\mathrm { A H _ { 2 } S O _ { 4 } } } { \\triangle } C H _ { 2 } - C - C - C H _ { 2 } C H - C H _ { 2 } + H _ { 2 } O } } } \\\\ & { \\bigcirc } & { C H _ { 3 } \\qquad \\mathrm { C H _ { 3 } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            97,
+            161,
+            680,
+            217
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": ". ⑥ a ",
+        "bbox": [
+            781,
+            195,
+            831,
+            210
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/4c08b0ddb1100f2362bac2c22c5cf37e889ec8b24a3e078953be6fc79df52fef.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            114,
+            294,
+            600,
+            350
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/e7b3203b11325ddeb07b0b19bd8b4a1e6526c484bc807535e6381cbe341c25a9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            136,
+            438,
+            336,
+            494
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/b528340244b7cdb11fabf28b50d7fd0a2d5028abed7c61854b32435bd931719f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            139,
+            557,
+            793,
+            618
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            648,
+            154,
+            664
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【分析】",
+        "bbox": [
+            95,
+            695,
+            154,
+            712
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【详解】A 为烯烃，分子式为 $\\mathrm { C _ { 3 } H _ { 6 } }$ ，则 $\\mathsf { A }$ 为 $\\mathrm { C H _ { 3 } C H = C H _ { 2 } }$ ，A 与氯气发生取代反应生成 B 为",
+        "bbox": [
+            90,
+            740,
+            831,
+            760
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "$\\mathrm { C l C H _ { 2 } C H { = } C H _ { 2 } }$ ； $\\mathrm { C l C H _ { 2 } C H = C H _ { 2 } }$ 与过氧化物反应生成 C 为",
+        "bbox": [
+            87,
+            815,
+            576,
+            834
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/6a78658482fde3294d26504473482bc0aa6a8a48712d2171dd351237a3b97804.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            586,
+            794,
+            742,
+            834
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "第17页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "$\\textcircled{9}$ . ",
+        "bbox": [
+            882,
+            464,
+            909,
+            479
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "$\\textcircled{5}$ . ",
+        "bbox": [
+            882,
+            84,
+            909,
+            99
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "在氢氧化钠的水溶液中加热发生水解反应生成 D 为",
+        "text_level": 1,
+        "bbox": [
+            245,
+            73,
+            645,
+            92
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "0只有 1 种氢原子，分子式为 $\\mathrm { C _ { 3 } H _ { 6 } O }$ ，则 $\\mathrm { G }$ 为 与 HCN 发生加反应反应",
+        "bbox": [
+            85,
+            135,
+            902,
+            204
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "OH OH后酸化得到 E 为 $\\mathrm { C H _ { 3 } - C - C H _ { 3 } }$ $\\mathrm { C H _ { 3 } \\mathrm { - } C \\mathrm { - } C H _ { 3 } }$ 在浓硫酸的催化下发生消去反应生成 F 为-COOH -COOH",
+        "bbox": [
+            84,
+            216,
+            821,
+            272
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "CH₃CH3−C=CH₂ 0 与苯酚反应生成J 和水，J 为 HO-C-OH ；根据已知-COOH CH₃-C-CH₃ CH₃",
+        "bbox": [
+            99,
+            316,
+            889,
+            374
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/96e7fefa40df86f10913f6a162c50a4f49c426b153051a96c492038f13c133a4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            97,
+            426,
+            885,
+            485
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "N，分子式为 $\\mathrm { C _ { 1 7 } H _ { 1 6 } O _ { 2 } C l _ { 4 } }$ ，且根据后面 X 的结构简式可知，取代位置在酚羟基的邻位，故 $_ \\mathrm { N }$ 为",
+        "bbox": [
+            85,
+            527,
+            843,
+            548
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/be6fc950c513905b07d0fac3d842ae8c074b6afe948b4752c5fb4a074717cefd.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            134,
+            611,
+            638,
+            671
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "在氢氧化钠的水溶液中发生水",
+        "bbox": [
+            668,
+            640,
+            904,
+            658
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/39c9e69977bb09b5c030eceb0c581fe2ef4a196f3e3e54bff9b12784aeee006e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            84,
+            727,
+            900,
+            789
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.CoM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "第18页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "CH2-CH-CH2C1 0 ",
+        "bbox": [
+            105,
+            52,
+            235,
+            90
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "CH2-CH-CH₂OH；G 分子中",
+        "bbox": [
+            655,
+            52,
+            895,
+            92
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/9f760b620ada622d787c0fa1c2f16c4d401ace09a9b4a107f0c3189f83d4aa68.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            84,
+            53,
+            487,
+            114
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "，根据缩聚反应的单体可推出 Y 为",
+        "bbox": [
+            500,
+            84,
+            768,
+            102
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/a912e41f9880849a46b695305410eb538ea2ddf508a54ebfdbf60bc22ae0a4bd.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            779,
+            72,
+            880,
+            115
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "CH2-CH-CH₂OH CH3−C=CH20 与 在浓硫酸催化下发生酯化反应生成 K 为",
+        "bbox": [
+            102,
+            155,
+            712,
+            195
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b59141b7fee70a7ef7e20c8338b7999ccb2826c9b4b0dd58e44a4f475b1bfd89.jpg",
+        "text": "$$\n\\begin{array} { c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c } { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            105,
+            246,
+            816,
+            307
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/7aea5998625218203892a8863017ee35e678c42d3f9680a2166f8ac0508d6381.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            347,
+            865,
+            397
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（1）B 为 $\\mathrm { C l C H _ { 2 } C H { = } C H _ { 2 } }$ ，所含官能团名称是碳碳双键、氯原子， $\\mathbf { A } \\to \\mathbf { B }$ 是 $\\mathrm { C H _ { 3 } C H = C H _ { 2 } }$ 与氯气发生",
+        "bbox": [
+            100,
+            435,
+            907,
+            455
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "取代反应生成 $\\mathrm { C l C H _ { 2 } C H { = } C H _ { 2 } }$ 和氯化氢，反应类型是取代反应；（2） $\\mathbf { C }  \\mathbf { D }$ 是",
+        "bbox": [
+            85,
+            508,
+            710,
+            527
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/ae4ce0e84ca8062f843461fd6ee3960fb55cf377e54647a1947c7a8bce68845d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            721,
+            488,
+            905,
+            527
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "CH₂-CH-CH₂OH ",
+        "bbox": [
+            423,
+            571,
+            556,
+            589
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "氧化钠的水溶液中加热发生水解反应生成",
+        "bbox": [
+            87,
+            594,
+            410,
+            612
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "，的反应条件是 $\\mathrm { { N a O H / H _ { 2 } O } }$ 、△；（3）E 分",
+        "bbox": [
+            569,
+            593,
+            902,
+            611
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "OH子中有 2 个甲基和 $1$ 个羧基，为 ，E→F 的化学方程式是COOH",
+        "bbox": [
+            87,
+            653,
+            645,
+            707
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "OHCH₃-C-COOH- 涨HSO→CH₂=C-COOH+H₂OCH₃ CH₃ ；（4） $\\mathrm { D + F  K }$ 的化学方程式是",
+        "bbox": [
+            115,
+            749,
+            759,
+            806
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 2H 组卷网e卷通组卷系统wwW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "第19页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "$\\begin{array} { r l r } {  { \\mathrm { C H _ { 2 } - C H - C H _ { 2 } O H + C H _ { 2 } - C - C O O H \\frac { \\sqrt { \\sharp } \\mathrm { A H _ { 2 } S O _ { 4 } } } { \\triangle } C H _ { 2 } - C - C - C H _ { 2 } C H - C H _ { 2 } + H _ { 2 } O } } } \\\\ & { \\bigcirc } & { C H _ { 3 } \\qquad \\mathrm { C H _ { 3 } } } \\end{array}$ ；（5）J 为",
+        "bbox": [
+            97,
+            49,
+            821,
+            105
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "CH₃HO-c-OH 。a．含有酚羟基，可与 $\\mathrm { N a _ { 2 } C O _ { 3 } }$ 溶液反应，故正确；b．酚羟基的邻、对位有四CH3",
+        "bbox": [
+            102,
+            167,
+            910,
+            224
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "个，故 1 mol J 与饱和溴水反应消耗 4 mol $\\mathrm { B r } _ { 2 }$ ，故错误； c．含有酚羟基，可发生氧化反应，也可以与醛类物质发生缩聚反应生成树脂，但不能发生消去反应，故错误；答案选 a；（6）G 分子中只有 1 种氢原子，为 ，G→J 的化学方程式是",
+        "bbox": [
+            84,
+            268,
+            909,
+            418
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/3854efdd928931292043159f0b78565673d174b5929b4501cd9f83b1fa055b9d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            112,
+            488,
+            828,
+            545
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/22a8deee2afd7be04db08495bbc79d89a121775ef4ba14d61e482d8768499aa6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            136,
+            632,
+            336,
+            689
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9b3be7f77cee92f392c3d80f1dae23a0ae0611f28ee2d55ce6f98eb33c50d3f1.jpg",
+        "text": "$$\n\\begin{array}{c} \\begin{array} { r l } { \\mathbf { \\Theta } _ { \\mathbf { C } \\mathbf { H 0 } } ^ { \\mathbf { C } \\mathbf { H 0 } } \\mathbf { \\Lambda } _ { \\mathbf { C } \\mathbf { H 0 } } ^ { \\mathbf { C } \\mathbf { H 0 } } } & { \\mathbf { H } _ { 2 } \\mathbf { N } \\mathbf { \\Lambda } \\mathbf { H } _ { 2 } } \\\\ { n \\mathbf { H 0 } - \\Big \\langle \\sum _ { i = 1 } ^ { n } - \\Big \\langle \\sum _ { - \\mathbf { C } \\mathbf { H } _ { 3 } } ^ { i } - \\Big ( ) - \\mathbf { \\Phi } _ { \\mathbf { C } \\mathbf { H } + n } \\Big \\langle - \\Big \\rangle } & { \\underbrace { - \\hbar ^ { 2 } \\mathcal { R } \\mathbf { H } ^ { \\mathbf { H } } } _ { \\mathbf { C } \\mathbf { H 0 } } \\mathbf { \\Lambda } _ { \\mathbf { C } \\mathbf { C } \\mathbf { C } } ^ { \\mathbf { C } \\mathbf { H 0 } } - \\Big \\langle - \\big \\langle - \\sum _ { i = 1 } ^ { n } - \\Big \\rangle - \\mathbf { O } \\mathbf { H } \\Big \\langle - ( 2 n - 1 ) \\mathbf { H } _ { 2 } \\mathbf { O } } \\\\ { \\mathbf { C } \\mathbf { H } _ { 3 } } & { \\mathbf { C } \\mathbf { H } _ { 3 } } \\end{array} \\quad  \\Leftrightarrow \\mathbf { C } \\mathbf { H } _ { 3 } ,  \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            137,
+            749,
+            838,
+            815
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【点睛】本题考查有机合成及推断。注意分析多官能团有机物的结构与性质的关系。A 为烯烃，分子式为",
+        "bbox": [
+            94,
+            841,
+            905,
+            862
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "第20页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "$\\mathrm { C _ { 3 } H _ { 6 } }$ ，则 A 为 $\\mathrm { C H _ { 3 } C H = C H _ { 2 } }$ ，A 与氯气发生取代反应生成 B 为 $\\mathrm { C l C H _ { 2 } C H { = } C H _ { 2 } }$ ； $\\mathrm { C l C H _ { 2 } C H { = } C H _ { 2 } }$ 与",
+        "bbox": [
+            87,
+            63,
+            904,
+            83
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "过氧化物反应生成 C 为",
+        "bbox": [
+            87,
+            139,
+            272,
+            156
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/ece09378ec8fbbc5c2a3c80741218949b46d291b2141255ae34fb11db843e8a1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            282,
+            115,
+            593,
+            158
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "CH₂-CH-CH₂OH 0应生成 D 为 0 ；G 分子中只有 1 种氢原子，分子式为 C3H6O，则 G 为",
+        "bbox": [
+            85,
+            200,
+            917,
+            242
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "OH OH0 与HCN 发生加反应反应后酸化得到E 为 CH₃-C-CH₃ CH₃-C-CH₃ 在浓硫酸的催CH₃-C-CH₃ -COOH c: -COOH",
+        "bbox": [
+            95,
+            282,
+            914,
+            337
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "CH3−C=CH2 0化下发生消去反应生成 F 为 -COOH 1 CH₃-C-CH₃ 与苯酚反应生成 J 和水，J 为",
+        "bbox": [
+            90,
+            367,
+            806,
+            409
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/605ab750f98a2299ce54fc08f3045e30f25167d047f9d0a7b3ecb7d315287223.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            99,
+            458,
+            915,
+            543
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "三氯甲烷在氯化铝作用下反应生成 N，分子式为 $\\mathrm { C _ { 1 7 } H _ { 1 6 } O _ { 2 } C l _ { 4 } }$ ，且根据后面 X 的结构简式可知，取代位置",
+        "bbox": [
+            87,
+            564,
+            910,
+            611
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "在酚羟基的邻位，故 N 为",
+        "bbox": [
+            87,
+            677,
+            290,
+            695
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/0da345d07ce56019ac040d71616ef153e083b2d193a9abd0c3e161539e501ed2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            336,
+            649,
+            910,
+            709
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/55d59a23ed4194179a52ffc5bf98617462e07a69af9feeddbe1bb708b3b39fb2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            85,
+            764,
+            917,
+            827
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "第21页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "oFCH CH₃ CH=N N KH一下条件下与Y 发生缩聚反应生成X 为 HO- C -OHCH3",
+        "bbox": [
+            85,
+            53,
+            665,
+            114
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "，根据缩聚反应的单体可推出",
+        "bbox": [
+            677,
+            84,
+            910,
+            102
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "H2N NH2 CH₂-CH-CH₂OH CH3−C=CH2Y 为 ； 0 与 -COOH 在浓硫酸催化下发生酯化反应生成 K 为",
+        "bbox": [
+            85,
+            158,
+            870,
+            200
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "CH₃ CH=c-CO0CH-CH-CH ； CH₂=C-CO0CH-CH-CH 与 在特定溶剂 ",
+        "bbox": [
+            99,
+            249,
+            905,
+            306
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "CH₃中发生反应生成 M（ CH₂=C-COOCH₂-CH-CH₂-O--c-O-CH₂-CH-CH₂0OC-C=CH₂ CH₃ OH CH₃ OH CH₃ ），据此分析得解。",
+        "bbox": [
+            84,
+            347,
+            909,
+            456
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wwW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "第22页/共23页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "免费增值服务介绍",
+        "text_level": 1,
+        "bbox": [
+            236,
+            105,
+            729,
+            141
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/a810c1009ec265d8ef8cd9617a96fb450b050b54817f14a65b38187a8e7d574c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            226,
+            185,
+            403,
+            233
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/f042bba3c323f1866de27a41bcc39a235a6284ae2f5bbe4d2322627c665d4f6c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            557,
+            184,
+            746,
+            235
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "学科网（https://www.zxxk.com/)致力于提供K12教育资源方服务。",
+        "bbox": [
+            183,
+            258,
+            457,
+            294
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "网校通合作校还提供学科网高端社群出品的《老师请开讲》私享直播课等增值服务。",
+        "bbox": [
+            181,
+            303,
+            448,
+            359
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "组卷网（https://zujuan.xkw.com）是学科旗下智能题库，拥有小初高全学科超千万精品试题，提供智能组卷、拍照选题、作业、考试测评等服务。",
+        "bbox": [
+            522,
+            271,
+            803,
+            347
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/1628d18919c894b5b5b35ca2b345569db93e994ae61dc18e39a6f03db76414a1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            213,
+            375,
+            413,
+            519
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "扫码关注学科网",
+        "text_level": 1,
+        "bbox": [
+            243,
+            531,
+            383,
+            548
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/ffb3756a1629e3fa302a653b64dcb4c26421d0f1d11eddf8d3972af197ab474d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            554,
+            376,
+            754,
+            518
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "每日领取免费资源 回复“ppt”免费领180套PPT模板 回复“天天领券”来抢免费下载券 ",
+        "bbox": [
+            181,
+            555,
+            445,
+            617
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "第23 页/共23 页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "扫码关注组卷网解锁更多功能",
+        "bbox": [
+            584,
+            557,
+            724,
+            600
+        ],
+        "page_idx": 22
+    }
+]
