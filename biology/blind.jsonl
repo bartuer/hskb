@@ -1123,7 +1123,7 @@
 {"id": "biology.hd-em.2016.q30.2", "source": "hd-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:20:58Z"}
 {"id": "biology.hd-em.2016.q29.5", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:21:03Z"}
 {"id": "biology.xc-em.2017.q7.4", "source": "xc-em-2017", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:13Z"}
-{"id": "biology.xc-em.2017.q8.3", "source": "xc-em-2017", "page": 13, "exact": false, "first_exact": false, "problems": ["所给两页中均未出现记录所列的图3图片。", "记录中的图题“图3草原鸡粪添加对土壤pH的影响”未见于原页。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z"}
+{"id": "biology.xc-em.2017.q8.3", "source": "xc-em-2017", "page": 13, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但原页及续页均无对应图示。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z", "first_problems": ["所给两页中均未出现记录所列的图3图片。", "记录中的图题“图3草原鸡粪添加对土壤pH的影响”未见于原页。"], "fixed_tried": true}
 {"id": "biology.xc-em.2017.q2", "source": "xc-em-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:02Z"}
 {"id": "biology.xc-em.2017.q5", "source": "xc-em-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:02Z"}
 {"id": "biology.xc-em.2017.q7.2", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z"}
@@ -1140,3 +1140,23 @@
 {"id": "biology.xc-em.2017.q8.2", "source": "xc-em-2017", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:11Z"}
 {"id": "biology.xc-em.2017.q6.3", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:11Z"}
 {"id": "biology.xc-em.2017.q7.3", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:10Z"}
+{"id": "biology.hd-ym-2023-bs.q7", "source": "hd-ym-2023-bs", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:48Z", "first_problems": ["题干中“导致的”后和“让排出的”后均缺少“CO₂”。", "C项“达到”后缺少“CO₂”。"], "fixed_tried": true}
+{"id": "biology.hd-ym-2023-bs.q38", "source": "hd-ym-2023-bs", "page": 54, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:51Z", "first_problems": ["B项遗漏“Ca²⁺”：原文为“用Ca²⁺处理农杆菌可提高转化率”。"], "fixed_tried": true}
+{"id": "biology.hd-ym-2023-bs.q24", "source": "hd-ym-2023-bs", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:48Z"}
+{"id": "biology.hd-ym-2023-bs.q20", "source": "hd-ym-2023-bs", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:49Z"}
+{"id": "biology.hd-ym-2023-bs.q22", "source": "hd-ym-2023-bs", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:48Z"}
+{"id": "biology.hd-ym-2023-bs.q39", "source": "hd-ym-2023-bs", "page": 55, "exact": false, "first_exact": false, "problems": ["A项中XmaI的识别序列原图为“5′—G↓CCGGG—3′”，记录为“5′—G↓CCGG—3′”，漏了一个G。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:56Z", "first_problems": ["选项A中XmaI的识别序列与原图不符：原图为“5′—G↓CCGG—3′”，记录为“5′—G↓CCGGG—3′”，多了一个G。"], "fixed_tried": true}
+{"id": "biology.hd-ym-2023-bs.q19", "source": "hd-ym-2023-bs", "page": 17, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:49Z", "first_problems": ["题干不符：原图第15题为“选择合适的试剂有助于达到实验目的。下列关于生物学实验所用试剂的叙述，错误的是（ ）”，并非记录中的实验、调查和科学发现史题，也无记录中的表格。", "选项内容不符：原图A为“观察黑藻细胞的叶绿体及胞质流动时，可用清水保持细胞活性”；B为“鉴别细胞的死活时，用台盼蓝能将代谢旺盛的动物细胞染成蓝色”；C为“鉴定花生子叶切片中的脂肪，可用苏丹Ⅲ染液对其进行染色”；D为“观察植物细胞吸水和失水时，可用蔗糖溶液处理紫色洋葱鳞片叶外表皮”。"], "fixed_tried": true}
+{"id": "biology.hd-ym-2023-bs.q18", "source": "hd-ym-2023-bs", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:47Z"}
+{"id": "biology.hd-ym-2023-bs.q27", "source": "hd-ym-2023-bs", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:51Z"}
+{"id": "biology.hd-ym-2023-bs.q31", "source": "hd-ym-2023-bs", "page": 42, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:52Z"}
+{"id": "biology.hd-ym-2023-bs.q26", "source": "hd-ym-2023-bs", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:52Z"}
+{"id": "biology.hd-ym-2023-bs.q1", "source": "hd-ym-2023-bs", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:52Z"}
+{"id": "biology.hd-ym-2023-bs.q16", "source": "hd-ym-2023-bs", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:52Z"}
+{"id": "biology.hd-ym-2023-bs.q33", "source": "hd-ym-2023-bs", "page": 45, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:53Z"}
+{"id": "biology.hd-ym-2023-bs.q6", "source": "hd-ym-2023-bs", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:56Z"}
+{"id": "biology.hd-ym-2023-bs.q40", "source": "hd-ym-2023-bs", "page": 57, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:01:03Z", "first_problems": ["表格中 PstI 的第一行识别序列及切割位点，原图为“GA↑CTGC”，记录误写为“GA↑CGTC”。"], "fixed_tried": true}
+{"id": "biology.hd-ym-2023-bs.q2", "source": "hd-ym-2023-bs", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:55Z"}
+{"id": "biology.hd-ym-2023-bs.q30", "source": "hd-ym-2023-bs", "page": 40, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:57Z"}
+{"id": "biology.hd-ym-2023-bs.q9", "source": "hd-ym-2023-bs", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:55Z"}
+{"id": "biology.hd-ym-2023-bs.q32", "source": "hd-ym-2023-bs", "page": 43, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T11:00:57Z"}
