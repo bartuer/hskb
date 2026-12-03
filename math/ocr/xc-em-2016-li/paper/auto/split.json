@@ -1,0 +1,423 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "15",
+   "text": "已知函数 f $\\mathrm {  ~ \\Gamma ~ } ( \\mathrm {  ~ x ~ } ) = ( 1 + \\sqrt { 3 } ^ { \\mathrm { t a n x } } ) \\cos ^ { 2 } \\mathrm { x } .$ ．"
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "某中学有初中学生 1800 人，高中学生 1200 人，为了解学生本学期课外阅读时间，现采用分成抽样的方法，从中抽取了 100 名学生，先统计了他们课外阅读时间，然后按“初中学生”和“高中学生”分为两组，再将每组学生的阅读时间（单位：小时）分为 5 组：[0，10），[10，20），[20，30），[30，40），[40，50]，并分别加以统计，得到如图所示的频率分布直方图．\n\n![](images/8c2e771bb96965ae9e969af7d521311e2b8a757ba43482c58cb852a0e05bbd24.jpg)"
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "如图，正方形 ABCD 的边长为 4，E，F 分别为 BC，DA 的中点，将正方形 ABCD 沿着线段EF 折起，使得 $\\angle \\mathrm { D F A } { = } 6 0 ^ { \\circ }$ ，设 G 为 AF 的中点\n\n![](images/50f637f00c92751954e702631f3dec6c7e7d567c231a7595208997144906c0ed.jpg)"
+  },
+  {
+   "pid": "p4",
+   "title": "18",
+   "text": "设 $\\mathsf { a } \\in \\mathrm { R }$ ，函数f $( \\mathrm { x } ) = \\frac { \\mathrm { x - a } } { ( \\mathrm { x } + \\mathrm { a } ) ^ { 2 } } \\cdot$"
+  },
+  {
+   "pid": "p5",
+   "title": "19",
+   "text": "已知椭圆 $\\mathbb { C } : \\frac { \\underline { { \\mathbf { x } } } ^ { 2 } } { \\underline { { \\mathsf { a } } } ^ { 2 } } + \\frac { \\mathbf { y } ^ { 2 } } { \\underline { { \\mathsf { b } } } ^ { 2 } } = 1 \\ ( \\mathrm { a } > \\mathrm { b } > 0 )$ ）的两个焦点和短轴的两个顶点构成的四边形是一个正方形，且其周长为 4 ．"
+  },
+  {
+   "pid": "p6",
+   "title": "20",
+   "text": "已知任意的正整数 $\\mathbf { n }$ 都可唯一表示为 $\\mathrm { n } { = } \\mathrm { a } _ { 0 } \\bullet 2 ^ { \\mathrm { k } } + \\mathrm { a } _ { 1 } \\bullet 2 ^ { \\mathrm { k } - 1 } + \\dots + \\mathrm { a } _ { \\mathrm { k } } - 1 ^ { \\bullet } 2 ^ { 1 } + \\mathrm { a } _ { \\mathrm { k } } \\bullet 2 ^ { 0 }$ ，其中 $\\mathtt { a } _ { 0 } = 1$ $1 , \\mathrm { a _ { 1 } } , \\mathrm { a _ { 2 } } , \\ldots , \\mathrm { a _ { k } } { \\in } \\{ 0 , \\mathrm { 1 } \\} , \\mathrm { k } { \\in } \\mathrm { N } .$ ．对于 $\\mathrm { \\boldsymbol { n } } \\in \\mathbf { N } ^ { * }$ ，数列 $\\{ \\mathsf { b } _ { \\mathrm { n } } \\}$ 满足：当 $\\mathsf { a } _ { 0 } , \\mathsf { a } _ { 1 } , \\ldots , \\mathsf { a } _ { \\mathrm { k } }$ 中有偶数个 $1$ 时， $\\mathtt { b } _ { \\mathtt { n } } { = } 0$ ；否则 $\\mathtt { b } _ { \\mathtt { n } } { = } 1$ ，如数 5 可以唯一表示为 $5 { = } 1 \\times 2 ^ { 2 } { + } 0 { \\times } 2 ^ { 1 } { + } 1 { \\times } 2 ^ { 0 }$ ，则 $\\mathtt { b } _ { 5 } { = } 0$ ．"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "设全集 $\\mathrm { U } { = } \\mathrm { R }$ ，集合 $\\scriptstyle \\mathrm { A = \\{ x | 0 < x < 2 \\} }$ ， $\\mathbf { B } { = } \\{ \\mathbf { x } | \\mathbf { x } < 1 \\}$ ，则集合（ $\\mathsf { C o A }$ ） $\\cap { \\mathrm { B } } =$ （　　）",
+   "choices": [
+    "$$\n\\begin{array} { r } { { \\mathrm { ~  ~ \\cdot ~ } } ( { \\mathrm { ~  ~ \\cdot ~ } } \\infty , 0 ) \\mathrm { ~  ~ B ~ } _ { \\cdot } ( { \\mathrm { ~  ~ \\cdot ~ } } \\infty , 0 ] \\mathrm { ~  ~ C ~ } _ { \\cdot } ( 2 , + \\infty ) \\mathrm { ~  ~ D ~ } _ { \\cdot } \\left[ 2 , \\frac { { \\mathrm { ~  ~ \\cdot ~ } } + \\infty } { 2 } \\right) } \\end{array}\n$$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "若复数 $\\mathbf { Z }$ 满足 $\\mathbf { z } + \\mathbf { z } \\bullet \\mathbf { i } { = } 2 + 3 \\mathbf { i }$ ，则在复平面内 z 对应的点位于（　　）",
+   "choices": [
+    "A．第一象限",
+    "B．第二象限",
+    "C．第三象限",
+    "D．第四象限"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$\\mathrm { ~ ( A + B ) = \\frac { 1 } { 3 } , ~ a = 3 , ~ c = 4 , }$ ，则 $\\sin \\mathsf { A } =$ （）",
+   "choices": [
+    "A． \\$\\rac}\\$",
+    "B．",
+    "C．",
+    "D．"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某四棱锥的三视图如图所示，该四棱锥最长棱的棱长为（　　）\n\n![](images/15fca1dd644b62af2f7e1fd03f3456571c0924ac9d476710c1e57672c5b66efc.jpg)",
+   "choices": [
+    "A．2",
+    "B．",
+    "C．3",
+    "D．2"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "“a，b，c，d 成等差数列”是 $\\prime \\prime _ { \\mathsf { a } + \\mathsf { d } = \\mathsf { b } + \\mathsf { c } } ^ { \\mathsf { \\prime } }$ 的（　　）",
+   "choices": [
+    "A．充分而不必要条件",
+    "B．必要而不充分条件",
+    "C．充分必要条件",
+    "D．既不充分也不必要条件"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某市家庭煤气的使用量 x（m3）和煤气费（f x）（元）满足关系（f x）= $\\operatorname { f } \\left( \\mathbf { x } \\right) = \\left\\{ \\operatorname { C } , 0 < \\mathbf { x } < \\operatorname { A } \\right.$ 已知某家庭今年前三个月的煤气费如表\n\n<table><tr><td rowspan=1 colspan=1>月份</td><td rowspan=1 colspan=1>用气量</td><td rowspan=1 colspan=1>煤气费</td></tr><tr><td rowspan=1 colspan=1>一月份</td><td rowspan=1 colspan=1>4m³$</td><td rowspan=1 colspan=1>4元</td></tr><tr><td rowspan=1 colspan=1>二月份</td><td rowspan=1 colspan=1>25m³$</td><td rowspan=1 colspan=1>14元</td></tr><tr><td rowspan=1 colspan=1>三月份</td><td rowspan=1 colspan=1>35m³$</td><td rowspan=1 colspan=1>19元</td></tr></table>\n\n若四月份该家庭使用了 $2 0 \\mathrm { m } ^ { 3 }$ 的煤气，则其煤气费为（　　）",
+   "choices": [
+    "A．11.5 元",
+    "B．11 元",
+    "C．10.5 元",
+    "D．10 元"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图，点 A，B 在函数 $\\scriptstyle \\mathbf { y } = \\log _ { 2 } \\mathbf { x } + 2$ 的图象上，点 C 在函数 $\\scriptstyle \\mathbf { y } = \\log _ { 2 } \\mathbf { x }$ 的图象上，若△ABC 为等边三角形，且直线 BC∥y 轴，设点 A 的坐标为（m，n），则 $\\mathbf { m } =$ （　　）\n\n![](images/57507e15f61fdf492eaa210d554be30f25572a057b9a1fb44ab64cf603c25d22.jpg)",
+   "choices": [
+    "A．2",
+    "B．3",
+    "C．",
+    "D．"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "设直线 $\\scriptstyle 1 \\colon 3 \\mathrm { x } + 4 \\mathrm { y } + \\mathrm { a } = 0$ ，圆 $\\mathrm { C } \\colon ( \\mathrm { x } - 2 ) ^ { 2 } + \\mathrm { y } ^ { 2 } = 2$ ，若在圆 C 上存在两点 P，Q，在直线 l 上存在一点 M，使得 $\\angle { \\bf P } { \\bf M } { \\bf Q } { = } 9 0 ^ { \\circ }$ ，则 a 的取值范围是（　　）",
+   "choices": [
+    "A．[﹣18，6]",
+    "B．[6 5 ﹣ ， $[ 6 \\cdot 5 \\sqrt { 2 } ^ { \\prime } \\ ^ { 6 + 5 } \\sqrt { 2 } ^ { ] } \\mathrm { ~ C ~ . ~ } [ \\mathrm { ~ - ~ } 1 6 , \\ 4 ] \\mathrm { D ~ . ~ } [ \\mathrm { ~ - ~ } 6 \\cdot 5 \\sqrt { 2 } ^ { \\prime } \\mathrm { ~  ~ \\Omega ~ } ^ { - \\ 6 + 5 } \\sqrt { 2 } ^ { ] }$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在二项式 $( x + \\frac { 2 } { x }$ 的展开式中，常数项等于",
+   "choices": [],
+   "passage": null,
+   "answer": "160",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "设 x，y 满足约束条件 $\\left\\{ \\begin{array} { l l } { y ^ { \\leqslant } \\leqslant 2 x } \\\\ { x + y ^ { \\leqslant } \\leqslant 1 } \\\\ { y + 1 \\geqslant 0 } \\end{array} \\right. ,$ ，则 z=x+3y 的最大值是_",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\frac { 7 } { 3 }$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "执行如图所示的程序框图，输出的 S 值为\n\n![](images/2fefda40c1cfb1863fa045fe8c6600e7f9d5763883d8f4c05e588ddb93bd036f.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\frac { 5 } { 2 7 }$",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "设双曲线 C 的焦点在 x 轴上，渐近线方程为 $\\mathrm { y } ^ { = } \\pm \\frac { \\sqrt { 2 } \\mathrm { x } } { 2 }$ x，则其离心率为 _；若点（4，2）在 C 上，则双曲线 C 的方程为",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\frac { \\sqrt { 6 } } { 2 } \\frac { x ^ { 2 } } { 8 } - \\frac { y ^ { 2 } } { 4 } = 1$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "如图，△ABC 为圆内接三角形，BD 为圆的弦，且 $\\mathrm { B D } _ { | | } \\mathrm { A C }$ ，过点A 做圆的切线与DB 的延长线交于点 E，AD 与 BC 交于点 F，若 $_ { \\mathrm { A B } = \\mathrm { A C } = 4 }$ ， $\\mathrm { B D } { = } 5$ ，则 = _；AE=_\\$FD\n\n![](images/2d6dfd3bd613a57d49a6413151943c3ba2327417d1c04c7efcdedbb9cea2e857.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\frac { A F } { F D } = \\frac { 4 } { 5 } \\_ ; \\ A E = 6 \\cdot$",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在某中学的“校园微电影节”活动中，学校将从微电影的“点播量”和“专家评分”两个角度来进行评优．若 A 电影的“点播量”和“专家评分”中至少有一项高于 B 电影，则称A 电影不亚于B 电影，已知共有10 部微电影参展，如果某部电影不亚于其他9 部，就称此部电影为优秀影片，那么在这10 部微电影中，最多可能有_ _部优秀影片．",
+   "choices": [],
+   "passage": null,
+   "answer": "10",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）若 $\\alpha$ 为第二象限角，且 $\\mathrm { \\ s i n a = } \\frac { \\sqrt { 6 } } { 3 }$ ，求 f（α）的值；",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$$\n{ \\mathrm { ~  ~ f ~ } } \\left( \\alpha \\right) ~ = ~ ( 1 + { \\sqrt { 3 } } { \\mathrm { t a n } } \\alpha ) ~ \\cos ^ { 2 } \\alpha { = } \\frac { 1 - { \\sqrt { 6 } } } { 3 }\n$$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求函数 f（x）的定义域和值域",
+   "choices": [],
+   "passage": "p1",
+   "answer": "函数 f $( \\mathbf { X } )$ ）的定义域为 $\\{ \\mathbf { x } | \\mathbf { x } \\neq \\mathbf { k } \\pi + \\frac { \\pi } { 2 } , ~ \\mathbf { k } { \\in } \\mathbf { Z } \\}$ ，\n∴f（x）的值域为[ $\\cdot \\ \\frac { 1 } { 2 } , \\ \\frac { 3 } { 2 } ]$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）写出 a 的值；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\scriptstyle \\mathtt { a } = 0 . 0 3$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）试估计该校所有学生中，阅读时间不小于 30 个小时的学生人数；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "所有的学生阅读时间不小于 30 小时的学生约有 $4 5 0 + 4 2 0 = 8 7 0$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）从阅读时间不足 10 个小时的样本学生中随机抽取 3 人，并用 X 表示其中初中生的人数，求 X 的分布列和数学期望",
+   "choices": [],
+   "passage": "p2",
+   "answer": "故X 的可能取值为：1，2，3，\nP $( \\mathrm { X = 1 } ) \\ = \\frac { C _ { 3 } ^ { 1 } * C _ { 2 } ^ { 2 } } { C _ { 5 } ^ { 3 } } = \\frac { 3 } { 1 0 } , \\ \\mathrm { ~ P ~ } \\ ( \\mathrm { X = 2 } ) \\ = \\frac { C _ { 3 } ^ { 2 } * C _ { 2 } ^ { 1 } } { C _ { 5 } ^ { 3 } } = \\frac { 3 } { 5 } , \\ \\mathrm { ~ P ~ } \\ ( \\mathrm { X = 3 } ) \\ = \\frac { C _ { 3 } ^ { 3 } } { C _ { 5 } ^ { 3 } } = \\frac { 1 } { 1 0 } ,$ ，\n∴E（X）=1× +2× +3× = 10 105",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求证：DG⊥EF；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "证明：∵E，F 分别正方形 ABCD 的边 BC，DA 的中点，∴EF⊥DF，EF⊥AF，又 $\\mathrm { D F } \\subset$ 平面 ADF，AF⊂平面 ADF，DF∩AF=F，∴EF⊥平面 ADF，∵DG⊂平面 ADF，∴DG⊥EF．",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求直线 GA 与平面 BCF 所成角的正弦值；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\begin{array} { r l } & { \\therefore \\displaystyle \\overrightarrow { \\mathrm { n } } \\bullet \\overrightarrow { \\mathsf { G A } } ^ { = 2 } \\sqrt { \\bar { 3 } } , \\quad \\displaystyle \\vert  \\vert = \\sqrt { 1 \\bar { 9 } } , \\enspace \\vert \\overrightarrow { \\mathsf { G A } } ^ { \\vert = 1 } . } \\\\ & { \\therefore \\cos < \\overrightarrow { \\mathrm { n } } , \\enspace \\overrightarrow { \\mathsf { G A } } > = \\frac { \\vec { \\mathrm { n } } \\bullet \\overrightarrow { \\mathsf { G A } } } { \\vert \\vec { \\mathrm { n } } \\vert \\vert \\overrightarrow { \\mathsf { G A } } \\vert } = \\frac { 2 \\sqrt { 5 7 } } { 1 9 } . } \\end{array}$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）设 P，Q 分别为线段 DG，CF 上一点，且 PQ∥平面 ABEF，求线段 PQ 长度的最小值．",
+   "choices": [],
+   "passage": "p3",
+   "answer": "∴当 $\\lambda { = } \\frac { 1 } { 1 7 }$ 时，| |取得最小值 (i 17",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）若函数 f $( \\mathbf { X } )$ ）在（0，f（0））处的切线与直线 $\\mathbf { y } { = } 3 \\mathbf { x } \\cdot 2$ 平行，求 a 的值；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "a=±1",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）若对于定义域内的任意 $\\mathbf { X } _ { 1 }$ ，总存在 $\\mathbf { X } _ { 2 }$ 使得 f $\\left( \\mathbf { \\mathrm { X } } _ { 2 } \\right) \\mathbf { \\Psi } < \\mathbf { f } \\mathbf { \\Psi } \\left( \\mathbf { \\mathrm { X } } _ { 1 } \\right)$ ，求 a 的取值范围．",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$[ 0 , \\ + \\infty )$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求椭圆C 的方程；",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\frac { x ^ { 2 } } { 2 } + y ^ { 2 } = 1$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）设过点 B（0，m）（ $( \\mathrm { m } > 0 \\mathrm { \\dot { \\ } }$ ）的直线 l 与椭圆 C 相交于 E，F 两点，点 B 关于原点的对称点为 D，若点 $_ \\mathrm { D }$ 总在以线段 EF 为直径的圆内，求 $\\mathbf { m }$ 的取值范围．",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$( 0 , \\frac { \\sqrt { 3 } } { 3 } )$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）写出数列 $\\{ \\mathsf { b } _ { \\mathrm { n } } \\}$ 的前 8 项；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "1，1，0，1，0，0，1，1",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求证：数列 $\\{ \\mathsf { b } _ { \\mathrm { n } } \\}$ 中连续为 1 的项不超过 2 项；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "综上所述，连续为 1 的项不超过 2 项，",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）记数列 $\\{ \\mathsf { b } _ { \\mathrm { n } } \\}$ 的前 $\\mathbf { n }$ 项和为 $S _ { \\mathrm { n } }$ ，求满足 $S _ { \\mathrm { n } } { = } 1 0 2 6$ 的所有 n 的值．（结论不要求证明）",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\scriptstyle \\mathrm { n = 2 0 5 1 }$ 或 $\\mathrm { n } { = } 2 0 5 2$ ．",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  }
+ ]
+}
