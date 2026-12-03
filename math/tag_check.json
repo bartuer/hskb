@@ -2,19 +2,22 @@
  "tagger": "gpt-6.1-sol",
  "retagger": "claude-sonnet-5-5",
  "n": 30,
- "agree": 29,
- "mean_jaccard": 0.768,
- "first_equal": 26,
+ "agree": 30,
+ "mean_jaccard": 0.742,
+ "first_equal": 27,
  "rows": [
   {
-   "id": "math.tb-pepa-bx2.8.1.103",
+   "id": "math.tb-pepa-bx2.8.4.5",
    "tagger": [
+    "math.K.3.3.5",
     "math.K.3.3.1"
    ],
    "retagger": [
-    "math.K.3.3.1"
+    "math.K.3.3.5",
+    "math.K.8.1.1",
+    "math.K.3.3.4"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
@@ -32,16 +35,15 @@
    "agree": true
   },
   {
-   "id": "math.tb-pepa-xb3.6.2.5",
+   "id": "math.tb-pepa-xb3.6.3.103",
    "tagger": [
-    "math.K.8.1.2",
-    "math.K.8.1.1"
+    "math.K.8.1.4"
    ],
    "retagger": [
-    "math.K.8.1.2",
-    "math.K.8.1.1"
+    "math.K.8.1.4",
+    "math.K.2.2.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -72,14 +74,15 @@
    "agree": true
   },
   {
-   "id": "math.xc-em-2016-li.q12",
+   "id": "math.xc-em.2018-li.q14",
    "tagger": [
-    "math.K.7.2.7"
+    "math.K.2.4.3"
    ],
    "retagger": [
-    "math.K.7.2.7"
+    "math.K.2.4.3",
+    "math.K.1.3.1"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -92,42 +95,40 @@
    ],
    "retagger": [
     "math.K.1.3.2",
-    "math.K.1.3.1",
-    "math.K.1.4.2"
+    "math.K.1.4.2",
+    "math.K.1.3.1"
    ],
    "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "math.tb-pepa-xb1.3.0.8",
+   "id": "math.tb-pepa-xb1.3.2.4",
    "tagger": [
-    "math.K.7.2.6",
-    "math.K.7.2.1"
+    "math.K.7.2.7"
    ],
    "retagger": [
-    "math.K.7.2.6",
-    "math.K.7.2.1"
+    "math.K.7.2.7"
    ],
    "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "math.xc-qm.2022.q15",
+   "id": "math.xc-ym.2016-li.q14",
    "tagger": [
-    "math.K.7.1.2",
-    "math.K.3.3.6",
-    "math.K.1.3.2"
+    "math.K.2.1.2",
+    "math.K.2.1.3",
+    "math.K.2.4.3"
    ],
    "retagger": [
-    "math.K.7.1.5",
-    "math.K.3.3.6",
-    "math.K.3.3.3"
+    "math.K.2.1.2",
+    "math.K.2.1.3",
+    "math.K.2.4.3"
    ],
-   "jaccard": 0.2,
-   "first_equal": false,
-   "agree": false
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
   },
   {
    "id": "math.gkb.2017.iifillintheb39",
@@ -144,12 +145,14 @@
    "agree": true
   },
   {
-   "id": "math.tb-pepb-xb2.3.0.3",
+   "id": "math.tb-pepb-xb2.3.1.103",
    "tagger": [
-    "math.K.8.1.1"
+    "math.K.8.1.1",
+    "math.K.8.1.2"
    ],
    "retagger": [
-    "math.K.8.1.1"
+    "math.K.8.1.1",
+    "math.K.8.1.2"
    ],
    "jaccard": 1.0,
    "first_equal": true,
@@ -202,32 +205,30 @@
    "agree": true
   },
   {
-   "id": "math.tb-pepb-bx2.4.2.108",
+   "id": "math.tb-pepb-bx2.5.0.4",
    "tagger": [
-    "math.K.2.1.1",
-    "math.K.2.2.5"
+    "math.K.4.2.3",
+    "math.K.4.2.4"
    ],
    "retagger": [
-    "math.K.2.2.5",
-    "math.K.2.1.1",
-    "math.K.2.2.4"
+    "math.K.4.2.4",
+    "math.K.4.2.3"
    ],
-   "jaccard": 0.667,
+   "jaccard": 1.0,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "math.tb-pepb-bx1.2.0.15",
+   "id": "math.tb-pepb-bx1.2.2.102",
    "tagger": [
-    "math.K.2.4.3",
-    "math.K.1.4.1"
+    "math.K.1.2.1"
    ],
    "retagger": [
-    "math.K.1.4.1",
-    "math.K.2.4.3"
+    "math.K.1.2.1",
+    "math.K.1.3.1"
    ],
-   "jaccard": 1.0,
-   "first_equal": false,
+   "jaccard": 0.5,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -275,32 +276,29 @@
    "agree": true
   },
   {
-   "id": "math.xc-em.2020.q18.2",
+   "id": "math.xc-em.2022.q18.1",
    "tagger": [
-    "math.K.8.2.6",
-    "math.K.8.2.3",
-    "math.K.8.2.4"
+    "math.K.3.3.6"
    ],
    "retagger": [
-    "math.K.8.2.6",
-    "math.K.8.2.3",
-    "math.K.8.2.4"
+    "math.K.3.3.6",
+    "math.K.3.3.5"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "math.tb-pepb-bx1.3.1.6",
+   "id": "math.tb-pepb-bx2.4.0.6",
    "tagger": [
-    "math.K.2.1.1"
+    "math.K.2.2.3",
+    "math.K.2.2.5"
    ],
    "retagger": [
-    "math.K.2.1.1",
-    "math.K.2.1.2",
-    "math.K.2.1.5"
+    "math.K.2.2.3",
+    "math.K.2.2.5"
    ],
-   "jaccard": 0.333,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
@@ -317,19 +315,18 @@
    "agree": true
   },
   {
-   "id": "math.xc-em.2024.q18.2",
+   "id": "math.xc-qm.2019-li.q17.3",
    "tagger": [
-    "math.K.8.2.3",
-    "math.K.8.2.4",
-    "math.K.4.1.3"
+    "math.K.4.2.6",
+    "math.K.4.2.2"
    ],
    "retagger": [
-    "math.K.8.2.3",
-    "math.K.8.2.4",
-    "math.K.8.2.6"
+    "math.K.4.2.2",
+    "math.K.4.2.6",
+    "math.K.4.2.3"
    ],
-   "jaccard": 0.5,
-   "first_equal": true,
+   "jaccard": 0.667,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -338,9 +335,10 @@
     "math.K.3.2.1"
    ],
    "retagger": [
-    "math.K.3.2.1"
+    "math.K.3.2.1",
+    "math.K.1.3.1"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -359,16 +357,14 @@
    "agree": true
   },
   {
-   "id": "math.xc-qm.2022.q16.1",
+   "id": "math.xc-ym.2016-li.q15.1",
    "tagger": [
-    "math.K.3.3.7"
+    "math.K.3.1.6"
    ],
    "retagger": [
-    "math.K.3.3.7",
-    "math.K.7.1.4",
-    "math.K.3.3.5"
+    "math.K.3.1.6"
    ],
-   "jaccard": 0.333,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
@@ -387,44 +383,43 @@
    "agree": true
   },
   {
-   "id": "math.xc-qm.2020.q20.1",
+   "id": "math.xc-qm.2022.q21.1",
    "tagger": [
-    "math.K.1.1.1"
+    "math.K.6.1.1",
+    "math.K.8.1.1"
    ],
    "retagger": [
-    "math.K.1.1.1",
-    "math.K.1.1.2"
+    "math.K.6.1.1"
    ],
    "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "math.xc-qm.2024.q7",
+   "id": "math.xc-ym.2019-li.q7",
    "tagger": [
-    "math.K.2.1.3",
-    "math.K.2.1.4",
-    "math.K.2.2.5"
+    "math.K.2.4.3",
+    "math.K.2.1.2"
    ],
    "retagger": [
-    "math.K.2.1.3",
-    "math.K.2.1.4",
-    "math.K.2.2.5"
+    "math.K.2.4.3",
+    "math.K.2.1.2"
    ],
    "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "math.tb-pepa-xb3.6.2.101",
+   "id": "math.tb-pepa-xb3.7.1.1",
    "tagger": [
-    "math.K.8.1.2"
+    "math.K.8.2.1"
    ],
    "retagger": [
-    "math.K.8.1.2",
-    "math.K.8.1.1"
+    "math.K.8.2.1",
+    "math.K.8.3.3",
+    "math.K.4.1.3"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.333,
    "first_equal": true,
    "agree": true
   }

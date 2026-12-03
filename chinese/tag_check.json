@@ -1,25 +1,23 @@
 {
  "tagger": "gpt-6.1-sol",
- "retagger": "gpt-6-astra",
+ "retagger": "claude-sonnet-5-5",
  "n": 30,
- "agree": 30,
- "mean_jaccard": 0.811,
- "first_equal": 25,
+ "agree": 29,
+ "mean_jaccard": 0.6,
+ "first_equal": 24,
  "rows": [
   {
-   "id": "chinese.hd-qm.2024.w2",
+   "id": "chinese.hd-ym.2017.q6",
    "tagger": [
-    "chinese.K.6.2.2",
-    "chinese.K.6.3.1",
-    "chinese.K.6.3.2"
+    "chinese.K.2.1.1"
    ],
    "retagger": [
-    "chinese.K.6.2.1",
-    "chinese.K.6.2.2",
-    "chinese.K.6.3.1"
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.3",
+    "chinese.K.2.2.1"
    ],
-   "jaccard": 0.5,
-   "first_equal": false,
+   "jaccard": 0.333,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -39,28 +37,30 @@
    "agree": true
   },
   {
-   "id": "chinese.hd-ym.2021.q13",
+   "id": "chinese.hd-ym.2022.q16",
    "tagger": [
-    "chinese.K.4.2.3"
+    "chinese.K.5.2.1",
+    "chinese.K.5.2.2"
    ],
    "retagger": [
-    "chinese.K.4.2.3",
-    "chinese.K.1.2.1"
+    "chinese.K.5.2.1",
+    "chinese.K.5.2.2",
+    "chinese.K.5.2.3"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chinese.xc-ym.2016.q15",
+   "id": "chinese.xc-ym.2018.q20",
    "tagger": [
-    "chinese.K.4.2.1",
-    "chinese.K.4.2.3"
+    "chinese.K.3.1.2",
+    "chinese.K.3.1.1"
    ],
    "retagger": [
-    "chinese.K.4.2.1",
-    "chinese.K.4.2.3",
-    "chinese.K.4.2.2"
+    "chinese.K.3.1.2",
+    "chinese.K.3.1.3",
+    "chinese.K.3.1.1"
    ],
    "jaccard": 0.667,
    "first_equal": true,
@@ -74,12 +74,12 @@
     "chinese.K.6.3.2"
    ],
    "retagger": [
-    "chinese.K.6.2.1",
     "chinese.K.6.2.2",
-    "chinese.K.6.3.2"
+    "chinese.K.6.2.1",
+    "chinese.K.6.2.3"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
+   "jaccard": 0.5,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -89,29 +89,58 @@
     "chinese.K.2.1.1"
    ],
    "retagger": [
-    "chinese.K.2.1.2",
-    "chinese.K.2.1.1"
+    "chinese.K.2.1.1",
+    "chinese.K.2.4.1",
+    "chinese.K.2.1.2"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
+   "jaccard": 0.667,
+   "first_equal": false,
    "agree": true
   },
   {
-   "id": "chinese.xc-em.2022.q22",
+   "id": "chinese.xc-em.2025.q2",
    "tagger": [
-    "chinese.K.6.1.3",
-    "chinese.K.1.2.3"
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.3"
    ],
    "retagger": [
-    "chinese.K.6.1.3",
-    "chinese.K.1.2.3"
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
    "id": "chinese.bjgk.2023.q15.1",
+   "tagger": [
+    "chinese.K.4.3.1"
+   ],
+   "retagger": [
+    "chinese.K.4.3.2",
+    "chinese.K.4.3.1"
+   ],
+   "jaccard": 0.5,
+   "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "chinese.hd-ym.2020.q10",
+   "tagger": [
+    "chinese.K.4.1.5"
+   ],
+   "retagger": [
+    "chinese.K.4.1.5",
+    "chinese.K.2.1.1",
+    "chinese.K.4.1.4"
+   ],
+   "jaccard": 0.333,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.xc-qm.2022.q14.6",
    "tagger": [
     "chinese.K.4.3.1"
    ],
@@ -124,32 +153,6 @@
    "agree": true
   },
   {
-   "id": "chinese.hd-ym.2019.q4",
-   "tagger": [
-    "chinese.K.2.1.1",
-    "chinese.K.2.1.2"
-   ],
-   "retagger": [
-    "chinese.K.2.1.2",
-    "chinese.K.2.1.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": false,
-   "agree": true
-  },
-  {
-   "id": "chinese.xc-qm.2018.q13",
-   "tagger": [
-    "chinese.K.4.1.5"
-   ],
-   "retagger": [
-    "chinese.K.4.1.5"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
    "id": "chinese.bjgk.2020.q20",
    "tagger": [
     "chinese.K.2.1.1",
@@ -157,34 +160,41 @@
    ],
    "retagger": [
     "chinese.K.2.1.1",
+    "chinese.K.3.1.2",
     "chinese.K.3.1.1"
    ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.xc-em.2022.w1",
+   "tagger": [
+    "chinese.K.6.2.1",
+    "chinese.K.6.2.3",
+    "chinese.K.6.2.2"
+   ],
+   "retagger": [
+    "chinese.K.6.2.1",
+    "chinese.K.6.2.3",
+    "chinese.K.6.2.2"
+   ],
    "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chinese.xc-em.2020.q21.2",
+   "id": "chinese.hd-em.2023.q19",
    "tagger": [
-    "chinese.K.1.1.5"
+    "chinese.K.3.1.1",
+    "chinese.K.1.2.1"
    ],
    "retagger": [
-    "chinese.K.1.1.5"
+    "chinese.K.3.1.1",
+    "chinese.K.1.2.1",
+    "chinese.K.3.2.4"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chinese.hd-em.2022.q18.2",
-   "tagger": [
-    "chinese.K.5.2.1",
-    "chinese.K.3.2.1"
-   ],
-   "retagger": [
-    "chinese.K.5.2.1"
-   ],
-   "jaccard": 0.5,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -208,37 +218,39 @@
     "chinese.K.2.1.2"
    ],
    "retagger": [
+    "chinese.K.2.1.2",
     "chinese.K.2.1.1",
-    "chinese.K.2.1.2"
+    "chinese.K.2.1.3"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
+   "jaccard": 0.667,
+   "first_equal": false,
    "agree": true
   },
   {
-   "id": "chinese.hd-ym.2025.q14.1",
+   "id": "chinese.xc-em.2017.q17.2",
    "tagger": [
     "chinese.K.4.3.1"
    ],
    "retagger": [
-    "chinese.K.4.3.1"
+    "chinese.K.4.3.1",
+    "chinese.K.4.3.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chinese.hd-ym.2024.q9",
+   "id": "chinese.xc-em.2016.q14",
    "tagger": [
-    "chinese.K.4.1.3",
+    "chinese.K.4.1.5"
+   ],
+   "retagger": [
+    "chinese.K.4.1.5",
+    "chinese.K.2.1.1",
     "chinese.K.4.1.4"
    ],
-   "retagger": [
-    "chinese.K.4.1.4",
-    "chinese.K.4.1.3"
-   ],
-   "jaccard": 1.0,
-   "first_equal": false,
+   "jaccard": 0.333,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -250,25 +262,25 @@
    ],
    "retagger": [
     "chinese.K.1.1.5",
-    "chinese.K.1.2.4",
-    "chinese.K.1.3.3"
+    "chinese.K.1.1.3",
+    "chinese.K.1.2.4"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chinese.hd-em.2024.q14.4",
+   "id": "chinese.hd-em.2025.q18",
    "tagger": [
-    "chinese.K.4.3.2",
-    "chinese.K.4.3.1"
+    "chinese.K.3.1.3"
    ],
    "retagger": [
-    "chinese.K.4.3.1",
-    "chinese.K.4.3.2"
+    "chinese.K.3.1.3",
+    "chinese.K.3.1.2",
+    "chinese.K.2.1.1"
    ],
-   "jaccard": 1.0,
-   "first_equal": false,
+   "jaccard": 0.333,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -277,35 +289,42 @@
     "chinese.K.4.1.5"
    ],
    "retagger": [
-    "chinese.K.4.1.5"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chinese.xc-em.2024.q1",
-   "tagger": [
-    "chinese.K.2.1.1"
-   ],
-   "retagger": [
-    "chinese.K.2.1.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chinese.hd-ym.2024.q18",
-   "tagger": [
+    "chinese.K.4.1.5",
     "chinese.K.2.1.1",
-    "chinese.K.3.1.2"
-   ],
-   "retagger": [
-    "chinese.K.2.1.1",
-    "chinese.K.3.1.1"
+    "chinese.K.4.1.4"
    ],
    "jaccard": 0.333,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.xc-qm.2018.q8",
+   "tagger": [
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.3"
+   ],
+   "retagger": [
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.3",
+    "chinese.K.2.1.4"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.xc-em.2016.w2",
+   "tagger": [
+    "chinese.K.6.2.1",
+    "chinese.K.6.3.1",
+    "chinese.K.6.3.2"
+   ],
+   "retagger": [
+    "chinese.K.6.2.1",
+    "chinese.K.6.3.1",
+    "chinese.K.6.3.2"
+   ],
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
@@ -326,14 +345,14 @@
    "agree": true
   },
   {
-   "id": "chinese.xc-em.2025.q3",
+   "id": "chinese.xc-qm.2019.q12",
    "tagger": [
-    "chinese.K.2.1.3",
-    "chinese.K.2.1.1"
+    "chinese.K.4.1.5"
    ],
    "retagger": [
-    "chinese.K.2.1.3",
-    "chinese.K.2.1.2"
+    "chinese.K.4.1.5",
+    "chinese.K.2.1.1",
+    "chinese.K.2.1.3"
    ],
    "jaccard": 0.333,
    "first_equal": true,
@@ -347,53 +366,55 @@
     "chinese.K.1.3.3"
    ],
    "retagger": [
-    "chinese.K.1.2.2",
     "chinese.K.1.1.5",
+    "chinese.K.1.2.2",
     "chinese.K.1.3.3"
    ],
    "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chinese.hd-em.2023.q10",
-   "tagger": [
-    "chinese.K.4.1.4"
-   ],
-   "retagger": [
-    "chinese.K.4.1.4"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chinese.xc-qm.2024.q1",
-   "tagger": [
-    "chinese.K.2.1.1",
-    "chinese.K.2.1.2"
-   ],
-   "retagger": [
-    "chinese.K.2.1.1"
-   ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chinese.xc-qm.2023.q17",
-   "tagger": [
-    "chinese.K.3.1.3",
-    "chinese.K.1.2.1",
-    "chinese.K.3.1.1"
-   ],
-   "retagger": [
-    "chinese.K.1.2.1",
-    "chinese.K.3.1.1",
-    "chinese.K.3.1.2"
-   ],
-   "jaccard": 0.5,
    "first_equal": false,
+   "agree": true
+  },
+  {
+   "id": "chinese.hd-em.2024.q13",
+   "tagger": [
+    "chinese.K.4.2.3",
+    "chinese.K.4.2.1"
+   ],
+   "retagger": [
+    "chinese.K.4.2.3",
+    "chinese.K.4.2.1",
+    "chinese.K.4.2.2"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chinese.xc-ym.2017.q7",
+   "tagger": [
+    "chinese.K.3.2.1"
+   ],
+   "retagger": [
+    "chinese.K.5.2.1",
+    "chinese.K.3.2.1",
+    "chinese.K.5.2.3"
+   ],
+   "jaccard": 0.333,
+   "first_equal": false,
+   "agree": false
+  },
+  {
+   "id": "chinese.xc-ym.2016.w2",
+   "tagger": [
+    "chinese.K.6.2.1"
+   ],
+   "retagger": [
+    "chinese.K.6.2.1",
+    "chinese.K.6.3.1",
+    "chinese.K.6.2.3"
+   ],
+   "jaccard": 0.333,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -405,23 +426,24 @@
    ],
    "retagger": [
     "chinese.K.2.1.3",
-    "chinese.K.2.1.1",
-    "chinese.K.2.4.1"
+    "chinese.K.2.4.1",
+    "chinese.K.2.1.1"
    ],
    "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chinese.xc-qm.2018.q1",
+   "id": "chinese.xc-qm.2022.q7",
    "tagger": [
-    "chinese.K.2.1.1"
+    "chinese.K.4.1.2"
    ],
    "retagger": [
-    "chinese.K.2.1.1",
-    "chinese.K.2.1.2"
+    "chinese.K.4.1.2",
+    "chinese.K.4.1.1",
+    "chinese.K.4.1.4"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.333,
    "first_equal": true,
    "agree": true
   }
