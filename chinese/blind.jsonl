@@ -1115,3 +1115,23 @@
 {"id": "chinese.hd-em.2021.q7", "source": "hd-em-2021", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:17Z", "first_problems": ["A项“欧冶子熟视镤曰”中的“镤”应为“璞”。"], "fixed_tried": true}
 {"id": "chinese.hd-em.2021.q15", "source": "hd-em-2021", "page": 41, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:10Z"}
 {"id": "chinese.hd-em.2021.q16.2", "source": "hd-em-2021", "page": 43, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:23:11Z"}
+{"id": "chinese.xc-em.2022.q15.1", "source": "xc-em-2022", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:43Z"}
+{"id": "chinese.xc-em.2022.w1", "source": "xc-em-2022", "page": 40, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:43Z"}
+{"id": "chinese.xc-em.2022.q17", "source": "xc-em-2022", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:44Z"}
+{"id": "chinese.xc-em.2022.q8", "source": "xc-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:44Z"}
+{"id": "chinese.xc-em.2022.q11", "source": "xc-em-2022", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:44Z"}
+{"id": "chinese.xc-em.2022.q14.3", "source": "xc-em-2022", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:45Z"}
+{"id": "chinese.xc-em.2022.q12", "source": "xc-em-2022", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:44Z"}
+{"id": "chinese.xc-em.2022.q19", "source": "xc-em-2022", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:44Z"}
+{"id": "chinese.xc-em.2022.q7", "source": "xc-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:47Z"}
+{"id": "chinese.xc-em.2022.q4", "source": "xc-em-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:46Z"}
+{"id": "chinese.xc-em.2022.q5", "source": "xc-em-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:47Z"}
+{"id": "chinese.xc-em.2022.w2", "source": "xc-em-2022", "page": 43, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:50Z", "first_problems": ["原文为“在某种情态下依然会陪伴我们岂止是书籍啊”，记录为“在某种情态下依然会陪伴我们的岂止是书籍啊”，多了“的”字。"], "fixed_tried": true}
+{"id": "chinese.xc-em.2022.q9", "source": "xc-em-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:47Z"}
+{"id": "chinese.xc-em.2022.q15.3", "source": "xc-em-2022", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:48Z"}
+{"id": "chinese.xc-em.2022.q3", "source": "xc-em-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:47Z"}
+{"id": "chinese.xc-em.2022.q14.4", "source": "xc-em-2022", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:49Z"}
+{"id": "chinese.xc-em.2022.q21", "source": "xc-em-2022", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:51Z"}
+{"id": "chinese.xc-em.2022.q23", "source": "xc-em-2022", "page": 39, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:51Z"}
+{"id": "chinese.xc-em.2022.q18", "source": "xc-em-2022", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:53Z"}
+{"id": "chinese.xc-em.2022.q2", "source": "xc-em-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:36:51Z"}
