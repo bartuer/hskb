@@ -1214,3 +1214,33 @@
 {"id": "english.hd-em.2016.q17", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:36:02Z"}
 {"id": "english.hd-em.2016.q31", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:36:02Z"}
 {"id": "english.hd-em.2016.q28", "source": "hd-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:36:02Z"}
+{"id": "english.xc-em.2016.q15", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:55Z"}
+{"id": "english.xc-em.2016.q28", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:55Z"}
+{"id": "english.xc-em.2016.q37", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:56Z"}
+{"id": "english.xc-em.2016.q25", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:55Z"}
+{"id": "english.xc-em.2016.q31", "source": "xc-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:55Z"}
+{"id": "english.xc-em.2016.q49", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:55Z"}
+{"id": "english.xc-em.2016.q6", "source": "xc-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:55Z"}
+{"id": "english.xc-em.2016.q47", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:55Z"}
+{"id": "english.xc-em.2016.q74", "source": "xc-em-2016", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:01Z"}
+{"id": "english.xc-em.2016.q8", "source": "xc-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:58Z"}
+{"id": "english.xc-em.2016.q39", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:58Z"}
+{"id": "english.xc-em.2016.q40", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:58Z"}
+{"id": "english.xc-em.2016.q35", "source": "xc-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:58Z"}
+{"id": "english.xc-em.2016.q61", "source": "xc-em-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:59Z"}
+{"id": "english.xc-em.2016.q13", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:59Z"}
+{"id": "english.xc-em.2016.q55", "source": "xc-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:39:59Z"}
+{"id": "english.xc-em.2016.q66", "source": "xc-em-2016", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:01Z"}
+{"id": "english.xc-em.2016.q36", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:00Z"}
+{"id": "english.xc-em.2016.q72", "source": "xc-em-2016", "page": 16, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:08Z", "first_problems": ["Choice G is not present in the provided page images; only choices A–F are shown, so G's wording cannot be verified."], "fixed_tried": true}
+{"id": "english.xc-em.2016.q26", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:04Z"}
+{"id": "english.xc-em.2016.q21", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:02Z"}
+{"id": "english.xc-em.2016.q29", "source": "xc-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:02Z"}
+{"id": "english.xc-em.2016.q45", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:02Z"}
+{"id": "english.xc-em.2016.q5", "source": "xc-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:04Z"}
+{"id": "english.xc-em.2016.q58", "source": "xc-em-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:04Z"}
+{"id": "english.xc-em.2016.q3", "source": "xc-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:04Z"}
+{"id": "english.xc-em.2016.q4", "source": "xc-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:06Z"}
+{"id": "english.xc-em.2016.q20", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:08Z", "first_problems": ["The record misplaces “th” before blank 20; on the page, it is the superscript suffix of “May 11th” after the blank."], "fixed_tried": true}
+{"id": "english.xc-em.2016.q64", "source": "xc-em-2016", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:06Z"}
+{"id": "english.xc-em.2016.q52", "source": "xc-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:40:08Z"}

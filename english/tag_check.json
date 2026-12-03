@@ -1,10 +1,10 @@
 {
  "tagger": "gpt-6.1-sol",
- "retagger": "gpt-6-astra",
+ "retagger": "claude-sonnet-5-5",
  "n": 30,
- "agree": 30,
- "mean_jaccard": 0.883,
- "first_equal": 26,
+ "agree": 28,
+ "mean_jaccard": 0.631,
+ "first_equal": 20,
  "rows": [
   {
    "id": "english.tb-bnu-xb3.u8.lesson1.3",
@@ -14,12 +14,12 @@
     "english.K.4.1.3"
    ],
    "retagger": [
-    "english.K.3.3.2",
     "english.K.3.2.3",
+    "english.K.3.4.1",
     "english.K.4.1.3"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
+   "jaccard": 0.5,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -30,9 +30,10 @@
    ],
    "retagger": [
     "english.K.3.3.5",
-    "english.K.2.1.3"
+    "english.K.2.1.3",
+    "english.K.2.1.1"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": false,
    "agree": true
   },
@@ -45,26 +46,25 @@
    ],
    "retagger": [
     "english.K.3.2.2",
-    "english.K.1.2.4",
-    "english.K.2.5.3"
+    "english.K.3.4.1",
+    "english.K.1.2.4"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "english.xc-ym.2024.q16",
+   "id": "english.xc-ym.2019.q27",
    "tagger": [
-    "english.K.2.4.2",
-    "english.K.2.2.3",
-    "english.K.3.3.6"
+    "english.K.3.3.5",
+    "english.K.2.1.1"
    ],
    "retagger": [
-    "english.K.2.4.2",
-    "english.K.2.2.3",
-    "english.K.3.3.6"
+    "english.K.3.3.5",
+    "english.K.2.1.3",
+    "english.K.1.2.1"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
@@ -77,8 +77,8 @@
    ],
    "retagger": [
     "english.K.3.3.4",
-    "english.K.2.5.2",
-    "english.K.1.1.2"
+    "english.K.1.1.2",
+    "english.K.2.5.2"
    ],
    "jaccard": 1.0,
    "first_equal": true,
@@ -91,11 +91,12 @@
     "english.K.2.1.3"
    ],
    "retagger": [
+    "english.K.2.1.3",
     "english.K.2.1.1",
-    "english.K.2.1.3"
+    "english.K.3.3.5"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
+   "jaccard": 0.667,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -106,9 +107,10 @@
    ],
    "retagger": [
     "english.K.3.3.2",
-    "english.K.1.1.3"
+    "english.K.1.1.3",
+    "english.K.4.1.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -120,9 +122,10 @@
    ],
    "retagger": [
     "english.K.3.3.2",
-    "english.K.3.3.1"
+    "english.K.3.3.1",
+    "english.K.1.2.4"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -134,23 +137,24 @@
    ],
    "retagger": [
     "english.K.3.3.4",
-    "english.K.3.3.2"
+    "english.K.3.3.2",
+    "english.K.3.4.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "english.xc-em.2021.q2",
+   "id": "english.xc-em.2018.q34",
    "tagger": [
     "english.K.3.3.5",
-    "english.K.2.5.3"
+    "english.K.2.1.1"
    ],
    "retagger": [
     "english.K.3.3.5",
-    "english.K.2.5.3"
+    "english.K.2.1.3"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.333,
    "first_equal": true,
    "agree": true
   },
@@ -160,9 +164,11 @@
     "english.K.2.1.4"
    ],
    "retagger": [
-    "english.K.2.1.4"
+    "english.K.2.1.4",
+    "english.K.3.3.5",
+    "english.K.3.3.3"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.333,
    "first_equal": true,
    "agree": true
   },
@@ -172,11 +178,12 @@
     "english.K.1.3.2"
    ],
    "retagger": [
+    "english.K.1.3.2",
     "english.K.3.3.2",
-    "english.K.1.3.2"
+    "english.K.3.3.7"
    ],
-   "jaccard": 0.5,
-   "first_equal": false,
+   "jaccard": 0.333,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -186,12 +193,12 @@
     "english.K.3.4.3"
    ],
    "retagger": [
-    "english.K.3.2.2",
     "english.K.3.4.3",
+    "english.K.3.2.2",
     "english.K.1.2.3"
    ],
    "jaccard": 0.667,
-   "first_equal": true,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -215,12 +222,12 @@
     "english.K.3.3.2"
    ],
    "retagger": [
-    "english.K.3.3.2",
     "english.K.3.3.3",
-    "english.K.1.1.3"
+    "english.K.3.3.2",
+    "english.K.3.3.1"
    ],
    "jaccard": 0.667,
-   "first_equal": false,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -229,11 +236,13 @@
     "english.K.3.1.1"
    ],
    "retagger": [
-    "english.K.3.1.1"
+    "english.K.3.3.2",
+    "english.K.3.3.7",
+    "english.K.1.2.4"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
+   "jaccard": 0.0,
+   "first_equal": false,
+   "agree": false
   },
   {
    "id": "english.tb-pep-bx3.u1.writing.1.4",
@@ -243,9 +252,10 @@
    ],
    "retagger": [
     "english.K.3.3.7",
-    "english.K.1.2.3"
+    "english.K.1.2.3",
+    "english.K.3.3.2"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -269,12 +279,12 @@
     "english.K.3.3.1"
    ],
    "retagger": [
-    "english.K.3.3.3",
     "english.K.4.1.3",
+    "english.K.3.3.3",
     "english.K.3.3.1"
    ],
    "jaccard": 1.0,
-   "first_equal": true,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -286,8 +296,8 @@
    ],
    "retagger": [
     "english.K.3.3.2",
-    "english.K.3.3.3",
-    "english.K.3.3.1"
+    "english.K.3.3.1",
+    "english.K.3.3.3"
    ],
    "jaccard": 1.0,
    "first_equal": true,
@@ -300,11 +310,13 @@
     "english.K.1.1.3"
    ],
    "retagger": [
-    "english.K.3.2.2"
+    "english.K.3.3.7",
+    "english.K.3.2.2",
+    "english.K.1.2.6"
    ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
+   "jaccard": 0.25,
+   "first_equal": false,
+   "agree": false
   },
   {
    "id": "english.tb-pep-bx3.u2.talking.1.3",
@@ -312,11 +324,11 @@
     "english.K.3.1.2"
    ],
    "retagger": [
-    "english.K.3.1.2",
-    "english.K.3.1.1"
+    "english.K.3.1.1",
+    "english.K.3.1.2"
    ],
    "jaccard": 0.5,
-   "first_equal": true,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -327,9 +339,10 @@
    ],
    "retagger": [
     "english.K.3.3.4",
-    "english.K.2.5.2"
+    "english.K.2.5.2",
+    "english.K.3.3.3"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -341,12 +354,12 @@
     "english.K.1.1.4"
    ],
    "retagger": [
+    "english.K.1.1.4",
     "english.K.3.3.5",
-    "english.K.2.1.3",
-    "english.K.1.1.4"
+    "english.K.2.1.3"
    ],
    "jaccard": 1.0,
-   "first_equal": true,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -357,9 +370,10 @@
    ],
    "retagger": [
     "english.K.3.3.1",
-    "english.K.3.3.3"
+    "english.K.3.3.3",
+    "english.K.1.1.3"
    ],
-   "jaccard": 0.333,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -378,42 +392,45 @@
    "agree": true
   },
   {
-   "id": "english.xc-qm.2024.q34",
+   "id": "english.xc-qm.2019.q45",
    "tagger": [
-    "english.K.3.3.1"
+    "english.K.3.3.3"
    ],
    "retagger": [
-    "english.K.3.3.1"
+    "english.K.3.3.3",
+    "english.K.1.2.4",
+    "english.K.1.2.6"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.333,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "english.xc-qm.2024.q7",
-   "tagger": [
-    "english.K.3.3.5",
-    "english.K.2.1.1"
-   ],
-   "retagger": [
-    "english.K.3.3.5",
-    "english.K.2.1.1"
-   ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "english.xc-em.2021.q3",
+   "id": "english.xc-qm.2019.q18",
    "tagger": [
     "english.K.3.3.5",
     "english.K.2.1.3"
    ],
    "retagger": [
     "english.K.3.3.5",
+    "english.K.2.1.3"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "english.xc-em.2018.q35",
+   "tagger": [
+    "english.K.3.3.5",
     "english.K.2.1.1"
    ],
-   "jaccard": 0.333,
+   "retagger": [
+    "english.K.3.3.5",
+    "english.K.2.1.3",
+    "english.K.1.1.1"
+   ],
+   "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
@@ -426,10 +443,9 @@
    ],
    "retagger": [
     "english.K.2.2.3",
-    "english.K.2.2.1",
     "english.K.3.3.6"
    ],
-   "jaccard": 1.0,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   }
