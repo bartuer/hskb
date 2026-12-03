@@ -1092,3 +1092,16 @@
 {"id": "biology.xc-em.2021.q19.5", "source": "xc-em-2021", "page": 33, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:32:33Z"}
 {"id": "biology.xc-em.2021.q9", "source": "xc-em-2021", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:32:28Z"}
 {"id": "biology.xc-em.2021.q2", "source": "xc-em-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T01:32:32Z"}
+{"id": "biology.xc-em.2016.q31.4", "source": "xc-em-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:39Z"}
+{"id": "biology.xc-em.2016.q2", "source": "xc-em-2016", "page": 1, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:45Z", "note": "checker miss: the page text reads 下列叙述正确的是 (pdftotext), record correct (2026-12-03 audit)"}
+{"id": "biology.xc-em.2016.q4", "source": "xc-em-2016", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:38Z", "note": "zxxk [来源:...] watermark tags stripped (2026-12-03 audit)"}
+{"id": "biology.xc-em.2016.q5", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:41Z"}
+{"id": "biology.xc-em.2016.q31.2", "source": "xc-em-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:59Z"}
+{"id": "biology.xc-em.2016.q30.2", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:42Z"}
+{"id": "biology.xc-em.2016.q29.1", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:44Z"}
+{"id": "biology.xc-em.2016.q30.1", "source": "xc-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:43Z"}
+{"id": "biology.xc-em.2016.q1", "source": "xc-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:43Z"}
+{"id": "biology.xc-em.2016.q3", "source": "xc-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:45Z"}
+{"id": "biology.xc-em.2016.q31.1", "source": "xc-em-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:50Z"}
+{"id": "biology.xc-em.2016.q29.2", "source": "xc-em-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:58Z"}
+{"id": "biology.xc-em.2016.q31.3", "source": "xc-em-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:12:48Z"}
