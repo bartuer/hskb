@@ -1122,3 +1122,21 @@
 {"id": "biology.hd-em.2016.q29.4", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:20:56Z"}
 {"id": "biology.hd-em.2016.q30.2", "source": "hd-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:20:58Z"}
 {"id": "biology.hd-em.2016.q29.5", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:21:03Z"}
+{"id": "biology.xc-em.2017.q7.4", "source": "xc-em-2017", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:13Z"}
+{"id": "biology.xc-em.2017.q8.3", "source": "xc-em-2017", "page": 13, "exact": false, "first_exact": false, "problems": ["所给两页中均未出现记录所列的图3图片。", "记录中的图题“图3草原鸡粪添加对土壤pH的影响”未见于原页。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z"}
+{"id": "biology.xc-em.2017.q2", "source": "xc-em-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:02Z"}
+{"id": "biology.xc-em.2017.q5", "source": "xc-em-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:02Z"}
+{"id": "biology.xc-em.2017.q7.2", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:04Z"}
+{"id": "biology.xc-em.2017.q8.1", "source": "xc-em-2017", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:01Z"}
+{"id": "biology.xc-em.2017.q7.1", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:01Z"}
+{"id": "biology.xc-em.2017.q6.1", "source": "xc-em-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:02Z"}
+{"id": "biology.xc-em.2017.q4", "source": "xc-em-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:07Z"}
+{"id": "biology.xc-em.2017.q8.4", "source": "xc-em-2017", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:05Z"}
+{"id": "biology.xc-em.2017.q6.5", "source": "xc-em-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:05Z"}
+{"id": "biology.xc-em.2017.q6.2", "source": "xc-em-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:09Z"}
+{"id": "biology.xc-em.2017.q1", "source": "xc-em-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:06Z"}
+{"id": "biology.xc-em.2017.q3", "source": "xc-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:09Z"}
+{"id": "biology.xc-em.2017.q6.4", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:11Z"}
+{"id": "biology.xc-em.2017.q8.2", "source": "xc-em-2017", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:11Z"}
+{"id": "biology.xc-em.2017.q6.3", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:11Z"}
+{"id": "biology.xc-em.2017.q7.3", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:20:10Z"}

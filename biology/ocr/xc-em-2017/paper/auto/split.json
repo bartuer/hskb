@@ -1,0 +1,266 @@
+{
+ "paper": {
+  "minutes": null,
+  "points": null
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "6",
+   "text": "人体既可以从食物中获取胆固醇，也可以依靠自身细胞合成胆固醇。血液中的胆固醇需要与载脂蛋白结合成低密度脂蛋白（简称LDL），才能被运送至身体各处的细胞。一种名为家族性高胆固醇血症的单基因遗传病患者血液内胆固醇含量是正常人的 6 倍以上。"
+  },
+  {
+   "pid": "p2",
+   "title": "7",
+   "text": "Hedgehog 基因（H）广泛存在于无脊椎动物和脊椎动物中，在胚胎发育中起重要作用。我国科研工作者利用基因敲除和核酸分子杂交技术研究了 $\\mathsf { H }$ 基因在文昌鱼胚胎发育中的作用。学#科#网..."
+  },
+  {
+   "pid": "p3",
+   "title": "8",
+   "text": "草原可分为温带草原与热带草原两类，我国草原主要属于温带草原。草原牧鸡是指在植物生长季节里于草地上放养家鸡，使其自由活动、采食、生长和繁殖，充分利用草地系统的植物茎、叶、种子、枯落物、植食昆虫等优良的生态资源，产出优质禽产品的生产活动。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科学家在埃博拉病毒表面发现多种特殊蛋白，用这些蛋白制成的复合物作为疫苗可有效地预防埃博拉病毒的感染。下列相关说法正确的是",
+   "choices": [
+    "A. 埃博拉病毒具有独立的代谢系统",
+    "B. 埃博拉病毒可能会引起机体产生多种抗体",
+    "C. 接种疫苗会使相应 B 细胞的细胞周期延长",
+    "D. 病毒侵入不会引起机体发生非特异性免疫"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在种子发育过程中，许多植物会储存大量的油脂。这些油积累在一种由内质网衍生而来的油质体中（如图所示）。下列说法错误的是\n\n![](images/b6a97d36f7b7e08929cb3a00e3fd3d0bd1b7ce0c0e29216ab06768d2a93cdeda.jpg)",
+   "choices": [
+    "A. 油质体内的油是植物的储能物质",
+    "B. 油脂可被苏丹 III 染液染为橙黄色",
+    "C. 内质网是具有双层膜的细胞器",
+    "D. 油质体中的油在两层磷脂分子之间积累"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "四膜虫核糖体 RNA（rRNA）转录后的加工过程如下图所示。下列相关叙述错误的是\n\n![](images/f185162c7ddcc973800e85e011c0e42dcf2739390c48bf288530f64b1bec8eaf.jpg)",
+   "choices": [
+    "A. rRNA 的基本单位是核糖核苷酸",
+    "B. 未成熟 rRNA 可自我碱基配对",
+    "C. rRNA 具有自我剪切功能",
+    "D. 两段外显子通过氢键连接"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "根瘤菌共生于豆科植物根部，形成肉眼可见的根瘤。植物为根瘤菌提供水、无机盐及有机物，根瘤菌内的固氮酶可将 ${ \\sf N } _ { 2 }$ 转变为氨以便植物利用，但氧气过多会破坏固氮酶的结构。根瘤中的豆血红蛋白是由植物和根瘤菌共同合成的，具有吸收和释放氧气的能力。下列叙述错误的是",
+   "choices": [
+    "A. 根瘤菌的同化作用类型为自养型",
+    "B. 豆血红蛋白可调节根瘤中的氧气含量",
+    "C. 共生的豆科植物基因突变可能影响固氮酶的结构",
+    "D. 根瘤菌与豆科植物的共生关系是协同进化的结果学#科#网..."
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下表所列微生物与其特点、应用等对应完全正确的是\n\n<table><tr><td rowspan=1 colspan=1>选项</td><td rowspan=1 colspan=1>微生物种类</td><td rowspan=1 colspan=1>细胞类型</td><td rowspan=1 colspan=1>发酵条件</td><td rowspan=1 colspan=1>应用</td></tr><tr><td rowspan=1 colspan=1>L</td><td rowspan=1 colspan=1>酵母菌</td><td rowspan=1 colspan=1>真核细胞</td><td rowspan=1 colspan=1>有氧</td><td rowspan=1 colspan=1>酿酒</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>毛霉</td><td rowspan=1 colspan=1>真核细胞</td><td rowspan=1 colspan=1>无氧</td><td rowspan=1 colspan=1>制腐乳</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>醋酸菌</td><td rowspan=1 colspan=1>真核细胞</td><td rowspan=1 colspan=1>有氧</td><td rowspan=1 colspan=1>制醋</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>乳酸菌</td><td rowspan=1 colspan=1>原核细胞</td><td rowspan=1 colspan=1>无氧</td><td rowspan=1 colspan=1>制泡菜</td></tr></table>",
+   "choices": [
+    "A. A",
+    "B. B",
+    "C. C",
+    "D. D"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）胆固醇是人体细胞 的重要组分。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "细胞膜（生物膜）",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究人员利用体外培养的细胞对胆固醇合成速度的调节机制进行了研究。\n\n<table><tr><td rowspan=2 colspan=1></td><td rowspan=1 colspan=2>胆固醇合成速度</td></tr><tr><td rowspan=1 colspan=1>正常细胞</td><td rowspan=1 colspan=1>高胆固醇血症患者细胞</td></tr><tr><td rowspan=1 colspan=1>常规细胞培养条件</td><td rowspan=1 colspan=1>低</td><td rowspan=1 colspan=1>高</td></tr><tr><td rowspan=1 colspan=1>去除培养液中血清成分</td><td rowspan=1 colspan=1>高</td><td rowspan=1 colspan=1>高</td></tr><tr><td rowspan=1 colspan=1>无血清培养基中加入LDL</td><td rowspan=1 colspan=1>低</td><td rowspan=1 colspan=1>高</td></tr></table>\n\n根据上述实验结果可知，正常情况下，细胞合成胆固醇的速度受到血液中 含量的调控这是一种调节机制，能够避免血液中胆固醇含量过高，而家族性高胆固醇血症患者丧失了这种调节能力。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "LDL；负反馈",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究人员检测体外培养的正常细胞和家族性高胆固醇血症患者细胞摄取 LDL 的速度，得到下图所示结果。\n\n![](images/53531057c343a18dd8aefa71475a52e096830c4cf9466b06cf9c8f65e71e06b9.jpg)\n\n$\\textcircled{1}$ 由图可知，当 LDL 浓度超过 $3 5 | \\mathsf { \\mu 9 } / \\mathsf { m } |$ 时，A 线斜率明显下降，且随 LDL 浓度增加，A 线与 B 线的差值。据此可推测正常细胞有两种摄取LDL 的方式。方式一：LDL 与细胞膜上的特异性受体结合后被胞吞，之后受体重新回到膜上；方式二：LDL 被随机内吞入细胞（不需要与受体结合）。家族性高胆固醇血症患者细胞摄取胆固醇的方式可能为\n\n$\\textcircled{2}$ 研究人员分别培养正常人及患者的细胞，一段时间后检测细胞放射性强度。若 $\\textcircled{1}$ 的假设成立，请将预期实验结果填入表格（ “+”表示细胞有放射性，“+”数量越多放射性越强，“-”表示细胞无放射性）。_",
+   "choices": [],
+   "passage": "p1",
+   "answer": "不变；方式二；ⅰ+ ⅱ+ ⅲ+",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）研究人员将能够破坏细胞膜上各种受体的链霉蛋白酶加入细胞培养液中，发现正常细胞摄取 LDL 的速度 _，家族性高胆固醇血症患者细胞摄取 LDL 的速度_ _，进一步证实了 LDL 受体的存在。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>1组</td><td rowspan=1 colspan=1>2组</td><td rowspan=1 colspan=1>3组</td><td rowspan=1 colspan=1>4组</td></tr><tr><td rowspan=1 colspan=1>实验材料</td><td rowspan=1 colspan=1>正常细胞</td><td rowspan=1 colspan=1>正常细胞</td><td rowspan=1 colspan=1>患者细胞</td><td rowspan=1 colspan=1>患者细胞</td></tr><tr><td rowspan=1 colspan=1>培养液</td><td rowspan=1 colspan=1>加入20μg/mL放射性标记LDL</td><td rowspan=1 colspan=1>加入20μg/mL放射性标记LDL+高浓度无标记LDL</td><td rowspan=1 colspan=1>同组1</td><td rowspan=1 colspan=1>同组2</td></tr><tr><td rowspan=1 colspan=1>细胞放射性强度</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>i</td><td rowspan=1 colspan=1>ii</td><td rowspan=1 colspan=1>iii</td></tr></table>",
+   "choices": [],
+   "passage": "p1",
+   "answer": "降低；不变",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）根据上述研究，解释家族性高胆固醇血症患者血液内胆固醇含量过高的病理机制",
+   "choices": [],
+   "passage": "p1",
+   "answer": "患者 LDL 受体基因缺陷，导致细胞膜上缺少正常 LDL 受体，从血液中摄取 LDL速度低，对细胞内胆固醇合成的反馈抑制作用弱，细胞合成胆固醇的量较多，释放到血液中的 LDL 较多",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）在脊椎动物各个不同类群中，H 基因的序列高度相似。H 基因高度保守，是由于该基因的突变类型在________中被淘 汰。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "自然选择（进化）",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究者使用了两种TALE 蛋白对文昌鱼的 $\\mathsf { H }$ 基因进行敲除。TALE 蛋白的结构是人工设计的，蛋白质的中央区能够结合 $\\mathsf { H }$ 基因上特定的序列，F 区则能在该序列处将 DNA 双链切开，如下图所示。\n\n![](images/20cf09549ea45c0465323472107a8a821281a4e4e6c751923ccdc3c2abd0db9c.jpg)\n图1基因敲除意图\n\n$\\textcircled{1}$ 根据 TALE 蛋白的功能设计出其氨基酸序列，再根据氨基酸序列对应的 _序列推测出编码 TALE蛋白的DNA 序列，人工合成DNA 序列之后再以其为模板进行 _生成 mRNA。\n\n$\\textcircled{2}$ 将两种mRNA 用 法导入文昌鱼的卵细胞中，然后滴加精液使卵受精。此受精卵发育成的个体为F0代。\n\n$\\textcircled{3}$ F0代个体细胞内被两种 TALE 蛋白处理过的 DNA 重新连接后，H 基因很可能因发生碱基对的 _而丧失功能，基因丧失功能则被称为“敲除”。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "密码子(mRNA)；转录；显微注射；缺失",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）提取 $\\mathsf { F } _ { 0 }$ 代胚胎细胞 DNA，克隆 $\\mathsf { H }$ 基因，用_ _进行切割，电泳后用放射性同位素标记的 $\\mathsf { H }$ 基因片段为探针进行 DNA 分子杂交，实验结果如图 2 所示。图中样品_ _代表的 $\\mathsf { F } _ { 0 }$ 个体中部分 $\\mathsf { H }$ 基因已被敲除。\n\n研究者发现，在 $\\mathsf { F } _ { 0 }$ 个体产生的所有配子中，通常只有部分配子的 $\\mathsf { H }$ 基因被敲除，可能的原因是 -0",
+   "choices": [],
+   "passage": "p2",
+   "answer": "BsrGl；样品2；Fo受精卵中成对的 $\\cdot$ 基因中仅一个被敲除（Fo胚胎中仅部分细胞的 $\\mathsf { H }$ 基因被敲除、细胞中 $\\mathsf { H }$ 基因未被敲除）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）将 $\\mathsf { F } _ { 0 }$ 代与野生型鱼杂交，再从 $\\mathsf { F } _ { 1 }$ 代鱼中筛选出某些个体相互交配，在 $\\mathsf { F } _ { 2 }$ 代幼体发育至神经胚期时进行\n\n![](images/e39225bd312c5209f87c9183b055f4c18d321c4ed1f652d0e8f144bcbc203d3d.jpg)\n图2DNA电泳及杂交结果\n\n观察和计数，结果如下表所示。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>F.中正常幼体数</td><td rowspan=1 colspan=1>F.中畸形（无口和妮，尾部弯曲）幼体数</td></tr><tr><td rowspan=1 colspan=1>第一组</td><td rowspan=1 colspan=1>101</td><td rowspan=1 colspan=1>29</td></tr><tr><td rowspan=1 colspan=1>第二组</td><td rowspan=1 colspan=1>106</td><td rowspan=1 colspan=1>33</td></tr><tr><td rowspan=1 colspan=1>第三组</td><td rowspan=1 colspan=1>98</td><td rowspan=1 colspan=1>31</td></tr></table>\n\n根据杂交实验结果可知，F1代鱼中筛选出的个体均为 （杂合子/纯合子），H 基因的遗传符合定律。随着幼体继续发育，进一步检测到的各组中正常个体数与畸形个体数的比例将会",
+   "choices": [],
+   "passage": "p2",
+   "answer": "杂合子；基因分离；升高",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）热带草原常年高温，分为明显的雨季和旱季。雨季雨量常达 1000mm 以上，但旱季极为干旱。这样的环境条件使热带草原无法 _为森林群落。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "演替",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）有人担心“草原牧鸡”所产生的鸡粪会改变土壤的 C、N、P 等元素含量和比例，进而对植物生长等造成影响。研究者选择了C、N、P 作为计量土壤肥力的元素，进行调查，结果如图1、图2 所示。\n\n![](images/bdd453c97223436e18b6711b8f35aebc603e1a9d389f37d4d2102fe43d885ce5.jpg)\n图1鸡粪添加对各元素含量的影响\n图2鸡粪添加对土壤碳氮磷比的影响\n\n![](images/ef410a69fd44ab6cfe9be20a53ca95cf4279e6dbd27506eb9658b8593372f585.jpg)\n图3草原鸡粪添加对土壤 $\\tt p H$ 的景响\n\n$\\textcircled{1}$ N 是体现土壤肥力的重要指标，缺 N 会使植物叶片变黄和严重影响产量。下列化合物含 N 元素的是a．叶绿素 b． ATP c．纤维素 d．淀粉酶$\\textcircled{2}$ 图 1、图 2 结果表明，鸡粪添加量对土壤 C 含量影响 _，碳磷比和鸡粪添加量之间无显著相关性，而碳氮比同鸡粪添加量呈极显著 _关系，氮磷比同鸡粪添加量之间具有极显著的 _关系。鸡粪添加可以通过 提高土壤肥力，对退化草地的恢复具有积极意义。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "abd；不显著；负相关；正相关；增加 N 含量",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）研究者测定了鸡粪添加对草原土壤 pH 的影响，结果如图 3 所示。这一影响说明生态系统的自我调节能力________。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "有一定限度",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）请写出鸡粪中的 C 元素再次被植物所利用的过程",
+   "choices": [],
+   "passage": "p3",
+   "answer": "鸡粪有机物中的 C，经微生物分解形成二氧化碳，再以二氧化碳的形式被植物所利用学#科#网...",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  }
+ ]
+}
