@@ -1175,3 +1175,35 @@
 {"id": "physics.hd-em-2022-fk.q10", "source": "hd-em-2022-fk", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:35:02Z"}
 {"id": "physics.hd-em-2022-fk.q20.1", "source": "hd-em-2022-fk", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:35:03Z"}
 {"id": "physics.hd-em-2022-fk.q9", "source": "hd-em-2022-fk", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:38:08Z"}
+{"id": "physics.hd-qm.2025.q9", "source": "hd-qm-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:31Z"}
+{"id": "physics.hd-qm.2025.q11.2", "source": "hd-qm-2025", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:31Z"}
+{"id": "physics.hd-qm.2025.q14.3", "source": "hd-qm-2025", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:30Z"}
+{"id": "physics.hd-qm.2025.q1", "source": "hd-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:31Z"}
+{"id": "physics.hd-qm.2025.q11.1", "source": "hd-qm-2025", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:36Z"}
+{"id": "physics.hd-qm.2025.q8", "source": "hd-qm-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:34Z"}
+{"id": "physics.hd-qm.2025.q11.3", "source": "hd-qm-2025", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:36Z"}
+{"id": "physics.hd-qm.2025.q12.2", "source": "hd-qm-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:35Z"}
+{"id": "physics.hd-qm.2025.q12.1", "source": "hd-qm-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:39Z"}
+{"id": "physics.hd-qm.2025.q14.2", "source": "hd-qm-2025", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:38Z"}
+{"id": "physics.hd-qm.2025.q17.2", "source": "hd-qm-2025", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:40Z"}
+{"id": "physics.hd-qm.2025.q13.2", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:39Z"}
+{"id": "physics.hd-qm.2025.q17.1", "source": "hd-qm-2025", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:42Z"}
+{"id": "physics.hd-qm.2025.q14.1", "source": "hd-qm-2025", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:42Z"}
+{"id": "physics.hd-qm.2025.q15.2", "source": "hd-qm-2025", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:47Z", "first_problems": ["记录标注了配图，但页面中该线圈题未见对应配图；第二页的示意图属于第16题离子推进器题。"], "fixed_tried": true, "review": "false miss: page offset (q15 + figure on p23); fixed by hand"}
+{"id": "physics.hd-qm.2025.q16.2", "source": "hd-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:44Z"}
+{"id": "physics.hd-qm.2025.q12.3", "source": "hd-qm-2025", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:50Z"}
+{"id": "physics.hd-qm.2025.q10", "source": "hd-qm-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:46Z"}
+{"id": "physics.hd-qm.2025.q5", "source": "hd-qm-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:47Z"}
+{"id": "physics.hd-qm.2025.q7", "source": "hd-qm-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:49Z"}
+{"id": "physics.hd-qm.2025.q16.3", "source": "hd-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:51Z"}
+{"id": "physics.hd-qm.2025.q15.1", "source": "hd-qm-2025", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:55Z", "first_problems": ["记录标注了配图，但页面中该线圈题未见配图；第二张图中的示意图属于第16题离子推进器题。"], "fixed_tried": true, "review": "false miss: page offset (q15 + figure on p23); fixed by hand"}
+{"id": "physics.hd-qm.2025.q13.3", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:53Z"}
+{"id": "physics.hd-qm.2025.q13.1", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:53Z"}
+{"id": "physics.hd-qm.2025.q2", "source": "hd-qm-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:55Z"}
+{"id": "physics.hd-qm.2025.q6", "source": "hd-qm-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:59Z"}
+{"id": "physics.hd-qm.2025.q18.1", "source": "hd-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:59Z"}
+{"id": "physics.hd-qm.2025.q18.2", "source": "hd-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:22:59Z"}
+{"id": "physics.hd-qm.2025.q16.1", "source": "hd-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:00Z"}
+{"id": "physics.hd-qm.2025.q4", "source": "hd-qm-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:02Z"}
+{"id": "physics.hd-qm.2025.q3", "source": "hd-qm-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:03Z"}
+{"id": "physics.hd-qm.2025.q15.3", "source": "hd-qm-2025", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:09Z", "first_problems": ["记录标注了配图，但页面中没有该线圈小题的对应图示；第二页的图属于第16题离子推进器。"], "fixed_tried": true, "review": "false miss: page offset (q15 + figure on p23); fixed by hand"}
