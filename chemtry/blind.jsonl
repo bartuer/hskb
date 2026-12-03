@@ -759,3 +759,25 @@
 {"id": "chemtry.xc-em.2016.q9.4", "source": "xc-em-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:19:01Z"}
 {"id": "chemtry.xc-em.2016.q11.2", "source": "xc-em-2016", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:18:47Z", "first_problems": ["原文为“保护了Fe²⁺，因为……”，记录将“2+”错置到题干末尾。", "缺少补全实验的表格内容：“操作”“现象”“取____，加____，观察。”以及“与实验Ⅰ中(NH₄)₂Fe(SO₄)₂溶液现象相同。”"], "fixed_tried": true}
 {"id": "chemtry.xc-em.2016.q9.2", "source": "xc-em-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T04:18:40Z"}
+{"id": "chemtry.hd-em.2016.q27.3", "source": "hd-em-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:53Z"}
+{"id": "chemtry.hd-em.2016.q27.2", "source": "hd-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:54Z"}
+{"id": "chemtry.hd-em.2016.q25.1", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:54Z"}
+{"id": "chemtry.hd-em.2016.q25.4", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:53Z"}
+{"id": "chemtry.hd-em.2016.q9", "source": "hd-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:54Z"}
+{"id": "chemtry.hd-em.2016.q25.2", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:53Z"}
+{"id": "chemtry.hd-em.2016.q26.2", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:54Z"}
+{"id": "chemtry.hd-em.2016.q7", "source": "hd-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:54Z"}
+{"id": "chemtry.hd-em.2016.q28.1", "source": "hd-em-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:57Z"}
+{"id": "chemtry.hd-em.2016.q25.6", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:56Z"}
+{"id": "chemtry.hd-em.2016.q12", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:58Z"}
+{"id": "chemtry.hd-em.2016.q6", "source": "hd-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:59Z"}
+{"id": "chemtry.hd-em.2016.q10", "source": "hd-em-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:59Z"}
+{"id": "chemtry.hd-em.2016.q25.5", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:59Z"}
+{"id": "chemtry.hd-em.2016.q11", "source": "hd-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:58Z"}
+{"id": "chemtry.hd-em.2016.q26.3", "source": "hd-em-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:58Z"}
+{"id": "chemtry.hd-em.2016.q8", "source": "hd-em-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:28:03Z"}
+{"id": "chemtry.hd-em.2016.q26.1", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:27:59Z"}
+{"id": "chemtry.hd-em.2016.q28.2", "source": "hd-em-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:28:03Z"}
+{"id": "chemtry.hd-em.2016.q25.3", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:28:02Z"}
+{"id": "chemtry.hd-em.2016.q27.1", "source": "hd-em-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:28:01Z"}
+{"id": "chemtry.hd-em.2016.q25.7", "source": "hd-em-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T04:28:02Z"}
