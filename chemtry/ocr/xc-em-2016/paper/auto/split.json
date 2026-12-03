@@ -1,0 +1,377 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "8",
+   "text": ""
+  },
+  {
+   "pid": "p2",
+   "title": "9",
+   "text": "氮氧化物（NOx）种类很多，造成大气污染的主要是 NO 和 NO2，研究它们的综合利用有重要意义。"
+  },
+  {
+   "pid": "p3",
+   "title": "10",
+   "text": "煤是我国重要的化石燃料，煤化工行业中产生的 H2S 也是一种重要的工业资源。"
+  },
+  {
+   "pid": "p4",
+   "title": "11",
+   "text": "某学习小组研究溶液中 Fe2+的稳定性，进行如下实验，观察，记录结果。实验Ⅰ"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列物质的用途不正确的是（ ）",
+   "choices": [
+    "A．A",
+    "B．B",
+    "C．C",
+    "D．D"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列说法中，不正确的是（ ）",
+   "choices": [
+    "A．维生素 C 有还原性",
+    "B．天然油脂有固定的熔沸点",
+    "C．麦芽糖水解产物为还原性糖",
+    "D．氨基酸既能与盐酸反应又能与 NaOH 溶液反应"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "短周期元素 W、X、Y、Z 原子序数依次增大。X 是原子半径最大的短周期元素，Y 原子最外层电子数和电子层数相等，W、Z 同主族且原子序数之和与 X、Y 原子序数之和相等。下列说法中，不正确的是（ ）",
+   "choices": [
+    "A．含 Y 元素的盐溶液可呈碱性",
+    "B．X 和 W 形成的化合物可含非极性共价键",
+    "C．Y 单质与 Z 的最高价氧化物对应水化物反应一定产生 H2",
+    "D．W 的气态氢化物热稳定性强于 Z 的气态氢化物热稳定性"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知某种微生物燃料电池工作原理如图所示。下列有关该电池的说法中，正确的是（ ）",
+   "choices": [
+    "A．外电路电子 从 B 极移向 A 极",
+    "B．溶液中 H+由 B 极区移向 A 极区",
+    "C．电池工作一段时间后 B 极区溶液的 pH 减小",
+    "D．A 极电极反应式为：CH3COOH-8e－+2H2 O=2CO2+8H+"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "向盛有 H2O2 的试管中滴入一定量浓盐酸，有刺激性气味的气体生成。经实验证明该气体只含有 O2、Cl2、HCl 和水蒸气。将气体通入 X 溶液（如下图），依据观察到的现象，能判断气体中含有 Cl2 的是（ ）",
+   "choices": [
+    "A．A",
+    "B．B",
+    "C．C",
+    "D．D"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "向含 1molNa2CO3 的溶液中，通入 0.5molCl2，得到含有 NaClO 的溶液，有关该溶液的说法中，正确的是（ ）",
+   "choices": [
+    "A．主要成分为 NaCl、NaClO 和 NaHCO3",
+    "B．c(Cl－)=c(ClO－)",
+    "C．2c(Na+)=c(CO32－)+c(HCO3－)+c(H2CO3)",
+    "D．c(Na+)=c(Cl－)+c(ClO－)+2c(CO32－)+c(HCO3－)"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "CH3OH 是重要的化工原料，工业上用 CO 与 H2 在催化剂作用下合成 CH3OH，其反应为：CO(g)+2H2(g) CH3OH(g）。按 n(CO)∶n(H2)=1∶2 向密闭容器中充入反应物，测得平衡时混合物中 CH3OH 的体积分数在不同压强下随温度的变化如图所示。下列说法中，正确的是（ ）",
+   "choices": [
+    "A．P1＜P2",
+    "B．该反应的△H＞0",
+    "C．平衡常数：K(A)＝K(B)",
+    "D．在 C 点时，CO 转化率为 75%"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）A 的名称是_______。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "乙烯",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）试剂 a 是_______。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "NaOH 水溶液",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）F 与 A 以物质的量之比 1∶1 发生反应生成六元环状化合物 H，H 的结构简式是_______。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）I 的结构简式是_______。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "HOOC(CH2)4COOH",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）G 中所含官能团是_______；E 与 J 反应生成 M 的化学方程式是_______。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "羟基",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.6",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（6）M 与 C 反应生成 V 的化学方程式是_______。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8.7",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（7）E 的同分异构体 N 也可以和 J 反应生成 M，N 可能的结构简式是_____（写一种）。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "CH3OOCCOOCH(CH3)2 或 CH 3OOCCOOCH2CH2CH3",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）NO 可通过氧化-还原法转化为 N2，转化关系如下：反应Ⅰ的化学方程式是_______；反应Ⅱ的还原剂是_______。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "2NO+O2=2NO2；CO(NH2)2",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）NO 还可与 C 在一定条件下反应得到无污染的气体。NO 与 C 在一定条件下反应的化学方程式是_______。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "2NO+C====N2+CO2",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）NO 也可直接用活性铁粉转化为 N2。已知：则 =_______（用“ ”、“ ”表示）",
+   "choices": [],
+   "passage": "p2",
+   "answer": "△H2－3△H1",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）NO2 可电解制备绿色硝化试剂 N2O5。下图是其原理示意图。① 阳极电解液中的 N2O4 由 NO2 降温转化得到，降温的原因是_______。② 阳极区生成 N2O5 的电极反应式是_______。③ 阴极区得到一种可循环利用的物质，其化学式是_______。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "① 2NO 2(g) N2O4(g)△H＜0 在其他条件不变时，降温平衡右移，有利于 NO2 转化为 N2O4②N2O4﹣2e－＋2HNO3＝2N2O5＋2H+（写成 N2O4﹣2e－＋2NO3－＝2N2O5 给 1 分）③ N2O4（也可写成 NO2）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）煤液化是_______（填“物理”或“化学”）变化过程。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "化学",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）煤液化过程中产生的 H2S 可生产硫酸，部分过程如图所示：①SO2 反应器中的化学方程式是_______。② 生产 过程中的尾气需要测定 SO2 的含量符合标准才能排放。已知有 VL（已换算成标准状况）尾气，通入足量 H2O2 吸收再加足量 BaCl2 溶液充分反应后（不考虑尾气中其他成分的反应），过滤、洗涤、干燥、称量得到 bg 沉淀。H2O2 吸收 SO2 的化学方程式是_______；尾气中 SO2 的含量（体积分数）的计算式是_______。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "① 2SO2+O22SO3②SO2+H2O2＝H2SO4",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）H2S 还可用于回收单质硫。含有 H2S 和空气的尾气按一定流速通入酸性 FeCl3 溶液，可 3+ 实现空气脱硫，得到单质硫。FeCl3 溶液吸收 H2S 过程中，溶液中的 n(Fe )、被吸收的 n(H2S) 随时间 t 的变化如图。① 由图中信息可知，0~t1 时，一定发生的反应是_______（用离子方程式表示）。②t1 以后，溶液中 n(Fe3+)保持基本不变，原因是_______。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "① H2S+2Fe =2Fe +S↓+2H ②t1 时刻后，溶液中的 Fe 被 O2 氧化为 Fe ，Fe 再与 H2S 发生氧 3+ 2+ + 2+ 3+ 3+ 3+ 化还原反应，所以 n(Fe )基本不变（或 2H2S+O2=2S+2H2O）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）上述(NH4)2Fe(SO4)2 溶液 pH 小于 FeSO4 的原因是_______（用化学用语表示）。溶液的稳定性：FeSO4_______(NH4)2Fe(SO4)2（填“＞”或“＜”）。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "NH4+＋H2O NH3·H2O＋H+；＜",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）甲同学提出实验Ⅰ中两溶液的稳定性差异可能是(NH4)2Fe(SO4)2 溶液中的 NH4+保护了 Fe ，因为 NH4+具有还原性。进行实验Ⅱ，否定了该观点，补全该实验。2+",
+   "choices": [],
+   "passage": "p4",
+   "answer": "取 2mLpH＝4.0 的 0.80mol·L－1FeSO4 溶液加 2 滴 0.01mol·L－1 KSCN 溶液（1 分）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）乙同学提出实验Ⅰ中两溶液的稳定性差异是溶液酸性不同导致，进行实验Ⅲ：分别配 －1 制 0.80mol·L pH 为 1、2、3、4 的 FeSO4 溶液，观察，发现 pH＝1 的 FeSO4 溶液长时间无明显变化，pH 越大，FeSO4 溶液变黄的时间越短。资料显示：亚铁盐溶液中存在反应 4Fe ＋O2＋10H2O 2+ 4Fe(OH)3＋8H + 由实验 III，乙同学可得出的结论是_______，原因是_______。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "溶液 pH 越小，Fe2+ 越稳定溶液中存在平衡 4Fe2+＋O2＋10H2O 4Fe(OH)3＋8H+，c（H+）大，对平衡的抑制作用强，Fe2+更稳定",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）进一步研究在水溶液中 Fe 的氧化机理。测定同浓度 FeSO4 溶液在不同 pH 条件下，2+ Fe 的氧化速率与时间的关系如图（实验过程中溶液温度几乎无变化）。反应初期，氧化速 2+ 率都逐渐增大的原因可能是_____。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "生成的 Fe(OH)3 对反应有催化作用",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）综合以上实验，增强 Fe 稳定性的措施有_______。2+",
+   "choices": [],
+   "passage": "p4",
+   "answer": "加一定量的酸；密封保存",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}
