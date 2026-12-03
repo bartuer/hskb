@@ -1081,3 +1081,25 @@
 {"id": "chemtry.xc-ym.2018.q11.6", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:39Z"}
 {"id": "chemtry.xc-ym.2018.q11.4", "source": "xc-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:39Z"}
 {"id": "chemtry.xc-ym.2018.q10.2", "source": "xc-ym-2018", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:54:42Z"}
+{"id": "chemtry.hd-ym.2018.q4", "source": "hd-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:09Z"}
+{"id": "chemtry.hd-ym.2018.q10.2", "source": "hd-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:08Z"}
+{"id": "chemtry.hd-ym.2018.q10.7", "source": "hd-ym-2018", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:10Z"}
+{"id": "chemtry.hd-ym.2018.q7", "source": "hd-ym-2018", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:09Z"}
+{"id": "chemtry.hd-ym.2018.q10.4", "source": "hd-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:08Z"}
+{"id": "chemtry.hd-ym.2018.q1", "source": "hd-ym-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:08Z"}
+{"id": "chemtry.hd-ym.2018.q11.2", "source": "hd-ym-2018", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:15Z"}
+{"id": "chemtry.hd-ym.2018.q3", "source": "hd-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:09Z"}
+{"id": "chemtry.hd-ym.2018.q6", "source": "hd-ym-2018", "page": 8, "exact": true, "first_exact": false, "problems": ["D项原图为“c(A⁺)+c(HA)=c(Na⁺)=0.05mol/L”，记录将其中的“A⁺”写成了“A⁻”。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:17Z", "note": "checker miss: text layer of paper.pdf p8 and the exam pdf both read 'c(A-)+c(HA)=c(Na+)'; record is right"}
+{"id": "chemtry.hd-ym.2018.q8.2", "source": "hd-ym-2018", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:13Z"}
+{"id": "chemtry.hd-ym.2018.q10.5", "source": "hd-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:12Z"}
+{"id": "chemtry.hd-ym.2018.q10.1", "source": "hd-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:12Z"}
+{"id": "chemtry.hd-ym.2018.q11.3", "source": "hd-ym-2018", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:13Z"}
+{"id": "chemtry.hd-ym.2018.q2", "source": "hd-ym-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:12Z"}
+{"id": "chemtry.hd-ym.2018.q8.1", "source": "hd-ym-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:14Z"}
+{"id": "chemtry.hd-ym.2018.q9.3", "source": "hd-ym-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:18Z"}
+{"id": "chemtry.hd-ym.2018.q11.1", "source": "hd-ym-2018", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:17Z"}
+{"id": "chemtry.hd-ym.2018.q10.3", "source": "hd-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:16Z"}
+{"id": "chemtry.hd-ym.2018.q10.6", "source": "hd-ym-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:17Z"}
+{"id": "chemtry.hd-ym.2018.q9.2", "source": "hd-ym-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:18Z"}
+{"id": "chemtry.hd-ym.2018.q9.1", "source": "hd-ym-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:18Z"}
+{"id": "chemtry.hd-ym.2018.q5", "source": "hd-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:05:19Z"}
