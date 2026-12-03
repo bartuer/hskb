@@ -3,21 +3,22 @@
  "retagger": "claude-sonnet-5-5",
  "n": 30,
  "agree": 28,
- "mean_jaccard": 0.546,
+ "mean_jaccard": 0.632,
  "first_equal": 22,
  "rows": [
   {
-   "id": "chemtry.tb-lk-xb1.1.4.5",
+   "id": "chemtry.tb-lk-bx2.3.3.5",
    "tagger": [
-    "chemtry.K.2.1.5"
+    "chemtry.K.4.1.1",
+    "chemtry.K.4.2.7"
    ],
    "retagger": [
-    "chemtry.K.2.1.5",
-    "chemtry.K.2.1.3",
-    "chemtry.K.2.1.4"
+    "chemtry.K.4.2.7",
+    "chemtry.K.4.1.1",
+    "chemtry.K.4.2.6"
    ],
-   "jaccard": 0.333,
-   "first_equal": true,
+   "jaccard": 0.667,
+   "first_equal": false,
    "agree": true
   },
   {
@@ -28,43 +29,43 @@
     "chemtry.K.1.3.3"
    ],
    "retagger": [
-    "chemtry.K.1.3.1",
     "chemtry.K.1.3.4",
-    "chemtry.K.1.3.3"
+    "chemtry.K.1.3.3",
+    "chemtry.K.1.3.1"
+   ],
+   "jaccard": 1.0,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chemtry.tb-lk-xb3.3.2.8",
+   "tagger": [
+    "chemtry.K.4.1.3",
+    "chemtry.K.4.2.1",
+    "chemtry.K.4.2.8"
+   ],
+   "retagger": [
+    "chemtry.K.4.2.1",
+    "chemtry.K.4.1.3",
+    "chemtry.K.4.2.8"
    ],
    "jaccard": 1.0,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "chemtry.tb-pep-bx1.1.3.1",
+   "id": "chemtry.xc-qm.2021.q17.2",
    "tagger": [
-    "chemtry.K.1.2.13"
+    "chemtry.K.2.3.5"
    ],
    "retagger": [
-    "chemtry.K.1.2.3",
-    "chemtry.K.1.1.3",
-    "chemtry.K.1.2.13"
+    "chemtry.K.1.2.13",
+    "chemtry.K.1.2.8",
+    "chemtry.K.2.3.5"
    ],
    "jaccard": 0.333,
    "first_equal": false,
    "agree": false
-  },
-  {
-   "id": "chemtry.xc-ym.2024.q12",
-   "tagger": [
-    "chemtry.K.2.1.4",
-    "chemtry.K.1.2.3",
-    "chemtry.K.4.3.1"
-   ],
-   "retagger": [
-    "chemtry.K.2.1.4",
-    "chemtry.K.4.2.5",
-    "chemtry.K.1.2.3"
-   ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
   },
   {
    "id": "chemtry.bjgk.2022.q18.1",
@@ -95,18 +96,17 @@
    "agree": true
   },
   {
-   "id": "chemtry.tb-pep-xb3.3.4.9",
+   "id": "chemtry.tb-pep-xb3.3.0.6",
    "tagger": [
-    "chemtry.K.4.1.3",
-    "chemtry.K.4.2.6",
-    "chemtry.K.1.2.4"
-   ],
-   "retagger": [
-    "chemtry.K.4.1.3",
-    "chemtry.K.4.2.6",
+    "chemtry.K.4.2.7",
     "chemtry.K.4.1.1"
    ],
-   "jaccard": 0.5,
+   "retagger": [
+    "chemtry.K.4.2.7",
+    "chemtry.K.4.1.1",
+    "chemtry.K.4.2.3"
+   ],
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
@@ -120,38 +120,39 @@
    "retagger": [
     "chemtry.K.1.2.4",
     "chemtry.K.1.3.1",
-    "chemtry.K.2.2.2"
+    "chemtry.K.1.3.7"
    ],
-   "jaccard": 0.5,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chemtry.tb-lk-xb3.1.1.2",
+   "id": "chemtry.tb-lk-xb2.3.0.7",
    "tagger": [
-    "chemtry.K.4.1.1",
-    "chemtry.K.4.1.2"
+    "chemtry.K.3.3.4",
+    "chemtry.K.3.1.1",
+    "chemtry.K.3.3.1"
    ],
    "retagger": [
-    "chemtry.K.4.1.1",
-    "chemtry.K.4.1.2",
-    "chemtry.K.4.2.1"
+    "chemtry.K.3.3.4",
+    "chemtry.K.3.1.1",
+    "chemtry.K.3.3.1"
    ],
-   "jaccard": 0.667,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chemtry.xc-em.2022.q19.1",
+   "id": "chemtry.xc-em.2020.q9",
    "tagger": [
-    "chemtry.K.1.2.3",
-    "chemtry.K.2.1.3",
-    "chemtry.K.2.3.5"
+    "chemtry.K.1.1.4",
+    "chemtry.K.1.1.3",
+    "chemtry.K.1.2.1"
    ],
    "retagger": [
-    "chemtry.K.1.2.3",
-    "chemtry.K.2.1.3",
-    "chemtry.K.2.3.5"
+    "chemtry.K.1.1.4",
+    "chemtry.K.1.1.3",
+    "chemtry.K.1.2.1"
    ],
    "jaccard": 1.0,
    "first_equal": true,
@@ -165,40 +166,42 @@
     "chemtry.K.2.3.4"
    ],
    "retagger": [
-    "chemtry.K.1.2.13",
     "chemtry.K.1.2.3",
-    "chemtry.K.2.2.3"
+    "chemtry.K.2.2.3",
+    "chemtry.K.1.2.13"
    ],
    "jaccard": 0.5,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "chemtry.tb-pep-xb2.3.4.1",
+   "id": "chemtry.tb-pep-xb2.2.3.5",
    "tagger": [
-    "chemtry.K.3.2.4"
+    "chemtry.K.3.2.3",
+    "chemtry.K.1.2.7"
    ],
    "retagger": [
-    "chemtry.K.3.2.4"
+    "chemtry.K.3.2.3",
+    "chemtry.K.1.2.7"
    ],
    "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chemtry.hd-qm.2024.q19.2",
+   "id": "chemtry.hd-qm.2019.q20.1",
    "tagger": [
-    "chemtry.K.1.2.11",
-    "chemtry.K.1.1.4",
-    "chemtry.K.1.2.3"
+    "chemtry.K.1.2.10",
+    "chemtry.K.2.3.2",
+    "chemtry.K.1.2.2"
    ],
    "retagger": [
-    "chemtry.K.1.1.4",
-    "chemtry.K.1.2.11",
-    "chemtry.K.1.2.13"
+    "chemtry.K.1.2.10",
+    "chemtry.K.2.3.2",
+    "chemtry.K.2.3.1"
    ],
    "jaccard": 0.5,
-   "first_equal": false,
+   "first_equal": true,
    "agree": true
   },
   {
@@ -211,9 +214,9 @@
    "retagger": [
     "chemtry.K.2.2.2",
     "chemtry.K.2.3.3",
-    "chemtry.K.2.3.5"
+    "chemtry.K.2.2.6"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.2,
    "first_equal": true,
    "agree": true
   },
@@ -227,35 +230,37 @@
    "retagger": [
     "chemtry.K.1.3.3",
     "chemtry.K.1.3.2",
-    "chemtry.K.1.3.1"
+    "chemtry.K.1.3.4"
    ],
    "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chemtry.tb-pep-bx2.6.2.2",
+   "id": "chemtry.tb-pep-bx2.5.1.5",
    "tagger": [
-    "chemtry.K.2.2.1"
+    "chemtry.K.1.1.4",
+    "chemtry.K.1.2.10"
    ],
    "retagger": [
-    "chemtry.K.2.2.1",
-    "chemtry.K.1.3.7"
+    "chemtry.K.1.1.4",
+    "chemtry.K.1.2.10",
+    "chemtry.K.1.2.2"
    ],
-   "jaccard": 0.5,
+   "jaccard": 0.667,
    "first_equal": true,
    "agree": true
   },
   {
-   "id": "chemtry.tb-pep-bx1.4.2.6",
+   "id": "chemtry.tb-pep-bx1.3.0.9",
    "tagger": [
-    "chemtry.K.1.3.2",
-    "chemtry.K.1.3.3"
+    "chemtry.K.1.2.8",
+    "chemtry.K.1.1.4",
+    "chemtry.K.1.2.3"
    ],
    "retagger": [
-    "chemtry.K.1.3.2",
-    "chemtry.K.1.3.1",
-    "chemtry.K.1.3.3"
+    "chemtry.K.1.2.8",
+    "chemtry.K.1.1.4"
    ],
    "jaccard": 0.667,
    "first_equal": true,
@@ -277,16 +282,18 @@
    "agree": true
   },
   {
-   "id": "chemtry.hd-ym.2021.q18.2",
+   "id": "chemtry.hd-ym.2020.q18.7",
    "tagger": [
-    "chemtry.K.2.2.3"
+    "chemtry.K.4.2.8",
+    "chemtry.K.4.2.3",
+    "chemtry.K.4.2.4"
    ],
    "retagger": [
-    "chemtry.K.2.2.3",
-    "chemtry.K.4.2.7",
-    "chemtry.K.4.2.8"
+    "chemtry.K.4.2.8",
+    "chemtry.K.4.2.3",
+    "chemtry.K.4.2.4"
    ],
-   "jaccard": 0.333,
+   "jaccard": 1.0,
    "first_equal": true,
    "agree": true
   },
@@ -300,40 +307,39 @@
    "retagger": [
     "chemtry.K.1.4.5",
     "chemtry.K.1.1.4",
-    "chemtry.K.2.3.3"
+    "chemtry.K.1.2.11"
    ],
    "jaccard": 0.5,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "chemtry.xc-em.2016.q2",
+   "id": "chemtry.tb-pep-xb3.4.1.5",
    "tagger": [
-    "chemtry.K.1.4.4",
-    "chemtry.K.4.3.2",
-    "chemtry.K.4.3.1"
+    "chemtry.K.4.3.1",
+    "chemtry.K.4.2.7"
    ],
    "retagger": [
-    "chemtry.K.1.4.4",
-    "chemtry.K.4.3.2",
-    "chemtry.K.4.3.1"
+    "chemtry.K.4.3.3",
+    "chemtry.K.4.2.7",
+    "chemtry.K.4.1.1"
    ],
-   "jaccard": 1.0,
-   "first_equal": true,
-   "agree": true
+   "jaccard": 0.25,
+   "first_equal": false,
+   "agree": false
   },
   {
-   "id": "chemtry.tb-pep-bx2.5.1.5",
+   "id": "chemtry.tb-pep-bx1.4.0.3",
    "tagger": [
-    "chemtry.K.1.1.4",
-    "chemtry.K.1.2.10"
+    "chemtry.K.1.3.3",
+    "chemtry.K.1.2.7"
    ],
    "retagger": [
-    "chemtry.K.1.1.4",
-    "chemtry.K.1.2.10",
-    "chemtry.K.1.2.2"
+    "chemtry.K.1.3.3",
+    "chemtry.K.1.3.2",
+    "chemtry.K.1.3.8"
    ],
-   "jaccard": 0.667,
+   "jaccard": 0.25,
    "first_equal": true,
    "agree": true
   },
@@ -353,17 +359,18 @@
    "agree": true
   },
   {
-   "id": "chemtry.xc-em.2020.q19.6",
+   "id": "chemtry.xc-em.2016.q11.2",
    "tagger": [
-    "chemtry.K.2.1.4",
-    "chemtry.K.2.3.5"
+    "chemtry.K.1.2.8",
+    "chemtry.K.1.1.2",
+    "chemtry.K.1.2.3"
    ],
    "retagger": [
-    "chemtry.K.2.1.4",
-    "chemtry.K.2.3.2",
-    "chemtry.K.1.5.3"
+    "chemtry.K.1.2.8",
+    "chemtry.K.1.1.2",
+    "chemtry.K.1.1.4"
    ],
-   "jaccard": 0.25,
+   "jaccard": 0.5,
    "first_equal": true,
    "agree": true
   },
@@ -375,59 +382,57 @@
     "chemtry.K.3.2.3"
    ],
    "retagger": [
+    "chemtry.K.3.2.4",
     "chemtry.K.1.2.3",
-    "chemtry.K.3.2.3",
-    "chemtry.K.3.2.4"
+    "chemtry.K.3.2.3"
    ],
    "jaccard": 0.5,
-   "first_equal": true,
+   "first_equal": false,
    "agree": true
   },
   {
-   "id": "chemtry.hd-ym.2019.q28.7",
+   "id": "chemtry.hd-qm.2024.q18.3",
    "tagger": [
-    "chemtry.K.1.2.3",
-    "chemtry.K.1.1.2",
-    "chemtry.K.2.1.3"
+    "chemtry.K.2.2.1"
    ],
    "retagger": [
-    "chemtry.K.1.2.3",
-    "chemtry.K.1.2.8",
-    "chemtry.K.1.2.10"
-   ],
-   "jaccard": 0.2,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chemtry.xc-qm.2024.q1",
-   "tagger": [
-    "chemtry.K.3.3.2",
-    "chemtry.K.3.2.2",
-    "chemtry.K.1.3.2"
-   ],
-   "retagger": [
-    "chemtry.K.3.3.2",
-    "chemtry.K.3.2.2",
-    "chemtry.K.3.2.1"
-   ],
-   "jaccard": 0.5,
-   "first_equal": true,
-   "agree": true
-  },
-  {
-   "id": "chemtry.xc-qm.2021.q17.2",
-   "tagger": [
-    "chemtry.K.2.3.5"
-   ],
-   "retagger": [
-    "chemtry.K.1.2.13",
-    "chemtry.K.2.3.5",
-    "chemtry.K.1.2.8"
+    "chemtry.K.2.2.1",
+    "chemtry.K.2.2.3",
+    "chemtry.K.2.2.2"
    ],
    "jaccard": 0.333,
-   "first_equal": false,
-   "agree": false
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chemtry.xc-em.2025.q16.1",
+   "tagger": [
+    "chemtry.K.2.2.2",
+    "chemtry.K.1.2.10"
+   ],
+   "retagger": [
+    "chemtry.K.2.2.2",
+    "chemtry.K.1.2.10",
+    "chemtry.K.2.2.5"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
+  },
+  {
+   "id": "chemtry.xc-em.2025.q4",
+   "tagger": [
+    "chemtry.K.4.1.3",
+    "chemtry.K.3.1.1"
+   ],
+   "retagger": [
+    "chemtry.K.4.1.3",
+    "chemtry.K.1.1.4",
+    "chemtry.K.3.1.1"
+   ],
+   "jaccard": 0.667,
+   "first_equal": true,
+   "agree": true
   },
   {
    "id": "chemtry.bjgk.2024.q9",
@@ -439,26 +444,26 @@
    "retagger": [
     "chemtry.K.1.3.1",
     "chemtry.K.3.2.3",
-    "chemtry.K.2.2.2"
+    "chemtry.K.4.1.3"
    ],
    "jaccard": 0.5,
    "first_equal": false,
    "agree": true
   },
   {
-   "id": "chemtry.xc-em.2022.q11",
+   "id": "chemtry.xc-em.2019.q8.9",
    "tagger": [
-    "chemtry.K.2.3.1",
-    "chemtry.K.2.3.5",
-    "chemtry.K.2.3.4"
+    "chemtry.K.4.2.8",
+    "chemtry.K.4.2.7",
+    "chemtry.K.4.2.6"
    ],
    "retagger": [
-    "chemtry.K.2.3.6",
-    "chemtry.K.2.3.1",
-    "chemtry.K.2.3.5"
+    "chemtry.K.4.2.8",
+    "chemtry.K.4.2.7",
+    "chemtry.K.4.2.6"
    ],
-   "jaccard": 0.5,
-   "first_equal": false,
+   "jaccard": 1.0,
+   "first_equal": true,
    "agree": true
   }
  ]
