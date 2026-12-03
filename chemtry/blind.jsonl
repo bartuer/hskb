@@ -1118,3 +1118,34 @@
 {"id": "chemtry.hd-qm.2025.q19.1", "source": "hd-qm-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:27Z"}
 {"id": "chemtry.hd-qm.2025.q16.2", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:26Z"}
 {"id": "chemtry.hd-qm.2025.q19.5", "source": "hd-qm-2025", "page": 33, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但原页该题仅有文字和填空线，无对应插图。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:10:28Z", "first_problems": ["记录标注了配图，但原页该小题没有配图。"], "fixed_tried": true}
+{"id": "chemtry.xc-qm.2025.q13.3", "source": "xc-qm-2025", "page": 20, "exact": true, "first_exact": false, "problems": ["步骤Ⅲ中，原图为“c₃ mol H₂SO₄溶液”，记录为“c₃ mol·L⁻¹ H₂SO₄溶液”，多出“·L⁻¹”。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:29Z", "note": "checker miss: docx MathType image152 reads 'c_3 mol·L^-1' (vision gpt-6.1-sol); record is right"}
+{"id": "chemtry.xc-qm.2025.q16.2", "source": "xc-qm-2025", "page": 33, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:24Z"}
+{"id": "chemtry.xc-qm.2025.q14.6", "source": "xc-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:24Z"}
+{"id": "chemtry.xc-qm.2025.q16.1", "source": "xc-qm-2025", "page": 33, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:27Z"}
+{"id": "chemtry.xc-qm.2025.q8", "source": "xc-qm-2025", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:24Z"}
+{"id": "chemtry.xc-qm.2025.q14.4", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:24Z"}
+{"id": "chemtry.xc-qm.2025.q12.3", "source": "xc-qm-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:24Z"}
+{"id": "chemtry.xc-qm.2025.q13.2", "source": "xc-qm-2025", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:27Z"}
+{"id": "chemtry.xc-qm.2025.q16.3", "source": "xc-qm-2025", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:29Z"}
+{"id": "chemtry.xc-qm.2025.q14.1", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:29Z"}
+{"id": "chemtry.xc-qm.2025.q2", "source": "xc-qm-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:27Z"}
+{"id": "chemtry.xc-qm.2025.q12.2", "source": "xc-qm-2025", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:27Z"}
+{"id": "chemtry.xc-qm.2025.q11", "source": "xc-qm-2025", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:28Z"}
+{"id": "chemtry.xc-qm.2025.q7", "source": "xc-qm-2025", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:31Z"}
+{"id": "chemtry.xc-qm.2025.q15.2", "source": "xc-qm-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:32Z"}
+{"id": "chemtry.xc-qm.2025.q3", "source": "xc-qm-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:30Z"}
+{"id": "chemtry.xc-qm.2025.q5", "source": "xc-qm-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:31Z"}
+{"id": "chemtry.xc-qm.2025.q15.4", "source": "xc-qm-2025", "page": 30, "exact": true, "first_exact": false, "problems": ["记录包含figure，但原页该小题没有图示。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:36Z", "note": "checker miss: the figure is the shared flow chart of passage p4 (page 28), attached to every q15 sub-question"}
+{"id": "chemtry.xc-qm.2025.q4", "source": "xc-qm-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:33Z"}
+{"id": "chemtry.xc-qm.2025.q14.5", "source": "xc-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:35Z"}
+{"id": "chemtry.xc-qm.2025.q16.4", "source": "xc-qm-2025", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:33Z"}
+{"id": "chemtry.xc-qm.2025.q13.1", "source": "xc-qm-2025", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:35Z"}
+{"id": "chemtry.xc-qm.2025.q14.3", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:35Z"}
+{"id": "chemtry.xc-qm.2025.q14.2", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:35Z"}
+{"id": "chemtry.xc-qm.2025.q12.1", "source": "xc-qm-2025", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:37Z"}
+{"id": "chemtry.xc-qm.2025.q9", "source": "xc-qm-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:37Z"}
+{"id": "chemtry.xc-qm.2025.q15.1", "source": "xc-qm-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:39Z"}
+{"id": "chemtry.xc-qm.2025.q6", "source": "xc-qm-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:37Z"}
+{"id": "chemtry.xc-qm.2025.q1", "source": "xc-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:41Z"}
+{"id": "chemtry.xc-qm.2025.q15.3", "source": "xc-qm-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:40Z"}
+{"id": "chemtry.xc-qm.2025.q10", "source": "xc-qm-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:26:14Z"}
