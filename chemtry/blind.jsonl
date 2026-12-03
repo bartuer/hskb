@@ -835,3 +835,34 @@
 {"id": "chemtry.xc-em.2017.q9.1", "source": "xc-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:16:24Z"}
 {"id": "chemtry.xc-em.2017.q9.2", "source": "xc-em-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:16:24Z"}
 {"id": "chemtry.xc-em.2017.q10.1", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:16:28Z"}
+{"id": "chemtry.xc-em.2019.q11.4", "source": "xc-em-2019", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:04Z"}
+{"id": "chemtry.xc-em.2019.q6", "source": "xc-em-2019", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:04Z", "first_problems": ["本题的A—D选项未出现在所给页面中，无法核对记录中的选项；第一页上方的A—D选项属于上一题。"], "fixed_tried": true}
+{"id": "chemtry.xc-em.2019.q2", "source": "xc-em-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:04Z"}
+{"id": "chemtry.xc-em.2019.q8.8", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:03Z"}
+{"id": "chemtry.xc-em.2019.q4", "source": "xc-em-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:03Z"}
+{"id": "chemtry.xc-em.2019.q5", "source": "xc-em-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:04Z"}
+{"id": "chemtry.xc-em.2019.q10.2", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:03Z"}
+{"id": "chemtry.xc-em.2019.q8.1", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:03Z"}
+{"id": "chemtry.xc-em.2019.q9.2", "source": "xc-em-2019", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:06Z"}
+{"id": "chemtry.xc-em.2019.q11.2", "source": "xc-em-2019", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:05Z"}
+{"id": "chemtry.xc-em.2019.q10.5", "source": "xc-em-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:07Z"}
+{"id": "chemtry.xc-em.2019.q7", "source": "xc-em-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:07Z"}
+{"id": "chemtry.xc-em.2019.q10.4", "source": "xc-em-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:07Z"}
+{"id": "chemtry.xc-em.2019.q11.1", "source": "xc-em-2019", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:07Z"}
+{"id": "chemtry.xc-em.2019.q10.3", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:07Z"}
+{"id": "chemtry.xc-em.2019.q8.5", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:07Z"}
+{"id": "chemtry.xc-em.2019.q8.7", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:08Z"}
+{"id": "chemtry.xc-em.2019.q11.3", "source": "xc-em-2019", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:09Z"}
+{"id": "chemtry.xc-em.2019.q9.3", "source": "xc-em-2019", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:10Z"}
+{"id": "chemtry.xc-em.2019.q3", "source": "xc-em-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:09Z"}
+{"id": "chemtry.xc-em.2019.q9.4", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:11Z", "first_problems": ["记录附有电解 CO₂ 制 CH₄ 的“图2”，但所给页面未显示该反应原理示意图；第二页的“图2”属于第10题。"], "fixed_tried": true}
+{"id": "chemtry.xc-em.2019.q8.6", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:10Z"}
+{"id": "chemtry.xc-em.2019.q9.1", "source": "xc-em-2019", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:09Z"}
+{"id": "chemtry.xc-em.2019.q1", "source": "xc-em-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:10Z"}
+{"id": "chemtry.xc-em.2019.q8.3", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:11Z"}
+{"id": "chemtry.xc-em.2019.q10.1", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:12Z"}
+{"id": "chemtry.xc-em.2019.q8.2", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:12Z"}
+{"id": "chemtry.xc-em.2019.q8.4", "source": "xc-em-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:12Z"}
+{"id": "chemtry.xc-em.2019.q8.9", "source": "xc-em-2019", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:15Z"}
+{"id": "chemtry.xc-em.2019.q9.6", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:13Z"}
+{"id": "chemtry.xc-em.2019.q9.5", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T09:30:13Z"}
