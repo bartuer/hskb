@@ -1149,3 +1149,18 @@
 {"id": "chemtry.xc-qm.2025.q1", "source": "xc-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:41Z"}
 {"id": "chemtry.xc-qm.2025.q15.3", "source": "xc-qm-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:24:40Z"}
 {"id": "chemtry.xc-qm.2025.q10", "source": "xc-qm-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:26:14Z"}
+{"id": "chemtry.hd-qm.2022.q5", "source": "hd-qm-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:26Z"}
+{"id": "chemtry.hd-qm.2022.q18.3", "source": "hd-qm-2022", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:25Z"}
+{"id": "chemtry.hd-qm.2022.q10", "source": "hd-qm-2022", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:25Z", "first_problems": ["D项浓度数值有误：原图为“0.01 mol·L⁻¹”，记录为“0.1 mol·L⁻¹”。"], "fixed_tried": true}
+{"id": "chemtry.hd-qm.2022.q18.1", "source": "hd-qm-2022", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:23Z"}
+{"id": "chemtry.hd-qm.2022.q17.6", "source": "hd-qm-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:25Z"}
+{"id": "chemtry.hd-qm.2022.q4", "source": "hd-qm-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:23Z"}
+{"id": "chemtry.hd-qm.2022.q14", "source": "hd-qm-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:27Z"}
+{"id": "chemtry.hd-qm.2022.q17.2", "source": "hd-qm-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:08Z"}
+{"id": "chemtry.hd-qm.2022.q2", "source": "hd-qm-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:13Z"}
+{"id": "chemtry.hd-qm.2022.q6", "source": "hd-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:17Z"}
+{"id": "chemtry.hd-qm.2022.q19.2", "source": "hd-qm-2022", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:22Z"}
+{"id": "chemtry.hd-qm.2022.q9", "source": "hd-qm-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:29Z"}
+{"id": "chemtry.hd-qm.2022.q19.5", "source": "hd-qm-2022", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:26Z"}
+{"id": "chemtry.hd-qm.2022.q7", "source": "hd-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:28Z"}
+{"id": "chemtry.hd-qm.2022.q1", "source": "hd-qm-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:29Z"}
