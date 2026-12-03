@@ -1,0 +1,63 @@
+{"id": "chemtry.M.1", "name": "提取题给信息", "name_en": "extract the given information (text, figure, table)", "src": "seed"}
+{"id": "chemtry.M.2", "name": "物质类别与性质推断", "name_en": "infer a substance's class / properties", "src": "seed"}
+{"id": "chemtry.M.3", "name": "元素推断（位构性）", "name_en": "identify elements from position-structure-property", "src": "seed"}
+{"id": "chemtry.M.4", "name": "原子结构与核外电子排布", "name_en": "atomic structure / electron configuration", "src": "seed"}
+{"id": "chemtry.M.5", "name": "化学键与分子结构判断", "name_en": "bonding / molecular structure / hybridisation", "src": "seed"}
+{"id": "chemtry.M.6", "name": "晶体结构分析与计算", "name_en": "crystal structure analysis / calculation", "src": "seed"}
+{"id": "chemtry.M.7", "name": "元素周期律比较", "name_en": "compare by periodic trends", "src": "seed"}
+{"id": "chemtry.M.8", "name": "书写化学方程式", "name_en": "write a chemical equation", "src": "seed"}
+{"id": "chemtry.M.9", "name": "书写离子方程式", "name_en": "write an ionic equation", "src": "seed"}
+{"id": "chemtry.M.10", "name": "氧化还原分析（化合价/电子守恒）", "name_en": "redox analysis: oxidation states / electron balance", "src": "seed"}
+{"id": "chemtry.M.11", "name": "守恒法计算（质量/原子/电荷）", "name_en": "conservation calculation: mass / atom / charge", "src": "seed"}
+{"id": "chemtry.M.12", "name": "物质的量与化学计量计算", "name_en": "mole / stoichiometry calculation", "src": "seed"}
+{"id": "chemtry.M.13", "name": "热化学与盖斯定律", "name_en": "thermochemistry / Hess's law", "src": "seed"}
+{"id": "chemtry.M.14", "name": "反应速率分析与计算", "name_en": "reaction rate analysis / calculation", "src": "seed"}
+{"id": "chemtry.M.15", "name": "化学平衡移动判断", "name_en": "Le Chatelier: predict equilibrium shift", "src": "seed"}
+{"id": "chemtry.M.16", "name": "平衡常数与转化率计算", "name_en": "equilibrium constant / conversion calculation", "src": "seed"}
+{"id": "chemtry.M.17", "name": "图像曲线分析", "name_en": "read a curve / graph", "src": "seed"}
+{"id": "chemtry.M.18", "name": "电离与水解平衡分析", "name_en": "ionisation / hydrolysis equilibrium", "src": "seed"}
+{"id": "chemtry.M.19", "name": "溶液中离子浓度比较", "name_en": "compare ion concentrations in solution (charge / material / proton balance)", "src": "seed"}
+{"id": "chemtry.M.20", "name": "pH与Ksp计算", "name_en": "pH / Ksp calculation", "src": "seed"}
+{"id": "chemtry.M.21", "name": "原电池与电解池分析", "name_en": "galvanic / electrolytic cell analysis", "src": "seed"}
+{"id": "chemtry.M.22", "name": "电极反应式书写", "name_en": "write an electrode half-equation", "src": "seed"}
+{"id": "chemtry.M.23", "name": "有机官能团识别与性质", "name_en": "identify functional groups and their reactions", "src": "seed"}
+{"id": "chemtry.M.24", "name": "有机反应类型判断", "name_en": "classify an organic reaction", "src": "seed"}
+{"id": "chemtry.M.25", "name": "有机合成路线推断", "name_en": "deduce an organic synthesis route / unknown structure", "src": "seed"}
+{"id": "chemtry.M.26", "name": "同分异构体书写与计数", "name_en": "write / count isomers", "src": "seed"}
+{"id": "chemtry.M.27", "name": "工艺流程分析", "name_en": "analyse an industrial process flow", "src": "seed"}
+{"id": "chemtry.M.28", "name": "实验装置与操作评价", "name_en": "evaluate apparatus / operation", "src": "seed"}
+{"id": "chemtry.M.29", "name": "物质分离提纯与检验", "name_en": "separate, purify and test substances", "src": "seed"}
+{"id": "chemtry.M.30", "name": "实验方案设计与控制变量", "name_en": "design an experiment / control variables", "src": "seed"}
+{"id": "chemtry.M.31", "name": "现象解释与原因分析", "name_en": "explain an observation / give the reason", "src": "seed"}
+{"id": "chemtry.M.32", "name": "逐项检验排除", "name_en": "test each option and eliminate", "src": "seed"}
+{"id": "chemtry.M.33", "name": "结论检验与作答", "name_en": "check and state the answer", "src": "seed"}
+{"id": "chemtry.M.34", "name": "科技成果与奖项对应", "name_en": "Matching scientific achievements with awards", "example": "徐光宪建立稀土串级萃取理论，获2008年度国家最高科学技术奖。", "src": "llm"}
+{"id": "chemtry.M.35", "name": "科技史实识别", "name_en": "Identification of scientific historical facts", "example": "徐光宪建立稀土串级萃取理论，使我国稀土分离技术领先世界。", "src": "llm"}
+{"id": "chemtry.M.36", "name": "不饱和度计算", "name_en": "Degree of unsaturation calculation", "example": "C6H10O2的不饱和度为2。", "src": "llm"}
+{"id": "chemtry.M.37", "name": "有机物命名", "name_en": "Organic compound nomenclature", "example": "若图中a的结构简式为CH₃CH(CH₃)CH₂CH₃，则其最长碳链含4个碳原子。", "src": "llm"}
+{"id": "chemtry.M.38", "name": "质荷比分析", "name_en": "Mass-to-charge ratio analysis", "example": "在形成相同电荷数的离子后，质荷比不同。", "src": "llm"}
+{"id": "chemtry.M.39", "name": "逆向分析", "name_en": "Backward reasoning", "example": "这是一道填空题，没有选项，故按“从所问目的倒推、逐条检验条件”的思路作答。", "src": "llm"}
+{"id": "chemtry.M.40", "name": "有机反应机理分析", "name_en": "Organic reaction mechanism analysis", "example": "B 中的 N–H 进攻酸酐的一个羰基。", "src": "llm"}
+{"id": "chemtry.M.41", "name": "分组归纳", "name_en": "Grouping and induction", "example": "每4个化学式为一组。", "src": "llm"}
+{"id": "chemtry.M.42", "name": "数学运算", "name_en": "Mathematical calculation", "example": "26=4×6+2。", "src": "llm"}
+{"id": "chemtry.M.43", "name": "周期定位", "name_en": "Periodic indexing", "example": "第26项应在第7组第二位。", "src": "llm"}
+{"id": "chemtry.M.44", "name": "假设推理", "name_en": "Hypothetical reasoning", "example": "若实验1中溶液未变红主要是由于反应速率慢、短时间内生成的Fe³⁺太少", "src": "llm"}
+{"id": "chemtry.M.45", "name": "观察法", "name_en": "Observation", "example": "观察到常温下生成物为白色，获得生成物外观特征的信息。", "src": "llm"}
+{"id": "chemtry.M.46", "name": "比较法", "name_en": "Comparison", "example": "比较同一种物质钠在不同温度条件下与氧气反应的结果。", "src": "llm"}
+{"id": "chemtry.M.47", "name": "电离方程式书写", "name_en": "Writing ionization equations", "example": "电离方程式为Ca(OH)₂＝Ca²⁺＋2OH⁻。", "src": "llm"}
+{"id": "chemtry.M.48", "name": "吉布斯自由能判据", "name_en": "Gibbs free energy criterion", "example": "体系的自发变化总是朝吉布斯自由能减小的方向进行。", "src": "llm"}
+{"id": "chemtry.M.49", "name": "热力学函数定义", "name_en": "Thermodynamic function definition", "example": "吉布斯自由能定义为G＝H－TS，其中T为热力学温度。", "src": "llm"}
+{"id": "chemtry.M.50", "name": "反应自发性判断", "name_en": "Reaction spontaneity assessment", "example": "恒温、恒压下，用吉布斯自由能变化判断反应的自发方向：ΔG＝ΔH－TΔS。", "src": "llm"}
+{"id": "chemtry.M.51", "name": "物理量与单位辨析", "name_en": "Physical quantity and unit analysis", "example": "T为热力学温度，各项单位应统一。", "src": "llm"}
+{"id": "chemtry.M.52", "name": "实例论证", "name_en": "Argument by examples", "example": "选取涂层、防晒材料、量子点显示、催化剂和药物递送等实例，体现纳米技术已在部分领域实现应用。", "src": "llm"}
+{"id": "chemtry.M.53", "name": "多因素综合评价", "name_en": "Multifactor evaluation", "example": "应综合考虑其性能、成本、暴露方式以及健康和环境风险。", "src": "llm"}
+{"id": "chemtry.M.54", "name": "概念界定", "name_en": "Concept definition", "example": "纳米技术是在1~100 nm尺度上研究物质的特性和相互作用，并加以利用的技术。", "src": "llm"}
+{"id": "chemtry.M.55", "name": "技术应用展望", "name_en": "Technology application outlook", "example": "纳米传感器可早期诊断疾病。", "src": "llm"}
+{"id": "chemtry.M.56", "name": "风险识别", "name_en": "Risk identification", "example": "纳米颗粒可能进入人体和生态系统，其长期毒性和环境影响尚不明确。", "src": "llm"}
+{"id": "chemtry.M.57", "name": "文献检索与核验", "name_en": "Literature Search and Verification", "example": "网络验证可检索“纸基电池 柔性 可穿戴”“纸电池 可降解 电极 电解液”等关键词。", "src": "llm"}
+{"id": "chemtry.M.58", "name": "宣传设计", "name_en": "Publicity design", "example": "（2）宣传画应突出毒品对个人、家庭和社会的危害，并传达拒毒理念。", "src": "llm"}
+{"id": "chemtry.M.59", "name": "交流与反思", "name_en": "Discussion and reflection", "example": "再与同学交流构思、听取修改意见。", "src": "llm"}
+{"id": "chemtry.M.60", "name": "十字交叉法", "name_en": "Alligation method", "example": "n(H2):n(C3H8)=(2219.9-1252.84):(1252.84-285.8)。", "src": "llm"}
+{"id": "chemtry.M.61", "name": "调查报告编写", "name_en": "Survey report writing", "example": "按目的与方法、调查分析、结论和参考资料的结构写成报告。", "src": "llm"}
+{"id": "chemtry.M.62", "name": "模型建构", "name_en": "Model construction", "example": "用泡沫塑料制作的是电子云的近似空间轮廓。", "src": "llm"}
+{"id": "chemtry.M.63", "name": "调查取样", "name_en": "Survey sampling", "example": "到超市选购若干标有“无蔗糖”的饼干、糕点、饮料、糖果、月饼等。", "src": "llm"}
