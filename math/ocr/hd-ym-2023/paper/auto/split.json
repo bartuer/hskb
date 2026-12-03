@@ -1,0 +1,461 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "14",
+   "text": "设函数 $f ( x ) = { \\left\\{ \\begin{array} { l l } { \\left( x - a + 1 \\right) { \\big ( } x + 1 { \\big ) } , x < 1 } \\\\ { \\lg x - a , x \\geq 1 } \\end{array} \\right. }$"
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "如图，直三棱柱 中， $A C = B C = 1$ ， ， $A C \\bot B C$ ， 是 的中点．\n![](images/0646338d49272a0e20ce115b3e729a7824f6ecc65db9a9ff551d953d58813bb6.jpg)"
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "在 $\\widehat { \\sf \\Phi } \\widehat { \\sf \\Phi } \\dot { C } _ { \\oplus _ { \\mp } } , \\ : b \\sin 2 A = \\sqrt { 3 } a \\sin B .$"
+  },
+  {
+   "pid": "p4",
+   "title": "18",
+   "text": "网购生鲜蔬菜成为很多家庭日常消费的新选择.某小区物业对本小区三月份参与网购生鲜蔬菜的家庭的网购次数进行调查，从一单元和二单元参与网购生鲜蔬菜的家庭中各随机抽取 10 户，分别记为 A 组和 B组，这 20 户家庭三月份网购生鲜蔬菜的次数如下：\nA 组：8，9，11，13，15，17，18，26，29，30\nB 组：5，12，14，21，24，27，28，33，35，39假设用频率估计概率，且各户网购生鲜蔬菜的情况互不影响."
+  },
+  {
+   "pid": "p5",
+   "title": "19",
+   "text": "已知椭圆： $E : \\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > b > 0 )$ 的左、右顶点分别为 $A _ { 1 } , A _ { 2 }$ ，上、下顶点分别为 $B _ { 1 } , B _ { 2 }$ ，$\\left| B _ { 1 } B _ { 2 } \\right| = 2$ ，四边形 $A _ { 1 } B _ { 1 } A _ { 2 } B _ { 2 }$ 的周长为 $4 \\sqrt { 6 }$ ．"
+  },
+  {
+   "pid": "p6",
+   "title": "20",
+   "text": "已知函数"
+  },
+  {
+   "pid": "p7",
+   "title": "21",
+   "text": "已知数列 $\\left\\{ a _ { n } \\right\\}$ ．给出两个性质：\n$\\textcircled{1}$ 对于 $\\left\\{ a _ { n } \\right\\}$ 中任意两项 $a _ { i } , a _ { j } \\left( i \\geq j \\right)$ ，在 $\\left\\{ a _ { n } \\right\\}$ 中都存在一项 $a _ { k }$ ，使得 $a _ { k } = a _ { i } a _ { j }$\n②对于 中任意连续三项 ， ， ，均有 ．"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$$\nA = \\left\\{ x | 1 < x < 3 \\right\\} , B = \\left\\{ 0 , 1 , 2 \\right\\} _ { , \\mathrm { ~ \\tiny ~ \\textmu ~ } } A \\bigcap B = \\mathrm { ~ \\tiny ~ ( ~ \\qquad ~ ) ~ }\n$$",
+   "choices": [
+    "A.",
+    "B.",
+    "C.",
+    "D."
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "若 $a + 2 \\mathbf { i } = \\mathbf { i } ( b + \\mathbf { i } ) ( a , b \\in \\mathbb { R } )$ ，其中 i 是虚数单位，则 $a + b = \\textrm { ( ) }$",
+   "choices": [
+    "A.",
+    "B. 1",
+    "C. -3",
+    "D. 3"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在等差数列 $\\left\\{ a _ { n } \\right\\}$ 中， $a _ { 2 } = 1 , a _ { 4 } = 5$ ，则 $\\mathrm { ~  ~ \\sigma ~ } _ { \\mathrm { { s } } } = \\mathrm { ~  ~ \\sigma ~ } _ { \\mathrm { { ~ \\small ~ \\sigma ~ } ~ } } )$",
+   "choices": [
+    "A. 9",
+    "B. 11",
+    "C. 13",
+    "D. 15"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知抛物线 $y ^ { 2 } = 4 x$ 的焦点为 $F$ ，点 在该抛物线上，且 $P$ 的横坐标为 4，则",
+   "choices": [
+    "A. 2",
+    "B. 3",
+    "C. 4",
+    "D. 5"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$$\n\\ O _ { \\cdot } ( x - 1 ) ^ { 4 } = a _ { 4 } x ^ { 4 } + a _ { 3 } x ^ { 3 } + a _ { 2 } x ^ { 2 } + a _ { 1 } x + a _ { 0 } \\ O _ { \\cdot } \\ O _ { \\cdot } \\ O _ { \\cdot } \\ O _ { \\cdot } \\ O _ { \\cdot } \\ O _ { \\cdot } ( a - a _ { 3 } + a _ { 2 } - a _ { 1 } = \\ O _ { \\cdot } \\ O _ { \\cdot } ( 1 - x ) )\n$$",
+   "choices": [
+    "A.",
+    "B. 1",
+    "C. 15",
+    "D. 16"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知直线 $y = x + m$ 与圆 交于 A，B 两点，且 为等边三角形，则 m 的值为（ ）",
+   "choices": [
+    "A.",
+    "B.",
+    "C.",
+    "D."
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在 $\\triangle A B C$ 中 ， $\\angle C = 9 0 ^ { \\circ }$ $\\angle B = 3 0 ^ { \\circ }$ ， $\\angle B A C$ 的 平 分 线 交 $B C$ 于 点 $D$ ． 若 $\\overrightarrow { A D } = \\lambda \\overrightarrow { A B } + \\mu \\overrightarrow { A C }$ $( \\lambda , \\mu \\in \\mathbf { R } )$ ，则 $\\frac { \\lambda } { \\mu } =$ （ ）",
+   "choices": [
+    "B. $\\frac 1 2$",
+    "C. 2",
+    "D. 3"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知二次函数 $f ( x )$ ，对任意的 $\\boldsymbol { x } \\in \\mathbf { R }$ ，有 $f ( 2 x ) < 2 f ( x )$ ，则 $f ( x )$ 的图象可能是（ ）\n![](images/951196441f8dc7b553ed0bff5eb9aefdbda5fcd3665e1cf5d0a56f627383e232.jpg)\n![](images/62a2c8e472db611e99b80eabf9041b652cd04d63f9de2c4921c037dd0db558cf.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "A",
+   "score": 4,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知等比数列 $\\left\\{ a _ { n } \\right\\}$ 的公比为 $q$ 且 $q \\not = 1$ ，记 ${ \\cal T } _ { n } = a _ { 1 } a _ { 2 } . . . a _ { n } ( n = 1 , 2 , 3 , . . . )$ 、则“ $a _ { 1 } > 0 _ { \\boxplus } q > 1 :$ ”是 $, \\left\\{ T _ { n } \\right\\}$ 为递增数列”的（ ）",
+   "choices": [
+    "A. 充分而不必要条件",
+    "B. 必要而不充分条件",
+    "C. 充分必要条件",
+    "D. 既不充分也不必要条件"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 4,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "刘老师沿着某公园的环形道（周长大于 $1 \\mathbf { k m }$ ）按逆时针方向跑步，他从起点出发、并用软件记录了运动轨迹，他每跑 $1 \\mathbf { k m }$ ，软件会在运动轨迹上标注出相应的里程数．已知刘老师共跑了 ，恰好回到起点，前 $5 \\mathrm { k m }$ 的记录数据如图所示，则刘老师总共跑的圈数为（ ）\n![](images/765a8bb543ac51e9e0a61033a7526be5d5b756538496f07bae18911589e42dfe.jpg)",
+   "choices": [
+    "A. 7",
+    "B. 8",
+    "C. 9",
+    "D. 10"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 4,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "不等式 ${ \\frac { x - 1 } { x + 2 } } > 0$ 的解集为",
+   "choices": [],
+   "passage": null,
+   "answer": "$\\left\\{ x | x > 1 \\atop \\mathop { \\exists } \\mathscr { X }  x < - 2 \\right\\}$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "已知双曲线 ${ \\frac { x ^ { 2 } } { a ^ { 2 } } } - { \\frac { y ^ { 2 } } { b ^ { 2 } } } = 1 ( a > 0 , b > 0 )$ 的渐近线方程为 $y = \\pm { \\sqrt { 3 } } x ,$ ，则它的离心率为",
+   "choices": [],
+   "passage": null,
+   "answer": "2",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "已知函数 $f ( x ) = \\sin ( x + \\varphi ) ( 0 \\leq \\varphi < 2 \\pi )$ ．若 $f ( x )$ 在区间 $\\left\\lfloor { \\overline { { 3 } } } ^ { , \\pi } \\right\\rfloor$ 上单调递减，则 $\\varphi$ 的一个取值可以为",
+   "choices": [],
+   "passage": null,
+   "answer": "π （不唯一）",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "①当 时， $f ( f ( 1 ) ) = \\underline { { \\qquad } } ;$",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{2}$ 若 $f ( x )$ 恰有 2 个零点，则 $a$ 的取值范围是_",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\left( \\overline { { \\mathfrak { Q } } } . \\ 0 \\right] \\cup \\left[ 2 , + \\infty \\right)$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "在 $\\triangle A B C$ 中， $\\angle A C B = 9 0 ^ { \\circ }$ $A C = B C = 2$ ， $D$ 是边 $A C$ 的中点， $E$ 是边 $A B$ 上的动点（不与 A， $B$ 重合），过点 $E$ 作 $A C$ 的平行线交 $B C$ 于点 $F$ ，将 $\\triangle B E F$ 沿 $E F$ 折起，点 $B$ 折起后的位置记为点 $P$ ，得到四棱锥 $P - A C F E$ ．\n![](images/c29de84135881603b0665468972079397fb90c3407b441b66a6234c4b722ef0a.jpg)\n如图所示．给出下列四个结论：\n$\\textcircled{1} ^ { A C / / }$ 平面 $P E F$ ；\n$\\textcircled { 2 } \\Delta P E C$ 不可能为等腰三角形；\n$\\textcircled{3}$ 存在点 $E , \\ P$ ，使得 $P D \\perp A E$ ；\n$\\textcircled{4}$ 当四棱锥 $P - A C F E$ 的体积最大时， $A E = { \\sqrt { 2 } }$ ．其中所有正确结论的序号是",
+   "choices": [],
+   "passage": null,
+   "answer": "①③",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）证明： 平面 ；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "证明：在直三棱柱 ABC − AB1C1 中， $C C _ { 1 } \\bot$ 平面 ， 且 ，以点 为坐标原点， 、 、 所在直线分别为 、 、 轴建立如下图所示的空间直角坐标系，则点 、 、 、 ，\n![](images/93da5aa5ae25d08068d1031e40fe179ed2dd9bf562cdb85916cbf9049dee389f.jpg)\n$\\overrightarrow { C B } = \\left( 0 , 1 , 0 \\right) _ { \\mathrm { ~ , ~ } } \\overrightarrow { C D } = \\left( 1 , 0 , 1 \\right) _ { \\mathrm { ~ , ~ } } \\overrightarrow { C _ { \\mathrm { l } } D } = \\left( 1 , 0 , - 1 \\right) _ { \\mathrm { ~ , ~ } }$\n所以， $\\overrightarrow { \\mathrm {  ~ \\scriptstyle \\gamma _ { 1 } D } } = 0 , \\overrightarrow { C D } \\cdot \\overrightarrow { C _ { 1 } D } = 1 + 0 - 1 = 0 , \\mathtt { \\ m i l } \\ X _ { 1 } C B \\ \\bot C B , C _ { 1 } D \\ \\bot C D \\ ,$\n又因为 $C B \\cap C D = C$ ， $C B$ 、 $C D \\subset$ 平面 $B C D$ ，因此， $C _ { 1 } D \\perp$ 平面 $B C D$ .",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求直线 与平面 所成角的正弦值",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\frac { \\sqrt { 3 } } { 3 }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求 $\\angle A$ ；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "π",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）若 的面积为 $3 \\sqrt { 3 }$ ，再从条件 $\\textcircled{1}$ 、条件 $\\textcircled{2}$ 、条件 $\\textcircled{3}$ 这三个条件中选择一个作为已知，使存在且唯一确定，求 $a$ 的值．\n条件①： ；条件②： ；条件③： ．注：如果选择的条件不符合要求，第(2)问得0 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．",
+   "choices": [],
+   "passage": "p3",
+   "answer": "选②或③，",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）从一单元参与网购生鲜蔬菜的家庭中随机抽取1 户，估计该户三月份网购生鲜蔬菜次数大于20 的概率；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$P ( C ) = \\frac { 3 } { 1 0 }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）从一单元和二单元参与网购生鲜蔬菜的家庭中各随机抽取1 户，记这两户中三月份网购生鲜蔬菜次数大于20 的户数为 $X$ ，估计 $X$ 的数学期望 ；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$$\nE ( X ) = 0 \\times \\frac { 2 1 } { 1 0 0 } + 1 \\times \\frac { 2 9 } { 5 0 } + 2 \\times \\frac { 2 1 } { 1 0 0 } = 1 \\ .\n$$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）从 组和 $B$ 组中分别随机抽取 2 户家庭，记 为 $\\mathtt { A }$ 组中抽取的两户家庭三月份网购生鲜蔬菜次数大于 20 的户数， $\\boldsymbol { \\xi } _ { 2 }$ 为 $\\mathrm { B }$ 组中抽取的两户家庭三月份网购生鲜蔬菜次数大于 20 的户数，比较方差 与的大小.（结论不要求证明）",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$D \\left( \\boldsymbol { \\xi } _ { 1 } \\right) = D \\left( \\boldsymbol { \\xi } _ { 2 } \\right)$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求椭圆 $E$ 的方程；",
+   "choices": [],
+   "passage": "p5",
+   "answer": "${ \\frac { x ^ { 2 } } { 5 } } + y ^ { 2 } = 1$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）设斜率为 $k$ 的直线 $l$ 与 $x$ 轴交于点 $P$ ，与椭圆 $E$ 交于不同的两点 M， $N$ ，点 $M$ 关于 $y$ 轴的对称点为 $M ^ { \\prime }$ 、直线 $M N$ 与 $y$ 轴交于点 $Q$ ．若 $\\triangle O P Q$ 的面积为 2，求 $k$ 的值．",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\pm \\frac 1 4$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）当 $a = 1$ 时，求曲线 $y = f ( x )$ 在点 $( 0 , f ( 0 ) )$ 处的切线方程；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$y = 1$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求 $f ( x )$ 的单调区间；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "当 $a \\leq 0$ 时， $f ( x )$ 的减区间为 $\\left( - \\infty , + \\infty \\right)$ ，无增区间；当 $a > 0$ 时， $f ( x )$ 的减区间为 $\\left( - \\infty , - { \\frac { \\ln a } { a } } \\right)$ ，增区间为 $\\left( - { \\frac { \\ln a } { a } } , + \\infty \\right)$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）若存在 $x _ { 1 } , x _ { 2 } \\in [ - 1 , 1 ]$ ，使得 $f { \\bigl ( } x _ { 1 } { \\bigr ) } \\cdot f { \\bigl ( } x _ { 2 } { \\bigr ) } \\geq 9$ ，求 $a$ 的取值范围．",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\left( - \\infty , - \\ln 2 \\right] \\cup \\left[ \\ln 4 , + \\infty \\right) .$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）分别判断以下两个数列是否满足性质 $\\textcircled{1}$ ，并说明理由：\n（i）有穷数列 $\\left\\{ a _ { n } \\right\\}$ ： $a _ { n } = 2 ^ { n - 1 } ( n = 1 , 2 , 3 )$ ；\n（ⅱ）无穷数列 ：",
+   "choices": [],
+   "passage": "p7",
+   "answer": "（i）不满足，理由：令 $i = j = 3$ ，则 $a _ { i } a _ { j } = a _ { 3 } ^ { 2 } = 1 6$ 不是数列 $\\left\\{ a _ { n } \\right\\}$ 中的项，故有穷数列 $\\left\\{ a _ { n } \\right\\}$ 不满足性质 $\\textcircled{1}$ （ⅱ）满足，理由：对于任意 $\\begin{array} { r } { { \\mathbf \\Lambda } _ { i } , b _ { j } \\left( i \\geq j \\right) , \\ { \\mathbf \\Lambda } _ { , \\sharp } \\qquad = \\left( 2 i - 1 \\right) \\left( 2 j - 1 \\right) = 2 \\left( 2 i j - i - j + 1 \\right) - 1 , } \\end{array}$ 由于 $2 i j - i - j + 1 \\geq 1$ ， ${ \\mathfrak { s } } ^ { k = 2 i j - i - j + 1 }$ 即可，故无穷数列 $\\left\\{ b _ { n } \\right\\}$ 满足性质 $\\textcircled{1}$ ．",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）若有穷数列 $\\left\\{ a _ { n } \\right\\}$ 满足性质 $\\textcircled{1}$ 和性质 $\\textcircled{2}$ ，且各项互不相等，求项数 $m$ 的最大值；",
+   "choices": [],
+   "passage": "p7",
+   "answer": "3",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）若数列 $\\left\\{ a _ { n } \\right\\}$ 满足性质 $\\textcircled{1}$ 和性质 $\\textcircled{2}$ ，且 $a _ { \\scriptscriptstyle 1 } > 0$ ， $a _ { 2 } < - 1$ ， $a _ { 3 } = 2$ ，求 $\\left\\{ a _ { n } \\right\\}$ 的通项公式．",
+   "choices": [],
+   "passage": "p7",
+   "answer": "$a _ { n } = { \\left\\{ \\begin{array} { l l } { 2 ^ { \\frac { n - 1 } { 2 } } , n _ { \\mathrm { \\mathcal { N } } \\in } ^ { \\boxplus } { \\widehat { \\mathcal { H } } } } \\\\ { - 2 ^ { \\frac { n } { 2 } } , n _ { \\mathrm { \\mathcal { N } } \\in } ^ { \\boxplus } { \\widehat { \\mathcal { H } } } } \\end{array} \\right. }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  }
+ ]
+}
