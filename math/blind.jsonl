@@ -1855,3 +1855,33 @@
 {"id": "math.hd-em.2022.q20.3", "source": "hd-em-2022", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:33:20Z"}
 {"id": "math.hd-em.2022.q12", "source": "hd-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:33:20Z"}
 {"id": "math.hd-em.2022.q17.1", "source": "hd-em-2022", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:33:42Z"}
+{"id": "math.xc-qm.2025.q16.2", "source": "xc-qm-2025", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:32Z"}
+{"id": "math.xc-qm.2025.q21.2", "source": "xc-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:32Z"}
+{"id": "math.xc-qm.2025.q19.1", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:31Z"}
+{"id": "math.xc-qm.2025.q8", "source": "xc-qm-2025", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:33Z", "first_problems": ["题干中记录为“z为接收信号处与发射器间的距离”，原图为“z为接收信号与发射器间的距离”，多了“处”字。"], "fixed_tried": true}
+{"id": "math.xc-qm.2025.q18.2", "source": "xc-qm-2025", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:31Z"}
+{"id": "math.xc-qm.2025.q14", "source": "xc-qm-2025", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:32Z"}
+{"id": "math.xc-qm.2025.q16.1", "source": "xc-qm-2025", "page": 15, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:35Z", "first_problems": ["题干缺少第（1）问前的共同条件：三棱柱ABC−A₁B₁C₁、AA₁⊥平面ABC、M和N分别为BB₁和AC的中点，以及AA₁＝AB＝AC＝1。"], "fixed_tried": true}
+{"id": "math.xc-qm.2025.q21.1", "source": "xc-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:32Z"}
+{"id": "math.xc-qm.2025.q17.1", "source": "xc-qm-2025", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:33Z"}
+{"id": "math.xc-qm.2025.q2", "source": "xc-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:34Z"}
+{"id": "math.xc-qm.2025.q13", "source": "xc-qm-2025", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:34Z"}
+{"id": "math.xc-qm.2025.q11", "source": "xc-qm-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:34Z"}
+{"id": "math.xc-qm.2025.q7", "source": "xc-qm-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:35Z"}
+{"id": "math.xc-qm.2025.q20.1", "source": "xc-qm-2025", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:35Z"}
+{"id": "math.xc-qm.2025.q3", "source": "xc-qm-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:35Z"}
+{"id": "math.xc-qm.2025.q5", "source": "xc-qm-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:36Z"}
+{"id": "math.xc-qm.2025.q10", "source": "xc-qm-2025", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:37Z"}
+{"id": "math.xc-qm.2025.q20.3", "source": "xc-qm-2025", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:37Z"}
+{"id": "math.xc-qm.2025.q4", "source": "xc-qm-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:37Z"}
+{"id": "math.xc-qm.2025.q18.3", "source": "xc-qm-2025", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:38Z"}
+{"id": "math.xc-qm.2025.q21.3", "source": "xc-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:37Z"}
+{"id": "math.xc-qm.2025.q15", "source": "xc-qm-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:38Z"}
+{"id": "math.xc-qm.2025.q18.1", "source": "xc-qm-2025", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:37Z"}
+{"id": "math.xc-qm.2025.q17.2", "source": "xc-qm-2025", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:38Z"}
+{"id": "math.xc-qm.2025.q12", "source": "xc-qm-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:39Z"}
+{"id": "math.xc-qm.2025.q9", "source": "xc-qm-2025", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:39Z"}
+{"id": "math.xc-qm.2025.q19.2", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:40Z"}
+{"id": "math.xc-qm.2025.q6", "source": "xc-qm-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:40Z"}
+{"id": "math.xc-qm.2025.q1", "source": "xc-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:40Z"}
+{"id": "math.xc-qm.2025.q20.2", "source": "xc-qm-2025", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T16:46:40Z"}
