@@ -1,0 +1,588 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "15",
+   "text": "为研究全球变暖对生态系统功能的影响，科研人员进行了系列实验。"
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "为探究水稻光合效率与结实率之间的内在联系，科研人员展开如下研究。"
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "脑和机体的免疫系统有着紧密的联系，能够感知和调控免疫反应。科研人员利用小鼠进行研究。"
+  },
+  {
+   "pid": "p4",
+   "title": "18",
+   "text": "疫霉菌感染会造成辣椒严重减产，科研人员开展相关研究。\n\n![](images/c835c3979f7f211e16d85a40433c2b13b9ae1d285ed5e9fc02bcbc0a88630ff0.jpg)\n图1"
+  },
+  {
+   "pid": "p5",
+   "title": "19",
+   "text": "阅读下面的材料，完成(1)\\~(4)题。\n\n新的基因编辑工具——桥接 RNA\n\n基因组编辑技术是指对生物体基因组特定位点进行定点“修改”的操作，从而精准地改变生物体的遗传信息。科研人员新近发现一种更加精准有效的用于基因组编辑的工具——桥接RNA。S 基因能编码重组酶，但其发挥作用的过程中，需要一段特殊的 RNA 参与，这一段特殊的 RNA 由 S 基因上游的非编码区转录而来。这段 RNA 发生折叠，在空间上形成三个茎环，其中第二、三茎环中间各自形成一个大的泡状结构，如图1。第二茎环与可插入目标片段的靶标序列结合，其中上半链和下半链分别有一部分与靶标序列的左侧和右侧序列结合。第三茎环与含有目标片段的供体序列结合，其中上半链和下半链分别有一部分与供体序列的左侧和右侧序列结合。第二、三茎环将靶标序列和供体序列结合在一起，使其在空间上相互靠近，所以称其为桥接 RNA，再与重组酶结合形成图 2 所示的复合物。重组酶可以识别并切割靶标序列和供体序列的特定部位，将供体序列中的目标片段插入到靶标序列中，实现基因重组，如图 3。\n\n![](images/41c2a33869d27ce5c56ccf55ee13cfe626f17a6799c9c48739ed374bc7105071.jpg)\n图1\n\n![](images/c31b410a05c92dcd413dfe566881bd5a406664a444486812ab36ab0433ca9b71.jpg)\n图2\n图3\n\n此外，可以对桥接 RNA 的第二、三茎环进行人工设计，用以结合和重组不同的 DNA 片段，突破了以往基因编辑中目标片段大小的限制，为基因组设计敞开新的大门。"
+  },
+  {
+   "pid": "p6",
+   "title": "20",
+   "text": "为解释玉米进化中的一些问题，科研人员开展下列研究。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "乳酸菌和色球蓝细菌均（　　）",
+   "choices": [
+    "A. 具有核膜",
+    "B. 具有核糖体",
+    "C. 进行有丝分裂",
+    "D. 属于生产者"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "小胶质细胞存在于脑和脊髓中，具有“修剪”突触的功能。T 受体是该类细胞中特有的跨膜蛋白，下图为野生型和缺失 T 受体的小胶质细胞结构图，相关叙述错误的是（　　）\n\n![](images/759ba02bbab2a81388cce23e473c516db3dc80da61509f24758d3d60eb8db562.jpg)",
+   "choices": [
+    "A. T 受体含有 C、H、O、N 等元素",
+    "B. 小胶质细胞参与构成中枢神经系统",
+    "C. 高尔基体参与 T 受体的合成和加工",
+    "D. 缺失突变型细胞中 ATP 转化效率下降"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "油菜籽粒黄色和黑色为一对相对性状，其中黄籽出油量高、油质更优良。研究人员利用三个油菜品系 $\\mathrm { H }$ （黑籽）、品系 J（黑籽）和品系 S（黄籽）进行如下杂交实验。下列推测错误的是（　　）\n\n<table><tr><td rowspan=1 colspan=1>项目</td><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>F1表型</td><td rowspan=1 colspan=1>$F_2表型及数量</td></tr><tr><td rowspan=1 colspan=1>组合1</td><td rowspan=1 colspan=1>HXS</td><td rowspan=1 colspan=1>均为黑籽</td><td rowspan=1 colspan=1>黑籽151、黃籽10</td></tr><tr><td rowspan=1 colspan=1>组合2</td><td rowspan=1 colspan=1>JXS</td><td rowspan=1 colspan=1>均为黑籽</td><td rowspan=1 colspan=1>黑籽300、黄籽20</td></tr></table>",
+   "choices": [
+    "A. 籽粒黄色和黑色至少受 2 对等位基因控制",
+    "B. 组合 1 中籽粒颜色的分离比是交叉互换的结果",
+    "C. 品系 $_ \\mathrm { H }$ 与 J 控制籽粒颜色的基因型可能相同也可能不同",
+    "D. 品系 S 与组合 2 的 $\\mathrm { F } _ { 1 }$ 杂交，子代中黑籽∶黄籽约为 3∶1"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "柳穿鱼的花具有两种类型，植株甲呈两侧对称，植株乙呈辐射对称。研究发现，柳穿鱼花的形态结构与Lcyc 基因直接相关，右图为用限制酶 PstI 切割该基因的结果。下列叙述不能作为支持“柳穿鱼花型变异是一种表观遗传现象”证据的是（　　）\n\n![](images/dedfba21ead0dd6595b97491aebb178806f85d4b6eee20a65771966e70fb900a.jpg)",
+   "choices": [
+    "A. 植株甲和乙 Lcyc 基因的碱基序列相同",
+    "B. 植株甲和乙 Lcyc 基因的转录发生在细胞核中",
+    "C. 甲×乙→F1(与甲的花相似) F2(绝大多数植株的花与甲相似，少数与乙相似)",
+    "D. PstI 不能识别被甲基化修饰的位点，可能产生如图结果"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "近年，我国科学家在重庆地区发现了志留纪早期的双叉苗家鱼化石上保存着成对腹鳍痕迹，与陆生脊椎动物的四肢结构起源相同。下列叙述错误的是（　　）",
+   "choices": [
+    "A. 该成果支持鱼类与人类有共同祖先",
+    "B. 化石为研究动物起源提供直接证据",
+    "C. 胚胎学、细胞和分子水平的证据也可以为动物的起源提供佐证",
+    "D. 利用分子生物学技术从该化石中提取 DNA，能复活古生物"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "植物激素和动物激素的共性不包括（　　）",
+   "choices": [
+    "A. 催化细胞代谢以调节相关生理过程",
+    "B. 内外刺激影响其合成",
+    "C. 合成后可被运至作用部位发挥功能",
+    "D. 微量且高效"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员通过细胞改造制造出人工胰岛 B 细胞，移植到糖尿病模型鼠腹腔内。一段时间后检测其血糖浓度，如下图。下列叙述正确的是（　　）\n\n![](images/8746e4456bc5649cd7a75374e376a4285302045fe3d8d3a29be8b2fab83d8972.jpg)",
+   "choices": [
+    "A. 本实验是为了检验人工胰岛 B 细胞可否替代胰岛 B 细胞",
+    "B. 由图可知，3 组降低模型鼠血糖浓度的效果优于 2 组",
+    "C. 2、3 组的血糖浓度低于 $1$ 组说明移植可完全治愈糖尿病",
+    "D. 1 组初始血糖浓度高于 4 组可能是肌糖原分解过多所致"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "浆细胞和GC-B 细胞均由B 细胞分化而来，参与分化过程的重要物质分别为 $\\mathrm { P }$ 和 $_ \\mathrm { H }$ 。两类细胞对机体防御流感病毒、HIV 等高度变异病毒的侵染具有重要作用。下图为该类免疫过程中 $\\mathrm { B }$ 细胞的分化过程，下列相关叙述错误的是（　　）\n\n![](images/c4283d79f1de3aa09abe90066d8e8e0eba9352e7e1e574be2e6c34ad861536d3.jpg)",
+   "choices": [
+    "A. 浆细胞和 GC-B 细胞所含基因相同",
+    "B. 流感病毒和 HIV 均为 RNA 病毒",
+    "C. 二次免疫应答时③⑤⑥可能增强",
+    "D. 物质 $_ \\mathrm { H }$ 作用于过程②④"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "海龟的性别由孵化时的环境温度决定，温度较低会孵化成雄性，反之则会孵化成雌性。在某海域，研究人员对海龟种群进行调查。下列叙述错误的是（　　）",
+   "choices": [
+    "A. 全球变暖可导致海龟的性别比例改变",
+    "B. 性别比例会影响海龟种群的死亡率，进而影响其种群密度",
+    "C. 采用标记重捕法估测海龟种群密度，若标记物易脱落，则估测值偏高",
+    "D. 调查海龟的生存状况，可为制定保护措施提供依据"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "十九世纪中期以来，青藏高原东缘的海螺沟冰川不断退缩，在退缩区上形成了一个完整且连续的植被演替序列。图示为连续调查结果，显示演替不同阶段该地优势种的变化。下列相关叙述错误的是（　　）\n\n![](images/07d022a6dc4377204681c8bd94644214282ec3424794f63ff43e359e3bd3b608.jpg)",
+   "choices": [
+    "A. 冰川退缩区的演替过程属于次生演替",
+    "B. 在群落演替过程中生物量逐渐增加",
+    "C. 糙皮桦和峨眉冷杉存在生态位重叠",
+    "D. 中期林冠层郁闭度增加不利于喜光的沙棘生存"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "从马盲肠中分离出能够降解纤维素的厌氧细菌并对其进行鉴定，实验流程和结果如下图。下列叙述错误的是（　　）\n\n![](images/8d3ed39cf3f934743bc04803a5e880b3e1b8ee4655aa185ccf469bbc62fb54ad.jpg)\n\n注：，刚果红可与纤维素形成红复合物，当纤维素被分解后，复合物就无法形成，会出现透明圈。",
+   "choices": [
+    "A. $\\textcircled{1} \\sim \\textcircled{3}$ 的培养基以纤维素为唯一碳源",
+    "B. $\\textcircled{1} \\sim \\textcircled{3}$ 应在无氧条件下倒置培养",
+    "C. 菌落甲分泌的纤维素分解酶的降解能力低于乙",
+    "D. 筛选出的菌株可研发为反刍动物的饲料添加剂"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "图示为我国科学家成功培养得到健康存活的克隆恒河猴的过程，下列叙述错误的是（　　）\n\n![](images/0a3a775c6a6806e8936ffdd96f49c49ebac267c1532dd8e59d30a0cd22429469.jpg)",
+   "choices": [
+    "A. 培养过程涉及到体外受精、动物细胞培养和显微注射等技术",
+    "B. 细胞核在受体细胞中不能完全恢复分化前功能导致克隆成功率低",
+    "C. 胚胎移植前可用滋养层乙的细胞对克隆的恒河猴进行遗传筛查",
+    "D. 该技术可获得特定疾病模型的恒河猴用于评估药物有效性"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某校学生小组利用植物组织培养技术培育“手指植物”，下列说法错误的是（　　）",
+   "choices": [
+    "A. 对健壮的外植体进行消毒后接种",
+    "B. 诱导愈伤组织时需要遮光处理",
+    "C. 再分化时培养基无需添加有机物",
+    "D. 诱导过程需调整植物激素比例"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "基因工程应用广泛，成果丰硕。下列有关基因工程应用的叙述，错误的是（　　）",
+   "choices": [
+    "A. 利用大肠杆菌可以直接生产出有活性的重组人胰岛素",
+    "B. 通过增加转入外源抗除草剂基因的种类提高作物抗性",
+    "C. 利用乳腺特异表达基因的启动子在乳汁中获得血清白蛋白",
+    "D. 将海鱼抗冻蛋白基因通过转基因操作获得抗冻番茄新品种"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）生态系统中能量的_____、传递、转化和_____的过程，称为生态系统的能量流动。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 输入 $\\textcircled{2}$ . 散失",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员设置了 20 个 $1 \\mathrm { m } ^ { 3 }$ 的人工池塘，其中 $1 0$ 个池塘始终比环境温度高 $4 ^ { \\circ } \\mathrm { C }$ 。经历了七年的“变暖”之后，对 20 个池塘进行 $^ { 1 5 } \\mathrm { N }$ 同位素标记实验，将微量 $^ { 1 5 } \\mathrm { N }$ 标记的硝酸钾添加到池塘中，56 天内追踪浮游动植物体内 $^ { 1 5 } \\mathrm { N }$ 含量，如图。 $^ { 1 5 } \\mathrm { N }$ 转移效率可代表能量传递效率。\n\n![](images/f5bb49204effbd754ca3205074206f3ea658f0687d91f8becd9c3b49ad3c992e.jpg)\n时间（天）\n\n![](images/e8da7c620c2162e5e09b887ebf012b84752d011de99735b97679f32d26cfa42e.jpg)\n时间（天）\n\n$\\textcircled{1}$ 图显示，与常温组相比，加温组浮游动植物体内 $^ { 1 5 } \\mathrm { N }$ 相对含量\n\n$\\textcircled{2}$ 对实验中的 $^ { 1 5 } \\mathrm { N }$ 相对含量进行计算，得到第 n 天时，浮游动物体内 $^ { 1 5 } \\mathrm { N }$ 相关数据。计算公式和结果如下表。据表可知，第 $\\mathbf { n }$ 天加温组浮游动物N 转移效率 常温组，由此可推测气候变暖对能量传递效率的潜在影响。\n\n<table><tr><td rowspan=1 colspan=1>项目</td><td rowspan=1 colspan=1>常温组</td><td rowspan=1 colspan=1>加温组</td></tr><tr><td rowspan=1 colspan=1>体内15N含量</td><td rowspan=1 colspan=1>0.0837</td><td rowspan=1 colspan=1>0.0143</td></tr><tr><td rowspan=1 colspan=1>常数·15N流失率·(1-e15N吸收率)</td><td rowspan=1 colspan=1>0.2203</td><td rowspan=1 colspan=1>0.4418</td></tr></table>\n\n$^ { 1 5 } \\mathrm { N }$ 转移效率计算公式为体内 $^ { 1 5 } \\mathrm { N }$ 含量/常数 $^ { 1 5 } \\mathrm { N }$ 流失率。（ $\\mathsf { 1 - e ^ { 1 5 } N }$ 吸收率）",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 低 $\\textcircled{2}$ . 低于",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）已知变暖会提高浮游动物的细胞代谢速率。结合上述研究结果，请从浮游动物这一营养级同化量去向的角度，预测并分析变暖与能量传递效率之间的关系。 0",
+   "choices": [],
+   "passage": "p1",
+   "answer": "变暖会提高浮游动物的细胞代谢速率，呼吸作用以热能形式散失的能量会增加，该营养级用于自身生长、发育和繁殖等生命活动的能量可能有所下降，导致流向下一营养级的能量减少，能量传递效率降低",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（4）综合上述研究，下列关于全球变暖影响的预测合理的是 （多选）。",
+   "choices": [
+    "a.喜冷磷虾的环境容纳量会提高",
+    "b.陆生生物的生态位可能扩张或收缩",
+    "c.海洋中最高营养级的生物量将下降",
+    "d.生态系统的抵抗力稳定性将会升高"
+   ],
+   "passage": "p1",
+   "answer": "b、c",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）水稻叶片利用光反应产生的 _，在叶绿体 中将 $\\mathrm { C O } _ { 2 }$ 转化为三碳化合物，进而形成蔗糖和淀粉。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . ATP 和 NADPH $\\textcircled{2}$ . 基质",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员对水稻的光合作用途径进行改造，获得植株G，在抽穗期和成熟期(影响水稻结实率和产量的关键期)分别检测其茎节韧皮部中有机物含量，结果如下表。\n\n<table><tr><td rowspan=2 colspan=1>植株类别</td><td rowspan=1 colspan=2>抽穗期</td><td rowspan=1 colspan=2>成熟期</td></tr><tr><td rowspan=1 colspan=1>淀粉(mg·g1DDW)</td><td rowspan=1 colspan=1>蔗糖(mg·g1DW)</td><td rowspan=1 colspan=1>淀粉(mg·g-DW)</td><td rowspan=1 colspan=1>蔗糖(mg·g&#x27;1DW)</td></tr><tr><td rowspan=1 colspan=1>野生型(WT)</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>38</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>22</td></tr><tr><td rowspan=1 colspan=1>植株G</td><td rowspan=1 colspan=1>13</td><td rowspan=1 colspan=1>65</td><td rowspan=1 colspan=1>24</td><td rowspan=1 colspan=1>90</td></tr></table>\n\n实验结果显示，与 WT 相比，",
+   "choices": [],
+   "passage": "p2",
+   "answer": "植株 G 在抽穗期和成熟期茎节韧皮部中蔗糖和淀粉的含量均明显增加",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）种植后发现，植株 G 的结实率低于预期。为探究其原因，科研人员将 WT 与植株 G 进行正反交，结果如图1；观察WT 与植株G 花粉内部情况，结果如图2。依据图1、图2 结果推测，植株G 结实率低的原因是\n\n![](images/9656c98ce1b23a493d4c900e0f8a06c14fadc046135d13387e51861d41d86946.jpg)\n图1\n\n![](images/2a97f89169f12bab5dabfedecc3fc23d97ff0570ebdf59b722b943e0c4227ed7.jpg)\n图2",
+   "choices": [],
+   "passage": "p2",
+   "answer": "花粉中淀粉粒减少，柱头上花粉的萌发受抑制",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）花粉的营养物质来源于叶片制造的有机物。已知蔗糖通过韧皮部运输至花粉后转化为淀粉，进而形成淀粉粒。科研人员发现，植株 G 韧皮部中积累大量淀粉，推测淀粉“阻塞”蔗糖运输。为验证上述推测，检测了植株 G 花粉中的有机物含量，结果如图 3。图 $3$ 结果是否支持科研人员的推测，请说明理由。\n\n![](images/c52b1ef5b2a86add72ada27d54799f868a9fcddd8f40247189e658ea545e81a2.jpg)\n图3",
+   "choices": [],
+   "passage": "p2",
+   "answer": "不支持。植株 G 花粉中蔗糖含量明显高于 WT，说明不是蔗糖运输障碍导致的",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）神经系统与免疫系统的相互联系中，以信号分子 作为相互通讯的分子“语言”。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "神经递质、细胞因子",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）细菌的脂多糖(LPS)能引起小鼠强烈的免疫反应——炎症反应，此时若抑制小鼠脑干中的 $_ \\mathrm { N }$ 区，会导致促炎因子IL-6 显著增加、抗炎因子IL-10 显著减少。用LPS 分别刺激野生型小鼠(WT)和免疫细胞上LPS受体缺失的小鼠(KO)，检测小鼠 $_ \\mathrm { N }$ 区神经元的兴奋性，结果如图 1。以上信息表明，N 区可 _炎症反应，并且免疫细胞通过 _，参与 N 区神经元的激活。\n\n![](images/cfe162b5d41f5dffcd74e97eb5e78efd81a7f400ebdcbf88c4c0d4eebd555949.jpg)\n图1",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 抑制 $\\textcircled{2}$ . LPS 受体接受 LPS 刺激",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）研究发现，迷走神经是向脑干传递信息的重要途径，LPS 不能直接激活迷走神经，但炎症信号能激活。科研人员进一步探究迷走神经中两类神经元— —C 和 T 的功能。\n\n![](images/65daa6163903d178487a0f0bc70cd55061454135e2020f1cc0e4940c18bb205c.jpg)\n图2\n\n$\\textcircled{1}$ 给 3 组 WT 小鼠注射 LPS，检测不同处理条件下外周血中炎症因子的含量，结果显示 C 仅导致 IL-6 分泌量下降，而 T 导致\n\n$\\textcircled{2}$ 研究发现，C 和 T 均能通过突触激活 $_ \\mathrm { N }$ 区，切断小鼠迷走神经后，N 区对 LPS 的反应消失。已知 N 区有两类神经元——N1 和 N2。请结合上述信息，在答题纸中补充必要的箭头，并标注“正反馈”“负反馈”，完善图 3 中 N 区和免疫系统相互作用的机理 -0\n\n![](images/1ba6b58925d12f5b1a2fc721b923667a7e0d0914950b3b512e815e6457dbdbbe.jpg)\n图3",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . IL-6 分泌量显著下降，IL-10 分泌量上升 $\\textcircled{2}$ .\n\n![](images/7f9c7b60405a3f3bc839f9ea621736dce6a4f9980e5f148c53881d2cb1f4cd14.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）在抗细菌感染的治疗时，糖皮质激素类药物可作用于体温调节中枢，消除发热症状。综上所述，网络在内环境稳态的维持中发挥重要作用。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "神经-体液-免疫调节",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）红光可以激活 _色素，进而促进相关蛋白(如 $\\mathrm { H }$ 蛋白)的合成，调节植物体对病原菌的响应。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "光敏",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）已知水杨酸(SA)可以抵御疫霉菌侵染，科研人员测定辣椒叶片中的 SA 含量，如图 1。据此分析，两种不同光处理后，辣椒感染程度不同的原因是 -0",
+   "choices": [],
+   "passage": "p4",
+   "answer": "感染和未感染时，红光处理组的 SA 含量均高于白光处理组，能有效抵御疫霉菌感染",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）已知 $\\mathrm { P }$ 酶催化合成 SA。研究发现，正常辣椒叶片几乎不表达 $\\mathrm { H }$ 蛋白；若发生感染，4 天后叶片中的$\\mathrm { H }$ 蛋白含量显著升高。额外施加红光处理感染叶片，H 蛋白在 $1$ 小时内可达到相同水平。科研人员推测，$\\mathrm { H }$ 蛋白可能调控 $\\mathrm { P }$ 基因表达 P 酶。为验证上述推测，开展如下实验。\n\n实验一：进行如图 $2$ 所示转基因操作，随后用荧光素处理获得的转基因辣椒叶片，检测荧光素酶催化荧光素氧化发出的荧光，结果显示，与对照组相比，转基因植株荧光强度较高。\n\n![](images/c138ad8eee691dc5a41c9246bc6f2a193bd494a72377f00720f2464f02483c40.jpg)\n图2\n\n图 2 中，质粒上甲、乙、丙处依次应为 (填选项前字母)。\n\na．P 基因启动子 b．组成型启动子 c．H 基因启动子 d．P 基因 e．H 基因 f．荧光素酶基因注：组成型启动子能够调控基因在全部组织中稳定转录。\n\n实验二：将不同组分混合保温后，电泳检测标记条带如图 3。本实验中的 X 是 _(填选项前字母)。\n\n结果表明， $\\mathrm { H }$ 蛋白直接结合 P 基因启动子。\n\n![](images/0f4622cb179ba13a8be2a684c9762bb0c307b3379e006c9448559282aedeaa74.jpg)\n\n注：“+”表示添加，“_” 表示未添加。“30×、100×\"表示添加含量是标记探针的30倍、100倍。\n\na．标记的 P 基因启动子b．未标记的 P 基因启动子c．标记的无关基因启动子d．未标记的无关基因启动子",
+   "choices": [],
+   "passage": "p4",
+   "answer": "①. a、f、e $\\textcircled{2}$ . b",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）证实“辣椒感染后 $_ \\mathrm { H }$ 蛋白促进 P 基因表达”这一结论，实验一比实验二更具有说服力，体现在",
+   "choices": [],
+   "passage": "p4",
+   "answer": "实验一是植物体内实验，荧光强度的检测结果可反映 $_ \\mathrm { H }$ 蛋白促进 P 基因的表达；实验二是体外实验，不能判断 $_ \\mathrm { H }$ 蛋白对 P 基因的调控方向",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）结合以上研究，请提出一种减轻疫霉菌感染造成减产的措施。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "参考样例：给辣椒植株适当增加红光照射；向辣椒植株适时适量喷施 SA 溶液；培育 $_ \\mathrm { H }$ 基因或 P 基因过表达的辣椒品种",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）设计桥接 RNA 茎环中的结合序列需要明确靶标序列和供体序列的碱基排序，然后通过人工合成的方式获取与桥接 RNA 对应的特定 DNA 序列，并利用 _技术大量扩增。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "PCR（聚合酶链式反应）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（2）根据已学和文中信息推测，下列关于桥接 RNA 的叙述，错误的是 _(多选)。",
+   "choices": [
+    "a．控制重组酶和桥接 RNA 合成的 DNA 上有 RNA 聚合酶结合位点",
+    "b．桥接 RNA 的第二、三茎环用于识别并切割靶标序列和供体序列",
+    "c．重组酶切割桥接 RNA 拉近的靶标序列和供体序列，实现 DNA 重组",
+    "d．重组酶-桥接 RNA 复合物不能实现基因突变或染色体变异"
+   ],
+   "passage": "p5",
+   "answer": "b、d",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）科研人员发现大肠杆菌中质粒 B 上的卡那霉素抗性基因不能表达，若用本文中的工具向质粒 B 中插入启动子，实验流程为：向大肠杆菌中转入另一质粒，包含 →将该质粒_ _→使用含有卡那霉素的培养基筛选 获取基因编辑成功的菌株。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ . 待插入的启动子、编码重组酶的 S 基因序列和转录桥接 RNA 的序列\n转入大肠杆菌",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）请设计绿色荧光蛋白(GFP)报告系统，在答题纸上用图例示意 GFP 基因和终止子的位置，经重组酶-桥接 RNA 复合物处理可使其从无荧光变为能发出绿色荧光。\n\n![](images/0297c32b5d27d864d08a977b6ab00331d61a69b762c223b00ef3ce60a0d8ed02.jpg)\n\n该报告系统可证明，重组酶-桥接 RNA 复合物除能实现 DNA 片段插入外，还能实现 DNA 片段",
+   "choices": [],
+   "passage": "p5",
+   "answer": "![](images/a7f6ef4f5068a165ea8638f311602a14cb6d148a75904ae98c3db970855d376c.jpg)\n\n$\\textcircled{2}$ . 删除",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）将纯合的大刍草 m 与玉米 w 进行杂交， $\\mathrm { F } _ { 1 }$ 产生的花粉中有部分不育。为寻找大刍草 m 中与此现象相关的基因，科研人员将 $\\mathrm { F } _ { 1 }$ 连续回交8 代获得植株T，如下图，回交的每一代均出现花粉部分不育的现象。\n\n![](images/bcd4836bf15f6e8ec3a2ccc2fb470abef993f3411231a2def3fe96fc5051969f.jpg)\n\n据此分析，多代回交对于找到大刍草 m 中相关基因的价值是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "大幅降低来自大刍草 $\\mathbf { m }$ 的与花粉育性无关的基因比例，缩小候选基因的范围",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）进一步研究发现，大刍草 $\\mathbf { m }$ 的 5 号染色体上 D 基因的表达产物靶向抑制花粉发育中关键基因的表达，导致花粉不育。m 的5 号和6 号染色体上分别有一个失活基因 $\\mathrm { T } _ { 1 }$ 和 $\\mathrm { T } _ { 2 }$ ，两者共同表达时，才能使D 基因的表达产物失活。玉米 w 的 5 号和 6 号染色体上对应的基因分别为 d、t1和 t2，对雌、雄配子的育性均无影响。\n\n$\\textcircled{1}$ 据此推测，上述基因中遵循自由组合定律的是\n\n$\\textcircled{2} \\mathrm { F _ { 1 } } \\mathrm { \\sim } \\mathrm { F _ { 8 } }$ 产生的花粉中不育和可育的比例均为 3：1.据此分析，影响花粉育性的可能原因是，在 $\\mathrm { F } _ { 1 }$ 减数分裂及形成花粉过程中，D 基因表达发生在 (时期)，而 $\\mathrm { T } _ { 1 }$ 、 $\\mathrm { T } _ { 2 }$ 基因表达发生在 _(时期)。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "①. D/d 与 $\\mathrm { T } _ { 2 } / \\mathrm { t } _ { 2 }$ 、 $\\mathrm { T _ { 1 } / t _ { 1 } }$ 与 $\\mathrm { T } _ { 2 } / \\mathrm { t } _ { 2 }$ $\\textcircled{2}$ . 减数分裂Ⅰ $\\textcircled{3}$ . 减数分裂Ⅱ开始后到形成花粉过程中",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）请利用上述机制，在答题纸上用遗传图解分析植株 T 作为母本、玉米 w 作为父本的杂交过程，写出子代基因型，并标注每种基因型的个体产生的花粉育性及其比例。 -0",
+   "choices": [],
+   "passage": "p6",
+   "answer": "![](images/08484039b2790307f5825cc78acf8f6a0e739e394c89eeac4306e796fefed9f4.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）杂交引入新的变异是驱动进化的重要因素，但特定基因会自私性地遗传给下一代。四千年前原生于亚热带地区的玉米与大刍草m 杂交，通过基因交流获得抗寒性状，进而迅速扩散到全世界。请分析自私性遗传在玉米进化与适应中的重要意义。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "玉米获得的抗寒基因与自私性遗传基因共同传递，自私性遗传基因通过影响花粉育性，使后代抗寒基因的基因频率快速提高，扩大了玉米的生存和繁衍范围",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  }
+ ]
+}

@@ -1305,3 +1305,42 @@
 {"id": "biology.xc-qm.2023.q16.4", "source": "xc-qm-2023", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T13:53:58Z"}
 {"id": "biology.xc-qm.2023.q20.2", "source": "xc-qm-2023", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T13:53:58Z"}
 {"id": "biology.xc-qm.2023.q21.1", "source": "xc-qm-2023", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T13:54:14Z"}
+{"id": "biology.hd-qm.2025.q9", "source": "hd-qm-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:23Z"}
+{"id": "biology.hd-qm.2025.q17.2", "source": "hd-qm-2025", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:26Z"}
+{"id": "biology.hd-qm.2025.q2", "source": "hd-qm-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:24Z"}
+{"id": "biology.hd-qm.2025.q16.3", "source": "hd-qm-2025", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:23Z"}
+{"id": "biology.hd-qm.2025.q15.2", "source": "hd-qm-2025", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:27Z"}
+{"id": "biology.hd-qm.2025.q17.4", "source": "hd-qm-2025", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:26Z"}
+{"id": "biology.hd-qm.2025.q18.4", "source": "hd-qm-2025", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:25Z"}
+{"id": "biology.hd-qm.2025.q18.1", "source": "hd-qm-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:25Z"}
+{"id": "biology.hd-qm.2025.q20.3", "source": "hd-qm-2025", "page": 39, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:30Z", "first_problems": ["题干末尾多出“-0”，原图此处为答题横线及句号。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2025.q20.1", "source": "hd-qm-2025", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:27Z"}
+{"id": "biology.hd-qm.2025.q18.2", "source": "hd-qm-2025", "page": 29, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:31Z", "first_problems": ["题干末尾的“-0”为多余乱码，原图此处为填空横线。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2025.q16.4", "source": "hd-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:29Z"}
+{"id": "biology.hd-qm.2025.q15.4", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:29Z"}
+{"id": "biology.hd-qm.2025.q1", "source": "hd-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:29Z"}
+{"id": "biology.hd-qm.2025.q14", "source": "hd-qm-2025", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:30Z"}
+{"id": "biology.hd-qm.2025.q8", "source": "hd-qm-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:30Z"}
+{"id": "biology.hd-qm.2025.q19.4", "source": "hd-qm-2025", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:32Z"}
+{"id": "biology.hd-qm.2025.q16.2", "source": "hd-qm-2025", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:38Z", "first_problems": ["表格四列的单位均有误：记录中的“g1DDW”“g1DW”“g-DW”“g'1DW”均未正确呈现原图的“g⁻¹”部分，存在负号缺失或字符误识别。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2025.q20.4", "source": "hd-qm-2025", "page": 39, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:32Z"}
+{"id": "biology.hd-qm.2025.q18.5", "source": "hd-qm-2025", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:33Z"}
+{"id": "biology.hd-qm.2025.q10", "source": "hd-qm-2025", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:34Z"}
+{"id": "biology.hd-qm.2025.q20.2", "source": "hd-qm-2025", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:41Z"}
+{"id": "biology.hd-qm.2025.q11", "source": "hd-qm-2025", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:38Z", "first_problems": ["题干图注中“形成红复合物”应为“形成红色复合物”，漏了“色”字。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2025.q19.2", "source": "hd-qm-2025", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:37Z"}
+{"id": "biology.hd-qm.2025.q4", "source": "hd-qm-2025", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:40Z", "first_problems": ["C项缺少F1到F2之间的自交符号及箭头（⊗→），原图表示F1自交产生F2。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2025.q12", "source": "hd-qm-2025", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:37Z"}
+{"id": "biology.hd-qm.2025.q6", "source": "hd-qm-2025", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:41Z"}
+{"id": "biology.hd-qm.2025.q17.1", "source": "hd-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:40Z"}
+{"id": "biology.hd-qm.2025.q3", "source": "hd-qm-2025", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:47Z", "first_problems": ["表格中两组亲本组合应为“H×S”和“J×S”，记录误写为“HXS”和“JXS”，将杂交符号“×”识别成了字母“X”。", "表格组合1中原文为“黄籽10”，记录写为“黃籽10”。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2025.q15.3", "source": "hd-qm-2025", "page": 20, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:44Z", "first_problems": ["题干末尾多出“0”，原图此处为作答横线，无“0”。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2025.q19.1", "source": "hd-qm-2025", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:43Z"}
+{"id": "biology.hd-qm.2025.q7", "source": "hd-qm-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:43Z"}
+{"id": "biology.hd-qm.2025.q5", "source": "hd-qm-2025", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:43Z"}
+{"id": "biology.hd-qm.2025.q15.1", "source": "hd-qm-2025", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:43Z"}
+{"id": "biology.hd-qm.2025.q13", "source": "hd-qm-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:43Z"}
+{"id": "biology.hd-qm.2025.q16.1", "source": "hd-qm-2025", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:21:46Z"}
+{"id": "biology.hd-qm.2025.q19.3", "source": "hd-qm-2025", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:33Z"}
+{"id": "biology.hd-qm.2025.q17.3", "source": "hd-qm-2025", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:33Z"}
+{"id": "biology.hd-qm.2025.q18.3", "source": "hd-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:23:33Z"}
