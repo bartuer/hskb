@@ -904,3 +904,29 @@
 {"id": "chemtry.hd-em.2022.q16.2", "source": "hd-em-2022", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:49:40Z", "first_problems": ["“碱基中的-NH₂”被误录为“碱基中的-.NH₂”，多出一个点。", "“形成”后缺少原文中的“-NH₃⁺”。"], "fixed_tried": true}
 {"id": "chemtry.hd-em.2022.q18.5", "source": "hd-em-2022", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:52:57Z"}
 {"id": "chemtry.hd-em.2022.q19.6", "source": "hd-em-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:52:41Z"}
+{"id": "chemtry.xc-em.2018.q25.3", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:22Z"}
+{"id": "chemtry.xc-em.2018.q26.3", "source": "xc-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:23Z"}
+{"id": "chemtry.xc-em.2018.q8", "source": "xc-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:23Z"}
+{"id": "chemtry.xc-em.2018.q12", "source": "xc-em-2018", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:30Z", "first_problems": ["A项原图为“①②中，阴极的电极反应式”，记录误写为“①②中，阳极的电极反应式”。"], "fixed_tried": true}
+{"id": "chemtry.xc-em.2018.q27.4", "source": "xc-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:29Z"}
+{"id": "chemtry.xc-em.2018.q28.4", "source": "xc-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:31Z"}
+{"id": "chemtry.xc-em.2018.q25.2", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:28Z"}
+{"id": "chemtry.xc-em.2018.q28.1", "source": "xc-em-2018", "page": 1, "exact": false, "first_exact": false, "problems": ["所给两页图片中未见该题干，无法对应“0.5 mol·L⁻¹ NaClO溶液的pH=11，用离子方程式表示其原因”这一内容。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:36Z", "first_problems": ["所给页面中没有记录所述“(1) 0.5 mol·L⁻¹ NaClO溶液的pH=11，用离子方程式表示其原因”这一题干，记录与原图不符。"], "fixed_tried": true}
+{"id": "chemtry.xc-em.2018.q11", "source": "xc-em-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:36Z"}
+{"id": "chemtry.xc-em.2018.q6", "source": "xc-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:35Z"}
+{"id": "chemtry.xc-em.2018.q28.3", "source": "xc-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:41Z"}
+{"id": "chemtry.xc-em.2018.q27.3", "source": "xc-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:42Z"}
+{"id": "chemtry.xc-em.2018.q25.6", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:41Z"}
+{"id": "chemtry.xc-em.2018.q26.4", "source": "xc-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:42Z"}
+{"id": "chemtry.xc-em.2018.q10", "source": "xc-em-2018", "page": 1, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:51Z", "first_problems": ["合成反应式中，产物重复单元末端漏了一个O：原图为“—C(=O)—O(CH₂)₄O—”，记录为“—C(=O)—O(CH₂)₄—”。"], "fixed_tried": true}
+{"id": "chemtry.xc-em.2018.q7", "source": "xc-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:49Z"}
+{"id": "chemtry.xc-em.2018.q26.2", "source": "xc-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:51Z"}
+{"id": "chemtry.xc-em.2018.q25.5", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:51Z"}
+{"id": "chemtry.xc-em.2018.q9", "source": "xc-em-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:56Z"}
+{"id": "chemtry.xc-em.2018.q25.4", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:56Z"}
+{"id": "chemtry.xc-em.2018.q26.1", "source": "xc-em-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:57Z"}
+{"id": "chemtry.xc-em.2018.q25.7", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:56:57Z"}
+{"id": "chemtry.xc-em.2018.q27.2", "source": "xc-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:57:03Z"}
+{"id": "chemtry.xc-em.2018.q25.1", "source": "xc-em-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:57:02Z"}
+{"id": "chemtry.xc-em.2018.q28.2", "source": "xc-em-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:57:02Z"}
+{"id": "chemtry.xc-em.2018.q27.1", "source": "xc-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T09:57:06Z"}
