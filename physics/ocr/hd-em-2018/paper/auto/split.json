@@ -1,0 +1,346 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "9",
+   "text": "某同学用双缝干涉实验仪测量光的波长，如图所示．\n\n![](images/fbd12539ed67adc83b15fce90dd8dfb098dd1c3ff05cc815c3a04dddf1e494b7.jpg)"
+  },
+  {
+   "pid": "p2",
+   "title": "10",
+   "text": "在“描绘小灯泡的伏安特性曲线”的实验中，小灯泡的规格为“3.0V，0.5A”，实验电路如图 9 所示．现备有下列器材：\n\n![](images/3377b46f29521fbe9d1b9fccdecacc4a9d059e43336d7da0df79294014d1f63e.jpg)\n\n![](images/b4c3da0d4eb6fa681e706e00c97f826802b21a5cd5b468083f942633d9719b06.jpg)\n\nA．电流表 A（量程 $0 { \\sim } 0 . 6 \\mathrm { A }$ ，内阻约 $0 . 1 \\Omega$ B．电压表 $\\mathrm { V }$ （量程 $0 { \\sim } 3 \\mathrm { V }$ ，内阻约3kΩ）C．滑动变阻器 $R _ { 1 }$ （ $0 \\sim 5 \\Omega$ ，3 . 0A）D．滑动变阻器 $R _ { 2 }$ （ $0 { \\sim } 1 0 0 \\Omega$ ，1.25A）E．电源 $E$ （电动势为 3.0V，内阻不计）\n\nF．开关 S 和若干导线"
+  },
+  {
+   "pid": "p3",
+   "title": "11",
+   "text": "如图所示，MN、PQ 是两根足够长的光滑平行的金属导轨，导轨间距离 $l { = } 0 . 2 \\mathrm { m }$ ，导轨平面与水平面的夹角 $\\theta { = } 3 0 ^ { \\circ }$ ，导轨上端连接一个阻值 $R ~ { = } 0 . 4 \\Omega$ 的电阻．整个导轨平面处于垂直于导轨平面向上的匀强磁场，磁感应强度 $B { = } 0 . 5 \\mathrm { T }$ ．现有一根质量 $m { = } 0 . 0 1 \\mathrm { k g }$ 、电阻 $r { = } 0 . 1 \\Omega$ 的金属棒ab 垂直于导轨放置，且接触良好，金属棒从静止开始沿导轨下滑，且始终与导轨垂直． $\\scriptstyle { g = 1 0 { \\mathrm { m } } / { \\mathrm { s } } ^ { 2 } }$ ，导轨电阻不计 ，求：\n\n![](images/4850900a07e1374d5ff8383f4eefbe07a5f104080d55eaa7256f187750f93536.jpg)"
+  },
+  {
+   "pid": "p4",
+   "title": "12",
+   "text": "2017 年 4 月 20 日 19 时 41 分天舟一号货运飞船在文昌航天发射中心由长征七号遥二运载火箭成功发射升空．22 日 12 时 23 分，天舟一号货运飞船与天宫二号空间实验室顺利完成首次自动交会对接．中国载人航天工程已经顺利完成“三步走”发展战略的前两步，中国航天空间站预计2022 年建成．建成后的空间站绕地球做匀速圆周运动．已知地球质量为M，空间站的质量为 $m _ { 0 }$ ，轨道半径为 $r _ { 0 }$ ，引力常量为G， 不考虑地球自转的影响"
+  },
+  {
+   "pid": "p5",
+   "title": "13",
+   "text": "用电子加速器产生的高能电子束照射可使一些物质产生物理、化学和生物学效应，其中电子束焊接是发展最快、应用最广泛的一种电子束加工技术．电子束加工的特点是功率大，能在瞬间将能量传给工件，而且电子束的能量和位置可以用电磁场精确和迅速地调节，实现计算机控制．图甲是电子束加工工件的示意图，电子枪产生热电子后被高压电源加速，经聚焦系统会聚成很细的电子束，打在工件上产生高压力和强能量，对工件进行加工．图乙是电子加速系统，K 是与金属板 $M$ 距离很近的灯丝，电源 $E _ { 1 }$ 给 $\\mathrm { K }$ 加热可以产生初速度不计的热电子， $N$ 为金属网，M、 $N$ 接在输出电压恒为 $U$ 的高压电源 $E _ { 2 }$ 上，M、 $N$ 之间的电场近似为匀强电场，系统放置在真空环境中，通过控制系统排走工件上的多余电子，保证 $N$ 与工件之间无电压，正常工作时，若单位时间内从 K 发出的电子数为 n，经 M、 $N$ 之间的电场加速后大多数电子从金属网的小孔射出，少部分电子打到金属网丝上被吸收，从而形成回路电流，电流表的示数稳定为 I．已知电子的质量为 $m$ 、电量为 e，不计电子所受的重力和电子之间的相互作用\n\n![](images/54474d9e0fec5158760deece2009bbb72d018697369caf2c95957c7795225f9b.jpg)\n\n![](images/396e706f2fc7472e7a5689889f69b3515cc86a6af505b123219b009d13658120.jpg)"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一定质量的理想气体，保持温度不变的情况下压缩体积，气体压强变大．下列说法正确的是 （ ）",
+   "choices": [
+    "A. 气体分子平均动能增大",
+    "B. 气体分子平均动能减小",
+    "C. 单位体积内 分子数增加",
+    "D. 单位体积内的分子数减少"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列说法正确的是 （ ）",
+   "choices": [
+    "A. 爱因斯坦提出 的光子假说，成功解释了光电效应现象",
+    "B. 氢原子的电子由激发态向基态跃迁时，向外辐射光子，原子能量增加",
+    "C. 卢瑟福通过 $\\alpha$ 粒子的散射实验发现了质子并预言了中子的存在",
+    "D. 汤姆孙发现了电子并提出了原子核式结构模型"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "图所示为一列沿着 $x$ 轴正方向传播的简谐横波在 $\\scriptstyle t = 0$ 时刻的波形图．已知这列波的波速 $\\scriptstyle { v = 5 . 0 \\mathrm { m } / \\mathrm { s } }$ ．下列说法正确的是 （ ）\n\n![](images/d3b3cbb084153102531cc377a27ebbb5bad7c2f9d37db881ab35ab0ab88550be.jpg)",
+   "choices": [
+    "A. 这列波的频率 $_ { f = 1 . 0 \\mathrm { H z } }$",
+    "B. 经过一个周期， $\\scriptstyle x = 0 . 5 { \\mathrm { m } }$ 处的质点沿着 $x$ 轴正向运动的距离为 1.0m",
+    "C. 在 $\\scriptstyle t = 0$ 到 $t _ { 1 } { = } 0 . 4 s$ 时间内， $x { = } 0 . 5 \\mathrm { m }$ 处的质点通过的路程是 20cm",
+    "D. 在 $\\scriptstyle t = 0$ 时刻， $\\scriptstyle x = 0 . 5 { \\mathrm { m } }$ 处的质点正在沿着 y 轴负方向运动"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在物理学中，常常用比值定义物理量，用来表示研究对象的某种性质．下列关系式中，不属于比值定义的是 （ ）",
+   "choices": [
+    "A. 电场强度 $E = { \\frac { F } { q } }$",
+    "B. 电流强度 $I = \\frac { U } { R }$",
+    "C. 电容 $C = { \\frac { Q } { U } }$",
+    "D. 密度 $\\rho = \\frac { m } { V }$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一个物体受 2019 个水平恒力作用静止在光滑水平面上．现在仅使其中个力 $\\mathrm { F } _ { 1 }$ 的大小按照如图所示的规律变化．此过程中，该物体受到的合外力大小 $\\mathrm { F }$ 合、加速度大小 a、速度大小 v、物体动量大小 p 的变化情况可能正确的是\n\n![](images/04f4502ecbcf7c8962329530d30b42fe1676884e36ce3696ffeb85f21729cb7e.jpg)\n\n![](images/c1a5493781f83237a19939723b3aa6df820e049816d0cf0e96184ffbced2f5c0.jpg)\n\n![](images/4c700a457320fcc65eb24b09f8457ce94ab8a4e22df86e5976badaf6786c7756.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "通常情况下，空气是不导电的．但是如果空气中的电场很强，使得气体分子中带正电、负电的微粒所受的相反静电力很大，以至于分子破碎，于是空气中出现了可以自由移动的电荷，空气变成了导体．这个现象叫做空气被“击穿”．如图所示，两金属板之间的点 A、B 分别代表某一气体分子破碎后带正电、负电的两个微粒（为了看得清楚，两个点之间的距离做了放大），两金属板之间的距离为 1.5cm，在两金属板间加 $6 . 0 { \\times } 1 0 ^ { 4 } \\mathrm { V }$ 的高电压，两板间就会出现放电现象．下列说法正确的是 （ ）\n\n$$\n\\begin{array} { r } { \\Bigg [ \\Bigg | 4 \\infty B \\Bigg ] } \\\\ { M } \\end{array}\n$$",
+   "choices": [
+    "A. 板 $\\mathbf { M }$ 接电源正极，板 $_ \\mathrm { N }$ 接电源负极",
+    "B. 两板间匀强电场的场强大小为 $4 { \\times } 1 0 ^ { 4 } \\mathrm { V / m }$",
+    "C. 分子破碎过程中，分子内部的电势能增大",
+    "D. 空气导电时，两极板间电场力对微粒 A 做负功"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，将一个铝框放在蹄形磁铁的两个磁极间，铝框可以绕竖直轴线 自由转动．转动磁铁，会发现静止的铝框也会发生转动．下列说法正确的是(\n\n![](images/3f52082f54888bc445d4fd3b350063c6f9b163c7ba9dbfe9d39a05e540d11397.jpg)",
+   "choices": [
+    "A. 铝框与磁极转动方向相反",
+    "B. 铝框始终与磁极转动的一样快",
+    "C. 铝框是因为磁铁吸引铝质材料而转动",
+    "D. 铝框是因为受到安培力而转动的"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "基于人的指纹具有唯一性和终身不变性的特点，科学家们发明了指纹识别技术。目前许多国产手机都有指纹解锁功能，常用的指纹识别传感器是电容式传感器，如图所示。指纹的凸起部分叫做“嵴”，凹下部分叫做“峪”，传感器上有大量面积相同的小极板，当手指贴在传感器上时，这些小极板和与之正对的皮肤表面就形成了大量的小电容器，由于距离不同，所以这些小电容器的电容不同。此时传感器给所有的小电容器充电达到某一电压值，然后开始放电，其中电容值较小的小电容器放电较快，于是根据放电快慢的不同，就可以探测到同样的位置，从而形成指纹的图象数据。根据以上信息，下列说法中正确的是（　　）\n\n![](images/8a99cc3917b1933576e4b0d85cfddfcc9604ce54f39f383484861dcd45c93437.jpg)",
+   "choices": [
+    "A. 在峪处形成的小电容器电容较大",
+    "B. 在峪处形成的小电容器放电较慢",
+    "C. 在嵴处形成的小电容器充电后带电量较大",
+    "D. 潮湿的手指对指纹识别没有任何影响"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{1}$ 实验中选用的双缝间距为 d，双缝到像屏的距离为 $L$ ，在像屏上得到的干涉图样如图所示，分划板刻线在图中 A、 $B$ 位置时，游标卡尺的读数分别为 x1、 $X _ { 2 }$ ，则入射的单色光波长的计算表达式为 $\\lambda { = }$ ___",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\lambda = \\frac { ( x _ { 2 } - x _ { 1 } ) d } { 6 L }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{2}$ 分划板刻线在某条明条纹位置时游标卡尺如图所示，则其读数为 _mm；",
+   "choices": [],
+   "passage": "p1",
+   "answer": "31.10",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{1}$ 为了调节方便，滑动变阻器应选用____（请填写选项前对应的字母）",
+   "choices": [],
+   "passage": "p2",
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "$\\textcircled{2}$ 请根据图中的电路，用笔画线代替导线，将图中的器材连接成完整的实验电路．（不要改动已连接的导线）",
+   "choices": [],
+   "passage": "p2",
+   "answer": "![](images/89d5b5b1c94463cee1091ce7ca8b8b630114f7d7e4f0a9200c86b2b536354438.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "$\\textcircled{3}$ 测得通过小灯泡的电流与加在它两端的电压数据，如下表所示根据上表中实验数据，在图所示的坐标图上作出该灯泡的 $I - U$ 图线．由图线发现在电流 $I$ 增大过程中，小灯泡电阻 （选填“减小” “ 、 不变”或“增大”）．\n\n<table><tr><td rowspan=1 colspan=1>组数</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td></tr><tr><td rowspan=1 colspan=1>UV</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0   20</td><td rowspan=1 colspan=1>0.50</td><td rowspan=1 colspan=1>1.00</td><td rowspan=1 colspan=1>1.50</td><td rowspan=1 colspan=1>2.00</td><td rowspan=1 colspan=1>3.00</td></tr><tr><td rowspan=1 colspan=1>I/A</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0.09</td><td rowspan=1 colspan=1>0.21</td><td rowspan=1 colspan=1>0.34</td><td rowspan=1 colspan=1>0.40</td><td rowspan=1 colspan=1>0.46</td><td rowspan=1 colspan=1>0.50</td></tr></table>",
+   "choices": [],
+   "passage": "p2",
+   "answer": "![](images/a9ecc1b4bfc481537d3441fbf939a1e1c8b1fc953e9b5caba2f564cafb9d65cc.jpg)\n图11\n\n变大",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{4}$ 由 $I - U$ 图线可知，小灯泡两端电压为 2.4V 时的实际功率是 _W（结果保留两位有效数字）．",
+   "choices": [],
+   "passage": "p2",
+   "answer": "1.2",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{5}$ 滑动变阻器 a 端与滑片 P 之间的电阻为 $R \\mathrm { x }$ ，滑动变阻器最大阻值为 $R _ { \\mathrm { P } }$ ，若在该实验中分别接入滑动变阻 $\\underline { { R } } _ { X }$ 器 $R _ { 1 }$ 、 $R _ { 2 }$ 调整小灯泡两端的电压 $U$ ，则在额定电压范围内， $U$ 随 $R _ { P }$ 变化的图像可能正确的是__\n\n![](images/dfab523b9fbad4f2a708d9ac40a471b73a601c5cf473f8cb68c8f6f23beedffe.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）金属棒从静止释放时的加速度大小；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "5 m / s2",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）金属棒沿导轨下滑过程中速度最大值；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "2.5 m / s",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）金属棒沿导轨匀速下滑时 ab 两端的电压．",
+   "choices": [],
+   "passage": "p3",
+   "answer": "0.2 V",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求空间站线速度 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ 的大小；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\sqrt { \\frac { G M } { r _ { 0 } } }$",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）规定距地球无穷远处引力势能为零，质量为 $m$ 的物体与地心距离为 $r$ 时引力势能．由于太空中宇宙尘埃的阻力以及地磁场的电磁阻尼作用，长时间在轨无动力运行的空间站轨道半径慢慢减小到 $r _ { 1 }$ （仍可看作\n\n![](images/08f85d9e5d3ed868bfdd950354d778d0cd77eeb5e686aecc456dbc9184fa6939.jpg)",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\frac { G M m _ { \\scriptscriptstyle 0 } } { 2 r _ { \\scriptscriptstyle 1 } } - \\frac { G M m _ { \\scriptscriptstyle 0 } } { 2 r _ { \\scriptscriptstyle 0 } }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)求单位时间内被金属网 $N$ 吸收的电子数 $n ^ { \\prime }$ ;",
+   "choices": [],
+   "passage": "p5",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)若金属网 $N$ 吸收电子的动能全部转化为内能，试证明其发热功率 $P { = } I U$ ;",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\mathrm { ~ \\large ~  ~ } _ { P = I U }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3) a.电子在聚焦时运动方向改变很小，可认为垂直打到工件上时的速度与从 $N$ 中射出时的速度相同，并假设电子打在工件上被工件全部吸收不反弹．求电子束打到工件表面时对工件的作用力大小；并说明为增大这个作用力，可采取的合理可行的措施(至少说出两种方法);\n\nb.已知 MN 两板间的距离为 d,设在两板之间与 $M$ 相距 $x$ 到 $x + \\Delta x$ 的空间内(Δx足够小)电子数为 $\\Delta N$ ，求 △N $\\Delta x$ 与 $x$ 的关系式",
+   "choices": [],
+   "passage": "p5",
+   "answer": "${ a . c } ^ { \\prime } = ( n - \\frac { I } { e } ) \\sqrt { 2 m e U } \\quad \\mathrm { ~ \\large ~  ~  ~ } _ { \\mathrm { b . } } \\frac { \\Delta N } { \\Delta x } = n \\sqrt { \\frac { d m } { 2 U e x } }$",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}
