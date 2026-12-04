@@ -1,0 +1,440 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "13",
+   "text": "已知函数 $y = 2 \\sin ( \\omega x + \\varphi ) ( \\omega > 0 , | \\varphi | < \\frac { \\pi } { 2 } ) .$"
+  },
+  {
+   "pid": "p2",
+   "title": "15",
+   "text": "$\\triangle A B C$ $c = 2 a , B = 1 2 0 ^ { \\circ }$ $\\triangle A B C$ 面积为 $\\frac { \\sqrt { 3 } } { 2 } .$"
+  },
+  {
+   "pid": "p3",
+   "title": "16",
+   "text": "诚信是身之本,道德之基.某校学会创设了“诚信站”，既便于学用，又推进诚信教育，并“周回收费”表示每周“水站诚信度”，为了便于数据分析，以四周为一周期，下表为该水站连续十二周（共三个周期）的诚信度数据统计：\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>第一周</td><td rowspan=1 colspan=1>第二周</td><td rowspan=1 colspan=1>第三周</td><td rowspan=1 colspan=1>第四周</td></tr><tr><td rowspan=1 colspan=1>第一个周期</td><td rowspan=1 colspan=1>95%</td><td rowspan=1 colspan=1>98%</td><td rowspan=1 colspan=1>92%</td><td rowspan=1 colspan=1>88%</td></tr><tr><td rowspan=1 colspan=1>第二个周期</td><td rowspan=1 colspan=1>94%</td><td rowspan=1 colspan=1>94%</td><td rowspan=1 colspan=1>83%</td><td rowspan=1 colspan=1>80%</td></tr><tr><td rowspan=1 colspan=1>第三个周期</td><td rowspan=1 colspan=1>85%</td><td rowspan=1 colspan=1>92%</td><td rowspan=1 colspan=1>95%</td><td rowspan=1 colspan=1>96%</td></tr></table>"
+  },
+  {
+   "pid": "p4",
+   "title": "17",
+   "text": "如图1，在梯形 $A B C D$ 中 $, A B / / D C , \\angle A B C = 9 0 ^ { \\circ } , A B = 2 D C = 2 B C = 4 , O$ 是边 $A B$ 的中点，将三角形 $A O D$ 绕边 $o D$ 所在直线旋转到 $A _ { 1 } O D$ 位置,使得 $\\angle A _ { 1 } O B = 1 2 0 ^ { \\circ }$ ,如图2.设 $m$ 为平面 $A _ { 1 } D C$ 与平面 $A _ { 1 } O B$ 的交线.\n![](images/ac1d971eb6ee9b7571f3fe8ecbf197982c0881af9b4b6a9d7fea17595e4f180f.jpg)\n图1\n![](images/72611a3577ff0e37667a0162bac8267d93a5d6fd3346961d0a95cacd2ea857a3.jpg)\n图2"
+  },
+  {
+   "pid": "p5",
+   "title": "18",
+   "text": "$A ( 0 , 2 ) , B ( 3 , 1 )$ 是椭圆 $G : \\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > b > 0 )$ 上的两点."
+  },
+  {
+   "pid": "p6",
+   "title": "19",
+   "text": "已知函数 $f ( x ) \\ = \\ \\ln x - { \\frac { a } { x } } - 1 .$"
+  },
+  {
+   "pid": "p7",
+   "title": "20",
+   "text": "对于无穷数列 $\\left\\{ a _ { n } \\right\\} , \\left\\{ b _ { n } \\right\\}$ ,若 $b _ { k } \\ = \\ \\operatorname* { m a x } \\left\\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { k } \\right\\} \\ - \\ \\operatorname* { m i n } \\left\\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { k } \\right\\} \\left( k \\ = 1 , \\right.$ $^ { 2 , 3 , \\cdots ) }$ ,则称 $\\{ b _ { n } \\}$ 是 $\\{ a _ { n } \\}$ 的“收缩数列”.其中， $\\operatorname* { m a x } \\mid a _ { 1 } , a _ { 2 } , \\cdots , a _ { k } \\mid$ $\\operatorname* { m i n } \\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { k } \\}$ 分别表示 $a _ { 1 } , a _ { 2 } , \\cdots , a _ { k }$ 中的最大数和最小数.\n已知 $\\left\\{ a _ { n } \\right\\}$ 为无穷数列，其前 $n$ 项和为 $S _ { n }$ ,数列 $\\{ b _ { n } \\}$ 是 $\\left\\{ a _ { n } \\right\\}$ 的“收缩数列”."
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "抛物线 $y ^ { 2 } = 2 x$ 的焦点到准线的距离为",
+   "choices": [
+    "$\\frac { 1 } { 2 }$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "",
+   "choices": [
+    "$( 1 , \\frac { \\pi } { 4 } )$",
+    "$( 1 , \\frac { 3 \\pi } { 4 } )$",
+    "$\\sqrt { 2 }$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "右侧程序框图所示的算法来自于《九章算术》.若输 $a$ 的值为 $^ { 1 6 , b }$ 的值为24,则执行该程序框图输出的结果为\n![](images/6da767af6ded9287400017896e84d63b6a8d46a121c0ce4b73c2fe05de605c7d.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知向量 $^ { a , b }$ 满足 $a + 2 b = 0 , ( a + b ) \\cdot a = 2$ ,则 ${ \\pmb { a } } \\cdot { \\pmb { b } } \\ =$",
+   "choices": [
+    "$- \\frac { 1 } { 2 }$",
+    "$\\frac { 1 } { 2 }$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$\\frac { x ^ { 2 } } { 4 } - y ^ { 2 } = 1$ 的一个焦点且与其条渐近线平,则直线 $l$ 的方程可以是",
+   "choices": [
+    "A . \\ y = - \\frac { 1 } { 2 } x + \\frac { \\sqrt { 5 } } { 2 }",
+    "\\textrm { ~ B . } \\ y = \\frac { 1 } { 2 } x - \\sqrt { 5 }",
+    "\\textrm { ~ C . } \\ y = 2 x - \\frac { \\sqrt { 3 } } { 2 }",
+    "\\textrm { ~ D . } \\ y = - 2 x + \\sqrt { 3 }"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "设 $x , y$ 满足 $\\left\\{ { \\begin{array} { l } { x - y \\leqslant 0 , } \\\\ { x + y - 2 \\geqslant 0 } \\\\ { x \\leqslant 2 , } \\end{array} } \\right.$ ，则 $( x + 1 ) ^ { 2 } + y ^ { 2 }$ 的最小值为",
+   "choices": [
+    "$\\frac { 9 } { 2 }$",
+    "D.9"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在手绘涂色本的某页上画有排成一列的6条未涂色的鱼，小明用红、蓝两种颜色给这些鱼涂色，每条鱼只能涂一种颜色，两条相邻的鱼不都涂成红色，涂色后，既有红色鱼又有蓝色鱼的涂色方法种数为",
+   "choices": [
+    "B.16",
+    "C.18",
+    "D.20"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图，已知正方体 $A B C D - A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 }$ 的棱长为 $1 , E , F$ 分别是 棱 $A D , B , C _ { 1 }$ 上的动点，设 $A E = x , B _ { 1 } F = y .$ 若棱 $D D _ { 1 }$ 与平面 BEF有公共点，则 $x + y$ 的取值范围是\n![](images/ce89bf8755d6d4b600666cb2ff5f936738b6e6ddda6194adac612b85dbda2755.jpg)",
+   "choices": [
+    "$\\mathbf { B } . [ \\frac { 1 } { 2 } , \\frac { 3 } { 2 } ]$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "已知复数 $z$ 满足 $( 1 + \\mathrm { i } ) z = 2$ ,则 $z = -$",
+   "choices": [],
+   "passage": null,
+   "answer": "",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$( x ^ { 2 } + \\frac { 1 } { x } ) ^ { 6 }$ 的展开式中，常数项为_ —.（用数字作答）",
+   "choices": [],
+   "passage": null,
+   "answer": "15",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "若一个几何体由正体挖去一部分得到，其三视图如图所示，则该几何体的体积为\n![](images/464399b71659b778ae7dc69977d2d9e11be07ff6a35b2b0f7f486e6b549a1a4d.jpg)\n俯视图",
+   "choices": [],
+   "passage": null,
+   "answer": "1fa",
+   "score": 5,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "已知圆 $C : x ^ { 2 } - 2 x + y ^ { 2 } = 0$ ,则圆坐标为若直线 $l$ 过点（-1,0)且与圆 $C$ 相切，则直线 $l$ 的方程为",
+   "choices": [],
+   "passage": null,
+   "answer": "（1,0）； $y = { \\frac { \\sqrt { 3 } } { 3 } } ( x + 1 )$ 和 $y = - { \\frac { \\sqrt { 3 } } { 3 } } ( x + 1 )$",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{1}$ 若 $f ( 0 ) = 1$ ,则 $\\varphi = \\_$",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$\\textcircled{2}$ 若王 $\\boldsymbol { x } \\in \\mathbf { R }$ ,使 $f ( x + 2 ) - f ( x ) = 4$ 成立，则 $\\omega$ 的最小值是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "π",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "已知函数 $f ( x ) ~ = ~ \\mathrm { e } ^ { - | x | } ~ + ~ \\cos \\pi x$ ,给出下列命题：\n$\\textcircled{1}$ $f ( x )$ 的最大值为2；$\\textcircled{2} f ( x )$ 在（-10,10）内的零点之和为0；$\\textcircled{3}$ $f ( x )$ 的任何一个极大值都大于1.\n其中，所有正确命题的序号是",
+   "choices": [],
+   "passage": null,
+   "answer": "①②③",
+   "score": 5,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（I）求 $b$ 的值；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "由 $\\Delta A B C$ 面积公式及题设得 $S = { \\frac { 1 } { 2 } } a c \\sin B = { \\frac { 1 } { 2 } } a \\times 2 a \\times { \\frac { \\sqrt { 3 } } { 2 } } = { \\frac { \\sqrt { 3 } } { 2 } }$ 解得 $a = 1 , c = 2$ 由余弦定理及题设可得 $b ^ { 2 } = a ^ { 2 } + c ^ { 2 } - 2 a c \\cos B = 1 + 4 - 2 \\times 1 \\times 2 \\times ( - \\frac { 1 } { 2 } ) = 7$ 又 $b > 0 , \\dot { . } . b = \\sqrt { 7 }$ .",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(Ⅱ）求tanA的值.",
+   "choices": [],
+   "passage": "p2",
+   "answer": "所以 $A = { \\frac { \\sin A } { \\cos A } } = { \\frac { \\sqrt { 2 1 } } { 5 { \\sqrt { 7 } } } } = { \\frac { \\sqrt { 3 } } { 5 } } .$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（I）计算表中周“站诚信度”的平均数 $\\overbar { x }$",
+   "choices": [],
+   "passage": "p3",
+   "answer": "十二周“水站诚信度”的平均数为 $\\overline { { x } } = \\frac { 9 5 + 9 8 + 9 2 + 8 8 + 9 4 + 9 4 + 8 3 + 8 0 + 8 5 + 9 2 + 9 5 + 9 6 } { 1 2 \\times 1 0 0 } { = } 9 1 \\%$",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（Ⅱ）分别从上表每个周期的4个数据中随机抽取1个数据，设随机变量 $X$ 表示取出的3个数据中“水站诚信度”超过 $91 \\%$ 的数据的个数，求随机变量 $X$ 的分布列和期望；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "随机变量 $X$ 的分布列为\n<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td></tr><tr><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>132</td><td rowspan=1 colspan=1>732</td><td rowspan=1 colspan=1>1532</td><td rowspan=1 colspan=1>932</td></tr></table>\n$$\nE X = 0 \\times \\frac { 1 } { 3 2 } + 1 \\times \\frac { 7 } { 3 2 } + 2 \\times \\frac { 1 5 } { 3 2 } + 3 \\times \\frac { 9 } { 3 2 } = 2\n$$",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（Ⅲ）已知学生会分别在第一个周期的第四周末和第二个周期的第四周末各举行了一次“以诚信为本”的主题教育活动．根据已有数据,说明两次主题教育活动的宣传效果，并根据已有数据陈述理由.",
+   "choices": [],
+   "passage": "p3",
+   "answer": "本题为开放问题，答案不唯一，在此给出评价标准，并给出可能出现的答案情况，阅卷时按照标准酌情给分.给出明确结论，1 分，结合已有数据，能够运用以下三个标准中的任何一个陈述得出该结论的理由，2 分.标准1:会用主题活动前后的百分比变化进行阐述标准 2：会用三个周期的诚信度平均数变化进行阐述标准 3：会用主题活动前后诚信度变化趋势进行阐述",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（I）判断直线 $_ { D C }$ 与直线 $m$ 的位置关系并证明；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "直线 $D C / / m$ 证明：由题设可得 $C D / / O B$ $C D \\neq$ 平面 $4 _ { \\mathrm { l } } O B$ ，OBC平面A,OB所以 平面 $A _ { 1 } O B$ .又因为 $C D \\subset$ 平面 $-$ 平面 $A _ { \\mathrm { { l } } } D C \\cap$ 平面 $A _ { \\mathrm { 1 } } O B = m$ ，所以 $C D / / m$",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（Ⅱ）若在直线 $m$ 上的点 $G$ 满足 $O G \\perp A _ { 1 } D$ ,求出 $A _ { 1 } G$ 的长；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "所以 $A _ { \\mathrm { 1 } } G = 4$",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（Ⅲ）求直线 $A _ { 1 } O$ 与平面 $A _ { 1 } B D$ 所成角的正弦值.",
+   "choices": [],
+   "passage": "p4",
+   "answer": "设直线 $A _ { \\mathrm { l } } O$ 与平面 $A _ { \\mathrm { l } } B D$ 所成角为 $\\theta$ ，则$\\sin \\theta = \\left| \\cos < \\overrightarrow { A _ { 1 } O } , \\overrightarrow { n } > \\right| = \\frac { \\left| \\overrightarrow { A _ { 1 } O } \\cdot \\overrightarrow { n } \\right| } { \\left| \\overrightarrow { A _ { 1 } O } \\right| \\cdot \\left| \\overrightarrow { n } \\right| } = \\frac { \\sqrt { 5 } } { 5 } .$",
+   "score": null,
+   "q_points": 14,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（I）求椭圆 $G$ 的离心率；",
+   "choices": [],
+   "passage": "p5",
+   "answer": "由已知 $b = 2$ ,由点 $B ( 3 , 1 )$ 在椭圆 $G$ 上可得 $\\frac { 9 } { a ^ { 2 } } + \\frac { 1 } { 4 } = 1$ 解得 $a ^ { 2 } = 1 2 , a = 2 { \\sqrt { 3 } }$\n所以 $c ^ { 2 } = a ^ { 2 } - b ^ { 2 } = 8 , c = 2 { \\sqrt { 2 } }$ 所以椭圆 G 的离心率是",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(Ⅱ）已知直线 $l$ 过点 $B$ ,且与椭圆 $G$ 交于另一点 $C$ (不同于点A），若以 $B C$ 为直径的圆经过点A，求直线 $l$ 的方程.",
+   "choices": [],
+   "passage": "p5",
+   "answer": "所以直线 $B C$ 的方程为 $y = { \\frac { 2 } { 3 } } x - 1$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（I）若曲线 $y = f ( x )$ 存在斜率为-1的切线，求实数 $^ a$ 的取值范围；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "所以实数 $a$ 的取值范围 $( - \\infty , 0 )$ .",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（Ⅱ）求 $f ( x )$ 的单调区间；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "当 $a \\geq 0$ 时， $f ^ { \\prime } ( x ) > 0$ ，所以函数 $f ( x )$ 的增区间为 $( 0 , + \\infty )$ ；当 $a < 0$ 时，若 $x \\in ( - a , + \\infty )$ $f ^ { \\prime } ( x ) > 0$ ，若 $x \\in ( 0 , - a ) \\ , f ^ { \\prime } ( x ) < 0$ 所以此时函数 $f ( x )$ 的增区间为 $( - a , + \\infty )$ ，减区间为 $( 0 , - a )$",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（Ⅲ）设函数 $g ( x ) \\ = { \\frac { x + a } { \\ln x } }$ $1 < a < 0$ $\\varrho ( { x } )$ $( 1 , + \\infty$",
+   "choices": [],
+   "passage": "p6",
+   "answer": "所以当 $- 1 < a < 0$ 时， $g ( x )$ 在 $( 1 , + \\infty )$ 上存在极小值.",
+   "score": null,
+   "q_points": 14,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "$a _ { n } \\ = 2 n + 1$ ,求 $\\{ b _ { n } \\}$ 的前 $n$ 项和；",
+   "choices": [],
+   "passage": "p7",
+   "answer": "由 $a _ { n } = 2 n + 1$ 可得 $\\{ a _ { n } \\}$ 为递增数列，所以 $b _ { n } = \\operatorname* { m a x } \\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { n } \\} - \\operatorname* { m i n } \\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { n } \\} = a _ { n } - a _ { 1 } = 2 n + 1 - 3 = 2 n - 2 \\ ,$ 故 $\\{ b _ { n } \\}$ 的前 $n$ 项和为 ${ \\frac { 2 n - 2 } { 2 } } \\times n = n ( n - 1 )$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（IⅡ）证明： $\\{ b _ { n } \\}$ 的“收缩数列”仍是 $\\{ b _ { n } \\}$",
+   "choices": [],
+   "passage": "p7",
+   "answer": "因为 $\\begin{array} { r } { \\operatorname* { m a x } \\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { n } \\} \\leq \\operatorname* { m a x } \\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { n + 1 } \\} ( n = 1 , 2 , 3 , \\cdots ) , } \\end{array}$ $\\operatorname* { m i n } \\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { n } \\} \\geq \\operatorname* { m i n } \\{ a _ { 1 } , a _ { 2 } , \\cdots , a _ { n + 1 } \\} ( n = 1 , 2 , 3 , \\cdots ) ~ ,$ ，所以 $b _ { n + 1 } \\geq b _ { n } ( n = 1 , 2 , 3 , \\cdots )$ 又因为 $b _ { 1 } = a _ { 1 } - a _ { 1 } = 0$ 所以 $\\operatorname* { m a x } \\{ b _ { 1 } , b _ { 2 } , \\cdots , b _ { n } \\} - \\operatorname* { m i n } \\{ b _ { 1 } , b _ { 2 } , \\cdots , b _ { n } \\} = b _ { n } - b _ { 1 } = b _ { n } ,$ 所以 $\\{ b _ { n } \\}$ 的“收缩数列”仍是 $\\{ b _ { n } \\}$",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "$S _ { 1 } + S _ { 2 } + \\cdots + S _ { n } = { \\frac { n ( n + 1 ) } { 2 } } a _ { 1 } + { \\frac { n ( n - 1 ) } { 2 } } b _ { n } ( n = 1 , 2 , 3 , \\cdots )$ 件的 $\\left\\{ a _ { n } \\right\\}$",
+   "choices": [],
+   "passage": "p7",
+   "answer": "所以，所有满足该条件的数列 $\\{ a _ { n } \\}$ 为 $a _ { n } = \\left\\{ { a _ { 1 } , n = 1 , \\atop a _ { 2 } , n > 1 , } a _ { 2 } \\geq a _ { 1 } \\right.$ .",
+   "score": null,
+   "q_points": 13,
+   "figure": false
+  }
+ ]
+}
