@@ -1008,7 +1008,7 @@
 {"id": "chemtry.hd-ym.2024.q5", "source": "hd-ym-2024", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:47Z"}
 {"id": "chemtry.hd-ym.2024.q15.1", "source": "hd-ym-2024", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:55:47Z"}
 {"id": "chemtry.hd-ym.2024.q16.1", "source": "hd-ym-2024", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:23Z"}
-{"id": "chemtry.hd-ym.2024.q19.3", "source": "hd-ym-2024", "page": 34, "exact": false, "first_exact": false, "problems": ["表中ⅲ的加入试剂，原图仅为“4mL饱和碘水”，记录额外写入了“0.66g KI固体（溶液中KI约1mol·L⁻¹）”。", "所给页面未显示记录中的ⅳ行及末尾提问，无法核对这些内容。"], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:25Z"}
+{"id": "chemtry.hd-ym.2024.q19.3", "source": "hd-ym-2024", "page": 34, "exact": false, "first_exact": false, "problems": ["表格ⅲ的加入试剂原文为“4 mL饱和碘水”，记录多出“和0.66 g KI固体（溶液中KI约1 mol·L⁻¹）”。"], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:25Z", "first_problems": ["表中ⅲ的加入试剂，原图仅为“4mL饱和碘水”，记录额外写入了“0.66g KI固体（溶液中KI约1mol·L⁻¹）”。", "所给页面未显示记录中的ⅳ行及末尾提问，无法核对这些内容。"], "fixed_tried": true}
 {"id": "chemtry.hd-ym.2024.q19.4", "source": "hd-ym-2024", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-03T13:56:22Z"}
 {"id": "chemtry.xc-ym.2023.q19.4", "source": "xc-ym-2023", "page": 14, "exact": false, "first_exact": false, "problems": ["缺少选项：a.属于单糖；b.可用酸性KMnO₄溶液检验其中是否含有醛基；c.存在含碳碳双键的酯类同分异构体。"], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:02:54Z", "first_problems": ["缺少选项：a. 属于单糖；b. 可用酸性KMnO₄溶液检验其中是否含有醛基；c. 存在含碳碳双键的酯类同分异构体。"], "fixed_tried": true}
 {"id": "chemtry.xc-ym.2023.q19.3", "source": "xc-ym-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T14:02:57Z"}
@@ -1164,3 +1164,35 @@
 {"id": "chemtry.hd-qm.2022.q19.5", "source": "hd-qm-2022", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:26Z"}
 {"id": "chemtry.hd-qm.2022.q7", "source": "hd-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:28Z"}
 {"id": "chemtry.hd-qm.2022.q1", "source": "hd-qm-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:55:29Z"}
+{"id": "chemtry.xc-ym.2019.q25.6", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:55Z"}
+{"id": "chemtry.xc-ym.2019.q25.4", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:54Z"}
+{"id": "chemtry.xc-ym.2019.q11", "source": "xc-ym-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:55Z"}
+{"id": "chemtry.xc-ym.2019.q28.7", "source": "xc-ym-2019", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:55Z"}
+{"id": "chemtry.xc-ym.2019.q25.5", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:55Z"}
+{"id": "chemtry.xc-ym.2019.q26.6", "source": "xc-ym-2019", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:57Z"}
+{"id": "chemtry.xc-ym.2019.q10", "source": "xc-ym-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:57Z"}
+{"id": "chemtry.xc-ym.2019.q8", "source": "xc-ym-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:59Z"}
+{"id": "chemtry.xc-ym.2019.q12", "source": "xc-ym-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:58Z"}
+{"id": "chemtry.xc-ym.2019.q26.2", "source": "xc-ym-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:59Z"}
+{"id": "chemtry.xc-ym.2019.q28.1", "source": "xc-ym-2019", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:13:59Z"}
+{"id": "chemtry.xc-ym.2019.q27.3", "source": "xc-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:00Z"}
+{"id": "chemtry.xc-ym.2019.q27.1", "source": "xc-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:01Z"}
+{"id": "chemtry.xc-ym.2019.q26.1", "source": "xc-ym-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:01Z"}
+{"id": "chemtry.xc-ym.2019.q7", "source": "xc-ym-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:01Z"}
+{"id": "chemtry.xc-ym.2019.q25.9", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:01Z"}
+{"id": "chemtry.xc-ym.2019.q28.5", "source": "xc-ym-2019", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:02Z"}
+{"id": "chemtry.xc-ym.2019.q28.4", "source": "xc-ym-2019", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:03Z"}
+{"id": "chemtry.xc-ym.2019.q6", "source": "xc-ym-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:03Z"}
+{"id": "chemtry.xc-ym.2019.q26.4", "source": "xc-ym-2019", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:05Z", "first_problems": ["题干原文为“则粗品中含Li₂CO₃的质量是”，记录误为“则粗品中含Li₂CO₃的质量是”前增加“含”字后的表述实际为“则粗品中含Li₂CO₃的质量是”。"], "fixed_tried": true}
+{"id": "chemtry.xc-ym.2019.q26.3", "source": "xc-ym-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:05Z"}
+{"id": "chemtry.xc-ym.2019.q25.2", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:04Z"}
+{"id": "chemtry.xc-ym.2019.q28.3", "source": "xc-ym-2019", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:05Z"}
+{"id": "chemtry.xc-ym.2019.q25.3", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:05Z"}
+{"id": "chemtry.xc-ym.2019.q27.2", "source": "xc-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:08Z"}
+{"id": "chemtry.xc-ym.2019.q25.7", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:06Z"}
+{"id": "chemtry.xc-ym.2019.q9", "source": "xc-ym-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:09Z"}
+{"id": "chemtry.xc-ym.2019.q28.6", "source": "xc-ym-2019", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:08Z"}
+{"id": "chemtry.xc-ym.2019.q28.2", "source": "xc-ym-2019", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:10Z"}
+{"id": "chemtry.xc-ym.2019.q25.1", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:10Z"}
+{"id": "chemtry.xc-ym.2019.q26.5", "source": "xc-ym-2019", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:42Z"}
+{"id": "chemtry.xc-ym.2019.q25.8", "source": "xc-ym-2019", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T01:14:40Z"}
