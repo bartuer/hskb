@@ -1,0 +1,3074 @@
+[
+    {
+        "type": "text",
+        "text": "海淀区高三年级第二学期期中练习",
+        "text_level": 1,
+        "bbox": [
+            302,
+            93,
+            694,
+            115
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "英 语",
+        "text_level": 1,
+        "bbox": [
+            426,
+            133,
+            569,
+            161
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "班级 成绩 ",
+        "bbox": [
+            166,
+            185,
+            825,
+            205
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共12页，共150分。考试时间120分钟。",
+        "text_level": 1,
+        "bbox": [
+            314,
+            215,
+            682,
+            230
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "注意事项：",
+        "text_level": 1,
+        "bbox": [
+            157,
+            231,
+            238,
+            246
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.考生务必将答案答在答题卡上，在试卷上作答无效。  \n2.答题前考生务必将答题卡上的姓名、准考证号用黑色字迹的签字笔填写。  \n3.答题卡上选择题必须用2B铅笔作答，将选中项涂满涂黑，黑度以盖住框内字母为准，修改时用橡皮擦除干净。非选择题1必须用黑色字迹的签字笔按照题号顺序在各题目的答题区域内作答，未在对应的答题区域内作答或超出答题区域作答的均不得分。",
+        "bbox": [
+            157,
+            248,
+            840,
+            329
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分：听力理解（共三节，30分）",
+        "text_level": 1,
+        "bbox": [
+            159,
+            336,
+            524,
+            355
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一节（共5小题；每小题1.5分，共7.5分）",
+        "bbox": [
+            161,
+            362,
+            515,
+            376
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "听下面5段对话。每段对话后有一道小题，从每题所给的A、B、C三个选项中选出最佳选项。听完每段对话后，你将有10秒钟的时间来回答有关小题和阅读下一小题。每段对话你将听一遍。",
+        "bbox": [
+            159,
+            379,
+            840,
+            425
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.What'stheman'sChinese animal? ",
+        "bbox": [
+            168,
+            429,
+            425,
+            442
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/3e92fd215b6468c5984743515eafe9d51ea53d83750d68b3f19d45a49a7d8051.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            171,
+            453,
+            233,
+            495
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/4cd4eb29332e0e8def24953eb72e747a566f8e9d1137d664c4b6b4268f71f0fb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            381,
+            444,
+            448,
+            497
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/b23e6fff0d114b7154a7718dc9413458e6d8912666986553880ffd9d7ce9f731.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            593,
+            448,
+            660,
+            500
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "B. C. ",
+        "bbox": [
+            186,
+            499,
+            636,
+            513
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. How does the woman want the beef? ",
+        "bbox": [
+            168,
+            516,
+            445,
+            530
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. Rare. B. Medium. C. Well-done. ",
+        "bbox": [
+            188,
+            531,
+            715,
+            546
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.What time does the meeting start? ",
+        "bbox": [
+            168,
+            549,
+            431,
+            562
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. At 9:30am. B. At10:00am. C. At 10:15am. ",
+        "bbox": [
+            186,
+            564,
+            727,
+            579
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4.How does the woman feel about the news? ",
+        "bbox": [
+            169,
+            581,
+            485,
+            595
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. Excited. B. Terrified C. Disappointed. ",
+        "bbox": [
+            184,
+            596,
+            731,
+            611
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5.Where does the conversation probably take place? ",
+        "bbox": [
+            168,
+            613,
+            541,
+            627
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. At a store. B. At a bank. C. In a police station. ",
+        "bbox": [
+            186,
+            629,
+            769,
+            643
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第二节（共10小题；每小题1.5分，共15分）",
+        "text_level": 1,
+        "bbox": [
+            161,
+            645,
+            515,
+            659
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "听下面4段对话或独白。每段对话或独白后有几道小题，从每题所给的A、B、C三个选项中选出最佳选项。听每段对话或独白前，你将有5秒钟的时间阅读每小题。听完后，每小题将给出5秒钟的作答时间。每段对话或独白你将听两遍。",
+        "bbox": [
+            159,
+            662,
+            840,
+            709
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "听第6段材料，回答第6至7题。",
+        "text_level": 1,
+        "bbox": [
+            159,
+            726,
+            411,
+            740
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "6.What class did the man like best? ",
+        "bbox": [
+            168,
+            743,
+            431,
+            757
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. Science. B. Biology. C. Public speaking. ",
+        "bbox": [
+            184,
+            759,
+            754,
+            774
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "7.What is the woman probably doing? ",
+        "bbox": [
+            166,
+            776,
+            442,
+            790
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.Askingforinformation. B. Offering help. C. Giving advice. ",
+        "bbox": [
+            193,
+            793,
+            739,
+            808
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷第 $1$ 页（共12页）",
+        "bbox": [
+            374,
+            820,
+            621,
+            837
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2017.4 ",
+        "bbox": [
+            781,
+            145,
+            838,
+            159
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "听第7段材料，回答第8至9题。",
+        "text_level": 1,
+        "bbox": [
+            157,
+            111,
+            413,
+            128
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8.Where does Yeliz live now? ",
+        "bbox": [
+            164,
+            130,
+            389,
+            145
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. In Los Angeles. B. In Istanbul. C. In Scotland. ",
+        "bbox": [
+            184,
+            148,
+            729,
+            162
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "9.What isYeliz planning to do next? ",
+        "bbox": [
+            164,
+            165,
+            438,
+            180
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. Start her tour. B. Make another CD. C. Meet more people. ",
+        "bbox": [
+            184,
+            184,
+            776,
+            199
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "听第8段材料，回答第10至12题。",
+        "text_level": 1,
+        "bbox": [
+            157,
+            217,
+            431,
+            234
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "10. Where is Mike now? ",
+        "bbox": [
+            157,
+            236,
+            337,
+            252
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. In his bedroom. B. At the barber's. C. In a changing room. ",
+        "bbox": [
+            184,
+            255,
+            786,
+            271
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "11.How is Mike going to get rich and famous? ",
+        "bbox": [
+            157,
+            273,
+            494,
+            288
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. By becoming a race car driver.   \nB.Bybecoming a great writer.   \nC. By becoming a rock star. ",
+        "bbox": [
+            186,
+            290,
+            433,
+            341
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "12.What does the woman think of Mike's ideas? ",
+        "bbox": [
+            157,
+            343,
+            505,
+            359
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. Ridiculous. B. Inspiring. C. Fantastic. ",
+        "bbox": [
+            183,
+            361,
+            712,
+            378
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "听第9段材料，回答第13至15题。",
+        "text_level": 1,
+        "bbox": [
+            157,
+            395,
+            430,
+            412
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "13.How many solar terms were used in the Zhou Dynasty? ",
+        "bbox": [
+            156,
+            414,
+            579,
+            430
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "B.8. ",
+        "bbox": [
+            183,
+            432,
+            668,
+            447
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "14.Why were the 24 solar terms created? ",
+        "bbox": [
+            156,
+            450,
+            458,
+            466
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. To record changes in human life.   \nB.Toguide farmingactivities.   \nC. To show the sun's position. ",
+        "bbox": [
+            186,
+            468,
+            450,
+            518
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "15.Whatdid people usually doon the dayof the Beginning of Summer? ",
+        "bbox": [
+            163,
+            520,
+            682,
+            537
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. They ate dumplings. B. They ate cold food. C. They drank tea. ",
+        "bbox": [
+            178,
+            538,
+            751,
+            554
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "第三节（共5小题；每小题1.5分，共7.5分）",
+        "text_level": 1,
+        "bbox": [
+            156,
+            573,
+            521,
+            589
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "听下面一段对话，完成第16至20五道小题，每小题仅填写一个词。听对话前，你将有20秒钟的时间阅读试题，听完后，你将有60秒钟的作答时间。这段对话你将听两遍。",
+        "bbox": [
+            157,
+            592,
+            847,
+            625
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "table",
+        "img_path": "images/a837f987ec6eb66e27d0b4158ac360b33adbbc5f07c60d1038ff3369f8f778e4.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=2>ABC Car Rental Form</td></tr><tr><td rowspan=1 colspan=1>Name</td><td rowspan=1 colspan=1>16Lee</td></tr><tr><td rowspan=1 colspan=1>Type of Vehicle</td><td rowspan=1 colspan=1>A car of17 size</td></tr><tr><td rowspan=1 colspan=1>Time of Rental</td><td rowspan=1 colspan=1>From1814th to 23rd</td></tr><tr><td rowspan=1 colspan=1>Location for Car Pick-up</td><td rowspan=1 colspan=1>Los Angeles19Station</td></tr><tr><td rowspan=1 colspan=1>Rental Fee</td><td rowspan=1 colspan=1>$20per day</td></tr><tr><td rowspan=1 colspan=1>Identity Documents Needed</td><td rowspan=1 colspan=1>Valid driving license</td></tr></table>",
+        "bbox": [
+            238,
+            643,
+            768,
+            808
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷第2页（共12页）",
+        "bbox": [
+            378,
+            852,
+            628,
+            869
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "第二部分：知识运用（共两节，45分）",
+        "text_level": 1,
+        "bbox": [
+            154,
+            115,
+            521,
+            134
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "第一节单项填空（共15小题；每小题1分，共15分）",
+        "text_level": 1,
+        "bbox": [
+            156,
+            142,
+            583,
+            158
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "从每题所给的A、B、C、D四个选项中，选出可以填入空白处的最佳选项，并在答题卡上将该项涂黑。",
+        "bbox": [
+            154,
+            160,
+            833,
+            193
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "21.—What do you think of the two designs? —Frankly,I like of them. Please show me a third one. ",
+        "bbox": [
+            154,
+            196,
+            618,
+            228
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "B. either C. neither D. both ",
+        "bbox": [
+            179,
+            230,
+            741,
+            244
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "22.Mobike is a popular service brings convenience to our life. ",
+        "bbox": [
+            157,
+            248,
+            667,
+            262
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. which B. where D. who ",
+        "bbox": [
+            171,
+            266,
+            741,
+            280
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "23.Yourattitude life determines how happy or unhappy you are. ",
+        "bbox": [
+            161,
+            284,
+            675,
+            298
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. towards B. with D. for ",
+        "bbox": [
+            176,
+            300,
+            724,
+            315
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "24.—Youre so excited.What's up? -I_ as a volunteer in the coming Art Festival. ",
+        "bbox": [
+            154,
+            318,
+            559,
+            350
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. had been accepted B. have been acoepted C. had accepted D. have accepted ",
+        "bbox": [
+            184,
+            353,
+            810,
+            368
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "25.Likegreatathletesorscientists,greatteachershavetheabilityothersaswell. ",
+        "bbox": [
+            169,
+            370,
+            776,
+            386
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. inspiring B. inspire C. inspired D. to inspire ",
+        "bbox": [
+            171,
+            388,
+            773,
+            403
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "26.Thenewly-publisheddictionarywill beofgreathelp toforeigners _Chinese. ",
+        "bbox": [
+            168,
+            406,
+            759,
+            420
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. leam B. learnt C. learming D. having learnt ",
+        "bbox": [
+            178,
+            424,
+            798,
+            438
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "27.Chinese poetrythefocusof attention inFebruary,2017due to thehitTVshowChinese Poetry Conference. ",
+        "bbox": [
+            152,
+            441,
+            835,
+            473
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. is becoming B. has become C. becomes D. became ",
+        "bbox": [
+            186,
+            475,
+            764,
+            489
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "28.At thistimetomorrowI on the beach in Sanya, enjoying the sunshine there. ",
+        "bbox": [
+            166,
+            493,
+            768,
+            508
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. will be lying B. lie C. will lie D. amlyix ",
+        "bbox": [
+            171,
+            511,
+            752,
+            525
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "29.When in a traffic jam, I often listen to my favorite music to relax. ",
+        "bbox": [
+            159,
+            527,
+            699,
+            543
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. trapping B. trapped D. having trapped ",
+        "bbox": [
+            179,
+            545,
+            810,
+            560
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": ".Enjoying a fresh moming is important _it can set the mood for the rest of the day. ",
+        "bbox": [
+            176,
+            563,
+            810,
+            577
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.unless B. if C. because D. although ",
+        "bbox": [
+            198,
+            580,
+            764,
+            594
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "1.ZhengHe'sships the west coast of Africa long before Europeans arrived there. ",
+        "bbox": [
+            174,
+            598,
+            783,
+            612
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. will visit B. has visited C. would visit D. had visited ",
+        "bbox": [
+            174,
+            615,
+            784,
+            629
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "32. Have you ever wondered you can feel the wind but cannot see it? ",
+        "bbox": [
+            163,
+            632,
+            700,
+            648
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "B. how D. whether ",
+        "bbox": [
+            178,
+            650,
+            757,
+            664
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "33.Mymother wants todecorate our rooms inamoder waymyfatherprefers a traditional style. ",
+        "bbox": [
+            152,
+            668,
+            835,
+            699
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. as long as C. while D. now that ",
+        "bbox": [
+            189,
+            702,
+            773,
+            717
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "34.—Could we phone our English teacher now? —Not now.I'm afraid he _be driving. ",
+        "bbox": [
+            156,
+            719,
+            500,
+            752
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. shall B. may ",
+        "bbox": [
+            186,
+            755,
+            739,
+            769
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "35.Waitersarerequested to treatevery customer as if theyguests in theirown house. ",
+        "bbox": [
+            169,
+            772,
+            810,
+            788
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "B. were C. would be D. had been ",
+        "bbox": [
+            183,
+            789,
+            778,
+            804
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "三英语试卷第3页（共12页)",
+        "bbox": [
+            373,
+            834,
+            620,
+            851
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "第二节 完形填空（共20小题；每小题1.5分，共30分)",
+        "text_level": 1,
+        "bbox": [
+            154,
+            114,
+            596,
+            130
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "阅读下面短文，掌握其大意，从每题所给的A、B、C、D四个选项中，选出最佳选项，并在答题卡上将该项涂黑。",
+        "bbox": [
+            154,
+            131,
+            842,
+            162
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A Commitment to Life ",
+        "text_level": 1,
+        "bbox": [
+            410,
+            166,
+            586,
+            179
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "The snow was falling and the roads had become dangerous. The schools were dismissed early，but much tomy surprise,my_36wasn't canceled.SoI went, feeling especially heroic. As farasI could see,I was risking my life to keep my_37.Snow or no snow,I would be on time for my scheduled donation at the local__38center. ",
+        "bbox": [
+            154,
+            181,
+            532,
+            297
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "WhenIgotthere,IdiscoveredIwasn't_39. Four more“hero-types” were alreadylying back in donor chairs with lines40totheirveins,and machinesquielypumping away to41their lifesaving gifts. ",
+        "bbox": [
+            156,
+            298,
+            529,
+            330
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/cfbdf774fd285a78838d8c6c05e6e091eb0a5eee2cb8b08046390b88ab2396a8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            552,
+            181,
+            840,
+            317
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            332,
+            843,
+            365
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Seeing my felow donors honoring their own commitments, I realized why I was there.I lay backinmydonorchair,readytomakeadifferenceinthelifeofsomeoneIwouldnever $\\underline { { 4 2 } }$ ",
+        "bbox": [
+            159,
+            367,
+            840,
+            399
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "To be honest, Id never really thought about whyI donate.I just do it.But a few months ago, during one of my_43donationsI learned that my bloodwas specifically for a cancer patient and for a newborn baby—both patients,needed what I would give in order to live.Ive viewed my visits to the blood center44ever since. ",
+        "bbox": [
+            156,
+            400,
+            843,
+            466
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "My wife Karen is a45, too.And more importantly, she has been on the bone marrow(骨髓) list for fifteen years, ever since she signed up to provide bone marrow to a kindergartnerwithleukemia(白血病).ThatlitlegirldiedbeforeKaren'sbonemarrowcouldhelp her,_46Karenwascalled againrecently.Her test results were stillonfile,andit turned out she was a potential47for someone else.The caller asked Karen if she would stil be willing to becomea bonemarrowdonor.“Yes,”she saidandthenimmediatelybegan answering questions on the pages of paperwork for further testing. It was a race48time. ",
+        "bbox": [
+            156,
+            468,
+            845,
+            583
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "IwishI could saythat this_49waswon.Itwasn't.The callerlater thanked Karen for her participationand askeda fewmore questionsincludingwhetheror not she'd_50onthedonor list.\"Of course,\" Karen answered. ",
+        "bbox": [
+            156,
+            586,
+            843,
+            633
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "Last wekKaren gave blood and next week I\"l make my usual donation.Il51an aftermoonfrom my scheduleand make anappointment.Idon't knowwhoselifemy donation may 52.Mostlikely itwillbea_53,butonanydaythe personneedingabloodproductcould be you or me or maybe a loved one. It is worthwhile to $5 4$ our time to donate. ",
+        "bbox": [
+            156,
+            636,
+            845,
+            701
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "I really do feel55every timeI donate.And I like the feling. ",
+        "bbox": [
+            189,
+            703,
+            658,
+            719
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "36.A. appointment B. class D. flight   \n37.A. secret B. balance D. word   \n38. A. service B. shoppig C. blood   \n39.A. alone B. welcome D. lucky   \n40. A. exposed B. attached C. applied D. added   \n41. A. examine B. produce C. collect ",
+        "bbox": [
+            154,
+            736,
+            759,
+            837
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷 第4页（共12页）",
+        "bbox": [
+            374,
+            850,
+            623,
+            866
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "42. A. meet B. forget C. miss D. recognize   \n43.A. regular B. umexpected C. special D. pleasant   \n44. A. wisely B. differently C. hesitantly D. carefully   \n45.A. receiver B. doctor C. patient D. donor B. but D. for B. customer C. match D. partner   \n48. A. beyond B.with C. against   \n49. A. honor B. test C. prize D. race   \n50. A. rank C. appear D. remain B. separate C. lose D. remove   \n52. A. touch B. affect D. enrich   \n53.A. child B. stranger C. hero D.friend   \n54. A. waste C. kill D. take   \n55.A. empty B. grateful C. proud D. nervous ",
+        "bbox": [
+            152,
+            121,
+            769,
+            368
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "第一节（共15小题；每小题2分，共30分)",
+        "bbox": [
+            159,
+            401,
+            497,
+            417
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "第三部分：阅读理解（共两节，40分）",
+        "text_level": 1,
+        "bbox": [
+            156,
+            374,
+            522,
+            393
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "阅读下列短文，从每题所给的A、B、C、D四个选项中，选出最佳选项，并在答题卡上将该项涂黑。",
+        "bbox": [
+            159,
+            419,
+            831,
+            451
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A ",
+        "text_level": 1,
+        "bbox": [
+            487,
+            455,
+            504,
+            467
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "I amHenry Jekyll.I wasborn in the 1800s.I inherited(继承)alarge fortune,ahealthy body and an excellent mind.I was naturally hard-working and soon I was very successful in my job.So theoutsideworld sawaserious，hard-working，successfuldoctor.Behind this quietcharacter, however,wasa wild, fun-loving,irresponsible young man.Both of them were me.Theylived together in the same body. ",
+        "bbox": [
+            157,
+            470,
+            835,
+            555
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "\"Was itposible,\"I wondered\"tfinda drug that could giveeach side of my character its own separate face and body?\" ",
+        "bbox": [
+            156,
+            557,
+            835,
+            589
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "After much thought and careful study I believed I had found the answer.I had read many scientificbooksand spentmanyhoursinmylaboratory,searchingfortherightmixtureofchemicals to make my drug. At last I got everything ready. ",
+        "bbox": [
+            157,
+            593,
+            836,
+            643
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "Late one night,I mixed everything togetherand prepared mydrug.I watched the smokerising from the liquid as its color changed from red to purple and at last to green.Then, bravely,I drank every bitter drop. ",
+        "bbox": [
+            157,
+            644,
+            836,
+            694
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "I felt a violent sickness in my stomach and a terrible pain in all my bones. The room seemed to turm round and round and I trembled with fear.Then the fear and pain disappeared and a strange, sweet feeling took its place.Wild thoughts danced through my mind—the wild passions of anevilandcruelstranger.ButinsidemyselfIfeltyounger,lighter,morecarefreethaneverbefore. \"If this is pure evil,\"I thought,\"I like it.\" ",
+        "bbox": [
+            159,
+            696,
+            836,
+            781
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "I stood there,enjoying these strange new thoughts and passions and suddenly realized thatI was shorter. So I decided to go to my bedroom in my new body and take a look at myself in the mirror there.AsIcameintomyroom,I sawEdward Hyde for thefirst time. ",
+        "bbox": [
+            159,
+            783,
+            838,
+            833
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷 第5页（共12页）",
+        "bbox": [
+            373,
+            846,
+            620,
+            863
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "At that time, the good side of my character was stronger than the evil side. Henry Jekyll had hisfaults,buthewasmostlyagood,kindman.IbelievethatisthereasonwhyEdward Hydewas so much smaller than HenryJekyll.But that was not the onlydiference between the two men. HenryJekyll hadakind,open,honest face.But pure evil stared out of Edward Hyde'seyes.I felt nodislike,however.Indeed,Iwelcomed him.EdwardHydewasme,youngandstrong andfullof life. ",
+        "bbox": [
+            156,
+            114,
+            843,
+            214
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "56.Inotherseyes,the writer was ",
+        "bbox": [
+            156,
+            233,
+            453,
+            248
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.wild and successful B. fun-loving and responsible C. quiet and irresponsible D. serious and hard-working ",
+        "bbox": [
+            184,
+            250,
+            734,
+            281
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "57.The writer wanted to find a drug to ",
+        "bbox": [
+            159,
+            284,
+            492,
+            299
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.discover theright mixtureofchemicals B.create separate bodiesforboth sides C. observe the change of the chemicals D.make himself smaller but stronger ",
+        "bbox": [
+            186,
+            302,
+            487,
+            366
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "58.From the passage we can learn that the writer ",
+        "bbox": [
+            154,
+            369,
+            566,
+            384
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.feltquitedelightedrightaftertaking thedrug B. preferred kind Henry to pure evil Edward C. was very sick of the shorter Edward Hyde D.was satisfied with both of hisbodies ",
+        "bbox": [
+            188,
+            386,
+            534,
+            450
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "B ",
+        "text_level": 1,
+        "bbox": [
+            490,
+            470,
+            509,
+            483
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Fouryearsagoweaskedourselves:whatif wecouldcreatea shoppingexperience withno waiting in lines and no checkout? $_ { 0 x }$ could we create aphysicalstorewhere customerscould simply take what they want and go? Our answer to those questions isAmazon Go,where you could experience theidea of\"just walk out shopping\". ",
+        "bbox": [
+            163,
+            487,
+            843,
+            502
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            504,
+            532,
+            586
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "amazongo ",
+        "text_level": 1,
+        "bbox": [
+            552,
+            514,
+            842,
+            562
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Amazon Go is a new kind of store with no checkout required. We created the world's most advanced shopping technology，soyou never have towait inline.Withour“justwalkoutshopping” experience,simply use the Amazon Go app to enter the store,take the productsyou want,and go!No lines,nocheckout. ",
+        "bbox": [
+            157,
+            588,
+            845,
+            652
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Ourcheckout-freeshopping experienceismade possibleby thesame types oftechnologies used in self-driving cars:computer vision, sensor fusion, and deeplearning.Our\"just walk out technology”automaticallydetectswhenproductsaretakenfromorreturedtotheshelvesand keeps track of themin your virtual cart.When you're done shopping,you can just leave the store. Shortly after, we'll charge your Amazon account and send you a receipt. ",
+        "bbox": [
+            157,
+            655,
+            845,
+            736
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Weoffer deliciousready-to-eatbreakfast,lunch,dinner,andsnackoptions made freshevery daybyour on-site chefsand favorite localkitchens and bakeries.Ourselection of foodstuff ranges frombread and millk to cheeses and locally made chocolates. You'll find well-known brands we love,plus special findswe'reexcitedtointroduce tocustomers.Fora quick home-cookeddinner, pick up one of our chef-designed Amazon Meal Kits, and you can make a meal for two in about 30 minutes. ",
+        "bbox": [
+            159,
+            738,
+            847,
+            835
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷 第6页（共12页）",
+        "bbox": [
+            378,
+            848,
+            625,
+            864
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "Our1,800-square-foot shopping spaceisconvenientlycompact(紧凑的),so busycustomerscan getinand outfast.It islocated at2131,7thAve,Seattle,WA,onthecornerof7thAvenueand Blanchard Street. All you needisanAmazon account,a supported smartphone,and the free Amazon Go app. ",
+        "bbox": [
+            152,
+            102,
+            835,
+            165
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Amazon Go is currently onlyopen to Amazon employees in our testing program, and will be opento the public soon. ",
+        "bbox": [
+            152,
+            167,
+            833,
+            198
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "59. From the passage, we can learn that Amazon Go ",
+        "bbox": [
+            152,
+            216,
+            576,
+            231
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A. is a checkout-free store B.sellsall kinds of goods C. is open to the public D. uses unknown technologies ",
+        "bbox": [
+            183,
+            233,
+            731,
+            263
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "60.What is mainly discussed in Paragraph 3? ",
+        "bbox": [
+            156,
+            265,
+            480,
+            279
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A.When Amazon Go charges. B.How Amazon Go works.   \nC. Where Amazon Go lies. D. What Amazon Go sells. ",
+        "bbox": [
+            179,
+            281,
+            707,
+            312
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "61.Customers pay for the products from Amazon Go by ",
+        "bbox": [
+            151,
+            315,
+            603,
+            329
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A.paying cash at the counter B. walking out of the store C. using their Amazon accounts D. scanning smartphones when leaving ",
+        "bbox": [
+            171,
+            331,
+            794,
+            361
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "62.The main purpose of the passage is to ",
+        "bbox": [
+            156,
+            363,
+            504,
+            378
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A. encourage people to shop online B. advise people to work for Amazon C. inform people of a new concept store D.tell people of the shopping experience ",
+        "bbox": [
+            179,
+            380,
+            806,
+            411
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "C ",
+        "text_level": 1,
+        "bbox": [
+            485,
+            428,
+            504,
+            441
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Runners who encounter visual andauditory(听觉的)distractions(分心)maybemore likely to suffer leg injuries,according toa research by the Association of Academic Physiatrists in Las Vegas.Runners often seek distractions from the task athand. Whether itis music, texting, daydreaming,taking in thesights,or propping a bookupon the treadmil(跑步机),more often than notadistractioniswelcome.But,researchers fromtheUniversity of Floridahave recently discoveredthatthose distractions maylead toinjury. ",
+        "bbox": [
+            154,
+            444,
+            836,
+            541
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Daniel Herman, MD, PhD, assistant professor at Universityof Florida, andhis team conducted aresearchontheeffectofvisualandauditorydistractionson14runners todeteminewhateffect, ifany,these distractions would have onthingssuch asheart rate,how mucha runner breathes per minute, how much oxygen is consumed by the body, the speed in which runners apply force to their bodies,and theforcethegroundappliestotherunners'bodieswhentheycomeincontactwithit. ",
+        "bbox": [
+            154,
+            542,
+            836,
+            620
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "The runners were all injury free at the time of the study and ran 31 miles each week. Dr.Herman's team had each participant run on a treadmil three separate times. The first time waswithoutanydistractions.Thesecondtimeaddedavisualdistraction,duringwhichtherunners concentratedona screendisplaying differentleters indiferentcolorswiththerunners havingto note when a specific letter-color combination appeared. The third time added an auditory distraction similar to thevisualdistraction,with the runnershaving tonotewhenaparticular word was spoken by a particular voice. ",
+        "bbox": [
+            154,
+            623,
+            836,
+            734
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "When compared to running without distractions, the participants had faster application of force totheirleftandrightlegs,calledloadingrate,withauditoryandvisualdistractions.They also experienced anincreasedamountofforcefromthe ground onbothlegs,called groundreaction force,with auditorydistractions.Finally,therunners tendedtobreatheheavierandhavehigher heart rates with visual and auditory distractions than without any distractions at all. ",
+        "bbox": [
+            156,
+            736,
+            836,
+            815
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷第 $^ { 7 }$ 页（共12页）",
+        "bbox": [
+            371,
+            827,
+            620,
+            844
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "Runninginenvironmentswithdifferentdistractionsmayunfavorablyaffectrunning performance and injury risk,\"explains Dr.Herman.\"Sometimes these things cannot be avoided, butyoumaybeabletominimizepotentiallycumulative(累积的)effects.Forexample,whenrunning anewrouteina chaotic environment such as duringa destination marathon,you maywant to skip listening to something which may require more attentionlike a new song playlist. ",
+        "bbox": [
+            157,
+            118,
+            845,
+            199
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Dr.Herman'steamwill continue toinvestigate thepotentialrelationshipbetween distracted runningandleg injuries,andanyeffectthisrelationship has on different training techniquesthat use auditory or visual cues. ",
+        "bbox": [
+            159,
+            200,
+            843,
+            248
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "63.Paragraph 2 tells us the research ",
+        "bbox": [
+            159,
+            266,
+            470,
+            280
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A. process B. questions C. results D. reflectio ",
+        "bbox": [
+            173,
+            284,
+            766,
+            297
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "64.Basedon theresearch,runnerswithauditorydistractionstended to ",
+        "bbox": [
+            163,
+            299,
+            714,
+            313
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A. breathe heavier and have lower heart rate B. gain a faster speed with slower loading rates C. apply more force with less oxygen consumption D.getan increased amount of ground reaction force ",
+        "bbox": [
+            183,
+            316,
+            554,
+            379
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "65.What can we infer from the passage? ",
+        "bbox": [
+            157,
+            381,
+            443,
+            395
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A.Running withdistractions becomes uncommon nowadays.   \nB.Listening toa new song whilerunning guarantees performance.   \nC. Runners are advised to minimize distractions in a destination marathon.   \nD.Runners aremorelikely to getinjured in anenvironment withoutdistractions. ",
+        "bbox": [
+            184,
+            398,
+            754,
+            461
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "66.Whatis probably the next task forDr.Herman's team? ",
+        "bbox": [
+            157,
+            462,
+            569,
+            476
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A. What determines training techniques.   \nB.What effective ways cancureleginjuries.   \nC. Why runners use auditory and visual cues.   \nD. How distractions shouldbe used in training. ",
+        "bbox": [
+            184,
+            479,
+            522,
+            543
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "D ",
+        "text_level": 1,
+        "bbox": [
+            492,
+            561,
+            510,
+            573
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Integrity ",
+        "text_level": 1,
+        "bbox": [
+            467,
+            577,
+            534,
+            590
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Integrity is the quality of being honest and strong about what you believe to be right. The conceptofintegrityhasplayedakeyroleinmoral philosophythroughout historyandispromoted in alsocieties because ofits importance to socialrelations.Individualintegrity isvital to society,one that enables people to make use of their capacity for critical reflection, does not force people to take upparticularrolesand doesnotencourageindividuals tobetrayeachother.Besides,societies can befavorable to the development of individual integrity. ",
+        "bbox": [
+            159,
+            594,
+            847,
+            689
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "Individual integrity can lift up the spirits of the entire society.It can shape the lives of people livingina particularsociety,thelivesofallfellowpeopleand,initsbroadestsense,eventhe destiny(命运)ofa nation.Bycontrast,ifthose livinginthesocietyarecornupt,itcouldhavebad effects, jeopardizing thehealthy morality of the society. ",
+        "bbox": [
+            159,
+            690,
+            847,
+            755
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "On the other hand, a society can be favorable to the development of individual integrity. Society expects and requires integrity.Asociety consisting of people of integrity，and people who never compromise on their principles, could have a positive mark on the personal development of itsmembers.Beinga partofsuchamorallylivelycommunitycouldserveasabasis forabsorbing traits ofgoodcharacter.This could beofa distinctadyantageto anyindividuals inthe society. ",
+        "bbox": [
+            161,
+            756,
+            847,
+            837
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷第8页（共12页）",
+        "bbox": [
+            378,
+            850,
+            626,
+            866
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "However,some social structuresareofthe wrong sort for some individuals to pursue(追求) integrity.If that is the case, we have to ask questions about the moral nature of society first before raising questions about individual integrity.Questions about integrity may turn outtobeabout what kind of society it is,rather than about the relationship between individual interests and characteristics ofasociety.The pursuit of adequate individual integrityoftendepends,not so much on understanding who one is and what one believes and is committed to, but rather understanding what one's society is and imagining what it could be. ",
+        "bbox": [
+            152,
+            117,
+            828,
+            237
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "Under no circumstances can weunderestimate the importance of human integrity ina society. People, who are honest, trustworthy, compassionate and caring,are the factors decisive in the growth of individuals as well as the development of a society. ",
+        "bbox": [
+            154,
+            241,
+            828,
+            291
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "67.Individualintegrityhasbeenvalued in societybecause ",
+        "bbox": [
+            152,
+            311,
+            625,
+            326
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A. it helps develop philosophy B.it is the basis of critical thinking C. it is important for social relations D. it ensures people's particular roles ",
+        "bbox": [
+            183,
+            328,
+            448,
+            395
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "68.The underlined word \"jeopardizing in Paragraph 2 probably means ",
+        "bbox": [
+            159,
+            399,
+            714,
+            413
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A. destroying B. strengthening C. assessing D. influencing ",
+        "bbox": [
+            168,
+            417,
+            779,
+            431
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "69.The writer believes that ",
+        "bbox": [
+            156,
+            434,
+            413,
+            448
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A.social structures guide the formation of individual integrity B.thenatureofsocietyisdecidedbyeconomicdevelopment C.the pursuit of individual integrity changes with time D.individual integrity depends on what one believes ",
+        "bbox": [
+            184,
+            451,
+            610,
+            518
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "70.Which of the following shows the development of ideas in this passage? ",
+        "bbox": [
+            154,
+            521,
+            675,
+            536
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/45c562a469da56119e3d94ecc6274f90adf57bdfc5cf69ece9662132140e2bcb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            184,
+            538,
+            707,
+            745
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "CP: Central Point P: Point Sp:Sub-point(次要点) C:Conclusion第二节（共5小题；每小题2分，共10分）",
+        "bbox": [
+            183,
+            764,
+            773,
+            782
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷第 $9$ 页（共12页)",
+        "bbox": [
+            368,
+            834,
+            615,
+            851
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            118,
+            489,
+            135
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "根据短文内容，从短文后的七个选项中选出能填入空白处的最佳选项。选项中有两项为多余选项。",
+        "bbox": [
+            156,
+            137,
+            840,
+            171
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Freshers'Week ",
+        "text_level": 1,
+        "bbox": [
+            436,
+            173,
+            557,
+            189
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "In British universities, new students have a special name: they are called Freshers. After their A-level exams, young people in the UK often make a fresh start by going to university, which can involve leaving their familyand moving to a newcity.71 ",
+        "bbox": [
+            154,
+            192,
+            842,
+            243
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Freshers Week is a chance to make lots of new friends and try out different hobbies. Most universities in the UK have a Union building:a place where students go to have fun._72It also hosts various societies, including sports teams,political groups,ete. Studentsbuy a membership tobe part of a societyand go to social events to meet others with similar interests.Sometimes there are quite a lot of students in lectures so it isdificult to get to know people in class.Therefore,each subject hasitsownclub,suchastheEnglishSocietyandthePhilosophySociety. ",
+        "bbox": [
+            154,
+            246,
+            842,
+            350
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "73Tours of the town,creative workshops and parties are great ways to socialize with others.Sometimes famous singers come and play concerts especially for the new students of the university.Therearealsoopportunitiestogoontripstotheme parks orother bigcitiesnearby. ",
+        "bbox": [
+            154,
+            353,
+            842,
+            405
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Students often move into\"halls of residence\" in their first year.74This is an excellent way to make friendsbut sometimes it canbe dificult if youdon't getalong withyour newflat-mates orif the shared area gets very messy. ",
+        "bbox": [
+            156,
+            406,
+            842,
+            457
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "FreshersWeek canbe quiteanexhausting experience because so many activities happen at once. A lot of students feel homesick when they first arrive on campus and keep themselves very busyto avoidfeeling sadaboutleavingtheir family.Some studentsuse theirnewliberty todrinka lot of alcohol and eatunhealthy food during FreshersWeek.75However it issupposed to be the best weekof your life,and it isalso an opportunityto make friends.Remember thatit is only the beginning of your time at university and that you have three years ahead of you. ",
+        "bbox": [
+            154,
+            461,
+            842,
+            567
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A. Usually it has shops, bars and even underground nightclubs.   \nB. They live in apartments with their own bedrooms but share a kitchen.   \nC.The best partof it is that you can share your interests with people around.   \nD. In Freshers' Week, lots of activities are organized for Freshers to meet each other.   \nE.Then comes the greatopportunity to makefriends, join clubs and settleinto university life.   \nF. This can cause\"Freshers' flu\":people get il after a week of late nights and non-stop parties.   \nG.The frst week of university life is called FreshersWeek and isboth an exciting and scary experience. ",
+        "bbox": [
+            188,
+            586,
+            840,
+            743
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷 第10页（共12页）",
+        "bbox": [
+            373,
+            852,
+            623,
+            869
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            201,
+            780,
+            852,
+            806
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "第四部分：书面表达（共两节，35分)",
+        "text_level": 1,
+        "bbox": [
+            157,
+            114,
+            514,
+            133
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "第一节(15分）",
+        "bbox": [
+            159,
+            142,
+            275,
+            158
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "假设你是红星中学高三学生李华。你的英国笔友 $\\scriptstyle { \\mathrm { J i m } }$ 在给你的邮件中提到他很想了解你的职业规划。请你给Jim回信，内容包括：",
+        "bbox": [
+            159,
+            161,
+            816,
+            195
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "1.你希望从事的职业；  \n2.你选择该职业的原因；  \n3.你打算为之做何准备。",
+        "bbox": [
+            189,
+            197,
+            378,
+            249
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "注意：1.字数不少于50;2.开头和结尾已给出，不计入总词数。",
+        "bbox": [
+            189,
+            271,
+            531,
+            305
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Dear Jim, ",
+        "bbox": [
+            159,
+            362,
+            228,
+            376
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/22a684d96b436646ef59ed2c1c3f1ba353cb5e55959b58ac424bb500e4620c9e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            159,
+            391,
+            820,
+            431
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Yours, ",
+        "bbox": [
+            161,
+            435,
+            206,
+            449
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "Li Hua ",
+        "bbox": [
+            161,
+            453,
+            211,
+            467
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷第11页（共12页）",
+        "bbox": [
+            371,
+            809,
+            611,
+            826
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "（请务必将作文写在答题卡指定区域内）",
+        "bbox": [
+            344,
+            651,
+            633,
+            667
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            127,
+            549,
+            142,
+            560
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "第二节（20分）",
+        "text_level": 1,
+        "bbox": [
+            152,
+            110,
+            275,
+            126
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "假设你是红星中学高三一班的学生李华。上周你接待了加拿大交换生Jack。请按照以下四幅图的先后顺序，以“ATasteofBeijingRoastDuck”为题，给校刊“英语园地”写一篇稿件，介绍你和家人陪Jack去了解、品尝北京烤鸭的过程。",
+        "bbox": [
+            152,
+            129,
+            847,
+            184
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "注意：词数不少于60。 ",
+        "bbox": [
+            186,
+            205,
+            366,
+            222
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/074476b7ac8e44a52e860770af73393e3a632e1326df5a06c6472a32f5a114c0.jpg",
+        "image_caption": [
+            "（请务必将作文写在答题卡指定区域内）"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            186,
+            263,
+            813,
+            627
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "高三英语试卷第12页（共12页）",
+        "bbox": [
+            374,
+            852,
+            630,
+            869
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "海淀区高三年级第二学期期中练习",
+        "text_level": 1,
+        "bbox": [
+            319,
+            166,
+            677,
+            185
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "英 语",
+        "text_level": 1,
+        "bbox": [
+            455,
+            203,
+            544,
+            222
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "参考答案及评分标准",
+        "text_level": 1,
+        "bbox": [
+            379,
+            231,
+            594,
+            252
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "2017.04 ",
+        "bbox": [
+            719,
+            235,
+            786,
+            250
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第一部分：听力理解（共三节，30 分）",
+        "text_level": 1,
+        "bbox": [
+            117,
+            273,
+            418,
+            290
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第一节（共 5 小题；每小题 1.5 分，共 7.5 分）",
+        "bbox": [
+            121,
+            294,
+            475,
+            310
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "1. A 2. C 3. C 4. A 5. B ",
+        "bbox": [
+            119,
+            315,
+            438,
+            329
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第二节（共 10 小题；每小题 1.5 分，共 15 分）",
+        "bbox": [
+            115,
+            353,
+            480,
+            368
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "6. C 7. A 8. C 9. B 10. A 11. B 12. A 13. B 14. B 15. C ",
+        "bbox": [
+            119,
+            373,
+            798,
+            387
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第三节（共 5 小题；每小题 1.5 分，共 7.5 分）",
+        "bbox": [
+            117,
+            412,
+            473,
+            426
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "★每小题超过一个词不计分； ★拼写错误不计分；★16、18、19 题首字母不大写不计分。",
+        "bbox": [
+            117,
+            431,
+            808,
+            447
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "16. Aubrey 17. middle 18. August 19. Airport 20. 66/sixty-six ",
+        "bbox": [
+            121,
+            453,
+            746,
+            467
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第二部分：知识运用（共两节，45 分）",
+        "bbox": [
+            117,
+            489,
+            416,
+            505
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第一节 单项填空（共 15 小题；每小题 1 分，共 15 分）",
+        "bbox": [
+            115,
+            510,
+            546,
+            525
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "1. C 22. A 23. A 24. B 25. D 26. C 27. D 28. A 29. B 30. ",
+        "bbox": [
+            132,
+            531,
+            763,
+            544
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第二节 完形填空（共 20 小题；每小题 1.5 分，共 30 分）",
+        "bbox": [
+            115,
+            588,
+            559,
+            604
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "36. A 37. D 38. C 39. A 40. B 41. C 42. A 43. A 44. B 45. D   \n46. B 47. C 48. C 49. D 50. D 51. A 52. B 53. B 54. D 55. C ",
+        "bbox": [
+            117,
+            608,
+            778,
+            643
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第三部分：阅读理解（共两节，40 分）",
+        "text_level": 1,
+        "bbox": [
+            117,
+            667,
+            416,
+            682
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第一节 （共 15 小题；每小题 2 分，共 30 分）",
+        "bbox": [
+            117,
+            686,
+            473,
+            701
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "56. D 57. B 58. D 59. A 60. B 61. C 62. C 63. B 64. D 65. C ",
+        "bbox": [
+            115,
+            707,
+            769,
+            720
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第二节（共 5 小题；每小题 2 分，共 10 分）",
+        "bbox": [
+            115,
+            765,
+            457,
+            781
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "71. G 72. A 73. D 74.B 75. F ",
+        "bbox": [
+            117,
+            785,
+            418,
+            800
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第四部分：书面表达（共两节，35 分）",
+        "bbox": [
+            117,
+            824,
+            418,
+            839
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "第一节（15 分）",
+        "bbox": [
+            117,
+            844,
+            240,
+            858
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "一、评分原则：",
+        "bbox": [
+            115,
+            863,
+            233,
+            878
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "1．本题总分 15 分，按 4 个档次给分。",
+        "bbox": [
+            151,
+            883,
+            443,
+            898
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "2．评分时，先根据文章的内容和语言质量初步确定其档次，然后以档次的要求来衡量，确定或降低档次，最后给分。",
+        "bbox": [
+            122,
+            86,
+            882,
+            121
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "3．评分时应考虑：内容是否完整，条理是否清楚，交际是否得体，语言是否准确。",
+        "bbox": [
+            144,
+            126,
+            791,
+            141
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "4．拼写、标点符号或书写影响内容表达时，应视其影响程度予以考虑。英、美拼写及词汇用法均可以接受。",
+        "bbox": [
+            114,
+            145,
+            885,
+            180
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "5．词数少于 50，从总分中减去 1 分。",
+        "bbox": [
+            151,
+            185,
+            440,
+            200
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "二、各档次的给分范围和要求：",
+        "bbox": [
+            115,
+            221,
+            356,
+            236
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "table",
+        "img_path": "images/c192a6f20ca3e4e5d86f9fa095288b2f281db6b54f9e930b44bacbc9aa2ceee2.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>分值</td><td>评分标准说明</td></tr><tr><td>第一档 (13分-15分)</td><td>完全完成了试题规定的任务。 内容完整，条理清楚； 交际得体，表达时充分考虑到了交际的需求；体现出较强的语言运用 能力。 完全达到了预期的写作目的。</td></tr><tr><td>第二档 （9分--12分）</td><td>基本完成了试题规定的任务。 内容、条理和交际等方面基本符合要求； 所用语法和词汇满足了任务的要求； 语法和用词方面有一些错误，但不影响理解。 基本达到了预期的写作目的。</td></tr><tr><td>第三档 （4分--8分）</td><td>未恰当完成试题规定的任务。 内容不完整； 所用词汇有限，语法或用词方面的错误影响了对所写内容的理解。 未能清楚地传达信息。</td></tr><tr><td>第四档 （1分-3分）</td><td>未完成试题规定的任务。 写了少量相关信息； 语法或用词方面错误较多，严重影响了对所写内容的理解。</td></tr><tr><td>0</td><td>未能传达任何信息；写的内容与要求无关。</td></tr></table>",
+        "bbox": [
+            107,
+            237,
+            801,
+            637
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "One possible version: ",
+        "text_level": 1,
+        "bbox": [
+            115,
+            659,
+            275,
+            674
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Dear Jim, ",
+        "bbox": [
+            115,
+            678,
+            186,
+            692
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "How is everything going? I am glad to receive your e-mail, in which you asked me about my career plan for the future. Now I am writing to share it with you in details. ",
+        "bbox": [
+            114,
+            714,
+            887,
+            749
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "I made up my mind to be a journalist when I visited the Xinhua News Agency, the top one in China, last year. I chose it as my career based on the following two reasons. First, it is a job that can get me exposed to new things every day and thus keep me energetic and passionate all the time since I really hate to follow the same routine every day. Second, working as a journalist can help realize my childhood dream of being a hero by fighting against evil and spreading justice. ",
+        "bbox": [
+            115,
+            770,
+            887,
+            859
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "To achieve this goal, I plan to apply for the Communication University of China, whose major, Journalism, has been ranked the first for many years in a row across the whole country. After getting my Bachelor ",
+        "bbox": [
+            114,
+            881,
+            889,
+            915
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "Degree of Journalism, I will continue my study in a world-famous university to broaden my horizons to better fit my future post. ",
+        "bbox": [
+            115,
+            85,
+            889,
+            118
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "That is all about my career plan. What do you think of it? I am looking forward to hearing yours if you have got one. ",
+        "bbox": [
+            114,
+            141,
+            889,
+            174
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "Yours, Li Hua ",
+        "bbox": [
+            115,
+            198,
+            164,
+            229
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "第二节（20 分）",
+        "text_level": 1,
+        "bbox": [
+            115,
+            254,
+            238,
+            268
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "一、评分原则：",
+        "bbox": [
+            115,
+            273,
+            231,
+            288
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "1．本题总分为 20 分，按 5 个档次给分。  \n2．评分时，先根据文章的内容和语言质量初步确定其档次，然后以该档次的要求来衡 量，确定或调整档次，最后给分。  \n3．评分时应考虑：内容要点的完整性、上下文的连贯、词汇和句式的多样性及语言的准确性。  \n4．拼写、标点符号或书写影响内容表达时，应视其影响程度予以考虑。英、美拼写及词汇用法均可接受。  \n5．词数少于 60，从总分中减去 1 分。",
+        "bbox": [
+            147,
+            292,
+            885,
+            426
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "二、内容要点：",
+        "text_level": 1,
+        "bbox": [
+            117,
+            450,
+            231,
+            466
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "1．到达全聚德； 2．介绍品牌历史； 3．观看烤鸭制作； 4. 品尝烤鸭。",
+        "bbox": [
+            147,
+            470,
+            794,
+            486
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "三、各档次的给分范围和要求：",
+        "bbox": [
+            115,
+            505,
+            356,
+            521
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "images/c8f6d7b038b5daa36eb51ec23f78080fcc207382a4560c6adb59d6576a25fc74.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>第一档</td><td rowspan=\"3\">完全完成了试题规定的任务。 ·覆盖了所有内容要点； ·运用了多样的句式和丰富的词汇；</td></tr><tr><td>18分—20分</td><td>·语法或用词方面有个别错误，但为尽可能表达丰富的内容所致；体现 了较强的语言运用能力； ·有效地使用了语句间的连接成分，所写内容连贯、结构紧凑。</td></tr><tr><td>第二档</td><td>完全达到了预期的写作目的。 完全完成了试题规定的任务。 ·覆盖了所有内容要点；</td></tr><tr><td>15分一17分</td><td>·运用的句式和词汇能满足任务要求； ·语法和用词基本准确，少许错误主要为尽可能表达丰富的内容所致； ·使用了简单的语句间连接成分，所写内容连贯。</td></tr><tr><td>第三档</td><td>达到了预期的写作目的。 基本完成了试题规定的任务。</td></tr><tr><td>12分—14分</td><td>·覆盖了内容要点； ·运用的句式和词汇基本满足任务要求； ·语法和用词方面有一些错误，但不影响理解。</td></tr><tr><td>第四档</td><td rowspan=\"2\">基本达到了预期的写作目的。 未恰当完成试题规定的任务。 ·漏掉或未描述清楚主要内容； ·所用句式和词汇有限；</td></tr><tr><td>6分—11分</td></tr><tr><td>第五档</td><td>未能清楚地传达信息。 未完成试题规定的任务。</td></tr><tr><td>1分-5分</td><td>·明显遗漏主要内容； ·句式单调、词汇贫乏； ·语法或用词方面错误较多，严重影响了对所写内容的理解。</td></tr><tr><td>0分</td><td>未能传达任何信息；所写内容与要求无关。</td></tr></table>",
+        "bbox": [
+            115,
+            536,
+            816,
+            915
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "",
+        "table_caption": [],
+        "table_footnote": [],
+        "bbox": [
+            117,
+            83,
+            816,
+            154
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "四、One possible version: ",
+        "text_level": 1,
+        "bbox": [
+            117,
+            181,
+            310,
+            197
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "Last week, my family hosted an exchange student Jack from Canada and together we explored many places in Beijing, among which the experience of tasting Beijing Roast Duck in Quanjude stood out. ",
+        "bbox": [
+            114,
+            199,
+            885,
+            233
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "When we arrived at the gate of Quanjude, Jack was immediately attracted by its Chinese-style architecture design. And as we walked in, he was even more surprised to find a photo wall. Seeing his confusion as well as interest, I introduced to him the long history of Beijing Roast Duck and how this time-honored brand pursued perfection in cooking, which made Jack more eager to have a try. ",
+        "bbox": [
+            115,
+            236,
+            887,
+            307
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "After entering the dining hall, we immediately ordered an all-duck banquet and before it was served, the ducks being processed drew our attention. The shining color of the ducks in the hung oven was so mouth-watering and the chef’s skill of slicing the duck was just like an art performance. Seeing all these, Jack couldn’t help expressing his amazement from time to time. ",
+        "bbox": [
+            115,
+            311,
+            887,
+            381
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "The moment finally came for us to really have a try! Considering Jack’s inexperience, pancake in hand, I led him to take a piece of meat, dipping it in the sweet bean sauce, and then put it in with some spring onion and cucumber. With just one bite, he fell in love and shared with us the taste of its crispy skin and tender meat melting in his mouth. We were so glad that he loved it and talked merrily over the whole dinner. ",
+        "bbox": [
+            115,
+            385,
+            887,
+            474
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "This meal left Jack a deep impression and inspired his love for Chinese food as well as respect for Chinese people’s pursing perfection, which I can’t help feeling proud of and will try my best to inherit and promote. ",
+        "bbox": [
+            117,
+            478,
+            885,
+            530
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "听力录音稿 ",
+        "text_level": 1,
+        "bbox": [
+            447,
+            549,
+            552,
+            568
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/cb3fa2c4a6cc90489f3a106b1b833f33fec5eac487a1d4aae2a01a32d2ae3012.jpg",
+        "table_caption": [
+            "Text 1 "
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>W: This year is the Chinese Year of the Rooster. Do you know your Chinese animal?</td></tr><tr><td>M: I do. I was born in the Year of the Rabbit. What about you?</td></tr><tr><td></td></tr><tr><td>W: I was born in 1977. That was the Year of the Snake.</td></tr></table>",
+        "bbox": [
+            110,
+            596,
+            826,
+            652
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/152ca0e14339c8097bca181a150b950ecc55974cfe3d3813fc99acfbd397176a.jpg",
+        "table_caption": [
+            "Text 2 "
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>M: Are you ready to order now, Madame?</td></tr><tr><td>W: Yes. I&#x27;ll have some salad, roast beef, and fries.</td></tr><tr><td></td></tr><tr><td>M: How do you want the beef? Rare, medium, or well-done? W: Well-done. And easy on the salt, please.</td></tr></table>",
+        "bbox": [
+            114,
+            681,
+            800,
+            756
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/25752cc68faf8dc4cea56518a869b9e1a3dddd822c4889ab65676ebcbdfc14d1.jpg",
+        "table_caption": [
+            "Text 3 ",
+            "Text 4 "
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>W: I can&#x27;t find the Darwin Building on the map. That&#x27;s weird!</td></tr><tr><td>M: It&#x27;s 9:30am right now. I think the meeting starts at 10:00am.</td></tr><tr><td>W: Actually, it starts at 10:15am. Don&#x27;t worry. We still have 45 minutes to find it.</td></tr></table>",
+        "bbox": [
+            114,
+            784,
+            751,
+            839
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "M: I really don’t know how to break this to you, but it’s eating me alive! W: Come on, just tell me! ",
+        "bbox": [
+            112,
+            870,
+            631,
+            906
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "M: Well...hum...We’ve won two free tickets to Hawaii for a seven-day vacation!!! W: What? Are you serious? Oh, so good! ",
+        "bbox": [
+            110,
+            84,
+            700,
+            121
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "W: What can I do for you, sir? M: My wallet was stolen. I need to cancel my credit card and get a new one. W: I’m sorry to hear that. OK, what is the name on the credit card? ",
+        "bbox": [
+            114,
+            152,
+            665,
+            205
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "W: Hey Jack. How were your classes this semester?   \nM: They were not too bad. I really liked my science class.   \nW: Would you consider it your favorite class?   \nM: I don’t know if I would call it my favorite, but it ranks up there, like biology class. W: What class was your favorite then?   \nM: I took a public speaking class and it was terrific.   \nW: Thanks for your information. That helps a lot. ",
+        "bbox": [
+            115,
+            236,
+            722,
+            365
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Text 7 ",
+        "text_level": 1,
+        "bbox": [
+            115,
+            378,
+            163,
+            391
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "M: And welcome back to KPLX Radio in Los Angeles. We’re talking this morning with Europe’s hottest singer, Yeliz. Thanks for joining us.   \nW: Sure! Hello Los Angeles!   \nM: So, tell us a little about yourself, Yeliz. Where are you from exactly?   \nW: I was born in Istanbul, but I live in Scotland now. My dad’s Scottish. My mom’s Turkish. M: You’re only 17. What’s it like being successful at your age?   \nW: It’s pretty exciting. I get to travel, and meet some interesting people.   \nM: You’re touring now, but what are your plans for the future?   \nW: After the tour, I want to take a break. Then later this year, I plan to make a new CD.   \nM: Great. Do you have any advice for other young artists?   \nW: Well, I’d say follow your dreams. Work hard, and you can be successful. W: Uh, Mike? What are you doing? It’s already 7:30am.   \nM: Mum, I’m thinking. I need a big change. I’m going to get a haircut.   \nW: Oh, Yeah. That’s a really big change.   \nM: A haircut is just the beginning. I’m going to quit some of my bad habits, too.   \nW: Uh-huh. How is it possible?   \nM: I’m not kidding! I really want to change. And when I’m rich and famous…   \nW: Really? Oh, I remember, you’re going to become a famous race car driver.   \nM: No. That was last week.   \nW: You’re going to be a rock and roll star?   \nM: No way! I can’t sing. I’m going to write a book that sells a million copies.   \nW: That sounds great. So what’s it going to be about?   \nM: I don’t know yet. But I know it starts with a guy who wants to get a haircut. And then maybe he becomes a super cool movie star or…   \nW: I really can’t stand those daydreams of yours any more. Maybe I need a change first. Get out of bed now or you need me to get you out? ",
+        "bbox": [
+            114,
+            395,
+            828,
+            598
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            629,
+            826,
+            904
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Today, we’ll focus on the Chinese 24 solar terms. Nowadays the year consists of 24 solar terms, but during the Shang Dynasty people only used four; the Zhou Dynasty, eight; but it was in the Western Han Dynasty that the 24 terms were finally decided upon. ",
+        "bbox": [
+            115,
+            104,
+            818,
+            156
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "The 24 solar terms were created by farmers in ancient China to guide farming activities. They were based on the sun’s position and reflected the changes in climate, natural phenomena, agricultural production, and other aspects of human life, including clothing, food, housing, and transportation. ",
+        "bbox": [
+            115,
+            160,
+            816,
+            230
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "There were many customs about these terms. For example, on the Winter Solstice, Dongzhi, people in northern China ate steaming hot dumplings to keep warm. On the day of the Beginning of Summer, people drank tea to fight the hot weather. And Pure Brightness was also called “Cold Food Festival”. On that day cooking was forbidden and people could eat only cold food. Interesting, isn’t it? Next, let’s look at… ",
+        "bbox": [
+            115,
+            235,
+            818,
+            324
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "Text 10 ",
+        "text_level": 1,
+        "bbox": [
+            115,
+            329,
+            174,
+            342
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "W: Hello, ABC Car Rental. How can I help you?   \nM: Hi. I’d like to make a reservation.   \nW: What location would you like to rent from?   \nM: I am flying into Los Angeles Airport. Do you have a station there?   \nW: Yes we do. What date are you flying in?   \nM: I am arriving on August 14th, at around 2:00pm.   \nW: How long would you like to rent the vehicle?   \nM: I will need it for 10 days.   \nW: What size car would you like?   \nM: Middle size, please.   \nW: Can I get your name?   \nM: Yes. My name is Aubrey Lee. A-U-B-R-E-Y, Aubrey.   \nW: Great. Thank you. I have reserved a middle-sized car for you from August 14th to 23rd at Los Angeles Airport. Is there anything else I can do for you?   \nM: What is the rental fee, please?   \nW: For middle-sized cars, you need to pay $\\$ 66$ per day. And you must take your valid driving license with you when you come to pick up the car.   \nM: OK, thanks!   \nW: Thanks for calling. Bye.   \nM: Bye-bye. ",
+        "bbox": [
+            114,
+            346,
+            823,
+            715
+        ],
+        "page_idx": 17
+    }
+]
