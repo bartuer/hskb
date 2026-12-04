@@ -1,0 +1,577 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "番茄红素可用于保护心脑血管、预防和治疗癌症。酵母菌 Y 是能合成番茄红素的工程菌， 但产量不高。番茄红素为脂溶性物质，积累在细胞内的脂滴中。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "机体伤口感染金黄色葡萄球菌时，中性粒细胞和单核细胞等白细胞被招募至伤口处，清除细菌并修复伤口。研究发现，小鼠伤口处感染部位负责杀菌的主要是中性粒细胞，单核细胞包围感染部位，但对细菌清除没有直接作用。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "褐飞虱在水稻上产卵导致水稻减产。野生型水稻不具有褐飞虱抗性，P品系为褐飞虱抗性品系。科研人员对抗性基因进行研究。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料 ，回答 (1) $\\sim$ (5)题。\n\n# 恶心、呕吐防御反应的神经机制\n\n我国研究者初步揭示了摄入受毒素污染的食物后，机体恶心、呕吐等防御反应的神经机制。研究者先给小鼠品尝樱桃味糖精溶液后，随即在肠道内注射金黄色葡萄球菌肠毒素，小鼠出现呕吐现象。多次重复后，小鼠出现味觉回避反应，即饮用樱桃味糖精溶液的次数和用量显著减少，表现出 \"恶心\"样行为。\n\n小鼠肠道上皮中存在着一类肠道内分泌细胞——肠嗜铬细胞，这种细胞合成了占机体 $90 \\%$ 的5-羟色胺（5-HT）。研究者推测，肠嗜铬细胞可能是在恶心、呕吐反应中帮助大脑感知病原入侵的“情报员”。研究者敲除小鼠肠嗜铬细胞中合成5-HT的关键酶基因后，发现小鼠对含毒素饮料的恶心、呕吐反应大大下降，对相应味道饮料的回避反应也会消失\n\n如下图所示，在肠嗜铬细胞周围分布着具有 5-HT 受体的迷走神经元末梢 5-HT 诱发了迷走神经元的突触后膜产生兴奋，而切断相关迷走神经，可以显著缓解注射肠毒素小鼠的恶心、呕吐反应。接收迷走神经传入的是脑干DVC区，抑制DVC神经元活动也可以缓解注射肠毒素小鼠的恶心、呕吐反应 DVC 区的有关神经元传递信息到邻近的 LPB 区和 rvRG区，研究者特异性激活或抑制DVC-rVRG环路，将分别诱发或抑制小鼠呕吐现象，特异性激活或抑制DVC-LPB环路，则分别诱发或抑制小鼠\"恶心\"样行为。\n\n![](images/96184abb65d78b71b62c8a086b1e08975d568ca872b126afdcdbf495bb2aee06.jpg)\n\n化疗药物会使癌症患者产生强烈的恶心、呕吐反应，给患者带来痛苦。研究者发现化疗药物也会激活相同的神经通路。这项研究帮助人们更好地了解恶心和呕吐的神经机制，有助于更加安全有效地开发止吐药物。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "自然界中物种间存在着复杂而有趣的相互关系，使他们在生态系统中得以相互制衡。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "向细菌中导入一些特殊的 DNA 序列作为生物传感器，可制备出在特定环境中优先生长的工程菌，应用于生物治疗。\n\n![](images/e93da1fc9297e88376b89d6aa9b76539be2bf095762b21529062395ac62eb34e.jpg)\n图 1"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员在多种细胞中发现了一种 RNA上连接糖分子的 糖“ RNA”,而之前已知的糖修饰的生物分子是糖蛋白和糖脂。糖 RNA与糖蛋白两类分子的共性是",
+   "choices": [
+    "A. 都由 C、H、O、N 和 S 元素组成",
+    "B. 都在内质网和高尔基体合成",
+    "C. 都携带并传递细胞中的遗传信息",
+    "D. 都是以碳链为骨架的生物大分子"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "由细胞分泌到胞外的囊泡可携带蛋白质、脂质、糖类和核酸等多种物质，在细胞间的信息交流中发挥关键作用。下列相关叙述正确的是",
+   "choices": [
+    "A. 囊泡携带的物质都可以为细胞生命活动供能",
+    "B. 通过胞吐方式释放囊泡消耗代谢产生的能量",
+    "C. 脂溶性分子一般包裹在囊泡内运输到靶细胞",
+    "D. 囊泡与靶细胞的融合体现膜的选择透过性"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究者发现一种细菌，细胞膜上有 ATP 合成酶及光驱动的 $\\mathsf { H } +$ 泵。利用该细菌进行实验，处理及结果如右图所示。对实验结果的分析，不正确的是\n\n![](images/868095b5f6de1139c644ac46c40fb2fc4823fd967798f25b292d98527e2dab0b.jpg)",
+   "choices": [
+    "A. 黑暗时细菌生命活动消耗胞内的 ATP",
+    "B. 该细菌的线粒体内有氧呼吸合成 ATP",
+    "C. 光照时该细菌能将胞内的 $\\mathsf { H } +$ 运出细胞",
+    "D. 该细菌可利用胞外积累的 $\\mathsf { H } +$ 合成 ATP"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "侏儒小鼠作父本，野生型小鼠作母本，F都是侏儒小鼠；反交后F,都是野生型小鼠。正交实验的 F,雌雄个体间相互交配、反交实验的 F,雌雄个体间相互交配，F2 均出现 1:1 的性状分离比。以下能够解释上述实验现象的是",
+   "choices": [
+    "A. 控制侏儒性状的基因位于 X 染色体上",
+    "B. 控制侏儒性状的基因在线粒体 DNA上",
+    "C. 来源于母本的侏儒和野生型基因不表达",
+    "D. 含侏儒基因的精子不能完成受精作用"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某家系中有一种单基因遗传病，已知该遗传病的致病基因邻近的片段有一段特异性序列(分子标记 1),正常基因该位置的特异性序列为分子标记 2。对家系成员的 PCR检测结果如右图。下列相关叙述，不合理的是\n\n![](images/285dcc75b18cb3203d0b5d046b42721caaa2a0c4e941070bb7acd50c6e8c69d9.jpg)",
+   "choices": [
+    "A. 该遗传病属于常染色体隐性遗传病",
+    "B. 致病基因与分子标记1的遗传符合自由组合定律",
+    "C. Ⅱ-1个体可能不携带该病的致病基因",
+    "D. 致病基因与分子标记 1 所在染色体片段可能会发生交叉互换"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一般认为，寄生动物需要招募共生微生物来降解植物细胞壁，从而侵袭植物。但研究发现，在植物上寄生的两种不同线虫中都有同种编码细胞壁降解酶的基因，这种基因与细菌的基因非常相似，且不存在于其他线虫类群中。下列相关叙述，正确的是",
+   "choices": [
+    "A. 线虫、植物及微生物之间通过自然选择协同进化",
+    "B. 两种不同线虫的细胞壁降解酶基因频率一定相同",
+    "C. 基因突变是这两种线虫获得该基因的根本原因",
+    "D. 具有降解酶基因的线虫可以适应各种生活环境"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "人体在寒风中瑟瑟发抖时，机体细胞在甲状腺激素作用下被动员起来，增强代谢、抵御寒冷。甲状腺激素的分泌是通过下图所示调节过程进行的。下列相关叙述，不正确的是\n\n![](images/cf78d22fc88fc8b47974d9c29c535e610994951761793b2a69403ba349e263e6.jpg)",
+   "choices": [
+    "A. 甲状腺激素的分泌受神经和激素共同调节",
+    "B.过程 $\\textcircled{1}$ 、 $\\textcircled{2}$ 可以放大激素的调节效应",
+    "C. 过程 $\\textcircled{3}$ 通过体液作用于几乎所有体内细胞",
+    "D. 甲状腺激素过低时过程 $\\textcircled{4}$ 为促进作用增强"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "番茄果实发育过程中，ARF蛋白可响应生长素信号，与特定基因结合并调节其表达。研究人员通过敲除或过表达 ARF 基因获得相应植株，检测了它们的乙烯含量，结果如下图。下列叙述正 确的是\n\n![](images/a682872090c1a239e5f80cea80be98f4f21bfc3a89800f3d7b5dee303da28077.jpg)",
+   "choices": [
+    "A.ARF结合特定基因后直接影响其翻译过程",
+    "B. 生长素与乙烯对番茄果实成熟起协同作用",
+    "C. 敲除 ARF番茄植株果实成熟应晚于野生"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某同学对校园中土壤小动物进行调查。下列相关叙述，不正确的是",
+   "choices": [
+    "A. 土壤小动物都是生态系统的消费者",
+    "B. 可用取样器取样法调查物种丰富度",
+    "C. 土壤中每种小动物占据一定的生态位",
+    "D. 土壤小动物可以促进生态系统的物质循环"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研 究 者 对 某 地区 不 同 林 龄 的 高 山 针 叶 林 群 落 的 净 初 级 生 产 力( A N P P ) 进 行 研 究 ， 得 到 右 图 所 示 结 果 。 A N P P 可 用 单 位 面 积植物每年有机物积累的速率来表示 。 下列相关叙述正确的是\n\n![](images/5745f1072f5795be4beee4b75e606fcc086701427b57d69d3d64f183578bad4c.jpg)",
+   "choices": [
+    "A. A N P P 包 括 植 物 呼 吸 作 用 消 耗 量",
+    "B. A N P P 可 用 于 植 物 生 长 、 发 育 和 繁 殖",
+    "C. A N P P 中 能 量 可 在 生 态 系 统 中 循 环 利 用",
+    "D. 该 地 区 群 落 演 替 的 晚 期 白 皮 松 占 有 优 势"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下 图 为 利 用 藻 类 和 细 菌 处 理 污 水 的 一 种 生 物 氧 化 塘 系 统 示 意 图 。 相 关 分 析 正 确 的 是\n\n![](images/2ef38abad900e9aa16dae248c35ca4d2b772520f9ee0b643b2ce75da694221c8.jpg)",
+   "choices": [
+    "A. C 、 O 、 N 等 元 素 的 循 环 仅 在 氧 化 塘 内 部 进 行",
+    "B. 流 入 该 氧 化 塘 的 能 量 全 部 来 自 于 藻 类 的 光 合 作 用",
+    "C. 处 理 后 流 出 的 水 不 需 要 控 制 藻 类 和 细 菌 的 量",
+    "D. 该 氧 化 塘 利 用 了 生 态 工 程 的 循 环 和 协 调 等 原 理"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "植 物 细 胞 壁 中 含 有 难 以 降 解 的 木 质 素 ， 影 响 秸 秆 等 农 业 废 弃 物 的 有 效 利 用 。 为 选 育 高 温 堆 肥\n\n![](images/3cfe49e42a899da06930f2fc3449718553bb776731430515bc7c544079203d98.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "获 取 植 物 或 动 物 体 的 组 织 ， 进 行 表 面 消 毒 处 理 后 ， 用 相 关 酶 处 理 并 分 散 成 单 个 细 胞 ， 置 于人 工 培 养 基 中 培 养 ， 可 获 得 植 物 愈 伤 组 织 或 大 量 动 物 细 胞 ， 用 于 生 产 。 这 两 种 细 胞 培 养 的 共同点 是",
+   "choices": [
+    "A. 消 化 组 织 所 用 的 酶 相 同",
+    "B. 人 工 培 养 基 成 分 相 同",
+    "C. 培 养 过 程 均 需 无 菌 技 术",
+    "D. 培 养 的 原 理 完 全 相 同"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研 究 者 通 过 下 图 所 示 的 操 作 过 程 ， 获 得 导 入 S 基 因 的 基 因 编 辑 小 鼠 。 下 列 相 关 叙 述 正 确 的 是\n\n![](images/c29360c16e2e2ee4b500d917eeb2ddcc084a4f5080a25ed7b3adde418a1980d8.jpg)",
+   "choices": [
+    "A. 过 程 $\\textcircled{1}$ 用 促 性 腺 激 素 处 理 以 获 得 更 多 卵 母 细 胞",
+    "B. 过 程 $\\textcircled{2}$ 在 雌 鼠 a 的 输 卵 管 内 完 成 受 精",
+    "C. 过 程 $\\textcircled{3}$ 需 将 表 达 载 体 注 射 到 子 宫 中",
+    "D. 过 程 $\\textcircled{4}$ 需 抑 制 雌 鼠 b 对 植 入 胚 胎 的 免 疫 排 斥"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下 列 高 中 生 物 学 实 验 中 ， 可 用 哺 乳 动 物 成 熟 红 细 胞 作 为 实 验 材 料 的 是",
+   "choices": [
+    "A. D N A 的 粗 提 取 与 鉴 定",
+    "B. 观 察 细 胞 的 有 丝 分 裂",
+    "C. 探 究 细 胞 的 吸 水 和 失 水",
+    "D. 显 微 镜 观 察 细 胞 质 流 动"
+   ],
+   "passage": null,
+   "answer": "",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)如图 1 所示，酵母菌 Y 进行有氧呼吸时，第 一阶段产生的物质 X 为 , 物 质 X可 跨膜转运至线粒体基质，在酶的催化下形成乙 酰 CoA,再参与柠檬酸循环。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)科研人员利用转基因技术改造酵母菌 Y,得到过表达某些酶，从而使番茄红素积累量提高的酵母菌 L。据图 1 分析，酵母菌 L 过表达的酶 应符合：发挥作用的位置应为 (选填 “ ” “ ” 细胞质基质 或 线粒体基质 ),功能应是将物质 X 更多地转化为\n\n![](images/2912feddf923a647f81101e7be282ed7709952e146ff307c98fd2986601042fb.jpg)\n图 1",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)科研人员利用发酵罐对改造后的酵母菌 L 进行培养。发酵 45 h 后，以一定的流速补充葡 萄糖，定时测定酒精、番茄红素和菌体量，结果如图 2 和图 3。\n\n![](images/e1596d19f19e8f0c5d1effcc0406aa8694de53ebe414e06c60c0cf3ca8c60e6e.jpg)\n酒 精 ( g / L )\n\n![](images/be71c2b82dbd00de08d9c7fdc7d418350e6e50270d2f8a703c7a920e7c10e219.jpg)\n发酵时间(h)\n图 3\n\n$\\textcircled { 1 } 0 \\sim 4 5 \\mathsf { h }$ ,酵母菌 L 先后利用的有机物有$\\textcircled{2}$ 据图 2 和图 3 分析，在该发酵进程的后期，进一步提高番茄红素的产量可采取的措施 包括 (至少两个方面)。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)中性粒细胞和单核细胞均由 分化而来。单核细胞能进一步分化为巨噬细胞，巨噬细胞在机体免疫中发挥的作用是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)科研人员用金黄色葡萄球菌感染野生型小鼠和细胞因子 C(招募单核细胞的一种趋化因子)缺陷型小鼠的伤口处，野生型小鼠在感染后 30 天伤口完全愈合，C 缺陷型小鼠伤口 则第 14 天后出现高度血管化，直至 30 天都未能修复。为此，科研人员设计另一组实验， 在伤口感染金黄色葡萄球菌 14 天以内，将 细胞移植到 C 缺陷型小鼠伤口处， 发现高度血管化被抑制，伤口得以修复，说明被招募到伤口的单核细胞通过调节血管生 成来修复伤口。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）检测发现，C缺陷型小鼠伤口处的瘦素水平显著高于野生型小鼠。瘦素是主要在脂肪细胞中合成的一种激素。若瘦素参与调节伤口处的血管生成，则预期可能成立的是 （选填\n\n# 下列字母)\n\na．若比较感染后伤口处的脂肪细胞，则C缺陷型小鼠会显著增加而野生型小鼠不会b．若直接用瘦素处理野生型小鼠，感染14天后也会出现伤口处高度血管化c．若用瘦素拮抗剂阻断感染部位瘦素的作用，则能增加C缺陷型小鼠的血管生成",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "17.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(4)研究人员发现 ，单核细胞可产生一种激素——胃饥饿素 ，推测胃饥饿素可能在局部抑制瘦素的分泌，从而调节伤口愈合。为验证该推测，需要进一步进行的实验是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）P品系与野生型水稻杂交，F.全部为抗性，F.个体间相互交配，F.表型及比例为说明褐飞虱抗性为一对等位基因中的显性基因控制",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)为进行基因定位 ，科研人员按照如图 1 流程进行杂交。\n\n![](images/e660beaa1aa0f528ec859e98c1e7db4052c1571f5410fbcc58782d6b40d92048.jpg)\n图 1\n\n过程 I中 \"▲\"所进行的操作是因定位分析。\n\n。过程Ⅱ可使 BC4F4 中 ，以进行基",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(3)科研人员通过一定的方法初步确定抗性基因位于 6 号染色体上。为精确定位抗性基因位置，科研人员对图2所示个体一对6号染色体的DNA片段进行分析，得到图2所示结果。\n\n![](images/2fb2eac2400b251cc4050b62a33ef5afc0a9f122b7a0c5eb66441cab8351cacb.jpg)\n图 2\n\n注： 灰色表示 一对同源染色体的该 DNA 片段部分来自野生型， 部分来自 P 品系 。S 代表无褐飞虱抗性， R 代表有褐飞虱抗性。\n\n$\\textcircled{1}$ 图中 BCAF4 的多个个体中出现灰色片段，其原因是减数分裂形成配子过程中，同源染色体的非姐妹染色单体间\n\n$\\textcircled{2}$ 请据图判断褐飞虱抗性基因最可能位于 a\\~h 的哪两个位点间 ，并阐述判断依据。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(4)育种工作者发现，种植具有某一抗性基因的水稻往往 3\\~5 年后就会失效，从进化的角度分析 ，抗性丧失的原因是 o\n\n![](images/8bb29e51957000f4c1175c3d29bf60e6ac612ccd2e52dc151e8e6387004a8e95.jpg)",
+   "choices": [],
+   "passage": "p3",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）小鼠摄入樱桃味糖精溶液时，糖精溶液引起小鼠唾液分泌（a），多次摄入有肠毒素的樱桃味糖精溶液后，产生味觉回避反应 (b)。请填表分析 a 和 b 分别属于哪种类型反射， 比较这两种反射的异同点（各写出一条即可）。\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>类型</td><td rowspan=1 colspan=1>相同点</td><td rowspan=1 colspan=1>不同点</td></tr><tr><td rowspan=1 colspan=1>a</td><td rowspan=1 colspan=1></td><td rowspan=2 colspan=1></td><td rowspan=2 colspan=1></td></tr><tr><td rowspan=1 colspan=1>b</td><td rowspan=1 colspan=1></td></tr></table>",
+   "choices": [],
+   "passage": "p4",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)含肠毒素的饮料诱发小鼠出现呕吐反应过程中， rvRG 区细胞的兴奋经 (选填\"交感\"或 \"副交感\")神经传导至消化道平滑肌，导致呕吐现象。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）依据本文，小鼠出现“恶心”样行为的机制是：肠毒素进入消化道→ （选填下列事件前的字母并排序) \"恶心\"样行为。\n\na．迷走神经将信息传递到DVC区 b．控制肠道平滑肌收缩的神经被激活c ．肠嗜铬细胞释放 5-HT增加 d .激活 DVC- rvRG 环路e．抑制 DVC-rvRG 环路 f .激活 DVC-LPB 环路g .抑制 DVC-LPB 环路",
+   "choices": [],
+   "passage": "p4",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）动物在一定条件下，形成味觉回避反应的生物学意义是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(5)基于文中的神经机制，请提出一种止吐药物的作用机理。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)绒茧蜂将卵产在粉蝶幼虫体内，产卵时会将自身携带的 P病毒也同时注入。P病毒抑制 粉蝶幼虫的免疫反应，保证绒茧蜂幼虫的正常发育。绒茧蜂幼虫从粉蝶幼虫体内钻出并 化蛹前，粉蝶幼虫持续摄食植物并促进被摄食的植物释放挥发性物质，挥发性物质吸引 姬蜂在绒茧蜂的蛹中产卵。据此分析 上述物种间存在的种间关系有",
+   "choices": [],
+   "passage": "p5",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)为研究被粉蝶幼虫摄食的植物释放的挥发物在吸引姬蜂中的作用，研究人员在下表装置中 Y 型管的左臂和右臂中放入等量新鲜植物叶片，再分别放入不同处理的粉蝶幼虫，摄 食叶片，观察姬蜂的气味偏好。\n\n<table><tr><td rowspan=2 colspan=1>装置右</td><td rowspan=2 colspan=1>左臂放入的粉蝶幼虫</td><td rowspan=1 colspan=2>右臂放入的粉蝶幼虫</td><td rowspan=2 colspan=1>检测指标</td></tr><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>对粉蝶幼虫的处理</td></tr><tr><td rowspan=4 colspan=1>Y型管姬蜂释放点的粉蝶幼虫</td><td rowspan=4 colspan=1>未被寄生姬蜂释放点的粉蝶幼虫</td><td rowspan=1 colspan=1>1组</td><td rowspan=1 colspan=1>被绒茧蜂寄生</td><td rowspan=4 colspan=1>姬蜂被吸引进入左臂的百分率和进入右臂的百分率</td></tr><tr><td rowspan=1 colspan=1>2组</td><td rowspan=1 colspan=1>未被绒茧蜂寄生+注入不含P病毒的绒茧蜂虫卵</td></tr><tr><td rowspan=1 colspan=1>3组</td><td rowspan=1 colspan=1>未被绒茧蜂寄生+注入P病毒</td></tr><tr><td rowspan=1 colspan=1>4组</td><td rowspan=1 colspan=1>未被绒茧蜂寄生+注入绒茧蜂虫卵和P 病毒</td></tr></table>\n\n$\\textcircled{1}$ 被粉蝶幼虫摄食的植物释放的挥发性物质是一种化学信息，这一信息吸引姬蜂在绒茧蜂的蛹中产卵，这说明信息传递在生态系统中具有 ,进而维持生态系统的平衡与稳定的作用。\n\n$\\textcircled{2}$ 实验结果为 ,从而说明被粉蝶幼虫摄食的植物释放挥发性物质吸引姬蜂与 P病毒注入粉蝶幼虫有关，而非由于绒茧蜂虫卵本身。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)已知 P 病毒是靶向唾液腺的病毒。为此，研究人员用上述装置及方法进一步实验，结果 如下图。\n\n![](images/bcfcdd9d7713b54a6b9892d42e6571a637abf3269a80688bb1adb7e6f7c25eaa.jpg)\n\n正常粉蝶幼虫唾液腺\n唾液腺被去除\n未被绒茧蜂虫卵寄生的粉蝶幼虫被绒茧蜂虫卵寄生的粉蝶幼虫\n\n本实验不同处理组的差异包括植物是否被粉蝶幼虫寄生、 。本实验获得支持“P 病毒引起的挥发性物质释放的改变与唾液腺有关 的结 ” 论，需要保留的最少的组别是 (选填图中字母)。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(4)请结合上述种间关系，分析粉蝶幼虫保持种群数量稳定的机制。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "利用基因工程技术构建含氧传感器的大肠杆菌工程菌时，需将含有 和特定基因的DNA片段与载体连接，构建表达载体，导入用 处理的大肠杆菌细胞内。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(2)研究者用 GFP(绿色荧光蛋白)基因作为特定基因制备出含乳酸传感器的试验性工程菌，发现在无乳酸状态下 GFP 基因的表达量偏高,传感器灵敏度低。请提出改造重组质粒以提高灵敏度的两条措施：",
+   "choices": [],
+   "passage": "p6",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)将不同的传感器导入同一细菌，可使工程菌同时感知多种环境因素。请选填下列字母到图 2 中，利用所给出的材料，构建下图所示的两种工程菌。\n\n![](images/1c446d019626a4e3a7887f47bb6b94d31640d353184d80768cc60ce5b84e428c.jpg)\n缺氧和高乳酸条件同时存在时才能增殖的工程菌\n图 2\n\n# 仅缺氧且无乳酸的环境条件下增殖的工程菌\n\n传感器的类型：a.氧气传感器 b. 乳酸传感器\n\n可选择的特定基因：c.细菌生长必需的 asd基因e. 对细菌生长有毒性的 T 基因\n\nd. 细菌生长必需的 glms 基因f . GFP 基 因\n\n受体菌类型：甲：普通细菌 乙：asd 基因与 glms 基因双缺失突变型细菌丙：asd 基因缺失突变型细菌 丁：glms 基因缺失突变型细菌",
+   "choices": [],
+   "passage": "p6",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)将抗肿瘤基因导入低氧和高乳酸条件同时具备才能增殖的工程菌中，获得的新的工程菌可能在治疗肿瘤中具有 的优势。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}
