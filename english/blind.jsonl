@@ -1841,3 +1841,28 @@
 {"id": "english.hd-qm.2017.q23", "source": "hd-qm-2017", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:23:01Z", "first_problems": ["Missing choice C. have."], "fixed_tried": true}
 {"id": "english.hd-qm.2017.q42", "source": "hd-qm-2017", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:23:03Z", "first_problems": ["Missing choice C. theory."], "fixed_tried": true}
 {"id": "english.hd-qm.2017.q14", "source": "hd-qm-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:23:04Z"}
+{"id": "english.xc-qm.2017.q42", "source": "xc-qm-2017", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:28Z"}
+{"id": "english.xc-qm.2017.q22", "source": "xc-qm-2017", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:27Z"}
+{"id": "english.xc-qm.2017.q37", "source": "xc-qm-2017", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:29Z"}
+{"id": "english.xc-qm.2017.q49", "source": "xc-qm-2017", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:29Z"}
+{"id": "english.xc-qm.2017.q14", "source": "xc-qm-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:28Z"}
+{"id": "english.xc-qm.2017.q69", "source": "xc-qm-2017", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:28Z"}
+{"id": "english.xc-qm.2017.q39", "source": "xc-qm-2017", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:29Z"}
+{"id": "english.xc-qm.2017.q70", "source": "xc-qm-2017", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:29Z"}
+{"id": "english.xc-qm.2017.q12", "source": "xc-qm-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:31Z"}
+{"id": "english.xc-qm.2017.q65", "source": "xc-qm-2017", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:31Z"}
+{"id": "english.xc-qm.2017.q44", "source": "xc-qm-2017", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:32Z"}
+{"id": "english.xc-qm.2017.q46", "source": "xc-qm-2017", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:31Z"}
+{"id": "english.xc-qm.2017.q36", "source": "xc-qm-2017", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:33Z"}
+{"id": "english.xc-qm.2017.q50", "source": "xc-qm-2017", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:32Z"}
+{"id": "english.xc-qm.2017.q18", "source": "xc-qm-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:33Z"}
+{"id": "english.xc-qm.2017.q21", "source": "xc-qm-2017", "page": 4, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:33Z", "first_problems": ["The stem has “volleybal l” instead of the page’s “volleyball”."], "fixed_tried": true}
+{"id": "english.xc-qm.2017.q35", "source": "xc-qm-2017", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:35Z"}
+{"id": "english.xc-qm.2017.q30", "source": "xc-qm-2017", "page": 8, "exact": false, "first_exact": false, "problems": ["Choice D is \"where\" on the page, not \"whether\"."], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:35Z", "first_problems": ["Choice D is \"where\" on the page, not \"whether\"."], "fixed_tried": true}
+{"id": "english.xc-qm.2017.q10", "source": "xc-qm-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:35Z"}
+{"id": "english.xc-qm.2017.q74", "source": "xc-qm-2017", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:37Z"}
+{"id": "english.xc-qm.2017.q41", "source": "xc-qm-2017", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:37Z"}
+{"id": "english.xc-qm.2017.q58", "source": "xc-qm-2017", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:36Z"}
+{"id": "english.xc-qm.2017.q62", "source": "xc-qm-2017", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:36Z"}
+{"id": "english.xc-qm.2017.q23", "source": "xc-qm-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:37Z"}
+{"id": "english.xc-qm.2017.q29", "source": "xc-qm-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:45:38Z"}
