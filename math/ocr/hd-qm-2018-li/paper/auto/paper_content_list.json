@@ -1,0 +1,2293 @@
+[
+    {
+        "type": "text",
+        "text": "海淀区高三年级第一学期期末练习",
+        "text_level": 1,
+        "bbox": [
+            292,
+            92,
+            704,
+            117
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "数学（理科） 2018.1 ",
+        "text_level": 1,
+        "bbox": [
+            354,
+            146,
+            640,
+            170
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分（选择题 共 40 分）",
+        "text_level": 1,
+        "bbox": [
+            334,
+            198,
+            650,
+            222
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "一、选择题共 8 小题，每小题 5 分，共 40 分。在每小题列出的四个选项中，选出符合题目要求的一项。",
+        "text_level": 1,
+        "bbox": [
+            107,
+            249,
+            884,
+            326
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1 +2i（1）复数",
+        "bbox": [
+            126,
+            346,
+            280,
+            387
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. B. $2 + i$ C. D. $- 2 + i$ （2）在极坐标系中 ，方程 $\\rho = 2 \\sin \\theta$ 表示的圆为（3）执行如图所示的程序框图，输出的 $k$ 值为",
+        "bbox": [
+            115,
+            420,
+            517,
+            441
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            126,
+            473,
+            576,
+            493
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/729b1ed0c9c79184ff53d716009f936d37f2af49b3e26fffe2383be8482f051b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            171,
+            501,
+            709,
+            614
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            126,
+            632,
+            534,
+            652
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7bcaafc63adc9811162abaa3fbcc3f3a7cdd924e6f0d3b5e647774d1cb989137.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            737,
+            576,
+            843,
+            759
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.4   \nB.5   \nC.6   \nD.7 ",
+        "bbox": [
+            112,
+            669,
+            157,
+            771
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "- =1（4）设 $m$ 是不为零的实数，则 $\" m > 0 \\prime \\prime$ ”是“方程 $m m$ 表示",
+        "bbox": [
+            126,
+            781,
+            704,
+            822
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "的曲线为双曲线”的",
+        "bbox": [
+            115,
+            857,
+            304,
+            877
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.充分不必要条件 B.必要不充分条件C.充分必要条件 D.既不充分也不必要条件（5）已知直线 $x - y + m = 0$ 与圆 $O : x ^ { 2 } + y ^ { 2 } = 1$ 相交于 $A , B$ 两点，且 $\\Delta A O B$ 为正三角形，则实数 $m$ 的值为",
+        "bbox": [
+            114,
+            93,
+            557,
+            164
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            115,
+            187,
+            872,
+            269
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\$\\frac  }\\$ \\$\\frac{}\\$ \\$\\\\ra {}\\$ \\$\\f\\fra}\\$A. B. C. 或 D. 或（6）从编号分别为1,2,3,4,5，6的六个大小完全相同的小球中，随机取出三个小球，则恰有两个小球编号相邻的概率为",
+        "bbox": [
+            115,
+            284,
+            653,
+            331
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            115,
+            373,
+            892,
+            450
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. B. C. D. ",
+        "bbox": [
+            114,
+            468,
+            428,
+            510
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（7）某三棱锥的三视图如图所示，则下列说法中：",
+        "bbox": [
+            124,
+            550,
+            568,
+            570
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1$\\textcircled{1}$ 三棱锥的体积为$\\textcircled{2}$ 三棱锥的四个面全是直角三角形",
+        "bbox": [
+            114,
+            590,
+            300,
+            631
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            115,
+            667,
+            425,
+            687
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "\\$\\rac{}\\$$\\textcircled{3}$ 三棱锥的四个面的面积最大的是所有正确的说法是",
+        "bbox": [
+            114,
+            706,
+            453,
+            804
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/37956c3fcf71eec10101be6f60b8c50a4b7fbc6cf7225e45c86074178b9d543d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            502,
+            694,
+            739,
+            868
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. $\\textcircled{1}$ B. $\\textcircled{1} \\textcircled{2}$ C. $\\textcircled{2} \\textcircled{3}$ D. $\\textcircled{1} \\textcircled{3}$ ",
+        "bbox": [
+            115,
+            859,
+            396,
+            881
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（8）已知点 $F$ 为抛物线 $C : y ^ { 2 } = 2 p x ( p > 0 )$ 的焦点，点 $K$ 为点 $F$ 关于原点的对称点，点 在抛物线 $C$ 上，则下列说法错误的是",
+        "bbox": [
+            115,
+            117,
+            872,
+            200
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.使得 为等腰三角形的点 $M$ 有且仅有4个  \nB.使得 $\\Delta M F K$ 为直角三角形的点 $M$ 有且仅有 4 个∠MKF = π  \nC. 使得 的点 $M$ 有且仅有4个∠MKF = π  \nD. 使得 的点 $M$ 有且仅有 4 个",
+        "bbox": [
+            114,
+            228,
+            554,
+            426
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "第二部分（非选择题 共 110 分）",
+        "text_level": 1,
+        "bbox": [
+            312,
+            512,
+            672,
+            536
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "二、填空题共 6 小题，每小题 5 分，共 30 分。",
+        "text_level": 1,
+        "bbox": [
+            115,
+            563,
+            532,
+            585
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "${ \\frac { x ^ { 2 } } { - } } - y ^ { 2 } = 1$ （9）点 $( 2 , 0 )$ 到双曲线 的渐近线的距离是",
+        "bbox": [
+            124,
+            604,
+            692,
+            648
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（10）已知公差为 1 的等差数列 $\\left\\{ a _ { n } \\right\\}$ 中， $a _ { \\scriptscriptstyle 1 }$ ， $a _ { 2 }$ ， $a _ { \\scriptscriptstyle 4 }$ 成等比数列，则 $\\left\\{ a _ { n } \\right\\}$ 的前 100 项和为",
+        "bbox": [
+            114,
+            675,
+            885,
+            758
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（11）设抛物线 $C : y ^ { 2 } = 4 x$ 的顶点为 $O$ ，经过抛物线 $C$ 的焦点且垂直于 轴的直线和抛物线 $C$ 交于 $A , B$ 两点，则 $\\left| { { \\cal O } A + { \\cal O } B } \\right| =$ ",
+        "bbox": [
+            115,
+            782,
+            885,
+            865
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "（12）已知 $( 5 x - 1 ) ^ { n }$ 的展开式中，各项系数的和与各项二项式系数的和之比为 64:1，则n=",
+        "bbox": [
+            114,
+            90,
+            873,
+            171
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（13）已知正方体 $A B C D - A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 }$ 的棱长为 $4 \\sqrt { 2 }$ ，点 $M$ 是棱 $B C$ 的中点，点 $P$ 在底面$A B C D$ 内，点 $Q$ 在线段 $A _ { 1 } C _ { 1 }$ 上，若 $P M = 1$ ，则 $P Q$ 长度的最小值为",
+        "bbox": [
+            119,
+            195,
+            885,
+            271
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（14）对任意实数 $k$ ，定义集合",
+        "bbox": [
+            127,
+            346,
+            406,
+            366
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b42451acb84d1a2e0d4c330ff252c9d3fb53e78a564d7af660abd1b1c358514a.jpg",
+        "text": "$$\nD _ { k } = \\left\\{ ( x , y ) \\left( \\begin{array} { c c } { { x - y + 2 \\geq 0 } } & { { } } \\\\ { { x + y - 2 \\leq 0 } } & { { x , y \\in R } } \\\\ { { k x - y \\leq 0 } } & { { } } \\end{array} \\right) \\right.\n$$",
+        "text_format": "latex",
+        "bbox": [
+            401,
+            291,
+            715,
+            363
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 若集合 $D _ { k }$ 表示的平面区域是一个三角形，则实数 $k$ 的取值范围是",
+        "bbox": [
+            166,
+            387,
+            828,
+            411
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 当 $k = 0$ 时 ， 若 对 任 意 的 $( x , y ) \\in D _ { k }$ ， 有 $y \\ge a ( x + 3 ) - 1$ 恒 成 立 ， 且 存 在，使得 成立，则实数 的取值范围为 ",
+        "bbox": [
+            115,
+            435,
+            885,
+            511
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "三、解答题共 6 小题，共 80 分。解答应写出文字说明，演算步骤或证明过程。",
+        "text_level": 1,
+        "bbox": [
+            115,
+            542,
+            811,
+            564
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（15）（本小题 13 分）",
+        "bbox": [
+            126,
+            592,
+            332,
+            612
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "如图，在 $\\Delta A B C$ 中，点 $D$ 在 $A C$ 边上，且 $A D = 3 B C , A B = \\sqrt { 7 } , \\angle A D B = \\frac { \\pi } { 3 } , \\angle C = \\frac { \\pi } { 6 } .$ ",
+        "bbox": [
+            114,
+            633,
+            825,
+            673
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求 的值；  \n（Ⅱ）求 $\\angle A B C$ 的值.",
+        "bbox": [
+            124,
+            707,
+            336,
+            778
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/152ec826fce330b94d16d28a24bde7941dabf81edeac6a504f01feecb7b565e5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            117,
+            824,
+            416,
+            890
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（16）（本小题 13 分）",
+        "bbox": [
+            126,
+            148,
+            331,
+            167
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "据中国日报网报道：2017 年 11 月 13 日，TOP500 发布的最新一期全球超级计算机500 强榜单显示，中国超算在前五名中占据两席，其中超算全球第一“神威太湖之光”完全使用了国产品牌处理器。为了了解国产品牌处理器打开文件的速度，某调查公司对两种国产品牌处理器进行了 12 次测试，结果如下（数值越小，速度越快，单位是 MIPS）",
+        "bbox": [
+            114,
+            195,
+            885,
+            438
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/c55c43ace4f1c5f2227dea0e9254251c1590d9777fae33f34c3633602b42ea81.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>测试1</td><td rowspan=1 colspan=1>测试2</td><td rowspan=1 colspan=1>测试3</td><td rowspan=1 colspan=1>测试测试4</td><td rowspan=1 colspan=1>测试测试5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>测试9</td><td rowspan=1 colspan=1>测试10</td><td rowspan=1 colspan=1>测试11</td><td rowspan=1 colspan=1>测试12</td></tr><tr><td rowspan=1 colspan=1>品牌A</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>17</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>14</td></tr><tr><td rowspan=1 colspan=1>品牌B</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>15</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>12</td><td rowspan=1 colspan=1>10</td><td rowspan=1 colspan=1>21</td></tr></table>",
+        "bbox": [
+            115,
+            457,
+            835,
+            621
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）从品牌A的12次测试中，随机抽取一次，求测试结果小于7的概率；（Ⅱ）从 12 次测试中，随机抽取三次，记 $\\pmb { x }$ 为品牌 A 的测试结果大于品牌 B 的测试结果的次数，求 X 的分布列和数学期望 $\\pmb { \\cal E }$ （X） ；（Ⅲ）经过了解，前 6 次测试是打开含有文字和表格的文件，后 6 次测试是打开含有文字和图片的文件.请你依据表中数据，运用所学的统计知识，对这两种国产品牌处理",
+        "bbox": [
+            114,
+            630,
+            889,
+            863
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "器打开文件的速度进行评价.",
+        "bbox": [
+            115,
+            93,
+            369,
+            114
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（17）（本小题 14 分）",
+        "bbox": [
+            126,
+            331,
+            331,
+            350
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "如题 1，梯形 中， $A D / / B C , C D \\perp B C , B C = C D = 1 , A D = 2 , E$ 为 $A D$ 中点.将 $\\Delta A B E$ 沿 $B E$ 翻折到 $\\Delta A _ { \\mathrm { q } } B E$ 的位置，如图 2.",
+        "bbox": [
+            114,
+            374,
+            880,
+            458
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求证：平面 $\\Delta A _ { \\parallel } D E \\perp$ 平面 ；  \n（Ⅱ）求直线 $A _ { 1 } B$ 与平面 $A _ { \\mathrm { q } } C D$ 所成角的正弦值；  \n（Ⅲ）设 $M , N$ 分别为 $A _ { \\mathrm { i } } E$ 和 $B C$ 的中点，试比较三棱锥 $M \\cdot A _ { \\mathrm { { i } } } C D$ 和三棱锥",
+        "bbox": [
+            126,
+            480,
+            882,
+            607
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（图中未画出）的体已知椭圆 $C : x ^ { 2 } + 2 y ^ { 2 } = 9$ ，点 $P ( 2 , 0 )$ ",
+        "bbox": [
+            127,
+            639,
+            295,
+            658
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/7625a8c62f48808150c14551d3545e35d879acd22306a9631d477eb86c9728fa.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            315,
+            670,
+            492,
+            745
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/93ed7701efabde7574008c1165945464d31c7c63d030e591026c195843d826b5.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            527,
+            648,
+            680,
+            745
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "（18）（本小题 13 分）",
+        "bbox": [
+            126,
+            848,
+            331,
+            869
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            115,
+            89,
+            430,
+            115
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求椭圆 $C$ 的短轴长和离心率；  \n（Ⅱ）过 $( 1 , 0 )$ 的直线 $l$ 与椭圆 $C$ 相交于两点 $M , N$ ，设 $M N$ 的中点为 $T$ ，判断 $\\left| T P \\right|$ 与的大小，并证明你的结论.",
+        "bbox": [
+            117,
+            141,
+            887,
+            267
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（19）（本小题 14 分）",
+        "bbox": [
+            126,
+            458,
+            331,
+            478
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "已知函数 .",
+        "bbox": [
+            117,
+            502,
+            410,
+            526
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求曲线 $y = f ( x )$ 在点处的切线方程；（Ⅱ）当 $a \\le 0$ 时，求证：函数 $f ( x )$ 有且仅有一个零点；（Ⅲ）当 $a \\succ 0$ 时，写出函数 $f ( x )$ 的零点的个数.（只需写出结论）",
+        "bbox": [
+            124,
+            552,
+            697,
+            676
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（20）（本小题 13 分）",
+        "bbox": [
+            126,
+            147,
+            331,
+            168
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "无穷数列 $\\left\\{ a _ { n } \\right\\}$ 满足： $a _ { \\scriptscriptstyle 1 }$ 为正整数，且对任意正整数 $n$ ， $a _ { n + 1 }$ 为前 $n$ 项 $a _ { \\scriptscriptstyle 1 }$ ， $a _ { 2 }$ ， ， $a _ { n }$ 中等于 $a _ { n }$ 的项的个数.",
+        "bbox": [
+            114,
+            189,
+            885,
+            274
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）若 $a _ { \\scriptscriptstyle 1 } = 2$ ，请写出数列 $\\left\\{ a _ { n } \\right\\}$ 的前 7 项；  \n（Ⅱ）求证：对于任意正整数 ，必存在 ，使得 ；  \n（Ⅲ）求证: $ \\mathbf { \\nabla } _ { \\mu } a _ { 1 } = 1 \\mu$ 是“存在 $m \\in N ^ { * }$ ，当 $n \\geq m$ 时，恒有 $a _ { n + 2 } \\geq a _ { n }$ 成立”的充要条件。",
+        "bbox": [
+            124,
+            294,
+            880,
+            423
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "海淀区高三年级第一学期期末练习参考答案 2018.1",
+        "text_level": 1,
+        "bbox": [
+            245,
+            92,
+            751,
+            115
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "数学（理科）",
+        "text_level": 1,
+        "bbox": [
+            425,
+            145,
+            559,
+            166
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "阅卷须知: ",
+        "text_level": 1,
+        "bbox": [
+            115,
+            197,
+            196,
+            214
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "1.评分参考中所注分数，表示考生正确做到此步应得的累加分数.",
+        "bbox": [
+            151,
+            243,
+            655,
+            262
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "2.其它正确解法可以参照评分标准按相应步骤给分.",
+        "bbox": [
+            151,
+            291,
+            549,
+            310
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "一、选择题：本大题共 8 小题，每小题 5 分，共 40 分.",
+        "text_level": 1,
+        "bbox": [
+            114,
+            338,
+            549,
+            357
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/47257f1914e41363fbe373e0c3ad18b5187f9592f7d096493b8eea0813845ff9.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>题号</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>8</td></tr><tr><td rowspan=1 colspan=1>选项</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>C</td></tr></table>",
+        "bbox": [
+            115,
+            374,
+            818,
+            577
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "二、填空题:本大题共 6 小题，每小题 5 分，共 30 分.(有两空的小题第一空 3 分)",
+        "text_level": 1,
+        "bbox": [
+            115,
+            588,
+            751,
+            607
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "（9） （10）5050 （11）2 （12）6",
+        "bbox": [
+            157,
+            625,
+            751,
+            663
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "\\$\\ 3rac{\\$ （14）① ②",
+        "bbox": [
+            115,
+            709,
+            507,
+            746
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "三、解答题: 本大题共 6 小题，共 80 分.",
+        "text_level": 1,
+        "bbox": [
+            117,
+            784,
+            440,
+            803
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "15.（本小题 13 分）",
+        "bbox": [
+            115,
+            833,
+            263,
+            850
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）如图所示， $\\angle D B C = \\angle A D B - \\angle C = \\frac { \\pi } { 3 } - \\frac { \\pi } { 6 } = \\frac { \\pi } { 6 }$ .1 分",
+        "bbox": [
+            109,
+            872,
+            744,
+            909
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "故 $\\angle D B C = \\angle C$ ， $D B = D C$ … ……….2 分",
+        "bbox": [
+            213,
+            82,
+            615,
+            103
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/cd103f056435db87203ba10882d5e11a0e6039ec1735ad1aeedd0ab1113be423.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            384,
+            115,
+            684,
+            180
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "设 $D C = x$ ，则 $D B = x$ ， $D A = 3 x$ ",
+        "bbox": [
+            151,
+            189,
+            431,
+            209
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "在 $\\Delta A D B$ 中，由余弦定理",
+        "bbox": [
+            166,
+            221,
+            368,
+            239
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9c739ed0ea51af22d5328756c15b5f4e4ce9c9c561d7bcec5b20d2eefab6b9b5.jpg",
+        "text": "$$\n{ \\bf \\nabla } _ { 1 } ^ { 7 } = ( 3 x ) ^ { 2 } + x ^ { 2 } - 2 \\cdot 3 x \\cdot x \\cdot { \\frac { 1 } { 2 } } = 7 x ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            255,
+            281,
+            519,
+            321
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）方法一.在 $\\Delta A D B$ 中，由 $A D > A B$ ，得 $\\angle A B D > \\angle A D B = 6 0 ^ { \\circ }$ ，故",
+        "bbox": [
+            141,
+            395,
+            715,
+            417
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8bb6ea2bb1bbf1d6e7e010f14ebe5cc2274cec6fe3b124fab2095c0f28a195c8.jpg",
+        "text": "$$\n\\angle A B C = \\angle A B D + \\angle D B C > \\frac { \\pi } { 3 } + \\frac { \\pi } { 6 } = \\frac { \\pi } { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            223,
+            438,
+            544,
+            470
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "….6 分",
+        "bbox": [
+            600,
+            456,
+            803,
+            475
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "在 $\\Delta A B C$ 中，由正弦定理",
+        "bbox": [
+            151,
+            510,
+            356,
+            530
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a80f13bb0078c0f8d095a86a9b34bc007ce19edf65562be534e1ef3f145201c4.jpg",
+        "text": "$$\n\\frac { A C } { \\sin \\angle A B C } = \\frac { A B } { \\sin \\angle A C B }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            548,
+            487,
+            586
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "….7 分",
+        "bbox": [
+            589,
+            571,
+            791,
+            589
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "即 $\\frac { 4 } { \\sin \\angle A B C } = \\frac { \\sqrt { 7 } } { \\frac { 1 } { 2 } } \\sin \\angle A B C = \\frac { 2 } { \\sqrt { 7 } } ,$ .9 分",
+        "bbox": [
+            149,
+            638,
+            675,
+            703
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "由 $\\angle A B C \\in ( \\frac { \\pi } { 2 } , \\pi ) \\sp { \\mathrm { \\tiny ~ \\textnormal ~ { ~ c o s \\angle A B C = - } ~ } \\sqrt { 3 } }$ .11 分",
+        "bbox": [
+            183,
+            724,
+            721,
+            774
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "tan $\\angle A B C = - \\frac { 2 } { \\sqrt { 3 } } = - \\frac { 2 } { 3 } \\sqrt { 3 }$ …13 分",
+        "bbox": [
+            188,
+            790,
+            589,
+            835
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "方法二. 在 $\\Delta A D B$ 中，由余弦定理",
+        "bbox": [
+            151,
+            93,
+            423,
+            112
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "co ${ \\textsf { s } } \\angle A B D = { \\frac { A B ^ { 2 } + B D ^ { 2 } - A D ^ { 2 } } { 2 A B \\cdot B D } } = { \\frac { 7 + 1 - 9 } { 2 \\cdot { \\sqrt { 7 } } \\cdot 1 } } = - { \\frac { 1 } { 2 { \\sqrt { 7 } } } }$ .7 分",
+        "bbox": [
+            166,
+            130,
+            823,
+            177
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "由 $\\angle A B D \\in ( 0 , \\pi )$ ，故 $\\sin \\angle A B D = \\frac { 3 \\sqrt { 3 } } { 2 \\sqrt { 7 } }$ ",
+        "bbox": [
+            151,
+            222,
+            477,
+            269
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "….9 分",
+        "bbox": [
+            579,
+            252,
+            752,
+            269
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "故tan ∠ABD =- 3√3 ",
+        "bbox": [
+            151,
+            288,
+            322,
+            313
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "….11 分",
+        "bbox": [
+            578,
+            298,
+            761,
+            316
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/70ad4673eed3241ab9cf209c0f951cbe5634cafbb421ba8e9a79273938a81b37.jpg",
+        "text": "$$\n\\tan \\angle A B C = \\tan ( \\angle A B D + { \\frac { \\pi } { 6 } } ) = { \\frac { \\tan \\angle A B D + \\tan { \\frac { \\pi } { 6 } } } { 1 - \\tan \\angle A B D \\cdot \\tan { \\frac { \\pi } { 6 } } } } = { \\frac { - 3 { \\sqrt { 3 } } + { \\frac { \\sqrt { 3 } } { 3 } } } { 1 + 3 { \\sqrt { 3 } } \\cdot { \\frac { \\sqrt { 3 } } { 3 } } } } = - { \\frac { 2 } { 3 } } { \\sqrt { 3 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            171,
+            335,
+            710,
+            405
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "…13 分",
+        "bbox": [
+            117,
+            431,
+            294,
+            450
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "16. （本小题 13 分）",
+        "bbox": [
+            117,
+            480,
+            273,
+            497
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）从品牌 $A$ 的 12 次测试中，测试结果打开速度小于 7 的文件有：",
+        "bbox": [
+            124,
+            526,
+            648,
+            545
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "测试 1、2、5、6、9、10、11，共 7 次",
+        "bbox": [
+            349,
+            574,
+            650,
+            592
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "P(A): 7设该测试结果打开速度小于 7 为事件 $A$ ，因此 12 .3 分",
+        "bbox": [
+            166,
+            613,
+            784,
+            652
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）12 次测试中，品牌 $A$ 的测试结果大于品牌 $B$ 的测试结果的次数有：",
+        "bbox": [
+            124,
+            687,
+            684,
+            707
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "测试 1、3、4、5、7、8，共 6 次",
+        "bbox": [
+            371,
+            736,
+            628,
+            755
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "随机变量 $X$ 所有可能的取值为：0，1，2，3",
+        "bbox": [
+            166,
+            782,
+            515,
+            802
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7d2591b14f7a56538823904d66888a94d8d5b344734c670cd230e2c518026c46.jpg",
+        "text": "$$\nP ( X = 0 ) = \\frac { C _ { 6 } ^ { 3 } C _ { 6 } ^ { 0 } } { C _ { 1 2 } ^ { 3 } } = \\frac { 1 } { 1 1 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            171,
+            820,
+            357,
+            862
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$P ( X = 1 ) = \\frac { C _ { 6 } ^ { 2 } C _ { 6 } ^ { 1 } } { C _ { 1 2 } ^ { 3 } } = \\frac { 9 } { 2 2 }$   \n$P ( X = 2 ) = \\frac { C _ { 6 } ^ { 1 } C _ { 6 } ^ { 2 } } { C _ { 1 2 } ^ { 3 } } = \\frac { 9 } { 2 2 }$   \n$P ( X = 3 ) = \\frac { C _ { 6 } ^ { 0 } C _ { 6 } ^ { 3 } } { C _ { 1 2 } ^ { 3 } } = \\frac { 1 } { 1 1 }$ .7 分",
+        "bbox": [
+            169,
+            83,
+            578,
+            258
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "随机变量 $X$ 的分布列为….8 分",
+        "bbox": [
+            168,
+            286,
+            356,
+            304
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "table",
+        "img_path": "images/981e45d8e8894f465dea07a3df1db177249ab67bffa4614c93a73760df4a1e6c.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td></tr><tr><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>$1fa$</td><td rowspan=1 colspan=1>922</td><td rowspan=1 colspan=1>9$22</td><td rowspan=1 colspan=1>111</td></tr></table>",
+        "bbox": [
+            206,
+            322,
+            791,
+            394
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            178,
+            406,
+            379,
+            424
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "$E ( X ) = { \\frac { 1 } { 1 1 } } \\times 0 + { \\frac { 9 } { 2 2 } } \\times 1 + { \\frac { 9 } { 2 2 } } \\times 2 + { \\frac { 1 } { 1 1 } } \\times 3 = { \\frac { 3 } { 2 } }$ .10 分（Ⅲ）本题为开放问题，答案不唯一，在此给出评价标准，并给出可能出现的答案情况，阅卷时",
+        "bbox": [
+            171,
+            442,
+            726,
+            481
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            141,
+            544,
+            884,
+            563
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "按照标准酌情给分.",
+        "bbox": [
+            186,
+            600,
+            337,
+            618
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "给出明确结论，1 分；",
+        "bbox": [
+            115,
+            649,
+            284,
+            665
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "结合已有数据，能够运用以下 8 个标准中的任何一个陈述得出该结论的理由，2 分.",
+        "bbox": [
+            114,
+            695,
+            759,
+            713
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "…13 分.",
+        "bbox": [
+            583,
+            744,
+            737,
+            760
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "标准 1: 会用前 6 次测试品牌 A、品牌 B 的测试结果的平均值与后 6 次测试品牌 A、品牌",
+        "bbox": [
+            183,
+            790,
+            882,
+            808
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "B的测试结果的平均值进行阐述（这两种品牌的处理器打开含有文字与表格的文件的测试结果的平均值均小于打开含有文字和图片的文件的测试结果平均值；这两种品牌的处理器打开含有文字与表格的文件的平均速度均快于打开含有文字和图片的文件的平均速度）",
+        "bbox": [
+            110,
+            845,
+            884,
+            864
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            93,
+            885,
+            170
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "标准 2: 会用前 6 次测试品牌 A、品牌 B 的测试结果的方差与后 6 次测试品牌 A、品牌 B的测试结果的方差进行阐述（这两种品牌的处理器打开含有文字与表格的文件的测试结果的方差均小于打开含有文字和图片的文件的测试结果的方差；这两种品牌的处理器打开含有文字与表格的文件速度的波动均小于打开含有文字和图片的文件速度的波动）",
+        "bbox": [
+            112,
+            222,
+            885,
+            410
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "标准3：会用品牌A前6次测试结果的平均值、后6次测试结果的平均值与品牌B前6次测试结果的平均值、后6次测试结果的平均值进行阐述（品牌A前6次测试结果的平均值大于品牌B 前 6 次测试结果的平均值，品牌 A 后 6 次测试结果的平均值小于品牌 B 后 6 次测试结果的平均值，品牌 A 打开含有文字和表格的文件的速度慢于品牌 B，品牌 A 打开含有文字和图形的文件的速度快于品牌 B）",
+        "bbox": [
+            110,
+            461,
+            889,
+            707
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "标准 4：会用品牌 A 前 6 次测试结果的方差、后 6 次测试结果的方差与品牌 B 前 6 次测试结果的方差、后6次测试结果的方差进行阐述（品牌 A前6次测试结果的方差大于品牌 B前6次测试结果的方差，品牌 A 后 6 次测试结果的方差小于品牌 B 后 6 次测试结果的方差，品牌 A 打开含有文字和表格的文件的速度波动大于品牌 B，品牌 A 打开含有文字和图形的文件的速度波动小于",
+        "bbox": [
+            112,
+            759,
+            885,
+            890
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            93,
+            884,
+            112
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "品牌 B）",
+        "bbox": [
+            115,
+            151,
+            178,
+            167
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "标准 5：会用品牌 A 这 12 次测试结果的平均值与品牌 B 这 12 次测试结果的平均值进行阐述（品牌A这12次测试结果的平均值小于品牌B这12次测试结果的平均值，品牌A打开文件",
+        "bbox": [
+            183,
+            223,
+            884,
+            242
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            279,
+            885,
+            297
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "的平均速度快于 B）",
+        "bbox": [
+            115,
+            335,
+            267,
+            353
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "标准 6：会用品牌 A 这 12 次测试结果的方差与品牌 B 这 12 次测试结果的方差进行阐述（品牌 A 这 12 次测试结果的方差小于品牌 B 这 12 次测试结果的方差，品牌 A 打开文件速度的波",
+        "bbox": [
+            183,
+            407,
+            884,
+            426
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            122,
+            462,
+            884,
+            482
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "动小于 B）",
+        "bbox": [
+            115,
+            519,
+            196,
+            537
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "标准 7：会用前 6 次测试中，品牌 A 测试结果大于（小于）品牌 B 测试结果的次数、后 6次测试中，品牌 A 测试结果大于（小于）品牌 B 测试结果的次数进行阐述（前 6 次测试结果中，品牌 A 小于品牌 B 的有 2 次，占 1/3. 后 6 次测试中，品牌 A 小于品牌 B 的有 4 次，占 2/3. 故品牌A 打开含有文字和表格的文件的速度慢于 B，品牌 A 打开含有文字和图片的文件的速度快于 B）",
+        "bbox": [
+            112,
+            592,
+            887,
+            780
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "标准 8：会用这 12 次测试中，品牌 A 测试结果大于（小于）品牌 B 测试结果的次数进行阐述（这 12 次测试结果中，品牌 A 小于品牌 B 的有 6 次，占 1/2.故品牌 A 和品牌 B 打开文件的速",
+        "bbox": [
+            183,
+            832,
+            884,
+            851
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            117,
+            888,
+            884,
+            907
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "度相当）",
+        "bbox": [
+            115,
+            96,
+            179,
+            111
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "参考数据",
+        "text_level": 1,
+        "bbox": [
+            186,
+            142,
+            262,
+            160
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/a3f9d467fedbf237c05e0e116ee7aba8bb531bd65194d957d1e39c333f09c4a2.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>期望</td><td rowspan=1 colspan=1>前6次</td><td rowspan=1 colspan=1>后6次</td><td rowspan=1 colspan=1>12次</td></tr><tr><td rowspan=1 colspan=1>品牌A</td><td rowspan=1 colspan=1>5.50</td><td rowspan=1 colspan=1>9.83</td><td rowspan=1 colspan=1>7.67</td></tr><tr><td rowspan=1 colspan=1>品牌B</td><td rowspan=1 colspan=1>4.33</td><td rowspan=1 colspan=1>11.83</td><td rowspan=1 colspan=1>8.08</td></tr><tr><td rowspan=1 colspan=1>品牌A与品牌B</td><td rowspan=1 colspan=1>4.92</td><td rowspan=1 colspan=1>10.83</td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            115,
+            178,
+            835,
+            359
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/afbcd70dd1bd842d8587c5b2c50960b007cb212bdae41e8f4476369d98af7553.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>方差</td><td rowspan=1 colspan=1>前6次</td><td rowspan=1 colspan=1>后6次</td><td rowspan=1 colspan=1>12次</td></tr><tr><td rowspan=1 colspan=1>品牌A</td><td rowspan=1 colspan=1>12.30</td><td rowspan=1 colspan=1>27.37</td><td rowspan=1 colspan=1>23.15</td></tr><tr><td rowspan=1 colspan=1>品牌B</td><td rowspan=1 colspan=1>5.07</td><td rowspan=1 colspan=1>31.77</td><td rowspan=1 colspan=1>32.08</td></tr><tr><td rowspan=1 colspan=1>品牌A与品牌B</td><td rowspan=1 colspan=1>8.27</td><td rowspan=1 colspan=1>27.97</td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            115,
+            384,
+            835,
+            564
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "17. （本小题 14 分）",
+        "bbox": [
+            115,
+            884,
+            272,
+            901
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）证明：因为 $B E \\bot A _ { \\mathrm { t } } E$ ， $B E \\perp D E$ ， $A _ { 1 } E \\mid D E = E$ ， $A _ { \\mathrm { i } } E$ ， $D E \\subset$ 平面",
+        "bbox": [
+            122,
+            83,
+            800,
+            110
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "…..1 分",
+        "bbox": [
+            660,
+            142,
+            800,
+            160
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "所以 平面 …..2 分因为 $B E \\subset$ 平面 $B C D E$ ，所以平面 $A _ { \\mathrm { i } } D E$ 平面 ..3 分",
+        "bbox": [
+            114,
+            179,
+            715,
+            254
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）解：在平面 内 作 $E F \\perp E D$ ，  \n由 平面 ， 建系如图. …..4 分  \n则 A(,2, ) ， ， ， .$\\operatorname* { u u g } _ { A _ { 1 } B = ( 1 , - \\frac { 1 } { 2 } , - \\frac { \\sqrt { 3 } } { 2 } ) }$ $\\begin{array} { l } { \\displaystyle { \\bf { \\cal U } } ^ { \\bf { \\cal U } } = ( 0 , \\frac 1 2 , - \\frac { \\sqrt 3 } { 2 } ) \\quad \\displaystyle { \\bf { \\cal U } } = { \\bf { \\cal U } } } \\\\ { \\displaystyle { \\cal A } _ { 1 } D = ( 0 , \\frac 1 2 , - \\frac { \\sqrt 3 } { 2 } ) \\quad , ~ D C = ( 1 , 0 , 0 ) \\ : , } \\end{array}$ ，",
+        "bbox": [
+            110,
+            299,
+            625,
+            568
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/6aa3ab83d005b2ebca23310aa36e0289b1372529f6d4281a51e9f57defc7ebe2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            625,
+            326,
+            840,
+            473
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "..7 分",
+        "bbox": [
+            583,
+            550,
+            704,
+            568
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "设平面 的法向量为 $\\overset { \\cdot } { n } = ( x , y , z )$ ，则 ",
+        "bbox": [
+            114,
+            588,
+            447,
+            618
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "$\\left\\{ { \\begin{array} { l } { \\mathbf { u } \\mathbf { \\boldsymbol { \\mathsf { u } } } } \\\\ { n \\cdot A _ { \\mathrm { { \\boldsymbol { \\mathsf { D } } } } } = 0 } \\\\ { \\mathsf { r } { \\begin{array} { l } { \\mathbf { u } \\mathbf { \\boldsymbol { \\mathsf { u } } } } \\\\ { \\mathbf { \\boldsymbol { \\mathsf { n } } } \\cdot D C = 0 } \\end{array} } } \\end{array} } \\right. \\qquad \\left\\{ \\frac { 1 } { 2 } y - \\frac { \\sqrt { 3 } } { 2 } z = 0 \\right. \\qquad \\left. \\begin{array} { l } { \\mathbf { \\boldsymbol { \\mathsf { \\Omega } } } } \\\\ { x = 0 } \\end{array}  \\right.$ ，令 得， ，  \n所以 $ \\overset { \\vartriangle } { \\boldsymbol { n } } = ( 0 , \\sqrt { 3 } , 1 )$ 是平面 $A _ { \\mathrm { q } } C D$ 的一个方向量. ..9 分  \n$\\cos < \\underset { \\left| A _ { 1 } B \\right| } { \\mathrm { u } } \\underset { \\cdot \\mathrm { \\ i } } { \\mathrm { \\ i } } \\mathrm { \\ i } \\partial \\underset { \\cdot \\mathrm { \\ i } } { \\mathrm { \\ i } } \\mathrm { \\ i } \\partial \\underset { \\cdot \\mathrm { \\ i } } { \\mathrm { \\ i } } = - \\frac { \\underset { \\cdot \\mathrm { \\ i } } { \\mathrm { \\ i } } } { \\mathrm { \\ i } \\mathrm { \\ i } \\mathrm { \\ i } } \\mathrm { \\ i } \\partial \\underset { \\cdot \\mathrm { \\ i } } { \\mathrm { \\ i } } \\mathrm { \\ i } \\mathrm { \\ i } \\mathrm { \\ i }  = - \\frac { \\sqrt { 3 } } { \\sqrt { 2 } \\mathrm { \\ i } \\mathrm { \\ i } } \\mathrm { \\ i } = - \\frac { \\sqrt { 6 } } { 4 }$ ..10 分\\$\\frac{}\\$  \n所以 $A _ { \\mathrm { i } } B$ 与平面 $A _ { \\mathrm { q } } C D$ 所成角的正弦值为 . ..11 分",
+        "bbox": [
+            112,
+            605,
+            786,
+            882
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）解：三棱锥 $M \\cdot A _ { \\mathrm { { i } } } C D$ 和三棱锥 $N \\cdot \\ A _ { \\mathrm { { i } } } C D$ 的体积相等. ..12 分",
+        "bbox": [
+            124,
+            84,
+            744,
+            110
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "理由如: ",
+        "bbox": [
+            115,
+            142,
+            178,
+            160
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "方法一：由 $M ( 0 , \\frac { 1 } { 4 } , \\frac { \\sqrt { 3 } } { 4 } ) _ { \\begin{array} { c } { { , } } \\\\ { { } } \\end{array} } , ~ N ( 1 , \\frac { 1 } { 2 } , 0 ) _ { \\begin{array} { c } { { , } } \\\\ { { \\frac { \\mu _ { N } } { \\hbar \\mathrm { H } } } } \\end{array} } \\overset { \\mathrm { U } } { M } { N } = ( 1 , \\frac { 1 } { 4 } , - \\frac { \\sqrt { 3 } } { 4 } ) _ { \\begin{array} { c } { { , } } \\\\ { { \\frac { \\mu _ { N } } { \\hbar \\mathrm { H } } } } \\end{array} } \\overset { \\mathrm { u } _ { \\pm } } { M } { N } \\cdot \\overset { \\mathfrak { n } } { n } = 0$ 因为 $M N$ 平面 $A _ { \\mathrm { q } } C D$ ，所以 $M N / /$ 平面 $A _ { \\mathrm { q } } C D$ . …..13 分",
+        "bbox": [
+            114,
+            177,
+            768,
+            273
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "故点 $M$ 、 $N$ 到平面 $A _ { \\mathrm { q } } C D$ 的距离相等，有三棱锥 $M - { \\mathit { A } } _ { 1 } C D _ { \\mp \\perp } N - { \\mathit { A } } _ { 1 } C D$ 同底等高，所以体积相等. ..14 分",
+        "bbox": [
+            114,
+            292,
+            885,
+            378
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "方法二：如图，取 $D E$ 中点 $P$ ，连接 $M P$ ， $N P$ ， .因为在 $\\Delta A _ { \\mathrm { l } } D E$ 中， $M$ ， $P$ 分别是 $A _ { 1 } E$ ， $D E$ 的中点，所以因为在正方形 $B C D E$ 中， $N$ ， $P$ 分别是 $B C$ ， $D E$ 的中点，所以 $N P / / C D$ 因为 $M P \\cap N P = P$ ， $M P$ ， $N P \\subset$ 平面 ， $A _ { \\mathrm { l } } D$ ， $C D \\subset$ 平面 $A _ { \\mathrm { q } } C D$ 所以平面 平面",
+        "bbox": [
+            114,
+            429,
+            719,
+            638
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "因为 平面 ，所以 平面 ………..13 分",
+        "bbox": [
+            146,
+            659,
+            746,
+            686
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "故点 、 到平面 的距离相等，有三棱锥 $M \\cdot A _ { \\mathrm { { i } } } C D$ 和 $N \\cdot \\ A _ { \\mathrm { { i } } } C D$ 同底等高，所以体积相等. ..14 分",
+        "bbox": [
+            114,
+            707,
+            885,
+            793
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/99f48e46ee9a80c46374647e1ba3ad7f833add7d097e0931c2d19593ed8f985a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            258,
+            91,
+            742,
+            247
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "法二法三",
+        "text_level": 1,
+        "bbox": [
+            114,
+            287,
+            191,
+            305
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "方法三：如图，取 $A _ { \\mathrm { l } } D$ 中点 ，连接 $M N$ ， ， .",
+        "bbox": [
+            114,
+            325,
+            563,
+            350
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "因为在 $\\Delta A _ { \\mathrm { l } } D E$ 中， $M$ ， $Q$ 分别是 $A _ { \\mathrm { i } } E$ ， $A _ { \\mathrm { i } } D$ 的中点，所以 $M Q / / E D$ 且 $M Q = \\frac { 1 } { 2 } E D$ 因为在正方形 $B C D E$ 中， $N$ 是 $B C$ 的中点，所以 $N C / / E D$ 且 $N C = \\frac { 1 } { 2 } E D$ 所以 $M Q / / N C  _ { \\bigstar } M Q = N C$ ，故四边形 $M N C Q$ 是平行四边形，故因为 $C Q \\subset$ 平面 $A _ { \\mathrm { q } } C D$ ， 平面 $A _ { \\mathrm { q } } C D$ ，所以 平面 . ..13 分",
+        "bbox": [
+            115,
+            370,
+            833,
+            579
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "故点 、 到平面 的距离相等，有三棱锥 $M \\cdot A _ { \\mathrm { { i } } } C D$ 和 同底等高，所以体积相等. …..14 分",
+        "bbox": [
+            114,
+            599,
+            885,
+            686
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "18. （本小题 13 分）",
+        "bbox": [
+            115,
+            764,
+            273,
+            782
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ） $C$ ： $\\frac { x ^ { 2 } } { 9 } + \\frac { y ^ { 2 } } { 9 } = 1 ~ b ^ { 2 } = \\frac { 9 } { 2 } , ~ c ^ { 2 } = \\frac { 9 } { 2 } ,$ ",
+        "bbox": [
+            114,
+            800,
+            593,
+            863
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "有 $a = 3$ ， $b = c = { \\frac { 3 } { 2 } } { \\sqrt { 2 } } .$ ",
+        "bbox": [
+            203,
+            84,
+            401,
+            124
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "…..3 分",
+        "bbox": [
+            616,
+            108,
+            756,
+            124
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "椭圆 $C$ 的短轴长为 $2 b = 3 \\sqrt { 2 }$ ，离心率为 $e = { \\frac { c } { a } } = { \\frac { \\sqrt { 2 } } { 2 } }$ ..5 分（Ⅱ）结论是： . ……..6 分设直线 ： ， ，，整理得： $\\left\\{ { \\begin{array} { l } { x ^ { 2 } + 2 y ^ { 2 } = 9 } \\\\ { x = m y + 1 } \\end{array} } \\right.$ $( m ^ { 2 } + 2 ) y ^ { 2 } + 2 m y - 8 = 0$ …..8 分$\\Delta = ( 2 m ) ^ { 2 } + 3 2 ( m ^ { 2 } + 2 ) = 3 6 m ^ { 2 } + 6 4 > 0$ 故 $y _ { 1 } + y _ { 2 } = - \\frac { 2 m } { m ^ { 2 } + 2 } , y _ { 1 } y _ { 2 } = - \\frac { 8 } { m ^ { 2 } + 2 }$ ..10 分",
+        "bbox": [
+            149,
+            151,
+            702,
+            195
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            126,
+            221,
+            495,
+            246
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            159,
+            263,
+            524,
+            288
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            152,
+            310,
+            675,
+            361
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            149,
+            376,
+            608,
+            463
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "  \nPM ·PN  \n$= ( x _ { 1 } - 2 ) ( x _ { 2 } - 2 ) + y _ { 1 } y _ { 2 }$ …..11 分  \n$\\begin{array} { r l } & { = ( m y _ { 1 } \\cdot 1 ) ( m y _ { 2 } \\cdot 1 ) + y _ { 1 } y _ { 2 } } \\\\ & { = ( m ^ { 2 } + 1 ) y _ { 1 } y _ { 2 } \\cdot m ( y _ { 1 } + y _ { 2 } ) + 1 } \\\\ & { = - ( m ^ { 2 } + 1 ) \\displaystyle \\frac { 8 } { m ^ { 2 } + 2 } \\cdot m \\cdot ( - \\frac { 2 m } { m ^ { 2 } + 2 } ) + 1 } \\\\ & { = - \\displaystyle \\frac { 5 m ^ { 2 } + 6 } { m ^ { 2 } + 2 } \\diamond _ { 0 , \\mathrm { z e c o - z i n - z i n - z i n - z i n } \\cdot \\frac { 2 7 } { 2 } \\frac { \\partial \\cdot \\partial } { \\partial \\cdot \\partial \\cdot \\partial \\cdot \\partial } } } \\end{array}$ ",
+        "bbox": [
+            168,
+            481,
+            510,
+            775
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "故 $\\angle M P N > 9 0 ^ { \\circ }$ ，即点 $P$ 在以 $M N$ 为直径的圆内，故 $\\left| T P \\right| < \\left| T M \\right|$ …..13 分",
+        "bbox": [
+            142,
+            803,
+            820,
+            827
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "19. （本小题 14 分）",
+        "bbox": [
+            115,
+            95,
+            273,
+            112
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）因为函数所以 f (x) =2ex - 2ax- 2 …..2 分故 $f ( 0 ) { = } 0$ ， $f ^ { \\prime } ( 0 ) { = } 0$ …..4 分曲线 $y = f ( x )$ 在 $x = 0$ 处的切线方程为 $y = 0$ …..5 分（Ⅱ）当 $a \\le 0$ 时，令 $g ( x ) = f ^ { \\prime } ( x ) = 2 \\mathbf { e } ^ { x } - 2 a x - 2$ ，则 $g ^ { \\prime } ( x ) = 2 \\mathbf { e } ^ { x } - 2 a > 0$ ",
+        "bbox": [
+            124,
+            131,
+            450,
+            156
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            161,
+            179,
+            505,
+            205
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            114,
+            231,
+            430,
+            256
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            149,
+            280,
+            680,
+            303
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            126,
+            323,
+            722,
+            348
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "..6 分…..7 分",
+        "bbox": [
+            117,
+            380,
+            253,
+            398
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            608,
+            429,
+            747,
+            445
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "故 $g ( x )$ 是 $\\mathbf { R }$ 上的增函数.  \n由 $g ( 0 ) = 0$ ，故当 $x < 0$ 时， $g ( x ) < 0$ ，当 $x > 0$ 时， $g ( x ) > 0$ .即当 $x < 0$ 时， $f ^ { \\prime } ( x ) < 0$ ，当 $x > 0$ 时， $f ^ { \\prime } ( x ) > 0$ .  \n故 $f ( x )$ 在 $( - \\infty , 0 )$ 单调递减，在 $( 0 , + \\infty )$ 单调递增.…… ……..9 分  \n函数 $f ( x )$ 的最小值为 $f ( 0 )$ … …….10 分  \n由 $f ( 0 ) { = } 0$ ，故 $f ( x )$ 有且仅有一个零点. ….12 分",
+        "bbox": [
+            147,
+            424,
+            682,
+            687
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）当 $a = 1$ 时， $f ( x )$ 有一个零点；当 $a > 0$ 且 $a \\neq 1$ 时， $f ( x )$ 有两个零点.",
+        "bbox": [
+            124,
+            707,
+            727,
+            731
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "…..14 分",
+        "bbox": [
+            275,
+            760,
+            425,
+            777
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "20. （本小题 13 分）",
+        "bbox": [
+            115,
+            808,
+            273,
+            825
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）2，1，1，2，2，3，1 ……………..3 分（Ⅱ）假设存在正整数 $M$ ，使得对任意的 $k \\in \\mathbf { N } ^ { * }$ ， $a _ { k } \\leq M$ . 由题意， $a _ { \\scriptscriptstyle k } \\in \\{ 1 , 2 , 3 , . . . , M \\}$ 考虑数列 $\\{ a _ { n } \\}$ 的前 $M ^ { 2 } + 1$ 项：",
+        "bbox": [
+            114,
+            854,
+            517,
+            873
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            115,
+            84,
+            818,
+            158
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/591d766a465f917ac130a274e2074830e62963e6afb3d82c8c21197c0b7466e2.jpg",
+        "text": "$$\na _ { 1 } ^ { } ^ { } ^ { } , a _ { 2 } ^ { } ^ { } , a _ { 3 } ^ { } ^ { } , . . . , a _ { { } ^ { M ^ { 2 } + 1 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            364,
+            181,
+            561,
+            205
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "其中至少有 $M + 1$ 项的取值相同，不妨设",
+        "bbox": [
+            149,
+            236,
+            473,
+            255
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e3347d9b0890805fbf884af9b9d8bb4d1e2edb2ce85374bd6e5525b05ab591df.jpg",
+        "text": "$$\na _ { i _ { 1 } } = a _ { i _ { 2 } } = \\cdots = a _ { i _ { M + 1 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            277,
+            551,
+            296
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "此时有： $a _ { i _ { { \\scriptscriptstyle M + 1 } } + 1 } = M + 1 > M$ ，矛盾. ",
+        "bbox": [
+            151,
+            318,
+            438,
+            344
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "故对于任意的正整数 ，必存在 ，使得 . .. 8 分",
+        "bbox": [
+            147,
+            367,
+            729,
+            393
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）充分性：",
+        "text_level": 1,
+        "bbox": [
+            126,
+            476,
+            233,
+            493
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "当 $a _ { \\scriptscriptstyle 1 } = 1$ 时，数列 $\\{ a _ { n } \\}$ 为 ， ， ， ， ， ， ，…， ， ， ， ，…特别地， ，",
+        "bbox": [
+            114,
+            513,
+            784,
+            586
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "故对任意的 $\\boldsymbol { n } \\in \\mathbf { N } ^ { * }$ （1）若 为偶数，则（2）若 $n$ 为奇数，则 $a _ { n + 2 } = \\frac { n + 3 } { 2 } > \\frac { n + 1 } { 2 } = a _ { n }$ 综上， $a _ { n + 2 } \\geq a _ { n }$ 恒成立，特别地，取 $m = 1$ 有当 $n \\geq m$ 时，恒有 $a _ { n + 2 } \\geq a _ { n }$ 成立",
+        "bbox": [
+            168,
+            617,
+            314,
+            637
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            179,
+            657,
+            445,
+            681
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            176,
+            702,
+            532,
+            744
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            166,
+            771,
+            771,
+            795
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "….11 分必要性：",
+        "bbox": [
+            618,
+            827,
+            737,
+            845
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            151,
+            875,
+            215,
+            891
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "方法一:假设存在 $a _ { \\scriptscriptstyle 1 } = k _ { \\scriptscriptstyle \\begin{array} { c } { \\displaystyle ( k > 1 ) } \\end{array} }$ ），使得“存在 $m \\in N ^ { * }$ ，当 $n \\geq m$ 时，恒有 $a _ { n + 2 } \\geq a _ { n }$ 成立”  \n则数列 $\\{ a _ { n } \\}$ 的前 ${ k ^ { 2 } + 1 }$ 项为  \n，  \n， ， ， ， ， ， ，…， ， ， ，  \n， ， ， ， ，…， ， ， ，  \n， ， ，…， ， ， ，  \n， ， ， ，  \n， ，  \nk",
+        "bbox": [
+            149,
+            85,
+            857,
+            199
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            164,
+            224,
+            556,
+            506
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "后面的项顺次为， ， ， ，…， ，$k + 2 , \\ 1 , \\ k + 2 , \\ 2 , \\ \\ldots , \\ k + 2 , \\ k$ $k + 3 , ~ 1 , ~ k + 3 , ~ 2 , ~ . . . , ~ k + 3 , ~ k$ ",
+        "bbox": [
+            151,
+            525,
+            463,
+            724
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": ". 13 分",
+        "bbox": [
+            115,
+            846,
+            252,
+            864
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "方法二：若存在 ，当 时， 恒成立，记 .  \n由第（2）问的结论可知：存在 $k \\in N ^ { * }$ ，使得 $a _ { \\scriptscriptstyle k } > s$ （由 $s$ 的定义知 $k \\geq m + 1$ ）  \n不妨设 $a _ { \\scriptscriptstyle k }$ 是数列 $\\left\\{ a _ { n } \\right\\}$ 中第一个大于等于 $s + 1$ 的项，即 $a _ { 1 } , a _ { 2 } , \\cdots , a _ { k - 1 }$ 均小于等于 $s$ .  \n$a _ { \\scriptscriptstyle k + 1 } = 1$ .因为 $k - 1 \\ge m$ ，所以 $a _ { k + 1 } \\geq a _ { k - 1 }$ ，即 $1 \\geq a _ { k - 1 }$ 且 $a _ { k - 1 }$ 为正整数，所以 $a _ { \\scriptscriptstyle k - 1 } = 1$ .  \n则  \n记 $a _ { \\scriptscriptstyle k } = t \\geq s + 1$ ，由数列 $\\left\\{ a _ { n } \\right\\}$ 的定义可知，在 $a _ { 1 } , a _ { 2 } , \\cdots , a _ { k - 1 }$ 中恰有 $t$ 项等于 1.  \n假设 ，则可设 $a _ { i _ { 1 } } = a _ { i _ { 2 } } = \\cdots = a _ { i _ { t } } = 1$ ，其中 ，  \n考虑这 $t$ 个1的前一项，即 $a _ { i _ { 1 } - 1 } , a _ { i _ { 2 } - 1 } , \\cdots , a _ { i _ { t } - 1 }$ ，  \n因为它们均为不超过 $s$ 的正整数，且 $t \\geq s + 1$ ，所以 $a _ { i _ { 1 } - 1 } , a _ { i _ { 2 } - 1 } , \\cdots , a _ { i _ { t } - 1 }$ 中一定存在两项相等，将其记为 $a$ ，则数列 $\\left\\{ a _ { n } \\right\\}$ 中相邻两项恰好为（a，1）的情况至少出现 2 次，但根据数列 $\\left\\{ a _ { n } \\right\\}$ 的定义可知：第二个 $a$ 的后一项应该至少为 2，不能为 1，所以矛盾！",
+        "bbox": [
+            110,
+            76,
+            894,
+            607
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "故假设 $a _ { \\scriptscriptstyle 1 } \\neq 1$ 不成立，所以 $a _ { \\scriptscriptstyle 1 } = 1$ ，即必要性得证！ . 13 分综上， $ _ { \\prime \\prime } a _ { _ { 1 } } { = } 1 ,$ 是“存在 $m \\in N ^ { * }$ ，当 $n \\geq m$ 时，恒有 $a _ { n + 2 } \\geq a _ { n }$ 成立”的充要条件.",
+        "bbox": [
+            115,
+            556,
+            636,
+            623
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            141,
+            644,
+            798,
+            669
+        ],
+        "page_idx": 23
+    }
+]
