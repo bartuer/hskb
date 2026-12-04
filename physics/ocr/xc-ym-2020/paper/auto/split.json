@@ -1,0 +1,482 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "15",
+   "text": "某同学用如图所示装置探究气体做等温变化的规律。\n\n![](images/b0487f9f834f36a3b8af730faf82ba50ce639b2ba2659afa308d66bf994bf516.jpg)"
+  },
+  {
+   "pid": "p2",
+   "title": "16",
+   "text": "用如图 1 所示的电路图测量一节干电池的电动势和内阻。"
+  },
+  {
+   "pid": "p3",
+   "title": "17",
+   "text": "2022 年第 24 届冬季奥林匹克运动会将在北京和张家口举行，跳台滑雪是其中最具观赏性的项目之一。如图所示为简化的跳台滑雪的雪道示意图，AO 为助滑道，OB 为着陆坡。运动员从助滑道上的 $A$ 点由静止滑下，然后从 $O$ 点沿水平方向飞出，最后在着陆坡上着陆。已知，A 点与 O 点的高度差为 $h$ ，着陆坡 OB 的倾角为 $\\theta$ ，运动员的质量为 $m$ ，重力加速度为 $g$ 。将运动员和滑雪板整体看作质点，不计一切摩擦和空气阻力。\n\n![](images/d77983fba7da470d37f7260de05deaf19a2e0c546e6799d38da0f023dcbb6761.jpg)\n\n求："
+  },
+  {
+   "pid": "p4",
+   "title": "18",
+   "text": "电荷周围存在电场，电场虽然看不见，但是它却是客观存在的，可以通过实验对它进行观察和研究。\n\n如图所示， $O$ 是一个均匀带电球，把一个系在丝线上的带电量为 $^ { + q }$ 、质量为 $m$ 的试探小球先后依次挂在图中 $P _ { 1 }$ 、 $P _ { 2 }$ 、 $P _ { 3 }$ 三个不同位置，调整丝线长度，使小球静止时的三个位置 A、B、 $C$ 与带电球 $O$ 的球心处于同一水平线上，三处的丝线与竖直方向的夹角分别为 $\\theta _ { 1 }$ 、 $\\theta _ { 2 }$ 、 $\\theta _ { 3 }$ ，且 $\\mathsf { \\theta } _ { 1 } { > } \\mathsf { \\theta } _ { 2 } { > } \\mathsf { \\theta } _ { 3 } \\mathsf { \\_ { \\circ } }$ 。已知重力加速度为 $g$ 。\n\n![](images/b69328557ac29b63fc2c34a9e4ce29ef3e517c769da9be351e4e86d98d8d7f85.jpg)"
+  },
+  {
+   "pid": "p5",
+   "title": "19",
+   "text": "人们对电场的认识是不断丰富的，麦克斯韦经典电磁场理论指出，除静止电荷产生的静电场外，变化的磁场还会产生感生电场。静电场和感生电场既有相似之处，又有区别。电子质量为 $m$ ，电荷量为 $e$ 。请分析以下问题。"
+  },
+  {
+   "pid": "p6",
+   "title": "20",
+   "text": "二十世纪初，卢瑟福进行 $\\alpha$ 粒子散射实验的研究，改变了人们对原子结构的认识。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列说法正确的是",
+   "choices": [
+    "A．物体从外界吸收热量，其内能一定增加",
+    "B．物体对外界做功，其内能一定减少",
+    "C．物体温度降低，其分子热运动的平均动能增大",
+    "D．物体温度升高，其分子热运动的平均动能增大"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "图 1 是研究光的干涉现象的装置示意图，在光屏 $P$ 上观察到的图样如图 2 所示。为了增大条纹间的距离，下列做法正确的是\n\n![](images/b80be6255dafb2c3111af191e14089b0214223d813a2678b14a10ee4caec091f.jpg)\n图1\n\n![](images/27a281da657299feb289a67726e111aa132e08170b9e4f1e119c0195d68b0ecf.jpg)\n图2",
+   "choices": [
+    "A．增大单色光的频率",
+    "B．增大双缝屏上的双缝间距",
+    "C．增大双缝屏到光屏的距离",
+    "D．增大单缝屏到双缝屏的距离"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "太阳释放的巨大能量来源于核聚变。一个氘核与一个氚核聚变成一个氦核的同时释放出一个中子 ，若氘核、氚核、氦核和中子的质量分别为 $m _ { 1 }$ 、 $m _ { 2 }$ 、 $m _ { 3 }$ 和 $m _ { 4 }$ ，真空中的光速为 $c$ ，那么一个氘核和一个氚核发生核聚变时，释放的能量是",
+   "choices": [
+    "A． $\\left( m _ { 1 } { + } m _ { 2 } { - } m _ { 3 } \\right)$ ）c2",
+    "B．（ $\\left( m _ { 1 } { + } m _ { 2 } { - } m _ { 3 } { - } m _ { 4 } \\right)$ c2",
+    "C．（ $\\bf { \\chi } _ { m _ { 1 } + m _ { 2 } - m _ { 3 } } )$ ）c",
+    "D．（m1+m2-m3-m4）c"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 3,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，一列简谐横波向右传播，波长为 $0 . 2 0 m$ ， $P$ 、 $Q$ 两质点的平衡位置相距 $0 . 3 5 m$ 。当 $P$ 运动到上方最大位移处时， $Q$ 的运动情况是\n\n![](images/196efe07ff758152c9417993130a641250792eab054aa85926c80b33e6f6a835.jpg)",
+   "choices": [
+    "A．运动到上方最大位移处",
+    "B．运动到下方最大位移处",
+    "C．运动到平衡位置，且速度方向下",
+    "D．运动到平衡位置，且速度方向上"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将一定值电阻分别接到如图 1 和图 2 所示的两种交流电源上，在一个周期内该电阻产生的焦耳热分别为 $Q _ { 1 }$ 和 $Q _ { 2 }$ ，则 $Q _ { 1 } \\colon Q _ { 2 }$ 等于\n\n![](images/b041d98ea4297fbc97ade4e24c29893b46f0a6c6c1294b82c88751fd85484570.jpg)\n\n![](images/fcc9f70fe539e9672e9224a71988884c85ac8176f910fae61e9cfb6a716a6179.jpg)\n图 1\n图 2",
+   "choices": [
+    "A．2 : 1",
+    "B．1 : 2",
+    "C． ：1",
+    "D．1："
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "2019 年 10 月 11 日，中国火星探测器首次公开亮相，暂命名为 “火星一号”，计划于 2020 年发射，并实现火星的着陆巡视。已知火星的直径约为地球的 $5 3 \\%$ ，质量约为地球的 $1 1 \\%$ ，请通过估算判断以下说法正确的是",
+   "choices": [
+    "A．火星表面的重力加速度小于 $9 . 8 m / \\mathrm { s } ^ { 2 }$",
+    "B．探测器在火星表面所受重力等于在地球表面所受重力",
+    "C．探测器在火星表面附近的环绕速度等于 $7 . 9 \\mathrm { k } m / \\mathrm { s }$",
+    "D．火星的第一宇宙速度大于地球的第一宇宙速度"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 3,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 1 所示，轻弹簧上端固定，下端悬吊一个钢球，把钢球从平衡位置向下拉下一段距离 $A$ ，由静止释放。以钢球的平衡位置为坐标原点，竖直向上为正方向建立 $x$ 轴，当钢球在振动过程中某一次经过平衡位置时开始计时，钢球运动的位移—时间图像如图 2 所示。已知钢球振动过程中弹簧始终处于拉伸状态，则\n\n![](images/8f5b434f92817ae2fa76134e4b182def80df01f350370a585a89c885a9fab732.jpg)\n图1\n\n![](images/8974fd14cb6a94ccbb7683e6fee1c7a15d0944208dd8463afbcdc1a3fef02494.jpg)\n图2",
+   "choices": [
+    "A． $t _ { 1 }$ 时刻钢球处于超重状态",
+    "B． $t _ { 2 }$ 时刻钢球的速度方向向上",
+    "C． $t _ { 1 } \\sim t _ { 2 }$ 时间内钢球的动能逐渐增大",
+    "D． $t _ { 1 } \\sim t _ { 2 }$ 时间内钢球的机械能逐渐减小"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "由于空气阻力的影响，炮弹的实际飞行轨迹不是抛物线，而是“弹道曲线”，如图中实线所示。图中虚线为不考虑空气阻力情况下炮弹的理想运动轨迹，O、a、b、c、d 为弹道曲线上的五点，其中 O点为发射点， $d$ 点为落地点， $^ { b }$ 点为轨迹的最高点， a、 $c$ 为运动过程中经过的距地面高度相等的两点。下列说法正确的是\n\n![](images/fcd410d622985fa4cb264dea1400b922693ffc230e1a33d5d4c299688d3ab820.jpg)",
+   "choices": [
+    "A．到达 $^ { b }$ 点时，炮弹的速度为零",
+    "B．到达 $^ { b }$ 点时，炮弹的加速度为零",
+    "C．炮弹经过 $a$ 点时的速度大于经过 $c$ 点时的速度",
+    "D．炮弹由 $O$ 点运动到 $^ { b }$ 点的时间大于由 $^ { b }$ 点运动到 $d$ 点的时间"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "阴雨天里积雨云会产生电荷，云层底面产生负电荷，在地面感应出正电荷，电场强度达到一定值时大气将被击穿，发生闪电。若将云层底面和地面看作平行板电容器的两个极板，板间距离记为$3 0 0 m$ ，电压为 $2 { \\times } 1 0 ^ { 7 } \\mathrm { V }$ ，积雨云底面面积约为 $1 \\times 1 0 ^ { 8 } m ^ { 2 }$ 。若已知静电力常量与空气的介电常数，由以上条件是否能估算出以下物理量\n\n$\\textcircled{1}$ 云层底面与地面间的电场强度$\\textcircled{2}$ 云层底面与地面构成的电容器的电容$\\textcircled{3}$ 云层底面所带电量",
+   "choices": [
+    "A．只能估算出 $\\textcircled{1}$",
+    "B．只能估算出①和 $\\textcircled{2}$",
+    "C．只能估算出②和 $\\textcircled{3}$",
+    "D．①②③均能估算出"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 1 所示，用充电宝为一手机电池充电，其等效电路如图 2 所示。在充电开始后的一段时间 t内，充电宝的输出电压 U、输出电流 $I$ 可认为是恒定不变的，设手机电池的内阻为 $r$ ，则时间 $t$ 内\n\n![](images/3eba6031a8c0c7a983ddbec299056e1fffca2de75cd9c8de769ecd9615272534.jpg)\n图1\n\n![](images/d05967383856bb5858370b80a33ccbb30fcebcef1709c13ccd99e08b2c5c1b48.jpg)\n图2",
+   "choices": [
+    "A．充电宝输出的电功率为 $U I + I r ^ { 2 }$",
+    "B．充电宝产生的热功率为 $I r ^ { 2 }$",
+    "C．手机电池产生的焦耳热为 $r$",
+    "D．手机电池储存的化学能为UIt-I2rt"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，两条光滑金属导轨平行固定在斜面上，导轨所在区域存在垂直于斜面向上的匀强磁场，导轨上端连接一电阻。 $t = 0$ 时，一导体棒由静止开始沿导轨下滑，下滑过程中导体棒与导轨接触良好，且方向始终与斜面底边平行。下列有关下滑过程导体棒的位移 $x$ 、速度 $v .$ 、流过电阻的电流 i、导体棒受到的安培力 $F$ 随时间 $t$ 变化的关系图中，可能正确的是\n\n![](images/a6553875cbb9ff56817e899e99a48f186cf152b05eb323472b1e9c49d525eb0d.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在探究影响感应电流方向的因素实验中，用灵敏电流计和线圈组成闭合回路，通过“插入”和“拔出”磁铁，使线圈中产生感应电流，记录实验过程中的相关信息，就可以分析得出感应电流方向遵循的规律。下图为某同学的部分实验记录，在图 1 中，电流计指针向左偏转。以下说法正确的是\n\n![](images/1f23517af1e0c8b2f228aaa75464d481e180f2cc5ee69fbf4eb107f5cecbdb76.jpg)\n图 1\n\n![](images/03a798ec6271a12a570c552c4cc11be0d6322e77540d2ebb610e5980792c16b5.jpg)\n图 2\n\n![](images/fa6ce3892952a237d0e046cd80ebe1134c8ee3f3678c72404a63d0d83a925b58.jpg)\n图 3\n\n![](images/868dde5bd51a215ef8e4167282f08d534b283cc37b969df12116548941205c7d.jpg)\n图 4",
+   "choices": [
+    "A．在图 2 所示实验过程中，电流计指针应该向左偏转",
+    "B．在图 3 所示实验过程中，电流计指针应该向左偏转",
+    "C．这组实验可以说明，感应电流的磁场方向与线圈的绕向有关",
+    "D．这组实验可以说明，感应电流的磁场方向与磁铁的磁场方向有关"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示的电路中，恒流源可为电路提供恒定电流 $I _ { 0 }$ ， $R$ 为定值电阻，电流表、电压表均可视为理想电表，不考虑导线电阻对电路的影响。改变变阻器 $R _ { L }$ 接入电路的阻值，记录电流表、电压表的示数并依次填写在下表中。由数据可以判定以下说法正确的是\n\n![](images/a24ce6dae5d336f44f8f6aa56b42348ede72392fb654d3f9caba18af6c525352.jpg)\n\n<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>8</td></tr><tr><td rowspan=1 colspan=1>U (V)</td><td rowspan=1 colspan=1>14.0</td><td rowspan=1 colspan=1>12.0</td><td rowspan=1 colspan=1>10.0</td><td rowspan=1 colspan=1>8.0</td><td rowspan=1 colspan=1>6.0</td><td rowspan=1 colspan=1>4.0</td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1>I (A)</td><td rowspan=1 colspan=1>0.30</td><td rowspan=1 colspan=1>0.40</td><td rowspan=1 colspan=1>0.50</td><td rowspan=1 colspan=1>0.60</td><td rowspan=1 colspan=1>0.70</td><td rowspan=1 colspan=1>0.80</td><td rowspan=1 colspan=1>0.90</td><td rowspan=1 colspan=1>1.00</td></tr></table>",
+   "choices": [
+    "A．实验过程中 $R _ { L }$ 逐渐增大",
+    "B．实验过程中恒流源输出功率逐渐减小",
+    "C．恒流源提供的电流 $I _ { 0 }$ 大小为 2.00A",
+    "D．电路中定值电阻 $R$ 的阻值为 $1 0 \\Omega$"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "自 2020 年初开始，我国发生了新冠肺炎疫情。面对疫情，中华儿女众志成城，科学战“疫”，现在疫情已经得到了有效控制。2020 年 3 月 3 日，国家卫健委、国家中医药管理局印发《关于印发新型冠状病毒肺炎诊疗方案（试行第七版）的通知》，指出新型冠状病毒的传播途径：经呼吸道飞沫和密切接触传播是主要的传播途径，在相对封闭的环境中长时间暴露于高浓度气溶胶情况下存在经气溶胶传播的可能。\n\n气溶胶粒子是悬浮在大气中的微小颗粒，如云、雾、细菌、尘埃、烟尘等。气溶胶中的粒子具有很多动力学性质、光学性质，比如布朗运动，光的反射、散射等。 关于封闭环境中的气溶胶粒子，下列说法正确的是",
+   "choices": [
+    "A. 在空气中会缓慢下沉到地面",
+    "B. 在空气中会缓慢上升到空中",
+    "C. 在空气中做无规则运动",
+    "D. 受到的空气分子作用力的合力始终等于其所受到的重力"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（1）在实验中，下列哪些操作不是必需的",
+   "choices": [
+    "A．用橡胶塞密封注射器的下端",
+    "B．用游标卡尺测量柱塞的直径",
+    "C．读取压力表上显示的气压值",
+    "D．读取刻度尺上显示的空气柱长度"
+   ],
+   "passage": "p1",
+   "answer": "B",
+   "score": null,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）实验装置用铁架台固定，而不是用手握住玻璃管（或注射器），并且在实验中要缓慢推动活塞，这些要求的目的是 o",
+   "choices": [],
+   "passage": "p1",
+   "answer": "保证气体状态变化过程中温度尽可能保持不变",
+   "score": null,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "15.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（3）下列图像中，最能直观反映气体做等温变化的规律的是\n\n![](images/b4ac51b575f2541414575d4348e6379ec286aa967fcc0688997115663383ae96.jpg)",
+   "choices": [],
+   "passage": "p1",
+   "answer": "C。",
+   "score": null,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）在下表中选出适当的实验器材进行实验。\n\n![](images/8391d56f5738d9b0fcee11081f10dc8b454f6e5165cfd5a95f07217ef70f30bf.jpg)\n图1\n\n<table><tr><td rowspan=1 colspan=1>器材(代号)</td><td rowspan=1 colspan=1>规格</td></tr><tr><td rowspan=1 colspan=1>电压表(V1)</td><td rowspan=1 colspan=1>0~3V，内阻约3kΩ</td></tr><tr><td rowspan=1 colspan=1>电压表(V2)</td><td rowspan=1 colspan=1>0~15V，内阻约 15kΩ</td></tr><tr><td rowspan=1 colspan=1>电流表(A1)</td><td rowspan=1 colspan=1>0~0.6A，内阻约 0.125Ω</td></tr><tr><td rowspan=1 colspan=1>电流表(A2)</td><td rowspan=1 colspan=1>0~3A，内阻约 0.025Ω</td></tr><tr><td rowspan=1 colspan=1>滑动变阻器 (R1)</td><td rowspan=1 colspan=1>总阻值约 20Ω</td></tr><tr><td rowspan=1 colspan=1>滑动变阻器(R2)</td><td rowspan=1 colspan=1>总阻值约1000Ω</td></tr><tr><td rowspan=1 colspan=1>待测干电池</td><td rowspan=1 colspan=1>电动势约为1.5V</td></tr><tr><td rowspan=1 colspan=1>开关(S)</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>导线若干</td><td rowspan=1 colspan=1></td></tr></table>\n\n实验中电流表应选用_____；电压表应选用_____；滑动变阻器应选用____（填器材代号）。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\cdot$ ； $\\mathrm { V } _ { 1 }$ ； $R _ { 1 } ;$ ；",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）完成图 2 中实物间的连线。\n\n![](images/e348fd387127436a8d1fbbf3664ed844c9f9bdd442b3f362876a67c0b660e235.jpg)\n图 2",
+   "choices": [],
+   "passage": "p2",
+   "answer": "实物连线图如图所示；\n\n![](images/26e7bb5f60b9aec14463bcd90b5b2b7b2c80006e3c99922818ff2bc14ae03316.jpg)",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）甲同学在实验中记录了 6 组数据如下表所示，其中 5 组数据的对应点已经标在坐标纸上，请标出余下一组数据对应的坐标点，并画出 U-I 图线。\n\n<table><tr><td rowspan=1 colspan=1>序号</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td></tr><tr><td rowspan=1 colspan=1>电压U(V)</td><td rowspan=1 colspan=1>1.45</td><td rowspan=1 colspan=1>1.40</td><td rowspan=1 colspan=1>1.30</td><td rowspan=1 colspan=1>1.25</td><td rowspan=1 colspan=1>1.20</td><td rowspan=1 colspan=1>1.10</td></tr><tr><td rowspan=1 colspan=1>电流I(A)</td><td rowspan=1 colspan=1>0.06</td><td rowspan=1 colspan=1>0.12</td><td rowspan=1 colspan=1>0.24</td><td rowspan=1 colspan=1>0.26</td><td rowspan=1 colspan=1>0.36</td><td rowspan=1 colspan=1>0.48</td></tr></table>\n\n根据所画图线，可得出干电池的电动势 $E = .$ V。\n\n![](images/e9788cba892b734d8cd63870459662d9fef337b5f23da4fdec83078baa8a07b2.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "标出的是第 2 组数据点，U-I 图线如图所示；电动势为 1.50V（或 1.49V）；\n\n![](images/60323d8c6a292d32e73e995ea983716e15cd882265f3b0dd0af097c793945c17.jpg)",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）甲同学认为若不考虑电压表和电流表内阻对实验的影响，则电压表的读数 $U$ 与对应的电流表的U读数 $I$ 的比值 $I$ 就等于干电池的内阻；乙同学认为电压表的读数变化量 $\\Delta U$ 与相对应的电流表的读数变△U化量 $\\Delta I$ 的比值的绝对值 $\\Delta I$ 才等于电源的内阻。\n\n请判断哪位同学的观点是正确的，并说明你的判断依据。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "乙同学。",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）运动员经过 $O$ 点时的速度大小 v；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "v= ；",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）运动员从飞出到着陆的时间 $t ;$ ；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "t=2tanθ g",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）运动员的着陆点到 $O$ 点的距离 s。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "s=",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）对带电小球静止于 A 位置时的受力进行分析，画出受力示意图，并求小球所受电场力的大小FA；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "小球在 $\\mathrm { A }$ 处受力的示意图如下图所示； $\\cdot$ mgtanθ1；\n\n![](images/79fa2eec0be10a798a26167b09a8cea73ae275e9c5ef1df1f98773b27f9fb119.jpg)",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）根据电场强度的定义，推导带电球产生的电场在 $A$ 位置处的场强大小 $E _ { \\mathrm { A } }$ 的表达式，并据此比较 A、B、 $C$ 三个位置的电场强度 $E _ { \\mathrm { A } } ,$ 、EB、 $E _ { \\mathrm { C } }$ 的大小关系。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "EA= g $E _ { \\mathrm { A } } { > } E _ { \\mathrm { B } } { > } E _ { \\mathrm { C o } }$ 。 o",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）如图 1 所示，在金属丝和金属板之间加以电压 $U$ ，金属丝和金属板之间会产生静电场，金属丝发射出的电子在静电场中加速后，从金属板的小孔穿出。忽略电子刚刚离开金属丝时的速度，求电子穿出金属板时的速度大小 $v _ { \\circ }$ 。\n\n![](images/76d05bf3bff36cf3dd17142c1a38fb2ede89a357c5c045d14b4217b968d0020b.jpg)\n图 1",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\sqrt { \\frac { 2 U e } { m } }$ (cid:)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）电子感应加速器是利用感生电场加速电子的装置，其基本原理如图 2 所示。上图为侧视图，S、 $N$ 为电磁铁的两个磁极，磁极之间有一环形真空室，下图为真空室的俯视图。电磁铁线圈中电流发生变化时，产生的感生电场可以使电子在真空室中加速运动。\n\na．如果电子做半径不变的变加速圆周运动。已知电子运动轨迹半径为 $R$ ，电子轨迹所在处的感生电场的场强大小恒为 $E$ ，方向沿轨迹切线方向。求初速为 0 的电子经时间 $t$ 获得的动能 $E _ { \\mathrm { k } }$ 及此时电子所在位置的磁感应强度大小 $B$ ；\n\nb．在静电场中，由于静电力做的功与电荷运动的路径无关，电荷在静电场中具有电势能，电场中某点的电荷的电势能与它的电荷量的比值，叫做这一点的电势。试分析说明对加速电子的感生电场是否可以引入电势概念。\n\n![](images/9bc56b9d600c270bf6ff0b52ea906ff7e3c7b0a8daeeaa1cf3b932862b405c13.jpg)\n图 2",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\frac { E ^ { 2 } e ^ { 2 } t ^ { 2 } } { 2 m }$ Et a．Ek = ； $R$ ；b．不能引入电势的概念。",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）如图 1 所示，有两个 $\\alpha$ 粒子均以速度 $v$ 射向金原子，它们速度方向所在的直线都不过金原子核中心。请在图 1 中分别画出两个 $\\alpha$ 粒子此后的运动轨迹示意图。\n\n![](images/ca3dc738109cf3d7381a0ac0f11b73cc22c7d48aa11d24a485845a535c37f695.jpg)\n图1",
+   "choices": [],
+   "passage": "p6",
+   "answer": "两个 $\\alpha$ 粒子运动轨迹示意图如图所示；\n\n![](images/c51151237134b765a218ca07d082fd84f738b456d8449ef17ecc2098cca5c737.jpg)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）如图 2 所示，一个 $\\alpha$ 粒子以速度 $v$ 射向金原子，速度方向所在直线过金原子核中心。由于金原子受到周边其他金原子的作用，可将 $\\alpha$ 粒子与一个金原子核的作用等效为与一个静止的、质量非常大的粒子发生弹性碰撞。请推导说明 $\\alpha$ 粒子与金原子核作用后速度的大小和方向。\n\n![](images/0541f7ce6020e97e841c021c6d82b173c251ed1523567a47e3288d01e2e6d29c.jpg)\n图2",
+   "choices": [],
+   "passage": "p6",
+   "answer": "碰撞后速度大小几乎不变，方向与原来相反；",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）实验发现，绝大多数 $\\alpha$ 粒子穿过金箔后，基本上仍沿原来的方向前进，但有极少数 $\\alpha$ 粒子发生了大角度偏转（超过 $9 0 ^ { \\circ }$ ）。卢瑟福根据该实验现象提出了原子的核式结构模型。为了研究问题的方便，可作如下假设：\n\n$\\textcircled{1}$ 将 $\\alpha$ 粒子视为质点，金原子视为球，金原子核视为球体；\n$\\textcircled{2}$ 金箔中的金原子紧密排列，金箔厚度可以看成很多单原子层并排而成；\n$\\textcircled{3}$ 各层原子核前后不互相遮蔽；\n$\\textcircled{4}$ 大角度偏转是 $\\alpha$ 粒子只与某一层中的一个原子核作用的结果。\n如果金箔厚度为 $L$ ，金原子直径为 $D$ ，大角度偏转的 $\\alpha$ 粒子数占总 $\\alpha$ 粒子的比例为 $p$ ，且 $p { < } { < } 1 _ { \\circ }$ 。\n\na．请估算金原子核的直径 $d _ { \\circ }$\n\nb．上面的假设做了很多简化处理，这些处理会对金原子核直径 $d$ 的估算产生影响。已知金箔的厚度约 $1 0 ^ { - 7 } m$ ，金原子直径约 $1 0 ^ { - 1 0 } m$ ，金原子核直径约 $1 0 ^ { - 1 4 } m _ { \\circ }$ 。\n\n请对“可认为各层原子核前后不互相遮蔽”这一假设的合理性做出评价。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "a．d= L ；b．假设是合理，评价见解析；（或假设是不合理，评价见解析。）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  }
+ ]
+}
