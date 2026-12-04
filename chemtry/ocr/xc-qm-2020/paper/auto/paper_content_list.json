@@ -1,0 +1,4605 @@
+[
+    {
+        "type": "text",
+        "text": "北京市西城区 2019—2020 学年度第一学期期末试卷",
+        "text_level": 1,
+        "bbox": [
+            193,
+            61,
+            803,
+            87
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "高三化学",
+        "text_level": 1,
+        "bbox": [
+            442,
+            115,
+            556,
+            140
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "可能用到的相对原子质量：H 1 C 12 N 14 O 16 S 32",
+        "bbox": [
+            87,
+            170,
+            684,
+            190
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第Ⅰ卷（选择题 共 42 分）",
+        "text_level": 1,
+        "bbox": [
+            371,
+            218,
+            616,
+            239
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 可回收物经综合处理，可再利用，节约资源。下列可回收物的主要成分属于合金的是",
+        "bbox": [
+            85,
+            268,
+            771,
+            286
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/ccc1c8bca7c4e54c22e9e4f2d36350b877ee07b37c1c987c276e7505724a8985.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            84,
+            305,
+            359,
+            653
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            692,
+            176,
+            709
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            740,
+            154,
+            757
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【详解】A、钢圈的主要材料是铁的合金，故 $\\mathtt { A }$ 符合题意；  \nB、旧报纸的主要成分是纤维素，故 B 不符合题意；  \nC、旧塑料的主要成分是有机高分子材料，故 C 不符合题意；D、旧衣物的主要成分是有机高分子材料，故D 不符合题意。  \n答案选 A。",
+        "bbox": [
+            85,
+            787,
+            556,
+            901
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            64,
+            556,
+            130
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "2. 下列说法不正确的是",
+        "bbox": [
+            87,
+            158,
+            278,
+            179
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. 鸡蛋清溶液中滴入浓硝酸微热后生成黄色沉淀B. 蛋白质遇饱和硫酸钠溶液变性C. 油酸甘油酯可通过氢化反应变为硬脂酸甘油酯D. 油脂在碱性条件下水解为甘油和高级脂肪酸盐",
+        "bbox": [
+            87,
+            209,
+            475,
+            370
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            399,
+            176,
+            417
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            448,
+            154,
+            464
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【详解】A、鸡蛋清是蛋白质，故能和浓硝酸发生颜色反应显黄色，且加热能使蛋白质变性，故 $\\mathtt { A }$ 正确B、硫酸钠为轻金属盐，不能使蛋白质变性，能使蛋白质发生盐析，故 $\\mathrm { B }$ 错误；C、油酸甘油酯含有碳碳双键，与氢气能够发生加成反应生成硬脂酸甘油酯，故C 正确；D、油脂含有酯基，在碱性条件下水解为甘油和高级脂肪酸盐，又叫皂化反应，故 D 正确。答案选 B。",
+        "bbox": [
+            87,
+            493,
+            877,
+            703
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【点睛】本题考查有机物的结构与性质，把握物质的结构与性质的关系为解答的关键，侧重分析与应用能力的考查，注意蛋白质盐析和变性的条件。",
+        "bbox": [
+            89,
+            731,
+            905,
+            807
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3. 下列反应过程，与氧化还原反应无关的是",
+        "bbox": [
+            87,
+            831,
+            438,
+            854
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. 在钢铁设备上连接金属 Zn 保护钢铁",
+        "bbox": [
+            90,
+            885,
+            393,
+            903
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "B. 向工业废水中加入 ${ \\mathrm { N a } } _ { 2 } S$ 去除其中的 $\\mathrm { C u } ^ { 2 + }$ 、 $\\mathrm { H g } ^ { 2 + }$ C. 向煤中加入适量石灰石转化为 $\\mathrm { C a S O _ { 4 } }$ 减少 $\\mathrm { S O } _ { 2 }$ 排放D. 补铁剂（含琥珀酸亚铁）与维生素 C 同服促进铁的吸收",
+        "bbox": [
+            87,
+            61,
+            547,
+            179
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            206,
+            176,
+            224
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            255,
+            154,
+            272
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【详解】A、钢铁设备上连接金属锌，构成原电池时锌为负极，原电池反应为氧化还原反应，故 A 不符合题意；B、向废水中加入 ${ \\mathrm { N a } } _ { 2 } S$ ， $S ^ { 2 \\cdot }$ -与 ${ \\mathrm { C u } } ^ { 2 + }$ 、 $\\mathrm { H g } ^ { 2 + }$ 反应生成对应的沉淀，为复分解反应，故B 符合题意；C、向煤中加入适量石灰石转化为 $\\mathrm { C a S O _ { 4 } }$ ，发生的反应为：2CaCO3+O2+2SO $_ { 2 } =$ 2CaSO4+2CO2，为氧化还原反应，故 C 不符合题意；D、维生素 C 有还原性，可防止亚铁离子氧化为铁离子，这与氧化还原反应有关，故 D 不符合题意。",
+        "bbox": [
+            84,
+            300,
+            910,
+            579
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【点睛】本题考查氧化还原反应，侧重于氧化还原反应判断的考查，注意把握发生的反应及反应中元素的化合价变化。",
+        "bbox": [
+            87,
+            602,
+            905,
+            677
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4. 我国研发一款拥有自主知识产权的超薄铷(Rb)原子钟，每3000 万年误差仅1 秒。Rb 是第五周期第Ⅰ A族元素，下列关于 ${ } _ { 3 7 } \\mathrm { R b }$ 的说法正确的是",
+        "bbox": [
+            85,
+            706,
+            902,
+            782
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. 与同周期元素 $_ { 5 3 } \\mathrm { I }$ 的原子半径比：Rb＞I50B. 中子数为 50 Rb 的核素： Rb",
+        "bbox": [
+            85,
+            809,
+            416,
+            876
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "C. 元素的金属性： $\\mathrm { K } > \\mathrm { R b }$ D. 最高价氧化物对应的水化物的碱性：KOH $>$ RbOH",
+        "bbox": [
+            85,
+            60,
+            505,
+            130
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            160,
+            176,
+            177
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            208,
+            154,
+            224
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【分析】铷元素(Rb)位于元素周期表中第五周期第Ⅰ A 族，为碱金属元素，同主族从上到下金属性增强，同主族元素化合物的性质相似，以此来解答。",
+        "bbox": [
+            87,
+            253,
+            895,
+            329
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．铷和碘位于同一周期，铷在碘的左侧，同周期从左到右，原子半径逐渐减小，故原子半径Rb  \n＞I，故 A 正确；87  \nB．中子数为 50 的 Rb 的核素表示为： Rb，故 B 错误；  \nC．同主族从上往下金属性增强，所以金属性： $\\mathrm { K } < \\mathrm { R b }$ ，故 C 错误；  \nD．同主族从上往下金属性增强，最高价氧化物对应的水化物的碱性增强，故碱性 $\\mathrm { R b O H } > \\mathrm { K O H }$ ，故 D 错",
+        "bbox": [
+            85,
+            356,
+            912,
+            575
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "误；",
+        "bbox": [
+            87,
+            613,
+            117,
+            629
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "答案选 A。",
+        "bbox": [
+            87,
+            659,
+            166,
+            676
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5. 下列各离子组在指定 的溶液中能够大量共存的是",
+        "bbox": [
+            85,
+            707,
+            521,
+            725
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A. 无色溶液中： $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 、 $\\mathrm { K } ^ { + }$ 、 ${ \\mathsf { S C N } } ^ { - }$ 、Cl−  \nB. 含有 $\\mathrm { N O } _ { 3 } ^ { - }$ 的溶液中： $\\Gamma ^ { - }$ 、 ${ \\mathrm { S O } } _ { 3 } ^ { 2 - }$ 、 ${ \\mathsf { S } } { \\mathsf { O } } _ { 4 } ^ { 2 - }$ 、 $\\mathrm { H } ^ { + }$   \nC. 由水电离出的 $\\mathrm { c ( H ^ { + } ) } = 1 . 0 { \\times } 1 0 ^ { - 1 3 } \\mathrm { m o l { \\cdot } L ^ { - 1 } }$ 的溶液中： $\\mathrm { N a ^ { + } }$ 、 $\\mathrm { N H } _ { 4 } ^ { + }$ 、 ${ \\mathsf { S } } { \\mathsf { O } } _ { 4 } ^ { 2 - }$ 、 $\\mathrm { H C O _ { 3 } } ^ { - }$ ",
+        "bbox": [
+            85,
+            752,
+            702,
+            868
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.CoM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "D. $\\mathrm { p H } = 1 1$ 的 NaOH 溶液中： $\\mathrm { C O _ { 3 } } ^ { 2 - }$ 、 $\\mathrm { K } ^ { + }$ 、 ${ \\mathrm { N O } } _ { 3 } ^ { - }$ 、 ${ \\mathsf { S } } { \\mathsf { O } } _ { 4 } ^ { 2 - }$ ",
+        "bbox": [
+            87,
+            64,
+            507,
+            82
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            112,
+            176,
+            129
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            160,
+            154,
+            177
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【分析】A、 $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 显蓝色；  \nB、 $\\mathrm { N O } _ { 3 } ^ { - }$ 在酸性条件下具有强氧化性；  \nC、由水电离出的 $\\mathsf { c } ( \\mathrm { H } ^ { + } ) = 1 . 0 { \\times } 1 0 ^ { - 1 3 }$ mol $\\cdot \\mathrm { L } ^ { - 1 }$ 的溶液既可能是酸也可能是碱；  \nD、 $\\mathrm { p H } = 1 1$ 的 NaOH 含有氢氧根。【详解】A、 $\\boldsymbol { \\mathrm { C u } } ^ { 2 + }$ 显蓝色，故 A 不符合题意；  \nB、溶液中含有大量 $\\mathrm { H } ^ { + }$ ，显酸性， $\\mathrm { N O } _ { 3 } ^ { - }$ 在酸性条件下具有强氧化性，I−、 ${ \\mathsf { S } } { \\mathsf { O } } _ { 3 } ^ { 2 - }$ 均不能大量共存，故 B 错误；C、由水电离出的 c(H+)＝1.0×10−13 mol·L−1的溶液既可能是酸也可能是碱， $\\mathrm { N H } _ { 4 } ^ { + }$ 在碱性溶液中不能大量存在，$\\mathrm { H C O } _ { 3 } ^ { - }$ 在酸性和碱性条件下都不能大量共存，故 C 错误；  \nD、 $\\mathrm { p H } = 1 1$ 的 NaOH 溶液中有钠离子和氢氧根， $\\mathrm { C O } _ { 3 } ^ { 2 - }$ 、 $\\mathrm { K } ^ { + }$ 、 ${ \\mathrm { N O } } _ { 3 } ^ { - }$ 、 ${ \\mathsf { S } } { \\mathsf { O } } _ { 4 } ^ { 2 - }$ 与它们都不反应，可以共存，故D 正确。  \n答案选 D。",
+        "bbox": [
+            87,
+            205,
+            655,
+            368
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            397,
+            915,
+            719
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【点睛】本题考查离子共存的判断，注意明确离子不能大量共存的一般情况：能发生复分解反应的离子之间；能发生氧化还原反应的离子之间等；还应该注意题目所隐含的条件，如：溶液的酸碱性，据此来判断溶液中是否有大量的 $\\mathrm { H } ^ { + }$ 或 $\\mathrm { O H } ^ { - }$ ；溶液的颜色，如无色时可排除 ${ \\mathrm { C u } } ^ { 2 + }$ 、 $\\mathrm { F e } ^ { 2 + }$ 、 $\\mathrm { F e } ^ { 3 + }$ 、 $\\mathrm { { \\bf M n O } } _ { 4 }$ -等有色离子的存在；溶液的具体反应条件，如“氧化还原反应”、“加入铝粉产生氢气”；是“可能”共存，还是“一定”共存等。",
+        "bbox": [
+            84,
+            745,
+            905,
+            877
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第5页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            64,
+            887,
+            140
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "6. 下列说法正确的是",
+        "bbox": [
+            87,
+            167,
+            260,
+            185
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A. 1 mol $\\mathrm { O } _ { 2 }$ 的体积是 $2 2 . 4 \\mathrm { L }$ B. $1 . 7 \\mathrm { g N H _ { 3 } }$ 中含有的质子数约为 $6 . 0 2 \\times 1 0 ^ { 2 3 }$ C. 8 g S 在足量 $\\mathrm { O } _ { 2 }$ 中完全燃烧转移的电子数约为 $3 . 0 1 \\times 1 0 ^ { 2 3 }$ D. $0 . 5 \\mathrm { m o l { \\cdot } L ^ { - 1 } N a C l }$ 溶液中含有Cl−的物质的量为 $0 . 5 \\mathrm { m o l }$ ",
+        "bbox": [
+            85,
+            214,
+            539,
+            376
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            405,
+            176,
+            423
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            453,
+            154,
+            470
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【详解】A、气体摩尔体积受温度和压强影响，温度和压强未知导致气体摩尔体积未知，则无法计算气体体积，故A 错误；",
+        "bbox": [
+            87,
+            499,
+            910,
+            575
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "m 1.7gB、 $1 . 7 \\mathrm { g N H _ { 3 } }$ 的物质的量为 $\\scriptstyle \\mathtt { n = } { \\overline { { M } } } = 1 7 \\mathbf { g } / \\ m \\mathbf { o l = } 0 . 1 \\ m \\mathbf { o l }$ ，1 个 $\\mathrm { N H } _ { 3 }$ 中含有 10 个质子，0.1mol $\\mathrm { N H } _ { 3 }$ 的质子数为",
+        "bbox": [
+            87,
+            594,
+            907,
+            632
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "1mol，所以， $\\mathrm { 1 m o l N H _ { 3 } }$ 的质子数数目约为 $6 . 0 2 \\times 1 0 ^ { 2 3 }$ ，故 $\\mathrm { B }$ 正确；8gC、8 g S 物质的量为： $3 2 g / m o l = 0 . 2 5 \\mathrm { m o l }$ ，在足量 $\\mathrm { O } _ { 2 }$ 中完全燃烧转移的电子数约",
+        "bbox": [
+            87,
+            676,
+            731,
+            753
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "D、溶液体积未知，无法计算氯离子个数，故D 错误。",
+        "bbox": [
+            85,
+            846,
+            502,
+            865
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.CoM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "第6页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "答案选 B。",
+        "bbox": [
+            87,
+            65,
+            166,
+            82
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【点睛】本题考查了阿伏加 德罗常数的有关计算，掌握公式是解题关键，注意气体摩尔体积使用条件和对象是解题关键。",
+        "bbox": [
+            89,
+            111,
+            899,
+            187
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "7. 下列解释事实的化学用语不正确的是",
+        "bbox": [
+            89,
+            215,
+            401,
+            234
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A. 碳酸钙与稀盐酸反应： $\\mathrm { C O _ { 3 } ^ { 2 - } } + 2 \\mathrm { H } ^ { + } = \\mathrm { H } _ { 2 } \\mathrm { O } + \\mathrm { C O } _ { 2 } \\uparrow$ B. 铜与稀硝酸反应： $3 \\mathrm { C u } + 8 \\mathrm { H } ^ { + } + 2 \\mathrm { N O } _ { 3 } ^ { - } = 3 \\mathrm { C u } ^ { 2 + } + 2 \\mathrm { N O } \\uparrow + 4 \\mathrm { H } _ { 2 } \\mathrm { O }$ C. 氨的催化氧化反应： $4 N H _ { 3 } + 5 0 _ { 2 } \\frac { 1 \\equiv 1 + 1 - 3 + 1 1 } { \\triangle } 4 N O + 6 H , C$ D. 少量二氧化硫与氢氧化钠溶液反应： $2 \\mathrm { O H } ^ { - } + \\mathrm { S O } _ { 2 } = \\mathrm { S O } _ { 3 } ^ { 2 - } + \\mathrm { H } _ { 2 } \\mathrm { O }$ ",
+        "bbox": [
+            85,
+            253,
+            626,
+            444
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            472,
+            176,
+            489
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            519,
+            154,
+            537
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．碳酸钙与稀盐酸反应生成二氧化碳和水： $\\mathrm { C a C O } _ { 3 } + 2 \\mathrm { H } ^ { + } = \\mathrm { H } _ { 2 } \\mathrm { O } + \\mathrm { C O } _ { 2 } \\uparrow + 2 \\mathrm { C a } ^ { 2 + }$ ，A 错误；  \nB．铜与稀硝酸反应生成NO 和水： $3 \\mathrm { C u } + 8 \\mathrm { H } ^ { + } + 2 \\mathrm { N O } _ { 3 } ^ { - } = 3 \\mathrm { C u } ^ { 2 + } + 2 \\mathrm { N O } \\uparrow + 4 \\mathrm { H } _ { 2 } \\mathrm { O }$ ，B 正确；  \nC．氨的催化氧化反应生成NO和水： $4 N H _ { 3 } + 5 0 _ { 2 } \\frac { 1 \\equiv 1 + 1 - 3 + 1 1 } { \\triangle } 4 N O + 6 H , C$ ，C 正确；  \nD．少量二氧化硫与氢氧化钠溶液反应生成亚硫酸钠和水： $2 \\mathrm { O H } ^ { - } + \\mathrm { S O } _ { 2 } = \\mathrm { S O } _ { 3 } ^ { 2 - } + \\mathrm { H } _ { 2 } \\mathrm { O }$ ，D 正确；  \n答案选 A。",
+        "bbox": [
+            84,
+            557,
+            894,
+            796
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "8. 向 $2 \\mathrm { m L } 0 . 8 \\mathrm { m o l { \\cdot } L ^ { - 1 } F e S O _ { 4 } }$ 溶液中，滴加 2 mL1 mol·L−1 NaHCO3溶液，产生无色气体和白色沉淀。将浊液分成两份，一份迅速过滤、洗涤，加入稀盐酸，产生的无色气体可使澄清石灰水变浑浊；另一份静置一段时间后变为红褐色。已知：碳酸亚铁是难溶于水的白色固体。下列说法不正确的是",
+        "bbox": [
+            84,
+            821,
+            904,
+            898
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第7页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            59,
+            746,
+            84
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "A. 无色气体是 $\\mathrm { C O } _ { 2 }$   \nB. $\\mathrm { H C O } _ { 3 } ^ { - }$ 只发生了电离  \nC. 白色沉淀中含有 $\\mathrm { F e C O _ { 3 } }$   \nD. 上述实验过程中发生了氧化还原反应",
+        "bbox": [
+            87,
+            114,
+            403,
+            277
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            305,
+            176,
+            322
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            353,
+            154,
+            369
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【分析】 $\\mathrm { F e S O _ { 4 } }$ 与 $\\mathrm { N a H C O _ { 3 } }$ 溶液反应，产生无色气体和白色沉淀，气体能使澄清石灰水变浑浊，为二氧化碳，沉淀中有 $\\mathrm { F e C O _ { 3 } }$ ， $\\mathrm { H C O _ { 3 } } ^ { - }$ 是二元弱酸的酸式根既发生了电离，也发生了水解。",
+        "bbox": [
+            89,
+            398,
+            910,
+            474
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【详解】A、产生的无色气体可使澄清石灰水变浑浊，在该反应中肯定为二氧化碳，故A 正确；B、 $\\mathrm { H C O } _ { 3 } ^ { - }$ 是二元弱酸的酸式盐离子，既能发生电离，也发生水解，故 B 错误；C、浊液迅速过滤、洗涤，加入稀盐酸，产生的无色气体可使澄清石灰水变浑浊，说明产生了二氧化碳，表明沉淀中有 $\\mathrm { F e C O _ { 3 } }$ ，故 C 正确；D、另一份静置一段时间后变为红褐色，生成了氢氧化铁，说明溶液中亚铁离子被氧气氧化成铁离子，故D 正确。答案选 B。",
+        "bbox": [
+            84,
+            501,
+            897,
+            825
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "9. PET（ ， $\\mathbf { M } _ { \\sharp \\sharp \\sharp ^ { \\pm } } = 1 9 2 \\ \\mathbf { g } { \\cdot } \\mathbf { m } 0 ^ { \\mathrm { l } ^ { - 1 } } ,$ ",
+        "bbox": [
+            85,
+            839,
+            902,
+            881
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.CoM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "第8页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "PET 样品的端基中羧基的物质的量，计算其平均聚合度：以酚酞作指示剂，用 $\\mathrm { c } \\mathrm { m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ NaOH 醇溶液滴定m g PET 端基中的羧基至终点（现象与水溶液相同），消耗 NaOH 醇溶液 $\\mathbf { v } \\mathbf { m L }$ 。下列说法不正确的是",
+        "bbox": [
+            89,
+            65,
+            907,
+            83
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            118,
+            875,
+            139
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A. PET 塑料是一种可降解高分子材料  \nB. 滴定终点时，溶液变为浅红色  \nC. 合成 PET 的一种单体是乙醇的同系物1000mn≈  \nD. PET 的平均聚合度 （忽略端基的摩尔质量）",
+        "bbox": [
+            85,
+            168,
+            537,
+            341
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            379,
+            176,
+            397
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            428,
+            154,
+            444
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "0 0【 分 析 】 HOfC 是 聚 酯 类 高 分 子 ， 它 的 单 体 为 ： HOCH2CH2OH 和",
+        "bbox": [
+            94,
+            461,
+            915,
+            504
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/cc0d43988ebdc1b2f42f3a8eab59018bcaac680da1b3c6cfca398a824c6d3388.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            551,
+            169,
+            624
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "COOH【详解】A、PET 塑料是聚酯类高分子，可发生水解反应生成 $\\mathrm { H O C H _ { 2 } C H _ { 2 } O H }$ 和 ，故 A 正确；COOH",
+        "bbox": [
+            92,
+            638,
+            895,
+            709
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "B、用 NaOH 醇溶液滴定 PET 端基中的羧基，恰好反应完时生成羧酸钠，显弱碱性，使酚酞试剂显浅红色，",
+        "bbox": [
+            89,
+            736,
+            910,
+            755
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "B 正确；",
+        "bbox": [
+            87,
+            793,
+            149,
+            809
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/33f92e0170b3b01f0a6c466f7f76034674870e5da5389f3b81d5fede2ce8f5e3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            80,
+            826,
+            904,
+            897
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "第9页/共33页",
+        "bbox": [
+            442,
+            969,
+            556,
+            985
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "在组成上与乙醇也没有相差- $\\mathrm { . C H } _ { 2 } \\mathrm { . }$ -的整数倍，故乙二醇与乙醇不是同系物，故 C 错误；",
+        "bbox": [
+            87,
+            64,
+            742,
+            83
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "D、NaOH 醇溶液只与 PET 端基中的羧基反应， $\\mathbf { n }$ （NaOH） $\\bf \\Pi = \\bf c v \\times 1 0 ^ { - 3 } m o l$ ，则 PET 的物质的量也等于 $\\mathbf { \\sigma } _ { \\mathbf { C V } } \\times$ ",
+        "bbox": [
+            78,
+            110,
+            904,
+            130
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "mg 1000m 1000m$1 0 ^ { - 3 } \\mathrm { m o l }$ ，则 PET 的平均相对分子质量 $\\begin{array} { r l } { { } = { } } & { { } { } v c \\times 1 0 ^ { - 3 } m o l = \\mathrm { ~ \\textit ~ { ~ c ~ v ~ } ~ } \\quad \\mathrm { g } / \\mathrm { m o l } } \\end{array}$ ，PET 的平均聚合度 ，故",
+        "bbox": [
+            85,
+            166,
+            900,
+            204
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "D 正确。",
+        "bbox": [
+            87,
+            252,
+            149,
+            268
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "答案选 C。",
+        "bbox": [
+            87,
+            299,
+            166,
+            316
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【点睛】本题考查高分子化合物的结构，单体的判断，中和滴定等知识点，判断同系物的两个要点：一是官能团的种类和个数要相同，二是组成上要相差- $\\mathrm { . C H } _ { 2 } \\mathrm { . }$ -的整数倍。",
+        "bbox": [
+            89,
+            346,
+            904,
+            420
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "10. 室温下，1 L 含 0.1 mol $\\mathrm { C H _ { 3 } C O O H }$ 和 0.1 mol CH3COONa 的溶液 a 及加入一定量强酸或强碱后溶液的",
+        "bbox": [
+            80,
+            448,
+            897,
+            491
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "pH 如下表（加入前后溶液体积不变）：",
+        "bbox": [
+            85,
+            505,
+            388,
+            523
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "table",
+        "img_path": "images/f43dbb4dd6d1ba9bdbb50a0e9871dacf84322cb3db8320efca5890c4ac427645.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>溶液a</td><td rowspan=1 colspan=1>通入0.01 mol HCl</td><td rowspan=1 colspan=1>加入 0.01 mol NaOH</td></tr><tr><td rowspan=1 colspan=1>pH</td><td rowspan=1 colspan=1>4.76</td><td rowspan=1 colspan=1>4.67</td><td rowspan=1 colspan=1>4.85</td></tr></table>",
+        "bbox": [
+            89,
+            541,
+            749,
+            633
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "像溶液 a 这样，加入少量强酸或强碱后 pH 变化不大的溶液称为缓冲溶液。下列说法不正确的是",
+        "bbox": [
+            87,
+            643,
+            655,
+            711
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A. 溶液 a 和 $0 . 1 \\mathrm { m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ CH3COOH 溶液中 $\\mathrm { C H _ { 3 } C O O H }$ 的电离程度前者小于后者B. 向溶液 a 中通入 0.01 mol HCl 时， $\\mathrm { C H _ { 3 } C O O ^ { - } }$ 结合 $\\mathrm { H } ^ { + }$ 生成 $\\mathrm { C H _ { 3 } C O O H }$ ，pH 变化不大C. 向溶液 a 中加入 0 . 1 mol NaOH 固体，pH 基本不变D. 含 $0 . 1 \\mathrm { m o l { \\cdot } L ^ { - 1 } N H _ { 3 } { \\cdot } H _ { 2 } O }$ 与 $0 . 1 \\mathrm { m o l { \\cdot } L ^ { - 1 } N H _ { 4 } C l }$ 的混合溶液也可做缓冲溶液",
+        "bbox": [
+            85,
+            740,
+            744,
+            902
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "第10页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            65,
+            176,
+            82
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            112,
+            154,
+            129
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【分析】含 0.1 mol $\\mathrm { C H _ { 3 } C O O H }$ 和 0.1 mol CH3COONa 的溶液中，如果加入少量的强酸或强碱，反应后不会改变溶液的大致组成，pH 变化不大；如果加入较多的强酸或强碱，则会改变溶液的组成和性质。",
+        "bbox": [
+            89,
+            158,
+            910,
+            234
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【详解】A、1 L 含 0.1 mol CH3COOH 和 0.1 mol CH3COONa 的溶液 a 中，CH3COONa 电离出 $\\mathrm { C H _ { 3 } C O O ^ { - } }$ ，对 $\\mathrm { C H _ { 3 } C O O H }$ 的电离有抑制作用，因此溶液 a 中 $\\mathrm { C H _ { 3 } C O O H }$ 的电离程度小于 $0 . 1 \\ \\mathrm { m o l { \\cdot } L ^ { - 1 } }$ CH3COOH 溶液中",
+        "bbox": [
+            92,
+            261,
+            907,
+            280
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            317,
+            909,
+            337
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "$\\mathrm { C H _ { 3 } C O O H }$ 的电离程度，故 A 正确；",
+        "bbox": [
+            87,
+            374,
+            361,
+            392
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "B、向溶液 a 中通入 0.01 mol HCl 时， $\\mathrm { C H _ { 3 } C O O ^ { - } }$ 结合 $\\mathrm { H } ^ { + }$ 生成 $\\mathrm { C H _ { 3 } C O O H }$ ，反应后溶液组成为 0.11 mol$\\mathrm { C H _ { 3 } C O O H }$ 和 0.09 mol CH3COONa，溶液组成没有大的变化， $\\mathrm { p H }$ 变化不大，故 B 正确；",
+        "bbox": [
+            87,
+            420,
+            858,
+            439
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            476,
+            757,
+            495
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "C、向溶液 a 中加入 0.1 mol NaOH 固体，0.1 mol CH3COOH 完全反应，得到 CH3COONa 溶液，显碱性，pH",
+        "bbox": [
+            84,
+            524,
+            907,
+            542
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "变化大，故 C 错误；",
+        "bbox": [
+            87,
+            581,
+            242,
+            598
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "D、含 $0 . 1 \\mathrm { m o l { \\cdot } L ^ { - 1 } N H _ { 3 } { \\cdot } H _ { 2 } O }$ 与 $0 . 1 \\mathrm { m o l { \\cdot } L ^ { - 1 } N H _ { 4 } C l }$ 的混合溶液，加入少量强酸或强碱，溶液组成不会明显改 ",
+        "bbox": [
+            85,
+            627,
+            907,
+            646
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "变，故也可叫缓冲溶液，故 D 正确。",
+        "bbox": [
+            87,
+            683,
+            366,
+            701
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "答案选 C。",
+        "bbox": [
+            87,
+            732,
+            166,
+            749
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "11. 下列实验的现象与结论相对应的是",
+        "bbox": [
+            89,
+            778,
+            393,
+            796
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "table",
+        "img_path": "images/3de7fa51171cae6abb1dc2e41c7cbfdd65189e4029d8a3180febe7114c98a7dd.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>A</td><td>B</td><td>C</td><td>D</td></tr></table>",
+        "bbox": [
+            87,
+            814,
+            783,
+            852
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第11页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "table",
+        "img_path": "images/f9816746572d4e995334c9ccbebb4b3655ea658a076393b9ff7061b69ede8400.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>实 验</td><td>G Fe Cu 浓硝酸</td><td>↓ 淀粉溶液</td><td>铁粉 湿棉花 业 国 -1</td><td>$\\frac}$ Na2O2$</td></tr><tr><td>现</td><td>电流计指针向右偏 （电子由Fe转移</td><td>加热一段时间后溶液</td><td>加热，肥皂液中</td><td>①和②中均迅速</td></tr><tr><td></td><td>象到Cu)，片刻后</td><td>蓝色褪去</td><td>产生无色气泡</td><td>产生大量气泡</td></tr><tr><td></td><td>结铁片作负极，片刻</td><td>淀粉在酸性条件下水</td><td>铁粉与水蒸气反</td><td>MnO₂一定是②</td></tr></table>",
+        "bbox": [
+            89,
+            51,
+            784,
+            535
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "A. A B. B C. C D. D ",
+        "bbox": [
+            90,
+            557,
+            749,
+            575
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            594,
+            176,
+            612
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            643,
+            154,
+            659
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【分析】A、开始时铁与浓硝酸反应生成氧化膜，铁为负极；铁的表面钝化后，无法与浓硝酸继续反应，则铜与浓硝酸发生反应，此时铜为负极，所以电流方向会发生改变，故 $\\mathtt { A }$ 正确；  \nB、蓝色褪去可以说明淀粉发生水解，但是无法确定其水解产物是不是葡萄糖，故 B 错误；  \nC、不能说明肥皂液中产生无色气泡为氢气，也可能是空气受热膨胀产生气泡，故 C 错误；  \nD、过氧化钠与水反应放出大量的热，因此无法判断二氧化锰是否产生了催化作用，故 D 错误。",
+        "bbox": [
+            85,
+            688,
+            890,
+            908
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "第12页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "答案选 A。",
+        "bbox": [
+            87,
+            65,
+            168,
+            82
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【详解】该题考查基本实验的操作、现象、结论，要求对教材上的实验比较熟悉，关键是对实验中的一些不确定情况能进行具体分析，试题有一定的灵活性。",
+        "bbox": [
+            89,
+            111,
+            905,
+            186
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "12. 骨胶黏剂是一种极具应用前景的医用高分子材料。某骨胶黏剂的制备原料为聚酯三元醇，其合成原理",
+        "bbox": [
+            85,
+            215,
+            904,
+            234
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "如下：",
+        "bbox": [
+            87,
+            272,
+            136,
+            288
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/806a42da78a535100430acc39416809d48ad8b908f4679b8d187311491dc29d4.jpg",
+        "image_caption": [
+            "聚酯三元醇 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            97,
+            304,
+            655,
+            388
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "已知： $\\mathrm { R _ { 1 } C O O R _ { 2 } + R _ { 3 } ^ { 1 8 } O H } \\xrightarrow [ ] { - 1 \\boxplus C O ^ { 1 2 } } \\mathrm { R _ { 1 } C O ^ { 1 8 } O R _ { 3 } + R _ { 2 } O H }$ 下列说法不正确的是",
+        "bbox": [
+            87,
+            426,
+            492,
+            505
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "A. 单体 M1 可用于配制化妆品  \nB. 改变 M1 在三种单体中的比例，可调控聚酯三元醇的相对分子质量  \nC. 该合成反应为缩聚反应0 0  \nD. X、Y、Z 中包含的结构片段可能有",
+        "bbox": [
+            85,
+            533,
+            628,
+            706
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            743,
+            176,
+            760
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            791,
+            154,
+            808
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【分析】由信息中的已知反应可知，三种单体再生成聚酯三元醇时主要反生信息中的酯交换反应，其反应原理为醇羟基断开 $_ \\mathrm { H }$ 原子，酯基断开碳氧单键，断开处相互结合生成新的物质。",
+        "bbox": [
+            90,
+            838,
+            907,
+            857
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "第13页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            64,
+            704,
+            83
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【详解】A、单体 M1 为丙三醇，丙三醇具有吸水性，用于配制化妆品，故 A 正确；B、改变 $\\mathbf { M } 1$ 在三种单体中的比例，则产物的结构简式会改变，相对分子质量也会改变，故B 正确；C、缩聚反应有小分子生成，而上述反应无小分子生成，故 C 错误；0 0\"D、根据信息的反应原理，X、Y、Z 中包含的结构片段可能有 ，故 D 正确。答案选 C。",
+        "bbox": [
+            85,
+            111,
+            892,
+            341
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "13. 液体锌电池是一种电压较高的二次电池，具有成本低、安全性强、可循环使用等特点，其放电过程示意图如图。下列说法不正确的是",
+        "bbox": [
+            85,
+            367,
+            907,
+            444
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/c72a029bfc50ac980535904781f1915bd75a9ea5ef85f845fbf83dd5155b9a9a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            105,
+            461,
+            386,
+            637
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "已知： $\\textcircled { 1 } \\mathrm { Z n } \\left( \\mathrm { O H } \\right) _ { 2 } + 2 \\mathrm { O H } ^ { - } = \\mathrm { Z n } \\left( \\mathrm { O H } \\right) _ { 4 } ^ { 2 - }$ ； $\\textcircled { 2 } \\mathrm { K O H }$ 凝胶中允许离子存在、生成或迁移。",
+        "bbox": [
+            84,
+            657,
+            752,
+            684
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "A. 充电过程中，阴极 的电极反应：B. 放电过程中，正极的电极反应： $\\mathrm { M n O _ { 2 } ^ { + } } 4 \\mathrm { H } ^ { + } { + } 2 \\mathrm { e } ^ { - } \\mathrm { = } \\mathrm { M n } ^ { 2 + } { + } 2 \\mathrm { H } _ { 2 } \\mathrm { O }$ C. 放电过程中， $\\mathrm { H } ^ { + }$ 由正极向负极迁移  \nD. 在充、放电过程中，凝胶中的 可再生",
+        "bbox": [
+            85,
+            706,
+            621,
+            876
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "第14页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            65,
+            176,
+            82
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            112,
+            154,
+            129
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【分析】液体锌电池放电时 Zn 作负极，发生氧化反应，失电子生成 $\\mathrm { Z n ( O H ) _ { 4 } ^ { 2 - } }$ ， 负极电极反应式为$\\mathrm { Z n + 4 O H ^ { - } \\mathrm { - } 2 e \\mathrm { = } } ^ { \\mathrm { Z n } \\mathrm { ( O H ) _ { 4 } ^ { 2 - } } }$ ， $\\mathbf { M n O } _ { 2 }$ 所在电极作正极，发生还原反应生成 $\\mathrm { M n ^ { 2 + } }$ ，正极反应式为 $\\mathrm { M n O _ { 2 } + } 4 \\mathrm { H ^ { + } } { + } 2 \\mathrm { e } ^ { \\mathrm { - } }$ ${ } = \\mathrm { M n } ^ { 2 + } { + } 2 \\mathrm { H } _ { 2 } \\mathrm { O }$ ，放电时，阳离子由负极移向正极、阴离子由正极移向负极；充电时，原电池正负极分别与外加电源正负极相接，作电解池的阳极、阴极，阴阳极电极反应式与负极、正极反应式正好相反，据此分析解答。",
+        "bbox": [
+            84,
+            151,
+            914,
+            401
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．原电池负极反应为 $\\mathrm { Z n + 4 O H ^ { - } \\mathrm { - } 2 e \\mathrm { = } } ^ { \\mathrm { Z n } \\mathrm { ( O H ) _ { 4 } ^ { 2 - } } }$ ， 充电时，原电池负极与外加电源负极相接，作电解池的阴极，阴极电极反应式与负极反应式正好相反，即 $\\mathrm { Z n ( O H ) _ { 4 } ^ { 2 - } + _ { 2 e = Z n + 4 O H } . }$ +2e-═Zn+4OH-，故 A 正确；B．液体锌电池中 $\\mathbf { M n O } _ { 2 }$ 所在电极作正极， $\\mathbf { M n O } _ { 2 }$ 发生还原反应生成 $\\mathrm { M n ^ { 2 + } }$ ，即电极反应式为 $\\mathrm { M n O _ { 2 } + } 4 \\mathrm { H ^ { + } } { + } 2 \\mathrm { e } ^ { \\mathrm { - } }$ ${ } = \\mathrm { M n } ^ { 2 + } { + } 2 \\mathrm { H } _ { 2 } \\mathrm { O }$ ，故 B 正确；C．原电池放电时，阳离子由负极移向正极，即 $\\mathrm { H } ^ { + }$ 由负极向正极迁移，故 C 错误；D．电解时阴极电极反应式 为 +2e-═Zn+4OH-，由于 KOH 凝胶的特殊作用可使 KOH 再生，故 D 正",
+        "bbox": [
+            82,
+            419,
+            909,
+            705
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "确；",
+        "bbox": [
+            87,
+            740,
+            117,
+            756
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "故选：C。",
+        "bbox": [
+            87,
+            787,
+            163,
+            804
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "14. 某温度时，两个恒容密闭容器中仅发生反应 $2 \\mathrm { { N O } _ { 2 } ( g )  2 \\mathrm { { N O } ( g ) + O _ { 2 } ( g ) } }$ $\\Delta \\mathrm { H } > 0$ 。实验测得： $\\mathbf { \\delta } _ { \\mathbb { U } }$ (NO2 )＝k 正 c2(NO2 )， $\\cup _ { \\mathsf { i } \\cong } ( \\mathrm { N O } ) = \\mathrm { k } _ { \\mathsf { i } \\cong } \\mathrm { c } ^ { 2 } ( \\mathrm { N O } ) { \\cdot } \\mathrm { c } ( \\mathrm { O } _ { 2 } )$ ， $\\mathbf { k _ {  } }$ 、k 逆为化学反应速率常数，只受温度影响。",
+        "bbox": [
+            95,
+            834,
+            909,
+            852
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "第15页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            64,
+            830,
+            83
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/a211e330c15b2f3b084c45222e3d3e8873d0552b509ef9669a02efda68f4e543.jpg",
+        "table_caption": [],
+        "table_footnote": [
+            "下列说法不正确的是"
+        ],
+        "table_body": "<table><tr><td rowspan=2 colspan=1>容器编号</td><td rowspan=1 colspan=3>起始浓度 (mol·L-1)</td><td rowspan=1 colspan=1>平衡浓度 (mol·L-1)</td></tr><tr><td rowspan=1 colspan=1>c(NO2)</td><td rowspan=1 colspan=1>c(NO)</td><td rowspan=1 colspan=1>c(02)</td><td rowspan=1 colspan=1>c(02)</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0.6</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>0.2</td></tr><tr><td rowspan=1 colspan=1>Ⅱd:)</td><td rowspan=1 colspan=1>0.6</td><td rowspan=1 colspan=1>0.1</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1></td></tr></table>",
+        "bbox": [
+            89,
+            99,
+            739,
+            275
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "A. Ⅰ 中 $\\Nu { 0 } _ { 2 }$ 的平衡转化率约为 $6 6 . 7 \\%$ B. Ⅱ 中达到平衡状态时， $\\mathrm { c ( O _ { 2 } ) } < 0 . 2 \\ \\mathrm { m o l { \\cdot } L ^ { - 1 } }$ k正C. 该反应的化学平衡常数可表示为 K=D. 升高温度，该反应的化学平衡常数减小",
+        "bbox": [
+            85,
+            335,
+            428,
+            516
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            544,
+            176,
+            562
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            592,
+            154,
+            609
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "【分析】先用三段式法计算出实验Ⅰ中各组分的改变浓度和平衡浓度：",
+        "bbox": [
+            94,
+            639,
+            628,
+            658
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "$2 N O _ { 2 }  ~ 2 N O + O _ { 2 }$ C(始)0.600 $C$ (变) 0.4 0.4 0.2 $C$ (平) 0.2 0.4 0.2 ",
+        "bbox": [
+            89,
+            675,
+            277,
+            760
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "而实验Ⅱ相当于在Ⅰ基础上再加入 NO，平衡会逆向移动，再判断各量的变化。",
+        "bbox": [
+            87,
+            787,
+            692,
+            804
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "0.4 X100%≈66.7%【详解】A、由上述分析可知，Ⅰ中 $\\Nu { 0 } _ { 2 }$ 的平衡转化率为 ，故 A 正确；",
+        "bbox": [
+            92,
+            825,
+            793,
+            862
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "第16页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "B、Ⅰ中平衡时 $\\mathrm { c } ( \\mathrm { O } _ { 2 } ) { = } 0 . 2 \\ \\mathrm { m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ ，实验Ⅱ相当于在Ⅰ基础上再加入NO，平衡会逆向移动， $\\mathrm { c } ( \\mathrm { O } _ { 2 } ) < 0 . 2$ $\\mathrm { m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ ，故 B 正确；",
+        "bbox": [
+            82,
+            64,
+            880,
+            139
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "C、平衡时 υ 正(NO2 )＝υ 逆(NO)，即 k 正 c2(NO2 )＝k 逆 c2(NO)·c(O2 )，得 $\\frac { \\mathrm { k _ { \\overline { { { L E } } } } } } { \\mathrm { k _ { i \\check { \\Sigma } } } } { = } \\frac { c ^ { 2 } \\left( N O \\right) c \\left( O _ { _ 2 } \\right) } { c ^ { 2 } \\left( N O _ { _ 2 } \\right) } \\mathrm { { _ = K } }$ ，故 C 正",
+        "bbox": [
+            87,
+            159,
+            897,
+            200
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "确；",
+        "bbox": [
+            87,
+            243,
+            117,
+            259
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "D、该反应为吸热反应，升高温度， $\\mathrm { K }$ 值增大，故 D 错误。",
+        "bbox": [
+            85,
+            290,
+            537,
+            307
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "答案选 D。",
+        "bbox": [
+            87,
+            337,
+            166,
+            354
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "第Ⅱ卷（非选择题 共 58 分）",
+        "text_level": 1,
+        "bbox": [
+            361,
+            384,
+            625,
+            404
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "15. 草酸亚铁是黄色晶体，常用作照相显影剂、新型电池材料等。",
+        "bbox": [
+            89,
+            434,
+            594,
+            451
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "实验室制备草酸亚铁并测定其中 $\\mathrm { F e } ^ { 2 + }$ 和 $\\mathrm { C _ { 2 } O _ { 4 } } ^ { 2 - }$ 的物质的量之比确定其纯度，步骤如下：",
+        "bbox": [
+            85,
+            480,
+            746,
+            499
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Ⅰ．称取一定质量的硫酸亚铁铵 $\\mathrm { [ ( N H _ { 4 } ) _ { 2 } F e ( S O _ { 4 } ) _ { 2 } ] }$ 于烧杯中，加蒸馏水和稀硫酸，加热溶解，再加饱和$\\mathrm { H } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ 溶液，加热沸腾数分钟，冷却、过滤、洗涤、晾干，得黄色晶体。",
+        "bbox": [
+            90,
+            527,
+            870,
+            546
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            585,
+            648,
+            601
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Ⅱ．称取 $\\mathrm { ~ m ~ g I ~ }$ 中制得的晶体于锥形瓶中，加入过量稀硫酸使其溶解， $7 0 \\mathrm { { ^ \\circ C } }$ 水浴加热，用 c mol·L−1 KMnO4溶液滴定至终点，消耗 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液 $\\mathbf { V } _ { 1 } \\mathrm { m L }$ （其中所含杂质与 ${ \\mathrm { K M n O } } _ { 4 }$ 不反应）。",
+        "bbox": [
+            89,
+            631,
+            904,
+            650
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            687,
+            692,
+            705
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Ⅲ．向Ⅱ滴定后的溶液中加入过量锌粉和稀硫酸，煮沸，至反应完全，过滤，用 $\\mathrm { ~ c ~ m o l { \\cdot } L ^ { - 1 } }$ ${ \\mathrm { K M n O } } _ { 4 }$ 溶液滴定滤液至终点，消耗 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液 $\\mathbf { V } _ { 2 } \\ \\mathrm { ~ m L ~ }$ 。",
+        "bbox": [
+            85,
+            734,
+            905,
+            808
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "Ⅳ．重复上述实验 3 次，计算。",
+        "bbox": [
+            87,
+            838,
+            327,
+            856
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "已知：ⅰ．草酸是弱酸。",
+        "bbox": [
+            87,
+            885,
+            275,
+            902
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "第17页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "ⅱ． $\\mathrm { p H } { > } 4$ 时， $\\mathrm { F e } ^ { 2 + }$ 易被 $\\mathrm { O } _ { 2 }$ 氧化。",
+        "bbox": [
+            90,
+            64,
+            336,
+            82
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "ⅲ．酸性条件下， ${ \\mathrm { K M n O } } _ { 4 }$ 溶液的还原产物为近乎无色的 $\\mathrm { M n } ^ { 2 ^ { + } }$ 。",
+        "bbox": [
+            87,
+            111,
+            566,
+            129
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "(1)Ⅰ 中加入稀硫酸的目的是(2)Ⅱ 中与 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液反应的微粒是(3)Ⅲ 中加入过量锌粉仅将 $\\mathrm { F e } ^ { 3 + }$ 完全还原为 $\\mathrm { F e } ^ { 2 + }$ 。若未除净过量锌粉，则消耗 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液的体积 V",
+        "bbox": [
+            85,
+            160,
+            430,
+            177
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            206,
+            495,
+            224
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            254,
+            836,
+            273
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "_v2 mL（填“ $>$ ”、“ $=$ ”或“ $< \\ '$ ”）。",
+        "bbox": [
+            87,
+            310,
+            383,
+            328
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "(4)Ⅲ 中，滴定时反应的离子方程式是 。",
+        "bbox": [
+            87,
+            357,
+            440,
+            375
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "(5)m gⅠ 中制得的晶体中， $\\mathrm { F e } ^ { 2 + }$ 和 $\\mathrm { C _ { 2 } O _ { 4 } } ^ { 2 - }$ 的物质的量之比是 （用含 $\\mathbf { V } _ { 1 }$ 、 $\\mathbf { V } _ { 2 }$ 的计算式表示）。",
+        "bbox": [
+            85,
+            405,
+            821,
+            423
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1}$ . 抑制 $\\mathrm { F e } ^ { 2 + }$ 水解 $\\textcircled{2}$ . 增强溶液酸性，防止 $\\mathrm { F e } ^ { 2 + }$ 被 $\\mathrm { O } _ { 2 }$ 氧化 $\\textcircled{3}$ . Fe2+ . ④ $\\mathrm { H } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ ",
+        "bbox": [
+            90,
+            453,
+            909,
+            470
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "⑤. ＞ $\\textcircled{6}$ . $\\mathrm { M n O } _ { 4 } ^ { - } + 5 \\mathrm { F e } ^ { 2 + } + 8 \\mathrm { H } ^ { + } = \\mathrm { M n } ^ { 2 + } + 5 \\mathrm { F e } ^ { 3 + } + 4 \\mathrm { H } _ { 2 } \\mathrm { O } \\qquad \\textcircled { 1 } \\ \\frac { 2 v _ { 2 } } { ( v _ { 1 } - v _ { 2 } ) }$ ",
+        "bbox": [
+            89,
+            508,
+            684,
+            546
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            585,
+            154,
+            601
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【分析】先用硫酸亚铁铵 $\\mathrm { [ ( N H _ { 4 } ) _ { 2 } F e ( S O _ { 4 } ) _ { 2 } ] }$ 与饱和 $\\mathrm { H } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ 溶液反应制备草酸亚铁，称取 $\\textrm { m g }$ 草酸亚铁晶体于2-  \n锥形瓶中，加入过量稀硫酸使其溶解，用 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液滴定至终点， $\\mathrm { F e } ^ { 2 + }$ 和 $\\mathrm { C } _ { 2 } \\mathrm { O } ^ { 4 }$ 都反应完， $\\mathrm { F e } ^ { 2 + }$ 被氧化为  \n$\\mathrm { F e } ^ { 3 + }$ ，Ⅱ滴定后的溶液中加入过量锌粉将 $\\mathrm { F e ^ { 3 + } }$ 完全还原为 $\\mathrm { F e } ^ { 2 + }$ ，最后再用等浓度 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液滴定至终点，2- 2-  \n则可以计算出的 $\\mathrm { F e } ^ { 2 + }$ 的含量，则 $\\mathrm { C } _ { 2 } \\mathrm { O } ^ { 4 }$ 消耗的 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液体积为 $\\left( \\mathbf { V } _ { 1 }  – \\mathbf { V } _ { 2 } \\right)$ ），可计算出 $\\mathrm { C } _ { 2 } \\mathrm { O } ^ { 4 }$ 的含量。",
+        "bbox": [
+            85,
+            631,
+            910,
+            818
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【详解】(1)亚铁离子要水解，由信息可知 $\\mathrm { p H } { > } 4$ 时， $\\mathrm { F e } ^ { 2 + }$ 易被 $\\mathrm { O } _ { 2 }$ 氧化，加入稀硫酸的目的是抑制 $\\mathrm { F e } ^ { 2 + }$ 水解；",
+        "bbox": [
+            95,
+            845,
+            922,
+            864
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "第18页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "增强溶液酸性，防止 $\\mathrm { F e } ^ { 2 + }$ 被 $\\mathrm { O } _ { 2 }$ 氧化；故答案为：抑制 $\\mathrm { F e } ^ { 2 + }$ 水解；增强溶液酸性，防止 $\\mathrm { F e } ^ { 2 + }$ 被 $\\mathrm { O } _ { 2 }$ 氧化；",
+        "bbox": [
+            87,
+            64,
+            862,
+            83
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（2）Ⅱ中与 ${ \\mathrm { K M n O } } _ { 4 }$ 溶液反应的微粒有 $\\mathrm { F e } ^ { 2 + }$ 和 $\\mathrm { H } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ ，故答案为： $\\mathrm { F e } ^ { 2 + }$ ； $\\mathrm { H } _ { 2 } \\mathrm { C } _ { 2 } \\mathrm { O } _ { 4 }$ ；",
+        "bbox": [
+            95,
+            110,
+            709,
+            130
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（3）Ⅲ中若未除净过量锌粉，则在后面的滴定反应中锌粉又会将 $\\mathrm { F e } ^ { 3 + }$ 还原为 $\\mathrm { F e } ^ { 2 + }$ ， $\\mathrm { F e } ^ { 2 + }$ 继续和高锰酸钾反应，消耗的高锰酸钾溶液体积偏大，故答案为： $>$ ；",
+        "bbox": [
+            85,
+            158,
+            904,
+            235
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（4）Ⅲ中滴定时， $\\mathrm { F e } ^ { 2 + } .$ 与酸性高锰酸钾溶液反应，离子方程式为：",
+        "bbox": [
+            94,
+            262,
+            596,
+            281
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3294fc517f6de37e871c44b2633a2c71994201d6ad05536934249ce8e13bd4d9.jpg",
+        "text": "$$\n\\mathrm { M n O _ { 4 } ^ { - } + 5 F e ^ { 2 + } + 8 H ^ { + } = M n ^ { 2 + } + 5 F e ^ { 3 + } + 4 H _ { 2 } O } \\ : _ { ; }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            90,
+            307,
+            431,
+            336
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（5）Ⅲ中滴定时， $\\mathrm { M n O ^ { 4 } }$ 与 $\\mathrm { F e } ^ { 2 + }$ 的关系式为： $\\mathrm { M n O } _ { 4 } ^ { - } \\sim 5 \\mathrm { F e } ^ { 2 + }$ MnO4 的物质的量为： ，$\\mathrm { F e } ^ { 2 + }$ 的物质的量为 $5 \\mathrm { v } _ { 2 } \\mathrm { c } \\times 1 0 ^ { - 3 } \\mathrm { m o l }$ ；在Ⅱ中 $\\mathrm { C _ { 2 } O ^ { \\frac { 2 - } { 4 } } \\succeq ^ { M n O _ { 4 } ^ { - } } }$ 的关系式为 , C2O 消耗的${ \\mathrm { K M n O } } _ { 4 }$ 溶液体积为（ $\\left( \\mathbf { V } _ { 1 } - \\mathbf { \\mu } \\mathbf { V } _ { 2 } \\right)$ ）， MnO 的物质的量为： $( \\mathbf { v } _ { 1 } { \\ - } \\mathbf { v } _ { 2 } ) \\mathbf { c } \\times 1 0 ^ { - 3 } \\mathbf { m o l }$ ， $\\mathrm { C _ { 2 } O _ { 4 } } ^ { 2 - }$ 的物质的量为：",
+        "bbox": [
+            85,
+            355,
+            890,
+            498
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "$2 . 5 ( \\mathrm { v } _ { 1 } { - } \\mathrm { v } _ { 2 } ) \\mathrm { c } { \\times } 1 0 ^ { - 3 } \\mathrm { m o l }$ ， $\\mathrm { F e } ^ { 2 + }$ 和 $\\mathrm { C _ { 2 } O _ { 4 } ^ { 2 - } }$ 的物质的量之比为 $\\frac { 5 \\mathrm { { v } } _ { 2 } \\mathrm { { c } } \\times 1 0 ^ { - 3 } \\mathrm { { m o l } } } { 2 . 5 ( \\mathrm { { v } } _ { 1 } \\cdot \\mathrm { { v } } _ { 2 } ) \\mathrm { { c } } \\times 1 0 ^ { - 3 } \\mathrm { { m o l } } } = \\frac { 2 \\nu _ { 2 } } { ( \\nu _ { 1 } - \\nu _ { 2 } ) }$ ，故答案为：",
+        "bbox": [
+            90,
+            532,
+            877,
+            574
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6776b9685535a3a1fdd313e6abe654852933b32145a821c94889e72fba93bdea.jpg",
+        "text": "$$\n\\frac { 2 v _ { 2 } } { ( v _ { 1 } - v _ { 2 } ) } _ { \\circ }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            87,
+            615,
+            169,
+            655
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "【点睛】该题主要考查氧化还原滴定，关键是要理清反应原理，用电子守恒法找出关系式，再由关系式进行计算。",
+        "bbox": [
+            87,
+            690,
+            907,
+            766
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "16. 二氧化氯（ $\\mathrm { C l O } _ { 2 }$ ）广泛应用于纸浆漂白、杀菌消毒和水净化处理等领域。工业上利用甲醇还原 $\\mathrm { { N a C l O _ { 3 } } }$ 的方法制备 $\\mathrm { C l O } _ { 2 }$ ，工艺流程如下：",
+        "bbox": [
+            85,
+            794,
+            912,
+            870
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "第19页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/a362043034cb80ceaad3b1287a2d983ac80c0da615d0f998352d62679ad7e7a7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            51,
+            628,
+            190
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "已知：a．发生器中制备 $\\mathrm { C l O } _ { 2 }$ 的反应： $1 2 \\mathrm { N a C l O _ { 3 } + 8 H _ { 2 } S O _ { 4 } + 3 C H _ { 3 } O H = }$ ",
+        "bbox": [
+            87,
+            221,
+            608,
+            237
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "equation",
+        "img_path": "images/394571f318ca7bee939eed7d3c24228b7b7229e6a3ab533fae8be18493b4a932.jpg",
+        "text": "$$\n1 2 \\mathrm { C l O _ { 2 } \\uparrow + 3 H C O O H + 4 N a _ { 3 } H ( S O _ { 4 } ) _ { 2 } \\downarrow + 9 H _ { 2 } O }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            87,
+            258,
+            394,
+            273
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "b．相关物质的熔沸点：",
+        "bbox": [
+            87,
+            292,
+            267,
+            310
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "table",
+        "img_path": "images/b717952f77df4927e78bd18edf8075d8834367d4298b3e9449e3870a35bb84dc.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>物质</td><td rowspan=1 colspan=1>CH3OH</td><td rowspan=1 colspan=1>HCOOH</td><td rowspan=1 colspan=1>ClO2</td></tr><tr><td rowspan=1 colspan=1>熔点/℃</td><td rowspan=1 colspan=1>-97</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>-59</td></tr><tr><td rowspan=1 colspan=1>沸点/℃</td><td rowspan=1 colspan=1>65</td><td rowspan=1 colspan=1>101</td><td rowspan=1 colspan=1>11</td></tr></table>",
+        "bbox": [
+            89,
+            328,
+            650,
+            492
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "$( 1 ) \\mathrm { C l O } _ { 2 }$ 可用于纸浆漂白、杀菌消毒是因其具有 _性。",
+        "bbox": [
+            87,
+            529,
+            527,
+            546
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "(2)冷却塔用于分离 $\\mathrm { C l O } _ { 2 }$ 并回收 $\\mathrm { C H _ { 3 } O H }$ ，应控制的最佳温度为 _（填字母）。",
+        "bbox": [
+            84,
+            575,
+            712,
+            594
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "A． $0 { \\sim } 1 0 ^ { \\circ } \\mathrm { C }$ B． $2 0 { \\sim } 3 0 ^ { \\circ } \\mathrm { C }$ C． $6 0 { \\sim } 7 0 ^ { \\circ } \\mathrm { C }$ (3)经过程Ⅰ和过程Ⅱ可以获得芒硝（ $\\mathrm { \\Delta N a _ { 2 } S O _ { 4 } { \\cdot } 1 0 H _ { 2 } O }$ ）并使部分原料循环利用。",
+        "bbox": [
+            90,
+            623,
+            633,
+            639
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            671,
+            685,
+            688
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "已知： $\\mathrm { N a _ { 2 } S O _ { 4 } { \\cdot } 1 0 H _ { 2 } O }$ 和 $\\mathrm { N a } _ { 2 } \\mathrm { S O } _ { 4 }$ 的溶解度曲线如下图：",
+        "bbox": [
+            85,
+            719,
+            499,
+            737
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网e卷通组卷系统wwW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "第20页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/3699b7f05cc84858af89d39c51a5dc4f821f97063a2ca90dafda9c95e5dba815.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            105,
+            57,
+            584,
+            253
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled { 1 } \\mathrm { N a } _ { 3 } \\mathrm { H } ( \\mathrm { S O } _ { 4 } ) _ { 2 }$ 处理器中获得芒硝时需加入 $\\mathrm { { N a C l O _ { 3 } } }$ 固体，从芒硝溶解平衡的角度解释其原因： $\\textcircled{2}$ 结合 $\\mathrm { N a _ { 2 } S O _ { 4 } { \\cdot } 1 0 H _ { 2 } O }$ 和 $\\mathrm { N a } _ { 2 } S { \\mathrm { O } } _ { 4 }$ 的溶解度曲线，过程Ⅱ的操作是：在 $3 2 . 4 ^ { \\circ } \\mathrm { C }$ 恒温蒸发， -0$\\textcircled { 3 } \\mathrm { N a } _ { 3 } \\mathrm { H } ( \\mathrm { S O } _ { 4 } ) _ { 2 }$ 处理器的滤液中可以循环利用的原料是 $\\mathrm { { N a C l O _ { 3 } } }$ 和 【答案】 $\\textcircled { 1 } . \\frac { \\mu _ { 2 } } { \\sharp \\sharp } \\langle \\mathcal { k } \\qquad \\mathcal { Q } \\rangle \\cdot \\textbf { B } \\qquad \\textcircled { 3 } . \\textbf { N a } _ { 2 } \\mathrm { S O } _ { 4 } \\boldsymbol { \\cdot } 1 0 \\mathrm { H } _ { 2 } \\mathrm { O } _ { ( \\mathrm { s } ) } \\doteq 2 \\mathrm { N a } ^ { + } _ { ( \\mathrm { a q } ) } + \\mathrm { S O } _ { 4 } ^ { 2 + } ( \\mathrm { a q } ) + 1 0 \\mathrm { H } _ { 2 } \\mathrm { O } _ { ( \\mathrm { s } ) } ,$ $\\mathrm { { N a C l O _ { 3 } } }$ ，使钠离子浓度增大，平衡逆向移动，有利于 $\\mathrm { N a _ { 2 } S O _ { 4 } { \\cdot } 1 0 H _ { 2 } O }$ 的析出 $\\textcircled{4}$ . 冷却结晶，过滤，洗涤，",
+        "bbox": [
+            89,
+            275,
+            863,
+            294
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            322,
+            820,
+            342
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            370,
+            631,
+            388
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            409,
+            914,
+            436
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            473,
+            919,
+            492
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "干燥 ⑤. $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 }$ ",
+        "bbox": [
+            87,
+            530,
+            242,
+            548
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            577,
+            154,
+            595
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【分析】由流程可知，发生器中制备 $\\mathrm { C l O } _ { 2 }$ , 冷却塔用于分离 $\\mathrm { C l O } _ { 2 }$ 并回收 $\\mathrm { C H _ { 3 } O H }$ ，在吸收塔中用冷水冷凝$\\mathrm { C l O } _ { 2 }$ ，最后再储存；发生器中生成的 $\\mathrm { N a _ { 3 } H ( S O _ { 4 } ) _ { 2 } }$ 进入 $\\mathrm { N a _ { 3 } H ( S O _ { 4 } ) _ { 2 } }$ 处理器，用 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 和 $\\mathrm { { N a C l O _ { 3 } } }$ 处理得到$\\mathrm { N a _ { 2 } S O _ { 4 } { \\cdot } 1 0 H _ { 2 } O _ { 4 } }$ 。",
+        "bbox": [
+            85,
+            623,
+            912,
+            756
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1） $\\mathrm { C l O } _ { 2 }$ 可用于纸浆漂白、杀菌消毒是因其具有氧化性，故答案为：氧化；",
+        "bbox": [
+            92,
+            783,
+            746,
+            802
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "（2）冷却塔用于分离 $\\mathrm { C l O } _ { 2 }$ 并回收 $\\mathrm { C H _ { 3 } O H }$ ，根据表格中相关物质的溶解度，控制的温度应该使 $\\mathrm { C H _ { 3 } O H }$ 液化，但是 $\\mathrm { C l O } _ { 2 }$ 不能液化，只有 B 项合适，答案选 B；",
+        "bbox": [
+            94,
+            831,
+            902,
+            850
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            885,
+            492,
+            904
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网e卷通组卷系统wwW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "第21页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "（3） $\\textcircled{1}$ 在处理器中会发生反应： $\\mathrm { N a _ { 2 } S O _ { 4 } \\cdot 1 0 H _ { 2 } O _ { \\mathrm { ( s ) } }  2 N a _ { \\ ( a q ) } ^ { + } + S O _ { 4 } ^ { \\ 2 + } ( a q ) ^ { + } 1 0 H _ { 2 } O }$ ，加入 $\\mathrm { N a C l O _ { 3 } }$ ，使钠离子浓度增大，平衡逆向移动，有利于 $\\mathrm { N a _ { 2 } S O _ { 4 } { \\cdot } 1 0 H _ { 2 } O }$ 的析出，故答案为：",
+        "bbox": [
+            97,
+            54,
+            909,
+            84
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            120,
+            657,
+            139
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "，加入 NaClO3，使钠离子浓度增大，平衡逆向移动，",
+        "bbox": [
+            92,
+            166,
+            892,
+            193
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "有利于 $\\mathrm { N a _ { 2 } S O _ { 4 } { \\cdot } 1 0 H _ { 2 } O }$ 的析出；",
+        "bbox": [
+            87,
+            231,
+            321,
+            248
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 过程Ⅱ的操作为在 $3 2 . 4 ^ { \\circ } \\mathrm { C }$ 恒温蒸发后，再冷却结晶，过滤，洗涤，干燥，故答案为：冷却结晶，过滤，洗涤，干燥；",
+        "bbox": [
+            87,
+            278,
+            897,
+            355
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled { 3 } \\mathrm { N a } _ { 3 } \\mathrm { H } ( \\mathrm { S O } _ { 4 } ) _ { 2 }$ 处理器的滤液中可以循环利用的原料为 $\\mathrm { { N a C l O _ { 3 } } }$ 和 $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 } ,$ 故答案为： $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 _ { \\circ } }$ 。",
+        "bbox": [
+            85,
+            381,
+            768,
+            400
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "17. 含氰根（ $[ \\mathrm { C N ^ { - } } ]$ ）的废水必须经处理后排放。某电镀废水 $\\mathrm { p H } { \\approx } 1 2$ ，氰化物以 $\\mathrm { C N ^ { - } }$ 、 $\\mathrm { C u } \\left( \\mathrm { C N } \\right) _ { 3 } ^ { 2 - }$ 等形式存在",
+        "bbox": [
+            89,
+            420,
+            905,
+            448
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "（均以 CN−计），处理流程如下：",
+        "bbox": [
+            97,
+            486,
+            344,
+            502
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/eca999c1fa55345d76b0f4e2acf80726cae983d85d8324cb65813c0bf59524c6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            519,
+            749,
+            636
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "(1)HCN 是一元弱酸，用离子方程式表示 NaCN 水溶液显碱性的原因：",
+        "bbox": [
+            87,
+            651,
+            689,
+            669
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "(2)二次处理阶段，使用不同方法氧化。",
+        "bbox": [
+            87,
+            699,
+            384,
+            717
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 过硫酸钾（ $\\mathrm { K _ { 2 } S _ { 2 } O _ { 8 } }$ ）氧化法： ${ \\mathrm { K } } _ { 2 } { \\mathrm { S } } _ { 2 } { \\mathrm { O } } _ { 8 }$ 溶液将 $\\mathrm { C N ^ { - } }$ （N 为－3 价）氧化成毒性弱的 CNO−（N 为－3 价）。",
+        "bbox": [
+            82,
+            746,
+            887,
+            764
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "Ⅰ．碱性溶液中 $S _ { 2 } O _ { 8 } ^ { 2 - }$ 在一定条件下氧化CN−生成CNO−和 的离子方程式是 ",
+        "bbox": [
+            90,
+            784,
+            766,
+            813
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "Ⅱ．不同浓度的 ${ \\mathrm { K } } _ { 2 } { \\mathrm { S } } _ { 2 } { \\mathrm { O } } _ { 8 }$ 溶液对 $\\mathrm { C N ^ { - } }$ 的去除率如图 1。工业上选用浓度为 1 mmol·L−1${ \\mathrm { K } } _ { 2 } { \\mathrm { S } } _ { 2 } { \\mathrm { O } } _ { 8 }$ 溶液，不用 $0 . 7 5 \\mathrm { m m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ 和 $2 \\mathrm { m m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ 的原因是 ",
+        "bbox": [
+            90,
+            840,
+            721,
+            859
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "第22页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            64,
+            576,
+            82
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/8c35a44db1a077c27ab359708d61216f4a352795f653c29b700b39deee25f80b.jpg",
+        "image_caption": [
+            "图1CN去除率/%"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            107,
+            103,
+            421,
+            268
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/a633cc7403630ef008b24d4565a6f4087ef6e97cff0c510bdfefea8512d850a2.jpg",
+        "image_caption": [
+            "图2CN的氧化去除机理"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            431,
+            105,
+            732,
+            256
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "Ⅲ．研究 $\\mathrm { C N ^ { - } }$ 的氧化去除机理。（文献中为碱性条件下的结论）",
+        "bbox": [
+            85,
+            305,
+            576,
+            323
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "文献：a．没有 $\\boldsymbol { \\mathrm { C u } } ^ { + }$ ， $\\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 } ^ { 2 - }$ 对CN−没有去除效果。",
+        "bbox": [
+            85,
+            343,
+            467,
+            370
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "b． ${ \\mathsf { S } } _ { 2 } { \\mathsf { O } } _ { 8 } ^ { 2 - }$ 和 $\\boldsymbol { \\mathrm { C u } } ^ { + }$ 反应生成硫酸根自由基（ SO4• ）和 $\\mathrm { C u O }$ 。",
+        "bbox": [
+            85,
+            391,
+            549,
+            418
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "c． 可能转变为羟基自由基（·OH）。",
+        "bbox": [
+            85,
+            439,
+            420,
+            466
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "d． 、·OH 均可将 $\\mathrm { C N ^ { - } }$ 氧化为 $\\mathrm { C N O ^ { - } }$ 。叔丁醇只可以使·OH 失去活性，乙醇可以使 SO4• 、·OH 均失去活性。",
+        "bbox": [
+            87,
+            487,
+            603,
+            513
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            535,
+            450,
+            560
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "实验：相同条件下，向 含 $\\mathrm { C u } \\left( \\mathrm { C N } \\right) _ { 3 } ^ { 2 - }$ 的碱性废水中加入叔丁醇，CN−的去除率没有影响；加入乙醇，CN−的去除率降低 $5 0 \\%$ 。两种不同的 $\\mathrm { C N ^ { - } }$ 的氧化去除机理如图 2，结合文献和实验回答下列问题：",
+        "bbox": [
+            84,
+            580,
+            907,
+            665
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "ⅰ．补全“机理一” ",
+        "bbox": [
+            92,
+            696,
+            389,
+            713
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "ⅱ．从“机理二”可看出 CuO 参与了去除 $\\mathrm { C N ^ { - } }$ ，列举其证据： $\\textcircled{2}$ 电解法：碱性环境中，在阳极发生两步反应，CN−放电生成 CNO−，CNO−再放电生成 $\\mathrm { C O } _ { 2 }$ 和 $\\Nu _ { 2 }$ ，第二步的阳极反应式是 -0",
+        "bbox": [
+            89,
+            744,
+            631,
+            760
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            791,
+            904,
+            865
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "第23页/共33页",
+        "bbox": [
+            435,
+            970,
+            563,
+            985
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "【 答 案 】 ① .",
+        "bbox": [
+            94,
+            73,
+            547,
+            96
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ · 2 2 +CN +20H $\\mathrm { C N O ^ { - } } + 2 \\mathrm { S O _ { 4 } ^ { 2 - } } + \\mathrm { H _ { 2 } O }$ $\\textcircled{3}$ .  1 mmol·L−1 比 $0 . 7 5 \\mathrm { m m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ 的反应速率快，CN−的去除率高，比 $2 \\mathrm { m m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ 成 ",
+        "bbox": [
+            250,
+            73,
+            825,
+            97
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            129,
+            914,
+            158
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "本低 ④. CN−、CNO−、 $\\mathrm { S O } _ { 4 } ^ { - }$ 、 $\\mathsf { S O } _ { 4 } ^ { 2 - }$ （从左到右） $\\textcircled{5}$ . 碱性条件下要有 $\\boldsymbol { \\mathrm { C u } } ^ { + }$ 才能去除 $\\mathrm { C N ^ { - } }$ ，而 $\\boldsymbol { \\mathrm { C u } } ^ { + }$ 会  \n生成 CuO，加入乙醇，可以使 失去活性，而 CN-的去除率仍然有 $5 0 \\%$ ，说明 CuO 参与了去除 CN−2CNO'+4OH' -6e' =2CO2 ↑ $+ \\mathrm { N } _ { 2 }$ ↑ +2H2O  \n$\\textcircled{6}$ .",
+        "bbox": [
+            84,
+            184,
+            907,
+            323
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            350,
+            154,
+            367
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【分析】（1）CN−水解显碱性；",
+        "bbox": [
+            95,
+            397,
+            332,
+            416
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（2） ${ \\mathrm { K } } _ { 2 } { \\mathrm { S } } _ { 2 } { \\mathrm { O } } _ { 8 }$ 溶液将CN−（N 为－3 价）氧化成毒性弱的CNO−（N 为－3 价），$\\textcircled{1}$ 根据氧化还原原理书写氧化还原方程式；由图 $1$ 比较CN−的去除率，考虑反应的速率和原料的经济性；由图2 结合题目信息分析反应机理。",
+        "bbox": [
+            87,
+            444,
+            894,
+            568
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 阳极第二步反应为 CNO−再放电生成 $\\mathrm { C O } _ { 2 }$ 和 $\\Nu _ { 2 }$ ， CNO−中碳元素显 $^ { + 4 }$ 价，氮元素显-3 价。",
+        "bbox": [
+            85,
+            594,
+            798,
+            614
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）HCN 是一元弱酸，NaCN 会水解导致溶液显碱性，离子方程式为：$\\mathrm { C N } { } ^ { - } + \\mathrm { H } _ { 2 } \\mathrm { O }  \\mathrm { H C N } + \\mathrm { O H } ^ { - }$ ，故答案为： $\\mathrm { C N } { } ^ { - } { + } \\mathrm { H } _ { 2 } \\mathrm { O }  \\mathrm { H C N } { + } \\mathrm { O H } ^ { - }$ ；",
+        "bbox": [
+            89,
+            642,
+            712,
+            718
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（2） $\\textcircled{1}$ Ⅰ、碱性溶液中 $\\mathsf { S } _ { 2 } \\mathsf { O } _ { 8 } ^ { 2 - }$ 在一定条件下氧化CN−生成CNO−和 的离子方程式为：",
+        "bbox": [
+            94,
+            737,
+            781,
+            765
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "一定条件$\\mathrm { S } _ { 2 } \\mathrm { O } _ { 8 } ^ { 2 - } { + } \\mathrm { C N } ^ { - } { + } 2 \\mathrm { O H } ^ { - }$ $\\mathrm { C N O ^ { - } } + 2 \\mathrm { S O _ { 4 } ^ { 2 - } } + \\mathrm { H _ { 2 } O } \\textsuperscript { 2 - }$ ；",
+        "bbox": [
+            87,
+            800,
+            504,
+            845
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "Ⅱ、由图 1 看出，选用浓度为 $\\mathrm { 1 m m o l { \\cdot } L ^ { - 1 } K _ { 2 } S _ { 2 } O _ { 8 } }$ 溶液，既考虑了反应的速率和 CN−的转化率，也考虑了成本，故答案为： $1 \\mathrm { m m o l { \\cdot } L ^ { - 1 } }$ 比 $0 . 7 5 \\mathrm { m m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ 的反应速率快，CN−的去除率高，比 $2 \\mathrm { m m o l } { \\cdot } \\mathrm { L } ^ { - 1 }$ 成本低；",
+        "bbox": [
+            89,
+            877,
+            902,
+            896
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "一定条件",
+        "bbox": [
+            823,
+            53,
+            909,
+            73
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "第24页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            64,
+            853,
+            83
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "Ⅲ、ⅰ、结合文献资料（b）可知 和 $\\boldsymbol { \\mathrm { C u } } ^ { + }$ 反应生成硫酸根自由基 （ ）和 CuO，再结合总反应看，再与 CN−反应生成 CNO−和 ， 故图中机理一所填物质依次为： $\\mathrm { C N ^ { - } }$ 、CNO−、 、 （从左到右）；故答案为：CN−、CNO−、 、 （从左到右）；",
+        "bbox": [
+            85,
+            102,
+            914,
+            243
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "ⅱ、碱性条件下，没有 $\\boldsymbol { \\mathrm { C u } } ^ { + }$ ，CN-不会被去除，而Cu+会生成CuO，加入乙醇，可以使 失去活性，而CN-的去除率仍然有 $5 0 \\%$ ，说明 CuO 参与了去除 CN−；故答案为：碱性条件下要有 $\\boldsymbol { \\mathrm { C u } } ^ { + }$ 才能去除 $\\mathrm { C N ^ { - } }$ ，而Cu+会生成 CuO，加入乙醇，可以使 SO4 失去活性，而 CN-的去除率仍然有 $5 0 \\%$ ，说明 CuO 参与了去除CN−；",
+        "bbox": [
+            84,
+            262,
+            904,
+            457
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 阳极第二步反应为 CNO−再放电生成 $\\mathrm { C O } _ { 2 }$ 和 $\\Nu _ { 2 }$ ，电极反应式为：",
+        "bbox": [
+            85,
+            485,
+            591,
+            504
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "2CNO'+40H -6e'=2CO2 ↑ $+ \\mathrm { N } _ { 2 }$ ↑ +2H2O ",
+        "bbox": [
+            89,
+            531,
+            447,
+            556
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【点睛】该试题主要考查信息的处理能力，要先分析出总反应，再结合图中信息分析反应机理一和机理二，要求学生有一定的归纳整理能力。",
+        "bbox": [
+            89,
+            588,
+            912,
+            663
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "18. 探究铁在某浓度 $\\mathrm { H _ { 3 } P O _ { 4 } }$ 和 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 的混合溶液中反应的情况，进行如下实验：",
+        "bbox": [
+            87,
+            692,
+            689,
+            709
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "table",
+        "img_path": "images/74e7b8b058c18aa11083da26f8881e37884ac3e9a1277593e85ecb4567069078.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>实验</td><td rowspan=1 colspan=1>操作</td><td rowspan=1 colspan=1>现象</td></tr><tr><td rowspan=1 colspan=1>I</td><td rowspan=1 colspan=1>将除去氧化膜的</td><td rowspan=1 colspan=1>一段时间后铁钉表面突然产生大量气泡，随后停止产生气泡；一</td></tr></table>",
+        "bbox": [
+            89,
+            727,
+            791,
+            915
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "第25页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "table",
+        "img_path": "images/0648da1f9e99c4c4d482f83add06abfc5f7158453bbdb12c2955da07756bb2ce.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>铁钉置于烧杯 中，加入30mL 1.0 mol·L-1</td><td>段时间后再产生大量气泡，再停止，出现周而往复的现象。过程</td></tr><tr><td>H₃PO4和 3 mL 30% H2O2 的混合溶液 (pH≈1) 。</td><td>中，溶液保持澄清。 $\\r$ 0</td></tr><tr><td>将与实验I相同 的铁钉放入烧杯 Ⅱ 中，加入30mL 1.0 mol·L-1H3PO4 和3mLH2O。</td><td>片刻后铁钉表面持续产生气泡，溶液保持澄清。</td></tr></table>",
+        "bbox": [
+            89,
+            48,
+            791,
+            645
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "已知： $\\mathrm { F e _ { 3 } ( P O _ { 4 } ) _ { 2 } }$ 难溶于水， $\\mathrm { F e ( H _ { 2 } P O _ { 4 } ) _ { 2 } }$ 溶于水。",
+        "bbox": [
+            87,
+            674,
+            443,
+            692
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "(1)用 $8 5 \\%$ $\\mathrm { H _ { 3 } P O _ { 4 } }$ 配制 $1 0 0 \\mathrm { m L } 1 . 0 \\mathrm { m o l } { \\cdot } \\mathrm { L } ^ { - 1 } \\mathrm { H } _ { 3 } \\mathrm { P O } _ { 4 }$ 所用的玻璃仪器有量筒、烧杯、玻璃棒、胶头滴管、(2)实验Ⅱ中铁钉表面产生气体的化学方程式是 (3)探究停止产生气泡的原因。",
+        "bbox": [
+            92,
+            720,
+            907,
+            739
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            769,
+            507,
+            787
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            816,
+            314,
+            833
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "提出假设：铁钉表面形成了含有 $^ { \\cdot + 3 }$ 价铁的氧化膜将铁钉覆盖。",
+        "bbox": [
+            85,
+            864,
+            563,
+            882
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "第26页/共33页",
+        "bbox": [
+            435,
+            970,
+            563,
+            985
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "甲同学进行实验Ⅲ，得出假设成立的结论。",
+        "bbox": [
+            89,
+            65,
+            416,
+            82
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "实验Ⅲ：将洗净的实验Ⅰ中无气泡产生时的铁钉置于试管中，加入滴有KSCN 溶液的稀 $\\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 }$ ，振荡，静",
+        "bbox": [
+            87,
+            112,
+            904,
+            130
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "置，溶液呈红色。",
+        "bbox": [
+            87,
+            168,
+            221,
+            185
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "乙同学认为实验Ⅲ无法证实假设成立，其理由是 乙同学通过改进实验证实了假设成立。",
+        "bbox": [
+            87,
+            215,
+            514,
+            233
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            262,
+            381,
+            280
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "(4)铁钉表面突然产生大量气泡的可能原因是 $\\mathrm { F e } ^ { 2 + }$ 迅速被 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 氧化形成氧化膜，使聚集在铁钉表面的 $\\mathrm { H } _ { 2 }$ 脱离铁钉表面。",
+        "bbox": [
+            87,
+            310,
+            900,
+            385
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 实验Ⅳ证实了形成氧化膜过程中产生 $\\mathrm { H } ^ { + }$ 。",
+        "bbox": [
+            85,
+            413,
+            423,
+            431
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "实验Ⅳ：_ （填操作），滴入少量 $\\mathrm { F e S O _ { 4 } }$ 溶液后，立即测定 $\\mathrm { p H }$ ，pH 迅速降低。",
+        "bbox": [
+            85,
+            461,
+            729,
+            479
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 形成氧化膜（以 $\\mathrm { F e } _ { 2 } \\mathrm { O } _ { 3 }$ 计）的离子方程式是 C(5)实验Ⅰ中周而往复的现象与铁钉表面氧化膜的生成和溶解密切相关，从反应的速率",
+        "bbox": [
+            87,
+            508,
+            497,
+            526
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            556,
+            747,
+            574
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "角度分析其原因： ",
+        "bbox": [
+            87,
+            604,
+            292,
+            621
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1}$ . 100mL 容量瓶 $\\textcircled{2}$ . $\\mathrm { F e + 2 H _ { 3 } P O _ { 4 } } \\mathrm { = F e ( H _ { 2 } P O _ { 4 } ) _ { 2 } } + \\mathrm { H _ { 2 } \\uparrow }$ $\\textcircled{3}$ . 未排除氧气的干扰",
+        "bbox": [
+            80,
+            642,
+            910,
+            670
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "$2 \\mathrm { F e } ^ { 2 + } + \\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 } + \\mathrm { H } _ { 2 } \\mathrm { O } = \\mathrm { F e } _ { 2 } \\mathrm { O } _ { 3 } + 4 \\mathrm { H } ^ { + }$ $\\textcircled{4}$ . 取与实验 I 初始时 pH 和浓度均相同的 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液于试管中 $\\textcircled{5}$ ",
+        "bbox": [
+            90,
+            697,
+            895,
+            724
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{6}$ . 铁与磷酸反应生成氢气和 $\\mathrm { F e ^ { 2 + } }$ ， $\\mathrm { F e ^ { 2 + } }$ 在铁钉表面迅速被氧化形成氧化膜，使聚集在铁钉表面的氢气脱离：随后发生磷酸溶解氧化膜的慢反应，氧化膜覆盖铁钉表面时不产生气泡，当氧化膜溶解后，铁又与磷",
+        "bbox": [
+            90,
+            762,
+            909,
+            781
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            818,
+            909,
+            837
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "酸反应产生氢气 ",
+        "bbox": [
+            87,
+            873,
+            216,
+            891
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "第27页/共33页",
+        "bbox": [
+            435,
+            970,
+            563,
+            985
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "text_level": 1,
+        "bbox": [
+            95,
+            65,
+            154,
+            82
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【分析】题目是进行探究性实验，在实验 I 中，铁钉表面产生气泡，是因为铁与 $\\mathrm { H _ { 3 } P O _ { 4 } }$ 反应生成氢气，因为溶液保持澄清，根据信息可知还生成了 $\\mathrm { F e ( H _ { 2 } P O _ { 4 } ) _ { 2 } }$ ，一段时间后再产生大量气泡，再停止，出现周而往复的现象，与实验 $\\mathrm { I I }$ 对比可知是 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 发生了作用，再根据后续的探究性实验分析出现周而往复的现象的原因。",
+        "bbox": [
+            85,
+            110,
+            912,
+            298
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）根据配制一定物质的量的溶液所需要的仪器，还缺少 $1 0 0 \\mathrm { m L }$ 容量瓶，故答案为： $1 0 0 \\mathrm { m L }$ 容",
+        "bbox": [
+            90,
+            325,
+            910,
+            346
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "量瓶；",
+        "bbox": [
+            89,
+            382,
+            134,
+            399
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（2）由题目信息可知，铁与 $\\mathrm { H _ { 3 } P O _ { 4 } }$ 反应生成氢气和 $\\mathrm { F e ( H _ { 2 } P O _ { 4 } ) _ { 2 } }$ ，化学方程式为：",
+        "bbox": [
+            95,
+            429,
+            702,
+            448
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4c48e5dd7cc70fbee6b9c6427dd612137d7e5b7941e35657550f4a490a9a6f78.jpg",
+        "text": "$$\n\\mathrm { F e + 2 H _ { 3 } P O _ { 4 } = F e ( H _ { 2 } P O _ { 4 } ) _ { 2 } + H _ { 2 } \\uparrow } _ { }  _ { ; }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            90,
+            475,
+            364,
+            501
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（3）氧气在酸性条件下可以将亚铁离子氧化成成铁离子，故实验Ⅲ无法证实假设成立，故答案为：未排除氧气的干扰；",
+        "bbox": [
+            87,
+            532,
+            897,
+            608
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（4） $\\textcircled{1}$ 、实验Ⅳ要证实形成氧化膜过程中产生 $\\mathrm { H } ^ { + }$ ，根据控制变量的思想，操作为：取与实验 I 初始时 pH",
+        "bbox": [
+            97,
+            636,
+            905,
+            655
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "和浓度均相同的 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液于试管中，滴入少量 FeSO4溶液后，立即测定 $\\mathrm { p H }$ ， $\\mathrm { p H }$ 迅速降低；故答案为：取",
+        "bbox": [
+            89,
+            690,
+            909,
+            709
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "与实验 I 初始时 $\\mathrm { p H }$ 和浓度均相同的 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液于试管中；",
+        "bbox": [
+            87,
+            746,
+            517,
+            765
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 、亚铁离子被 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ 溶液氧化为 $\\mathrm { F e } _ { 2 } \\mathrm { O } _ { 3 }$ ，离子方程式为： $2 \\mathrm { F e } ^ { 2 + } + \\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 } + \\mathrm { H } _ { 2 } \\mathrm { O } = \\mathrm { F e } _ { 2 } \\mathrm { O } _ { 3 } + 4 \\mathrm { H } ^ { + } \\ .$ ；",
+        "bbox": [
+            87,
+            784,
+            803,
+            813
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（5）实验Ⅰ中周而往复的现象与铁钉表面氧化膜的生成和溶解密切相关，从反应的速率角度分析如下：",
+        "bbox": [
+            90,
+            841,
+            885,
+            860
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统www.zxxK.CoM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "第28页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "铁与磷酸反应生成氢气和 $\\mathrm { F e } ^ { 2 + }$ ， $\\mathrm { F e } ^ { 2 + }$ 在铁钉表面迅速被氧化形成氧化膜，使聚集在铁钉表面的氢气脱离：",
+        "bbox": [
+            85,
+            64,
+            885,
+            83
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "随后发生磷酸溶解氧化膜的慢反应，氧化膜覆盖铁钉表面时不产生气泡，当氧化膜溶解后，铁又与磷酸反应产生氢气。",
+        "bbox": [
+            80,
+            120,
+            904,
+            195
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "故答案为：铁与磷酸反应生成氢气和 $\\mathrm { F e } ^ { 2 + }$ ， $\\mathrm { F e } ^ { 2 + }$ 在铁钉表面迅速被氧化形成氧化膜，使聚集在铁钉表面的",
+        "bbox": [
+            85,
+            222,
+            897,
+            241
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "氢气脱离：随后发生磷酸溶解氧化膜的慢反应，氧化膜覆盖铁钉表面时不产生气泡，当氧化膜溶解后，铁",
+        "bbox": [
+            85,
+            279,
+            905,
+            297
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "又与磷酸反应产生氢气。",
+        "bbox": [
+            89,
+            335,
+            275,
+            353
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "【点睛】该题是探究性实验题，需根据实验现象分析反应原理，按照题目的探究步骤分析发生的反应，试题的难点为如何解释气泡的产生和停止反复出现的现象，要求有较强的思考分析能力。",
+        "bbox": [
+            89,
+            381,
+            905,
+            457
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "19. 多奈哌齐可用于治疗阿尔茨海默病，中间体 $\\mathrm { L }$ 的合成路线如下：",
+        "bbox": [
+            89,
+            485,
+            615,
+            504
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/75fa1914d45ba276be0bb1fbf0ef466fd927c799c5833e9ee59c84565d41f7b8.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            99,
+            518,
+            801,
+            751
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "已知：ⅰ． $\\mathrm { R } _ { 1 } \\mathrm { - C H O } - \\mathrm { \\Pi } _ { \\mathrm { - } } ^ { \\mathrm { H O O } } \\mathrm { \\underline { { C } } \\underline { { \\mathrm { H } } } _ { 2 } \\mathrm { C O O H } } \\mathrm { \\longrightarrow \\mathrm { R } } _ { 1 } \\mathrm { - C H = C H - C O O H }$ ",
+        "bbox": [
+            87,
+            777,
+            573,
+            797
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/33ec95a84c68366c772a1833a1ec56136d74524857cceb792532ecacf1777fe0.jpg",
+        "text": "$$\n\\left. \\right. \\frac { \\mathrm { H } _ { 2 } \\mathrm { S O } _ { 4 } } { \\mathrm { C H } _ { 2 } = \\mathrm { C H } ^ { - } \\mathrm { R } _ { 2 } } \\left. \\right. - \\mathrm { C H } _ { 2 } \\mathrm { - C H } _ { 2 } \\mathrm { - R } _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            136,
+            815,
+            510,
+            848
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统www.zxxK.coM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "第29页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/9f15fc6a3a2a3777c5ed5a3e66df30cea021ea7773a98488a4425917f1189e2a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            51,
+            539,
+            97
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(1)A 中所含官能团的名称是",
+        "bbox": [
+            89,
+            130,
+            364,
+            148
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "$( 2 ) \\mathrm { A } \\to \\mathrm { B }$ 的化学方程式是 ",
+        "bbox": [
+            87,
+            178,
+            341,
+            196
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(3)芳香化合物 $\\mathrm { X }$ 是 D 的同分异构体，符合下列条件的 X 的结构简式是 ",
+        "bbox": [
+            87,
+            227,
+            689,
+            243
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 核磁共振氢谱有 3 组吸收峰，峰面积比为 $1 : 2 : 2$ ",
+        "bbox": [
+            87,
+            274,
+            487,
+            290
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "②1 mol X 与足量的金属钠反应，可生成 1 mol $\\mathrm { H } _ { 2 }$ ",
+        "bbox": [
+            87,
+            322,
+            467,
+            337
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(4)实验室检验 E 中含氧官能团的试剂及现象为 ",
+        "bbox": [
+            85,
+            369,
+            507,
+            386
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(5)1 mol F 生成 1 mol G 需要消耗 _mol $\\mathrm { H } _ { 2 }$ 。",
+        "bbox": [
+            89,
+            417,
+            450,
+            432
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "$( 6 ) G  \\mathrm { H }$ 的反应类型是",
+        "bbox": [
+            87,
+            463,
+            324,
+            481
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(7)K 的结构简式是 c",
+        "bbox": [
+            87,
+            512,
+            292,
+            527
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "(8)由 L 可通过如下过程合成多奈哌齐：",
+        "bbox": [
+            87,
+            558,
+            384,
+            576
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/356c27e0331104959514b0275bd8997bc5f2cb18718a712da829afd4217868d3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            97,
+            593,
+            638,
+            668
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "试剂 a 结构简式是 ",
+        "bbox": [
+            87,
+            688,
+            334,
+            705
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/6bdd070e4dae22d765e2741de8d2e690c43c5cca435226ab13db62cb5d143ee9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            95,
+            721,
+            917,
+            794
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/eb9b2509f4dfefe9a81c897d97266a50a5b90fcfbbd3aefbc67bf94701e2fd40.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            833,
+            836,
+            898
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "第30页/共33页",
+        "bbox": [
+            435,
+            970,
+            563,
+            985
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "$\\textcircled{8}$ ",
+        "bbox": [
+            884,
+            866,
+            907,
+            879
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "image",
+        "img_path": "images/4f44a1a233c3bd86b51228eb24b8070d220e6d0ab981d243405c3d56cf872b64.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            51,
+            191,
+            90
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            109,
+            154,
+            127
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "0H【分析】A 为 ，与氯气发生取代反应生成 B，由 B 的分子式结合 D 的结构，可知 B 的结构简",
+        "bbox": [
+            92,
+            142,
+            914,
+            221
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "OH式为： C1 ，氯原子再发生水解反应生成 C，C 的结构简式为： O-H ，再发生取代反0",
+        "bbox": [
+            87,
+            228,
+            914,
+            281
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "应生成 D；E 到 F 的反应根据信息ⅰ分析，可得出 F 的结构简式为",
+        "bbox": [
+            87,
+            351,
+            601,
+            369
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/fb4fe2eed636ac832492fe70a7478b913d52154f63eb01abc3b13e134e574532.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            610,
+            318,
+            715,
+            379
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "，再与氢气发生加成反",
+        "bbox": [
+            729,
+            353,
+            909,
+            369
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/e2f59797abf47ed1a3bdf32e2252d518504945c01bd7e56ecfb70621a8d9a6ed.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            85,
+            460,
+            388,
+            531
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "，G 到 $_ \\mathrm { H }$ 为取代反应，H 的结构简式为",
+        "bbox": [
+            401,
+            481,
+            712,
+            529
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/b296700ccc604a9ac3e962cfad802a5e9ab0f750093219e236347b2ac9babfe1.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            719,
+            439,
+            912,
+            531
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "$\\mathrm { C O C l } _ { 2 }$ 发生取代反应生成 I，其结构简式为",
+        "bbox": [
+            85,
+            639,
+            438,
+            657
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/2b9b9fb635701912a0b9485372314ef0e7c5cce48d3ff30f5389a553722394c5.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            445,
+            588,
+            552,
+            683
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "，由信息ⅱ的反应可推出 K 的结构简式为",
+        "bbox": [
+            564,
+            639,
+            912,
+            657
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/d3605ea03bb0f4ce80119f9ccba0ffaa3daf8e0c2717bcf082cfa1de4ba1f433.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            737,
+            389,
+            802
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "image",
+        "img_path": "images/337ea0eff0cc8497f5666deeab6546df41cfecac0098b1a12281645b7cacfe50.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            94,
+            821,
+            329,
+            863
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "，含有的官能团为羟基，故答案为：羟基；",
+        "bbox": [
+            337,
+            844,
+            668,
+            863
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 00 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            327,
+            40
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "第31页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "（2） $) \\mathrm { A } \\to \\mathrm { B }$ 的化学方程式为",
+        "bbox": [
+            99,
+            74,
+            310,
+            91
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/d49c71d388a841c0ea20ad091fc956ad7b91d9b32f2e9abb8bba943f6eaca423.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            317,
+            51,
+            722,
+            96
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/836095977228ac4a33479bc00f2251553500dc61b20e1b545963b7db9db6c643.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            134,
+            416,
+            179
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/29744bde50bbdcc36c3753aa5d0e2eabb43783193dff6140c3dc27cc808f6772.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            95,
+            202,
+            347,
+            246
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "，X 是其同分异构体，核磁共振氢谱有 3 组吸收峰，峰面积比为",
+        "bbox": [
+            357,
+            224,
+            853,
+            241
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "$1 : 2 : 2$ ，说明其有 3 种等效氢，D 中共有 10 个 $_ \\mathrm { H }$ ，则分别为 2、4、4 个， $1 \\mathrm { m o l } \\mathrm { X }$ 与足量的金属钠反应，",
+        "bbox": [
+            85,
+            287,
+            890,
+            307
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/27062b1dfed342cd38403e05caefe3eb8a32ad17e43d891bd7a58512c976a61f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            348,
+            833,
+            420
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（4）E 中的含氧官能团为醛基，检验试剂为银氨溶液，现象为有银镜产生，故答案为：银氨溶液、出现银",
+        "bbox": [
+            99,
+            447,
+            909,
+            466
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "镜；",
+        "bbox": [
+            87,
+            504,
+            115,
+            520
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（5）F 中有 4 个碳碳双键，故 1mol 的 F 会消耗 $4 \\mathrm { m o l H } _ { 2 }$ ，故答案为：4mol；",
+        "bbox": [
+            95,
+            550,
+            662,
+            569
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/0415872dc78beaa09486ea1ede2338d7f06431d397acc1b73512b33f8c7d467f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            95,
+            604,
+            357,
+            675
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "H 的结构简式为",
+        "bbox": [
+            374,
+            626,
+            521,
+            643
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/a284953fdb98425bddc296658d0415174cfc285bfce0e3cf6b76e1d9533fd735.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            529,
+            585,
+            648,
+            675
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "，N 上的 $_ \\mathrm { H }$ 原子被-COOCH3取",
+        "bbox": [
+            662,
+            626,
+            900,
+            643
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "代，故答案为：取代反应；",
+        "bbox": [
+            87,
+            709,
+            294,
+            727
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（7） $\\mathrm { K }$ 到 $\\mathrm { L }$ 的反应为信息ⅱ的反应原理，为苯环上断开一个 H，再对碳碳双键进行加成，由 $\\mathrm { L }$ 的结构简式",
+        "bbox": [
+            99,
+            756,
+            909,
+            776
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "可推出 $\\mathrm { K }$ 的结构简式为",
+        "bbox": [
+            87,
+            851,
+            270,
+            868
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/7d07335ddd014a4d8fe452039079e0b94634dd6918ceca499c1cf6c024263f86.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            280,
+            818,
+            546,
+            883
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "，故答案为：",
+        "bbox": [
+            563,
+            851,
+            655,
+            866
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wwW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "第32页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/3e2ccb42e5731deb5ed4789ccb425759a0cac251220e46d3b893bb81732a1196.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            85,
+            49,
+            902,
+            401
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "【点睛】该题主要考查有机推断，主要是结合题目信息和物质的分子式推出物质的结构简式，充分利用题给信息进行分析解答，明确有机物的官能团及性质是解本题关键。",
+        "bbox": [
+            87,
+            428,
+            905,
+            504
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网e卷通组卷系统wWW.zxXK.COM zuiuan.xkw.com",
+        "bbox": [
+            85,
+            8,
+            326,
+            40
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "第33页/共33页",
+        "bbox": [
+            435,
+            969,
+            563,
+            985
+        ],
+        "page_idx": 32
+    }
+]
