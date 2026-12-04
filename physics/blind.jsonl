@@ -1267,3 +1267,18 @@
 {"id": "physics.xc-qm.2025.q6", "source": "xc-qm-2025", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:47:51Z"}
 {"id": "physics.xc-qm.2025.q1", "source": "xc-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:47:51Z"}
 {"id": "physics.xc-qm.2025.q19.1", "source": "xc-qm-2025", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-03T16:47:51Z"}
+{"id": "physics.xc-em.2019.q6", "source": "xc-em-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:29Z"}
+{"id": "physics.xc-em.2019.q2", "source": "xc-em-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:28Z"}
+{"id": "physics.xc-em.2019.q10.2", "source": "xc-em-2019", "page": 11, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:33Z", "first_problems": ["题干多出“的”字：原图为“方向垂直于斜面向下 匀强磁场”，记录为“方向垂直于斜面向下的匀强磁场”。"], "fixed_tried": true}
+{"id": "physics.xc-em.2019.q4", "source": "xc-em-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:28Z"}
+{"id": "physics.xc-em.2019.q5", "source": "xc-em-2019", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:28Z"}
+{"id": "physics.xc-em.2019.q9.4", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:29Z"}
+{"id": "physics.xc-em.2019.q11.2", "source": "xc-em-2019", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:14Z"}
+{"id": "physics.xc-em.2019.q12.1", "source": "xc-em-2019", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:28Z"}
+{"id": "physics.xc-em.2019.q9.1", "source": "xc-em-2019", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:17Z"}
+{"id": "physics.xc-em.2019.q1", "source": "xc-em-2019", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:20Z"}
+{"id": "physics.xc-em.2019.q12.2", "source": "xc-em-2019", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:24Z"}
+{"id": "physics.xc-em.2019.q10.1", "source": "xc-em-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:28Z"}
+{"id": "physics.xc-em.2019.q3", "source": "xc-em-2019", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:31Z"}
+{"id": "physics.xc-em.2019.q7", "source": "xc-em-2019", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:31Z"}
+{"id": "physics.xc-em.2019.q9.5", "source": "xc-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T02:12:31Z"}
