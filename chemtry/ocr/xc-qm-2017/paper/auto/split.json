@@ -1,0 +1,605 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "17",
+   "text": "C、Si 是构成无机非金属材料的重要元素。"
+  },
+  {
+   "pid": "p2",
+   "title": "18",
+   "text": "$2 5 \\mathrm { ^ \\circ C }$ 时，向 10 mL 0.1 mol·L-1 $\\mathrm { N H _ { 4 } H S O _ { 4 } }$ 溶液中逐滴滴入 0.1 mol·L-1 NaOH 溶液，溶液的 pH 与 NaOH 溶液体积关系如右图所示：\n\n![](images/6161802818dd42f38fb226c4bf33832ca02f9096a956d28574d07aa32fda8137.jpg)"
+  },
+  {
+   "pid": "p3",
+   "title": "19",
+   "text": "$\\mathrm { C u S O _ { 4 } }$ 用途广泛，以 Cu 为原料制 $\\mathrm { C u S O _ { 4 } }$ 有多种方法。"
+  },
+  {
+   "pid": "p4",
+   "title": "20",
+   "text": "大气污染物主要成分是 $\\mathrm { S O } _ { 2 }$ 、 $\\mathrm { N O } _ { 2 } .$ 、 $\\mathrm { C } _ { \\mathrm { x } } \\mathrm { H _ { y } }$ 及可吸入颗粒等，主要来自于燃煤、机动车尾气和工业废气。"
+  },
+  {
+   "pid": "p5",
+   "title": "21",
+   "text": "$\\mathrm { F e ( O H ) _ { 3 } }$ 可用来制颜料、药物，作净水剂。现设计实验研究制备 $\\mathrm { F e ( O H ) _ { 3 } }$ 的方法。\n\n资料：新制 $\\mathrm { F e ( O H ) _ { 3 } }$ 在溶液中存在两种电离： $\\mathrm { F e ^ { 3 + } } { + } 3 \\mathrm { O H } {  } \\mathrm { F e ( O H ) _ { 3 } } { \\Longleftrightarrow } \\mathrm { H } ^ { + } { + } \\mathrm { F e O _ { 2 } } { + } \\mathrm { H _ { 2 } O }$"
+  },
+  {
+   "pid": "p6",
+   "title": "22",
+   "text": "高聚物的合成与结构修饰是制备具有特殊功能材料的重要过程。下图是合成具有特殊功能高分子CH₃-CH₂-c\\$ )的材料W( 流程：\n\n![](images/781e85a7cad7edfbc1284b594a5d4798449336b94ffd1fd6d23daa5f8a078be1.jpg)\n\n0已知： LiAH4，R-CH₂OH0 →R₁-C-OR₂+R₁-C-OH(R、 $\\pmb { \\mathrm { R } } _ { 1 }$ 、R₂代表烃基）"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某简易净水器如右图所示。下列说法中，正确的是\n\n![](images/929d4538c4dfa9513248cf95b08614a054f3062ff9702b3478762e2843361706.jpg)",
+   "choices": [
+    "A．净水过程中发生了化学变化",
+    "B．该净水器能杀菌消毒",
+    "C．活性炭的主要作用是吸附杂质",
+    "D．净化后的水属于纯净物["
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "丙烯是一种常见的有机物。下列有关丙烯的化学用语中，不正确的是",
+   "choices": [
+    "A．实验式 $\\mathrm { C H } _ { 2 }$",
+    "B．结构简式 $\\mathrm { C H _ { 2 } { = } C H C H _ { 3 } }$",
+    "C．球棍模型：+CH₂-CH-CH+",
+    "D．聚合后的结构简式："
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列说法中，不正确的是",
+   "choices": [
+    "A．油脂水解的产物中一定含甘油",
+    "B．糖类、油脂和蛋白质都属于高分子化合物",
+    "C．氨基酸既能与盐酸反应，也能与 NaOH 反应",
+    "D．医疗上用 75%的酒精消毒是因为其能使蛋白质变性"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$2 5 \\mathrm { { ^ \\circ C } }$ 时，下列有关 $0 . 1 \\mathrm { m o l { \\cdot } L ^ { - 1 } }$ 醋酸溶液的说法中，正确的是",
+   "choices": [
+    "A． $\\mathrm { p H } = 1$",
+    "B． $c ( \\mathrm { H } ^ { + } ) = c ( \\mathrm { C H } _ { 3 } \\mathrm { C O O } ^ { - } )$",
+    "C．加入少量 $\\mathrm { C H _ { 3 } C O O N a }$ 固体后，醋酸的电离程度减小",
+    "D．与 $0 . 1 \\mathrm { { m o l } { \\cdot } L ^ { - 1 } \\mathrm { { N a O H } } }$ 溶液等体积混合后所得溶液显中性"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关 ${ \\mathsf { S O } } _ { 2 }$ 的说法中，不正确的是",
+   "choices": [
+    "A．溶于水能导电，属于电解质",
+    "B．使品红溶液褪色，有漂白性",
+    "C．使酸性高锰酸钾溶液褪色，有还原性",
+    "D．能杀菌、消毒，可按照国家标准用作食物的防腐剂"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "$2 S \\mathrm { O } _ { 2 } ( \\mathrm { g ) } + \\mathrm { O } _ { 2 } ( \\mathrm { g ) } \\stackrel { \\_ } { \\_ } { \\_ } 2 S \\mathrm { O } _ { 3 } ( \\mathrm { g ) } \\ \\Delta H = \\mathrm { a } \\ \\mathrm { k J } { \\cdot } \\mathrm { m o l } ^ { - 1 }$ ，反应能量变化如图所示。下列说法中，不正确的是\n\n![](images/8234b3181b205c4e08dcf9d82904833867207bfc48fe417975fe673a8f77b799.jpg)",
+   "choices": [
+    "A． $\\mathbf { a } < 0$",
+    "B．过程 II 可能使用了催化剂",
+    "C．使用催化剂可以提高 $\\mathrm { S O } _ { 2 }$ 的平衡转化率",
+    "D．反应物断键吸收能量之和小于生成物成键释放能量之和"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列离子方程式中，不正确的是",
+   "choices": [
+    "A．用NaOH 溶液除去铝箔表面的氧化膜， $\\mathrm { A l _ { 2 } O _ { 3 } } + 2 \\mathrm { O H ^ { - 2 } A l O _ { 2 } } ^ { - } + \\mathrm { H _ { 2 } O }$",
+    "B．向AlCl3溶液中加入过量氨水， $\\mathrm { A l ^ { 3 + } + 3 N H _ { 3 } { \\cdot } H _ { 2 } O = A l ( O H ) _ { 3 } \\downarrow \\ + 3 N H _ { 4 } ^ { + } }$",
+    "C．用胃舒平(复方氢氧化铝)缓解胃酸(HCl)过多， $\\mathrm { O H ^ { - } + H ^ { + } { = } H _ { 2 } O }$",
+    "D．向污水中投放明矾，生成能凝聚悬浮物的胶体， $\\mathrm { A l ^ { 3 + } + 3 H _ { 2 } O } = \\mathrm { \\Gamma \\overline { { A l ( O H ) _ { 3 } } } }$ (胶体) $^ +$ 3H＋"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "利用右图所示装置可以将温室气体 $\\mathrm { C O } _ { 2 }$ 转化为燃料气体 CO。下列说法中，正确的是\n\n![](images/c0b5c44a3a4a24ec0e14ab439120ffb7c8eb0584899b1579d0988c4544842f39.jpg)",
+   "choices": [
+    "A．该过程是将太阳能转化为化学能的过程",
+    "B．电极 a 表面发生还原反应",
+    "C．该装置工作时， $\\mathrm { H } ^ { + }$ 从 b 极区向 a 极区移动[",
+    "D．该装置中每生成 1 mol CO，同时生成 1 mol $\\mathrm { O } _ { 2 }$"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列实验装置正确的是\n\n![](images/97a6447cca1a3a22928a1a486b9505b55d6d9574d3f150bdcda4c409ddc2ef95.jpg)\n\n![](images/a67c7ab05cd94b25972749219af55bfdcd44e9c18943482905dc14086711b249.jpg)",
+   "choices": [
+    "A．制取二氧化氮",
+    "B．制取氨气"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "废水脱氮工艺中有一种方法是在废水中加入过量NaClO 使 $\\mathrm { N H } _ { 4 } ^ { + }$ 完全转化为 $\\mathrm { N } _ { 2 } ,$ 该反应可表示为 $2 \\mathrm { N } \\mathrm { H } _ { 4 } ^ { + }$ $^ +$ 3ClO-=N2 + 3Cl-+ 2H+ + 3H2O。下列说法中，不正确的是",
+   "choices": [
+    "A．反应中氮元素被氧化，氯元素被还原",
+    "B．还原性 $\\mathrm { N H _ { 4 } ^ { \\mathrm { ~ + ~ } } > C l ^ { - } }$",
+    "C．反应中每生成 1 mol ${ \\bf N } _ { 2 }$ ，转移 6 mol 电子",
+    "D．经此法处理过的废水可以直接排放"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "以 $\\mathbf { M n O } _ { 2 }$ 为原料制得的 $\\mathrm { { \\bf M n C l } } _ { 2 }$ 溶液中常含有 $\\mathrm { C u } ^ { 2 + }$ 、 $\\mathrm { P b } ^ { 2 + }$ 等金属离子，通过添加过量难溶电解质 MnS，可使这些金属离子形成硫化物沉淀，经过滤除去包括MnS 在内的沉淀。根据上述实验事实，下列说法中，不正确的是",
+   "choices": [
+    "A．溶解度 MnS＜PbS",
+    "B．MnS 存在沉淀溶解平衡 ${ \\bf M n S ( s ) } \\Longrightarrow { \\bf M n ^ { 2 + } ( a q ) } + { \\bf S ^ { 2 - } ( a q ) }$",
+    "C．Cu2+转化为沉淀的原理为 $\\mathbf { M n S } ( \\mathbf { s } ) + \\mathbf { C u } ^ { 2 + } ( \\mathbf { a q } ) { = } \\mathbf { C u } \\mathbf { S } ( \\mathbf { s } ) + \\mathbf { M n } ^ { 2 + } ( \\mathbf { a q } )$",
+    "D．沉淀转化能用于除去溶液中的某些杂质离子"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "4 种短周期元素在周期表中的相对位置如下图所示，Y 元素原子最外层电子数是其电子层数的3 倍。下列说法中，正确的是\n\n<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>Y</td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>Z</td><td rowspan=1 colspan=1>W</td></tr></table>",
+   "choices": [
+    "A．X 的氢化物可用作制冷剂",
+    "B．Y 与氢元素形成的物质中只含有极性共价键",
+    "C．4 种元素的原子半径最大的是W",
+    "D．4 种元素中 Z 的最高价氧化物对应水化物的酸性最强"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "实验室中，从海藻里提取碘的部分流程如下图。下列说法中，不正确的是\n\n![](images/c247177d1b2d19a57907641e269eef1088f0e3f1e35afa1a131330138c331f86.jpg)",
+   "choices": [
+    "A．试剂 a 可选用酸化的双氧水",
+    "B．试剂 b 可选用酒精",
+    "C．步骤 $\\textcircled{3}$ 的操作是过滤",
+    "D．步骤 $\\textcircled{1}$ 需用坩埚，步骤 $\\textcircled{5}$ 需用分液漏斗"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "已知： $\\mathrm { N _ { 2 } ( g ) + 3 H _ { 2 } ( g ) = - 2 N H _ { 3 } ( g ) }$ $\\Delta H = - ~ 9 2 ~ \\mathrm { k J \\cdot m o l ^ { - 1 } }$ ，下图表示 $L$ 一定时， $\\mathrm { H } _ { 2 }$ 的平衡转化率(α)随 $X$ 的变化关系， $L ( L _ { 1 } , \\ L _ { 2 } )$ 、 $X$ 可分别代表压强或温度。下列说法中，不正确的是\n\n![](images/86dc61e7b16ccbb978d5f37e45fa32b846b8a84fca3cfd7e602926b977bef06e.jpg)",
+   "choices": [
+    "A． $X$ 表示温度",
+    "B． $L _ { 2 } > L _ { 1 }$",
+    "C．反应速率 $v ( \\mathbf { M } ) > v ( \\mathbf { N } )$",
+    "D．平衡常数 $K ( \\mathbf { M } ) > K ( \\mathbf { N } )$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将气体 a 通入溶液 b 中，始终无明显变化的是\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>气体a</td><td rowspan=1 colspan=1>溶液b</td><td rowspan=5 colspan=1>8-    →尾气处理b</td></tr><tr><td rowspan=1 colspan=1>A 4</td><td rowspan=1 colspan=1>Cl24</td><td rowspan=1 colspan=1>NaBr</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>CO2</td><td rowspan=1 colspan=1>CaCl2</td></tr><tr><td rowspan=1 colspan=1>C</td><td rowspan=1 colspan=1>SO2</td><td rowspan=1 colspan=1>Ba(NO3)2</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>NO2</td><td rowspan=1 colspan=1>FeSO4</td></tr></table>",
+   "choices": [],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某同学使用石墨电极，在不同电压(x)下电解 $\\mathrm { p H } { = } 1$ 的 $\\mathrm { F e C l } _ { 2 }$ 溶液，实验记录如下(a、b 代表电压数值)\n\n<table><tr><td rowspan=1 colspan=1>ELW序号</td><td rowspan=1 colspan=1>电压/V</td><td rowspan=1 colspan=1>名39阳极现象</td><td rowspan=1 colspan=1>检验阳极产物</td></tr><tr><td rowspan=1 colspan=1>I</td><td rowspan=1 colspan=1>x≥a</td><td rowspan=1 colspan=1>电极附近出现黄色，有气泡产生</td><td rowspan=1 colspan=1>有Fe3+、有Cl2</td></tr><tr><td rowspan=1 colspan=1>II</td><td rowspan=1 colspan=1>a &gt;x≥b糖品</td><td rowspan=1 colspan=1>电极附近出现黄色，无气泡产生</td><td rowspan=1 colspan=1>有Fe3+、无Cl2</td></tr><tr><td rowspan=1 colspan=1>III科网</td><td rowspan=1 colspan=1>学易b&gt;x≥0</td><td rowspan=1 colspan=1>无明显变化网</td><td rowspan=1 colspan=1>无Fe3+、无Cl2网</td></tr></table>\n\n下列说法中，不正确的是",
+   "choices": [
+    "A．I 中阳极附近的溶液可使KI 淀粉试纸变蓝",
+    "B．II 中出现黄色可能是因为 $\\mathrm { F e } ^ { 2 + }$ 有还原性，在阳极放电产生 产生e",
+    "C．由 II 中阳极现象可知，该电压下 Cl-在阳极不放电",
+    "D．根据表中电压与阳极现象及产物的对应，可以看出离子是否放电与电压有关"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)Si 在周期表中的位置为",
+   "choices": [],
+   "passage": "p1",
+   "answer": "第三周期IVA 族；",
+   "score": null,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)为比较 C、Si 的非金属性，某同学设计了如下实验：\n\n![](images/e5396d0bad08dcca02b244975385615fce9344f2868c3e50f48b14844c07a8d8.jpg)\n\n装置 $\\textcircled{1}$ 中盛放的试剂是 _，装置 $\\textcircled{2}$ 中发生反应的离子方程式是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "饱和 NaHCO3溶液； $-$ ；",
+   "score": null,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)SiC 是一种重要的高温耐磨材料。SiC 中，C 元素显_____ _(填“正”或“负”)化合价，从原子结构角度解释原因是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "负；C、Si 均位于IVA 族，从上到下原子半径逐渐增大，原子核对最外层电子吸引能力逐渐减弱，元素非金属减弱",
+   "score": null,
+   "q_points": 6,
+   "figure": false
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)用电离方程式表示 P 点 $\\mathrm { p H } < 7$ 的原因是 -0",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\mathrm { N H _ { 4 } H S O _ { 4 } } { = } \\mathrm { N H _ { 4 } } ^ { + } { + } \\mathrm { H } ^ { + } + \\mathrm { S O _ { 4 } } ^ { 2 - } \\bar { \\underline { p } }$ 或 $\\cdot$ SO42-",
+   "score": null,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)M、Q 两点中，水的电离程度较大的是 _点。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "M",
+   "score": null,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)下列关系中，正确的是 -0\n\na. M 点 $c ( \\mathrm { N a ^ { + } } ) > c ( \\mathrm { N H _ { 4 } ^ { + } } )$\n\nb. N 点 $c ( \\mathrm { N H _ { 4 } } ^ { + } ) + c ( \\mathrm { N a ^ { + } } ) = 2 c ( \\mathrm { S O _ { 4 } } ^ { 2 - } )$\n\nc. Q 点 $c ( \\mathrm { N H _ { 4 } ^ { + } } ) + c ( \\mathrm { N H _ { 3 } } { \\cdot } \\mathrm { H _ { 2 } O } ) = c ( \\mathrm { N a ^ { + } } )$",
+   "choices": [],
+   "passage": "p2",
+   "answer": "ab",
+   "score": null,
+   "q_points": 6,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)实验室可用 Cu 与浓硫酸反应制 $\\mathrm { C u S O _ { 4 _ { \\circ } } }$ 。\n\n$\\textcircled{1}$ Cu 与浓硫酸反应的化学方程式是\n\n$\\textcircled{2}$ 该方法制 $\\mathrm { C u S O _ { 4 } }$ 存在的不足是 _(写出任意一条)。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ Cu + 2H2SO4(浓) CuSO4 + SO2↑+2H2O\n\n$\\textcircled{2}$ 反应产生 $\\cdot$ ，对环境有污染或氧化剂浓硫酸利用率不高",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)实验小组采取如下方法制 $\\mathrm { C u S O _ { 4 _ { \\circ } } }$\n\n![](images/db6f1b63df066e4de3b5453d68a6b2b765002af7f94757d6b31581ded4fd9b32.jpg)\n\n实验表明， $\\mathrm { F e } ^ { 3 + }$ 能加快生成 $\\mathrm { { C u S O _ { 4 } } }$ 的反应速率，加快原理可表述为：\n\ni. $2 \\mathrm { F e } ^ { 3 + } + \\mathrm { C u } = 2 \\mathrm { F e } ^ { 2 + } + \\mathrm { C u } ^ { 2 + }$\n\nii.\n\nii的离子方程式是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$$\n-\n$$",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)用电解的方法制 $\\mathrm { C u S O _ { 4 } }$ ，如右图所示。\n\n![](images/306c81c481bf8558fcb681d504d9870da893990eac7adaa62d4e0d70866d17e8.jpg)\n\n$\\textcircled{1}$ 与直流电源 a 端相连的电极材料是 (填“铜片”或“石墨”)。\n\n$\\textcircled{2}$ 将进口处较浓硫酸替换为 $\\mathrm { N a } _ { 2 } \\mathrm { S O } _ { 4 }$ 溶液进行实验，发现得到的 $\\mathrm { C u S O _ { 4 } }$ 溶液 pH 比替换前升高，结合化学用语解释 pH 升高的原因是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 铜片\n\n$\\sim$ 替换为 $\\mathrm { N a } _ { 2 } \\mathrm { S O } _ { 4 }$ 后，阴极区发生反应 $- 4 = - 1 = 2$ ，阴极区 $c ( \\mathrm { O H } ^ { - } ) > c ( \\mathrm { H } ^ { + } )$ ，OH-也可以通过阴离子交换膜运动到阳极区，导致 $\\mathrm { C u S O _ { 4 } }$ 溶液 $\\mathrm { p H }$ 升高",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)上述成分中能形成酸雨的是 _(填化学式)。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\cdot$ 、 $\\mathrm { N O } _ { 2 }$ ；",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)煤的气化是高效、清洁利用煤炭的重要途径之一。利用煤的气化获得的水煤气(主要成分为 CO、 $\\mathrm { C O } _ { 2 }$ 和 $\\mathrm { H } _ { 2 }$ )在催化剂作用下可以合成绿色燃料甲醇。\n\n$$\n\\mathrm { C O _ { 2 } ( g ) } + 3 \\mathrm { H _ { 2 } ( g ) } = \\mathrm { C H _ { 3 } O H ( g ) } + \\mathrm { H _ { 2 } O ( g ) } \\Delta H _ { 1 } = - \\ : 5 8 . 7 \\ : \\mathrm { k J } \\cdot \\mathrm { m o l ^ { - 1 } }\n$$\n\n$$\n\\begin{array} { r } { \\mathrm { C O _ { 2 } ( g ) } + \\mathrm { H _ { 2 } ( g ) } = \\mathrm { C O ( g ) } + \\mathrm { H _ { 2 } O ( g ) } \\qquad \\Delta H _ { 2 } = + 4 1 . 0 \\mathrm { ~ k J } { \\cdot } \\mathrm { m o l } ^ { - 1 } } \\end{array}\n$$\n\nCO 与 $\\mathrm { H } _ { 2 }$ 生成 $\\mathrm { C H _ { 3 } O H }$ 气体反应的热化学方程式是",
+   "choices": [],
+   "passage": "p4",
+   "answer": "CO(g) + 2H2(g)=CH3OH(g)△H = −99.7 kJ·mol-1；",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)空气质子交换法治理 $\\mathrm { S O } _ { 2 }$ ，其原理是将含有SO2的烟气与O2通过电化学反应制得硫酸，负极的电极反应式是_",
+   "choices": [],
+   "passage": "p4",
+   "answer": "SO2 + 2H2O −2e- =SO42- + 4H+；",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)湿法吸收工业尾气中的 ${ \\bf N O } _ { 2 }$ ，常选用纯碱溶液，将 $\\mathrm { N O } _ { 2 }$ 转化为两种氮元素的常见含氧酸盐。反应的离子方程式是_",
+   "choices": [],
+   "passage": "p4",
+   "answer": "CO32-+ 2NO2 =NO2-+ NO3-+ CO2 ；",
+   "score": null,
+   "q_points": 11,
+   "figure": false
+  },
+  {
+   "q": "20.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(5)用高能电子束激活烟气(主要成分是 $S { \\mathrm { O } } _ { 2 } ,$ $\\mathrm { N O } _ { 2 }$ 、 $_ \\mathrm { H _ { 2 } O }$ 等)，会产生O3等强氧化性微粒。烟气经下列过程可获得化肥。\n\n![](images/0deba0430590ddb78edc2c426c3fde583f70ce7cdd7133a25b8c1bcc51dc71af.jpg)\n\n该化肥中含有的离子是 (填离子符号)。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\cdot$ 、 ${ \\mathrm { S O } } _ { 4 } ^ { 2 - }$ 、 $\\mathrm { N O } _ { 3 } \\mathrm { \\overline { { \\Omega } } }$",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(1)向 3 支盛有 $1 \\mathrm { m L } 1 . 0 \\mathrm { m o l } { \\cdot } \\mathrm { L } ^ { - 1 } \\mathrm { F e C l } _ { 3 }$ 溶液的试管中，分别加入 $3 \\mathrm { m L }$ 不同浓度的 NaOH 溶液，都产生红褐色沉淀。充分反应后，过滤，取滤液分成两等份，分别进行实验，实验记录如下：\n\n<table><tr><td rowspan=1 colspan=1>c(NaOH)/ mol·L 1现象操作</td><td rowspan=1 colspan=1>5.0</td><td rowspan=1 colspan=1>6.0</td><td rowspan=1 colspan=1>7.0</td></tr><tr><td rowspan=1 colspan=1>实验I：滴入几滴KSCN溶液</td><td rowspan=1 colspan=1>不变红</td><td rowspan=1 colspan=1>不变红</td><td rowspan=1 colspan=1>不变红</td></tr><tr><td rowspan=1 colspan=1>实验Ⅱ：先加入过量稀硫酸，再滴入几滴KSCN溶液</td><td rowspan=1 colspan=1>不变红</td><td rowspan=1 colspan=1>变红</td><td rowspan=1 colspan=1>变红</td></tr></table>\n\n$\\textcircled{1}$ 产生红褐色沉淀的离子方程式是\n\n$\\textcircled{2}$ 当 $c ( \\mathrm { N a O H } ) { \\geq } 6 . 0 \\ \\mathrm { \\ m o l { \\cdot } L ^ { - 1 } }$ 时，实验Ⅱ中溶液变红的原因是 _(用离子方程式表示)。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\cdot$ Fe3+ + 3OH $\\mathit { \\bar { \\Psi } } = \\mathit { \\Psi }$ Fe(OH)3↓； $\\cdot$ FeO2- + 4H+=Fe3+ + 2H2O； $\\cdot$ 3SCN- $\\mathit { \\bar { \\Psi } } = \\mathit { \\Psi }$ Fe(SCN)3；",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)有同学提出可用某些盐与 FeCl3反应制备 $\\mathrm { F e ( O H ) _ { 3 _ { o } } }$ 。\n\n$\\textcircled{1}$ 向 1 mL 1.0 mol·L-1 FeCl3溶液中滴加 $1 . 0 \\mathrm { m o l { \\cdot } L ^ { - 1 } N a _ { 2 } C O _ { 3 } }$ 溶液，立即有大量气泡并有红褐色沉淀产生。有同学提出沉淀中可能含有碳酸盐。将沉淀过滤、洗涤后取样， ，证明沉淀中含有碳酸盐。\n\n$\\textcircled{2}$ 向 $1 \\mathrm { m L } 1 . 0 \\mathrm { m o l } { \\cdot } \\mathrm { L } ^ { - 1 } \\mathrm { F e C l } _ { 3 }$ 溶液中滴加 $1 . 0 \\mathrm { m o l { \\cdot } L ^ { - 1 } N a _ { 2 } } \\mathrm { S O _ { 3 } }$ 溶液，溶液由黄色变为红色，无丁达尔效应，继续滴加 $\\mathrm { N a } _ { 2 } \\mathrm { S O } _ { 3 }$ 溶液，最终得到红褐色沉淀。经检验沉淀中除 $\\mathrm { F e ( O H ) _ { 3 } }$ 外还含有 $\\mathrm { F e S O _ { 3 } }$ 。产生 $\\mathrm { F e S O _ { 3 } }$ 的原因是",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled { 1 }$ 加入少量稀盐酸，有无色气体产生； $\\textcircled { 2 } 2 \\mathrm { F e } ^ { 3 + } + \\mathrm { S O _ { 3 } } ^ { 2 - } \\mathrm { + H _ { 2 } O = 2 F e } ^ { 2 + } + \\mathrm { S O _ { 4 } } ^ { 2 - } \\mathrm { + 2 H ^ { + } } .$ 、Fe2+ + SO32-=FeSO3↓；",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)比较(1)和(2)，制备 $\\mathrm { F e ( O H ) _ { 3 } }$ 的合理方法是 (注明试剂和用量)。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "1 mL 1.0 mol·L-1 FeCl3 溶液与 $3 \\mathrm { m L }$ 浓度小于 $6 . 0 \\ : \\mathrm { m o l \\cdot L ^ { - 1 } }$ 的 NaOH 溶液；",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)FeSO4溶液仅与一种试剂反应也可制 $\\mathrm { F e ( O H ) _ { 3 } }$ ，该试剂的化学式是 (写出一种即可)。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\mathrm { N a } _ { 2 } \\mathrm { O } _ { 2 }$ 、NaClO 等；",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "22.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$( 1 ) \\textcircled{ 1 }$ 的反应类型是 -0",
+   "choices": [],
+   "passage": "p6",
+   "answer": "加成反应；",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "22.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2) $\\textcircled{2}$ 是取代反应，其化学方程式是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "BrCH2CH2Br +2NaCN $\\cdot$ NCCH2CH2CN + 2NaBr；",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "22.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(3)D 的核磁共振氢谱中有两组峰且面积之比是 1:3，不存在顺反异构。D 的结构简式是 -0",
+   "choices": [],
+   "passage": "p6",
+   "answer": "(CH3)2C=CH2 浓硫酸",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "22.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(4)⑤的化学方程式是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "CH2=C(CH3)COOH + HOCH3 CH2=C(CH3)COOCH3 + H2O； + CH₃",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "22.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(5)G 的结构简式是 o",
+   "choices": [],
+   "passage": "p6",
+   "answer": "COOCH₃ CH\\$ CH_\\$\n00 0",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "22.6",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "$( 6 ) \\textcircled{6}$ 的化学方程式是",
+   "choices": [],
+   "passage": "p6",
+   "answer": "CH₂OH CH₂-O-C-(CH₂)₂C-OH",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  },
+  {
+   "q": "22.7",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(7)工业上也可用 合成 E。由上述①\\~④的合成路线中获取信息，完成下列合成路线(箭头上注明试剂和反应条件， $C = C ^ { 1 } _ { \\cdot \\cdot }$ 不易发生取代反应)0 OH Br\nCH₂-CH-CH₃，CH₂-CH-CH_→ … →E",
+   "choices": [],
+   "passage": "p6",
+   "answer": "(7 CH, CH-CH NaCN HOCH₂CH(CN)CH₃ H,0→HOCH,CH(CH3)COOH\n浓H₂SO4 ∆ CH2=C(CH3)COOH",
+   "score": null,
+   "q_points": 13,
+   "figure": true
+  }
+ ]
+}
