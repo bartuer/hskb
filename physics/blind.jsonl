@@ -1520,3 +1520,33 @@
 {"id": "physics.xc-ym.2020.q12", "source": "xc-ym-2020", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T15:42:38Z"}
 {"id": "physics.xc-ym.2020.q7", "source": "xc-ym-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T15:42:49Z"}
 {"id": "physics.xc-ym.2020.q15.1", "source": "xc-ym-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T15:42:40Z"}
+{"id": "physics.xc-em.2020.q16.1", "source": "xc-em-2020", "page": 16, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:16Z", "first_problems": ["①中原文为“需要平衡摩擦力和其他阻力”，记录写成了“需要平衡摩擦力和其它阻力”。"], "fixed_tried": true}
+{"id": "physics.xc-em.2020.q17.1", "source": "xc-em-2020", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:11Z"}
+{"id": "physics.xc-em.2020.q18.3", "source": "xc-em-2020", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:11Z"}
+{"id": "physics.xc-em.2020.q20.1", "source": "xc-em-2020", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:13Z"}
+{"id": "physics.xc-em.2020.q20.3", "source": "xc-em-2020", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:14Z"}
+{"id": "physics.xc-em.2020.q17.3", "source": "xc-em-2020", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:16Z"}
+{"id": "physics.xc-em.2020.q15.3", "source": "xc-em-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:16Z"}
+{"id": "physics.xc-em.2020.q14", "source": "xc-em-2020", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:17Z"}
+{"id": "physics.xc-em.2020.q4", "source": "xc-em-2020", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:18Z"}
+{"id": "physics.xc-em.2020.q19.1", "source": "xc-em-2020", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:20Z"}
+{"id": "physics.xc-em.2020.q15.1", "source": "xc-em-2020", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:19Z"}
+{"id": "physics.xc-em.2020.q9", "source": "xc-em-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:20Z"}
+{"id": "physics.xc-em.2020.q1", "source": "xc-em-2020", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:22Z"}
+{"id": "physics.xc-em.2020.q12", "source": "xc-em-2020", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:22Z"}
+{"id": "physics.xc-em.2020.q7", "source": "xc-em-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:23Z"}
+{"id": "physics.xc-em.2020.q17.2", "source": "xc-em-2020", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:24Z"}
+{"id": "physics.xc-em.2020.q11", "source": "xc-em-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:26Z"}
+{"id": "physics.xc-em.2020.q5", "source": "xc-em-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:26Z"}
+{"id": "physics.xc-em.2020.q6", "source": "xc-em-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:26Z"}
+{"id": "physics.xc-em.2020.q18.1", "source": "xc-em-2020", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:27Z"}
+{"id": "physics.xc-em.2020.q16.2", "source": "xc-em-2020", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:31Z"}
+{"id": "physics.xc-em.2020.q18.2", "source": "xc-em-2020", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:29Z"}
+{"id": "physics.xc-em.2020.q15.2", "source": "xc-em-2020", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:33Z", "first_problems": ["题干原文为“相同档位”，记录误写为“相同挡位”。"], "fixed_tried": true}
+{"id": "physics.xc-em.2020.q8", "source": "xc-em-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:29Z"}
+{"id": "physics.xc-em.2020.q2", "source": "xc-em-2020", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:31Z"}
+{"id": "physics.xc-em.2020.q13", "source": "xc-em-2020", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:34Z"}
+{"id": "physics.xc-em.2020.q20.2", "source": "xc-em-2020", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:33Z"}
+{"id": "physics.xc-em.2020.q3", "source": "xc-em-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:35Z"}
+{"id": "physics.xc-em.2020.q19.2", "source": "xc-em-2020", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:35Z"}
+{"id": "physics.xc-em.2020.q10", "source": "xc-em-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T16:28:35Z"}
