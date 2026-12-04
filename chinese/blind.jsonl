@@ -1392,3 +1392,27 @@
 {"id": "chinese.xc-qm.2021.q15.3", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:16Z", "first_problems": ["题干缺失开头文字。原文为“如今，人们已经可以借助微信、QQ等即时通信技术随时随地与万里之外的好友联系，这就丰富了王勃所说‘____，____’两句话的内涵。”，记录仅从“勃所说”开始，漏掉了此前全部文字（包括“王”字）。"], "fixed_tried": true}
 {"id": "chinese.xc-qm.2021.q15.1", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:16Z"}
 {"id": "chinese.xc-qm.2021.q1", "source": "xc-qm-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:15Z"}
+{"id": "chinese.hd-qm.2020.w1", "source": "hd-qm-2020", "page": 39, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:27Z"}
+{"id": "chinese.hd-qm.2020.q9", "source": "hd-qm-2020", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:27Z", "review": "OCR 介哪 -> 介卿 fixed by hand"}
+{"id": "chinese.hd-qm.2020.q19", "source": "hd-qm-2020", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:27Z"}
+{"id": "chinese.hd-qm.2020.q4", "source": "hd-qm-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:26Z"}
+{"id": "chinese.hd-qm.2020.q6", "source": "hd-qm-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:30Z"}
+{"id": "chinese.hd-qm.2020.w2", "source": "hd-qm-2020", "page": 43, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:33Z", "review": "extra '的' removed by hand (text layer: 怎样联想与思考)"}
+{"id": "chinese.hd-qm.2020.q17", "source": "hd-qm-2020", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:32Z"}
+{"id": "chinese.hd-qm.2020.q10", "source": "hd-qm-2020", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:30Z"}
+{"id": "chinese.hd-qm.2020.q3", "source": "hd-qm-2020", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:36Z", "review": "false miss: the context sentence is on the previous page (text layer has it)"}
+{"id": "chinese.hd-qm.2020.q12", "source": "hd-qm-2020", "page": 20, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:37Z", "review": "false miss: the two Lunyu quotations + note are in passage p3"}
+{"id": "chinese.hd-qm.2020.q7", "source": "hd-qm-2020", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:40Z"}
+{"id": "chinese.hd-qm.2020.q14", "source": "hd-qm-2020", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:37Z"}
+{"id": "chinese.hd-qm.2020.q13", "source": "hd-qm-2020", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:40Z"}
+{"id": "chinese.hd-qm.2020.q11", "source": "hd-qm-2020", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:41Z"}
+{"id": "chinese.hd-qm.2020.q18", "source": "hd-qm-2020", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:40Z"}
+{"id": "chinese.hd-qm.2020.q22", "source": "hd-qm-2020", "page": 37, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:44Z"}
+{"id": "chinese.hd-qm.2020.q16", "source": "hd-qm-2020", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:46Z"}
+{"id": "chinese.hd-qm.2020.q5", "source": "hd-qm-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:44Z"}
+{"id": "chinese.hd-qm.2020.q8", "source": "hd-qm-2020", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:44Z"}
+{"id": "chinese.hd-qm.2020.q21", "source": "hd-qm-2020", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:47Z"}
+{"id": "chinese.hd-qm.2020.q20", "source": "hd-qm-2020", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:48Z"}
+{"id": "chinese.hd-qm.2020.q2", "source": "hd-qm-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:47Z"}
+{"id": "chinese.hd-qm.2020.q15", "source": "hd-qm-2020", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:49Z"}
+{"id": "chinese.hd-qm.2020.q1", "source": "hd-qm-2020", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:22:50Z"}
