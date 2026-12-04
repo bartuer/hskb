@@ -1365,3 +1365,30 @@
 {"id": "chinese.xc-qm.2017.q1", "source": "xc-qm-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:02:43Z"}
 {"id": "chinese.xc-qm.2017.q15", "source": "xc-qm-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:02:43Z"}
 {"id": "chinese.xc-qm.2017.q2", "source": "xc-qm-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:02:46Z"}
+{"id": "chinese.xc-qm.2021.q15.4", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:51Z"}
+{"id": "chinese.xc-qm.2021.q11", "source": "xc-qm-2021", "page": 10, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:52Z", "first_problems": ["题干缺少三则《论语》材料：“始吾于人也，听其言而信其行；今吾于人也，听其言而观其行。”“人之过也，各于其党。观过，斯知仁矣。”“众恶之，必察焉；众好之，必察焉。”以及相应出处和注释“①党：类。②仁：同‘人’”。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2021.q6", "source": "xc-qm-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:51Z"}
+{"id": "chinese.xc-qm.2021.q16", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:52Z"}
+{"id": "chinese.xc-qm.2021.w2", "source": "xc-qm-2021", "page": 17, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:57Z", "first_problems": ["第（1）题材料缺文：“出成果慢”与“增强文化自信”之间漏掉“、受关注度低、没‘钱途’……而强化基础学科有助于解决我国面临的技术难题，有助于深入了解中华文明”。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2021.q12", "source": "xc-qm-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:55Z"}
+{"id": "chinese.xc-qm.2021.q21.2", "source": "xc-qm-2021", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:55Z"}
+{"id": "chinese.xc-qm.2021.q19", "source": "xc-qm-2021", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:56Z"}
+{"id": "chinese.xc-qm.2021.q10", "source": "xc-qm-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:59Z"}
+{"id": "chinese.xc-qm.2021.w1", "source": "xc-qm-2021", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:25:59Z"}
+{"id": "chinese.xc-qm.2021.q17", "source": "xc-qm-2021", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:00Z"}
+{"id": "chinese.xc-qm.2021.q15.2", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:00Z"}
+{"id": "chinese.xc-qm.2021.q9", "source": "xc-qm-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:02Z"}
+{"id": "chinese.xc-qm.2021.q13", "source": "xc-qm-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:05Z"}
+{"id": "chinese.xc-qm.2021.q8", "source": "xc-qm-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:03Z"}
+{"id": "chinese.xc-qm.2021.q18", "source": "xc-qm-2021", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:03Z"}
+{"id": "chinese.xc-qm.2021.q3", "source": "xc-qm-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:06Z"}
+{"id": "chinese.xc-qm.2021.q14", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:07Z"}
+{"id": "chinese.xc-qm.2021.q21.1", "source": "xc-qm-2021", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:07Z"}
+{"id": "chinese.xc-qm.2021.q20", "source": "xc-qm-2021", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:08Z"}
+{"id": "chinese.xc-qm.2021.q4", "source": "xc-qm-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:09Z"}
+{"id": "chinese.xc-qm.2021.q2", "source": "xc-qm-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:12Z"}
+{"id": "chinese.xc-qm.2021.q7", "source": "xc-qm-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:11Z"}
+{"id": "chinese.xc-qm.2021.q5", "source": "xc-qm-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:13Z"}
+{"id": "chinese.xc-qm.2021.q15.3", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:16Z", "first_problems": ["题干缺失开头文字。原文为“如今，人们已经可以借助微信、QQ等即时通信技术随时随地与万里之外的好友联系，这就丰富了王勃所说‘____，____’两句话的内涵。”，记录仅从“勃所说”开始，漏掉了此前全部文字（包括“王”字）。"], "fixed_tried": true}
+{"id": "chinese.xc-qm.2021.q15.1", "source": "xc-qm-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:16Z"}
+{"id": "chinese.xc-qm.2021.q1", "source": "xc-qm-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T07:26:15Z"}
