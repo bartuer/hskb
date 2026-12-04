@@ -1313,4 +1313,5 @@
 {"id": "physics.hd-em.2022.q18.1", "source": "hd-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T02:17:25Z"}
 {"id": "physics.hd-em.2022.q16.5", "source": "hd-em-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T02:18:08Z"}
 {"id": "physics.hd-em.2022.q16.4", "source": "hd-em-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T02:18:08Z"}
-{"id": "physics.hd-em.2022.q16.2", "source": "hd-em-2022", "page": 9, "exact": false, "first_exact": false, "problems": ["题干末尾多出原页没有的“图3见第0张图片。”"], "model": "gpt-6-sol", "ts": "2026-12-04T02:18:10Z"}
+{"id": "physics.hd-em.2022.q16.2", "source": "hd-em-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T02:18:37Z"}
+{"id": "physics.hd-em.2022.q12", "source": "hd-em-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T02:18:37Z"}
