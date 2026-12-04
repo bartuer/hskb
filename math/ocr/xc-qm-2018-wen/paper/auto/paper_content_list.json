@@ -1,0 +1,2864 @@
+[
+    {
+        "type": "text",
+        "text": "北京市西城区 2017 — 2018 学年度第一学期期末试卷",
+        "text_level": 1,
+        "bbox": [
+            226,
+            90,
+            813,
+            111
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "高三数学 （文科）",
+        "text_level": 1,
+        "bbox": [
+            356,
+            136,
+            636,
+            168
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第Ⅰ卷（选择题 共 40 分）",
+        "text_level": 1,
+        "bbox": [
+            373,
+            198,
+            606,
+            219
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "一、选择题：本大题共 8 小题，每小题 5 分，共 40 分．在每小题列出的 四个选项中，选出符合题目要求的一项．",
+        "text_level": 1,
+        "bbox": [
+            171,
+            259,
+            838,
+            307
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1．若集合 $A = \\{ x \\mid 0 < x < 3 \\}$ ， $B = \\{ x | - 1 < x < 2 \\}$ ，则 $A \\cup B =$ （A） （B）（C） （D）",
+        "bbox": [
+            147,
+            324,
+            626,
+            348
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            174,
+            368,
+            667,
+            436
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2i2．在复平面内，复数 $1 \\cdot \\mathrm { i }$ 对应的点的坐标为（A） （B） （C） （D）",
+        "bbox": [
+            147,
+            462,
+            502,
+            499
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            176,
+            511,
+            791,
+            535
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3．下列函数中，在区间 $( 0 , + \\infty )$ 上单调递增的是$y = - x + 1 \\qquad \\mathrm { ( B ) } \\quad y = \\left( x - 1 \\right) ^ { 2 }$ （C） （D）",
+        "bbox": [
+            147,
+            560,
+            521,
+            581
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            176,
+            601,
+            789,
+            625
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4．执行如图所示的程序框图，输出的 $S$ 值为",
+        "bbox": [
+            147,
+            656,
+            499,
+            676
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/7c0d13a3cd1849ab8105747ca9efaef9b101bc8aebce29a41ec8d247523f2e8f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            700,
+            656,
+            820,
+            828
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（A）（B）（C）（D）",
+        "bbox": [
+            174,
+            713,
+            247,
+            877
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第 1 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2018.1 ",
+        "bbox": [
+            746,
+            149,
+            798,
+            166
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "5．若 (i $\\log _ { 2 } a + \\log _ { \\frac { 1 } { 2 } } b = 2$ ，则有 ",
+        "bbox": [
+            149,
+            85,
+            400,
+            112
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$a = 2 b ( \\mathrm { B } ) b = 2 a ( \\mathrm { C } ) a = 4 b$ （D）",
+        "bbox": [
+            176,
+            135,
+            791,
+            156
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6．一个棱长为 2 的正方体被一个平面截去一部分后，剩余几何体的三视图如图所示，则截去的几何体是",
+        "bbox": [
+            146,
+            190,
+            673,
+            266
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/b0ec35aacfba260f4bdd8a41d868fd1eb73038627968e53af3cbd1d6122881a6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            699,
+            177,
+            838,
+            280
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（A）三棱锥 （B）三棱柱 （C）四棱锥 （D）四棱柱．函数 $f ( x ) = \\sin ( x + \\varphi )$ 的图象记为曲线 $C$ ．则“ $, f ( 0 ) = f ( \\pi ) ,$ 是“曲线 $C$ 关于直线7",
+        "bbox": [
+            173,
+            288,
+            791,
+            309
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            149,
+            323,
+            842,
+            355
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/94aaa200765f4094b6d5566fc793e7cce4bac031b6d13d641ee4b5c9911f51ff.jpg",
+        "text": "$$\nx = \\frac { \\pi } { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            194,
+            382,
+            242,
+            413
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "对称”的",
+        "bbox": [
+            174,
+            435,
+            252,
+            453
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（A）充分而不必要条件 （B）必要而不充分条件（C）充分必要条件 （D）既不充分也不必要条件",
+        "bbox": [
+            174,
+            478,
+            737,
+            542
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$y = \\frac { 1 } { 2 }$ 8．已知 ， 是函数 的图象上的相异两点．若点 $A$ ， $B$ 到直线 的距离相等，则点 $A$ ， $B$ 的横坐标之和的取值范围是",
+        "bbox": [
+            147,
+            557,
+            833,
+            626
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（A） （B） （C） （D）",
+        "bbox": [
+            173,
+            638,
+            816,
+            663
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第 2 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "二、填空题：本大题共 6 小题，每小题 5 分，共 30 分",
+        "text_level": 1,
+        "bbox": [
+            139,
+            508,
+            561,
+            526
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9．若函数 $f ( x ) = x ( x + b )$ 是偶函数，则实数 _",
+        "bbox": [
+            146,
+            555,
+            564,
+            577
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "\\$2{r}\\$0．已知双曲线 \\$b{2r}\\$ 的一个焦点是 $F ( 2 , 0 )$ ，其渐近线方程为 $y = \\pm { \\sqrt { 3 } } x$ ，该双曲线的方程是",
+        "bbox": [
+            139,
+            620,
+            853,
+            695
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11．向量 ${ \\pmb a } , { \\pmb b }$ 在正方形网格中的位置如图所示．如果小正方形网格的边长为 1，那么 _ $\\mathbf { 0 } \\cdot \\mathbf { b } = \\underline { { \\underline { { \\quad } } } }$ ",
+        "bbox": [
+            137,
+            741,
+            663,
+            820
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/06fa960b630686e3d3b63fd0b5c990043d0101447ceb21a0ac01069f0abdfb29.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            709,
+            736,
+            833,
+            820
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第 3 页 共 16 页",
+        "bbox": [
+            431,
+            927,
+            557,
+            941
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第Ⅱ卷（非选择题 共 110 分）",
+        "bbox": [
+            361,
+            461,
+            618,
+            481
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "12．在△ 中， ， $\\angle C = \\frac { 2 \\pi } { 3 }$ ， $\\triangle A B C$ 的面积为 ，则 \\$3\\rc}\\$ $b = \\_ { } { } ~ . = \\_ { } { } ~ .$ ",
+        "bbox": [
+            141,
+            85,
+            791,
+            124
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "13．已知点 的坐标满足条件 $\\left\\{ { \\begin{array} { l } { x - 1 \\leq 0 , } \\\\ { x + y - 1 \\geq 0 , } \\\\ { x - y + 1 \\geq 0 . } \\end{array} } \\right.$ 设 $O$ 为原点，则 的最小值是_",
+        "bbox": [
+            139,
+            172,
+            847,
+            240
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "14．已知函数 $f ( x ) = \\left\\{ { \\begin{array} { l l } { { x ^ { 2 } + x , } } & { { - \\ 2 \\leq x \\leq c , } } \\\\ { { 1 } } \\\\ { { \\overline { { x } } } , } & { { c < x \\leq 3 . } } \\end{array} } \\right.$ 若 $c = 0$ ，则 $f ( x )$ 的值域是____；若 $f ( x )$ 的值 域是 ，则实数 $c$ 的取值范围是 ",
+        "bbox": [
+            139,
+            305,
+            853,
+            420
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "三、解答题：本大题共6小题，共80分．解答应写出必要的文字说明、证明过程或演算步骤．",
+        "text_level": 1,
+        "bbox": [
+            137,
+            639,
+            852,
+            681
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "15．（本小题满分 13 分）",
+        "bbox": [
+            141,
+            696,
+            336,
+            713
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "已知函数 $f ( x ) = 2 \\sin ^ { 2 } x - \\cos ( 2 x + \\frac { \\pi } { 3 } ) \\ .$ ",
+        "bbox": [
+            174,
+            727,
+            475,
+            763
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求 $f ( x )$ 的最小正周期；∈[0, ]) $f ( x ) \\geq - \\frac { 1 } { 2 } .$   \n（Ⅱ）求证：当 时，",
+        "bbox": [
+            147,
+            791,
+            473,
+            863
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第 4 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "16．（本小题满分 13 分）",
+        "bbox": [
+            141,
+            96,
+            336,
+            114
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "1已知数列 $\\{ a _ { n } \\}$ 是公比为 的等比数列，且 $a _ { 2 } + 6$ 是 $a _ { \\scriptscriptstyle 1 }$ 和 $a _ { 3 }$ 的等差中项．",
+        "bbox": [
+            173,
+            127,
+            715,
+            164
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求 $\\{ a _ { n } \\}$ 的通项公式；（Ⅱ）设数列 $\\{ a _ { n } \\}$ 的前 $n$ 项之积为 $T _ { n }$ ，求 $T _ { n }$ 的最大值．",
+        "bbox": [
+            147,
+            199,
+            561,
+            269
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "17．（本小题满分 13 分）",
+        "text_level": 1,
+        "bbox": [
+            141,
+            323,
+            336,
+            341
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "某市高中全体学生参加某项测评，按得分评为 A，B 两类（评定标准见表 1）．根据男女学生比例，使用分层抽样的方法随机抽取了 名学生的得分数据，其中等级为 的学生中有 $4 0 \\%$ 是男生，等级为 $A _ { 2 }$ 的学生中有一半是女生．等级为 和 $A _ { 2 }$ 的学生统称为 $A$ 类学生，等级为 和 $B _ { 2 }$ 的学生统称为 $B$ 类学生．整理这 名学生的得分数据，得到如图 2所示的频率分布直方图．",
+        "bbox": [
+            137,
+            362,
+            855,
+            552
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/4deb72ef6173a42a46fd6cc3fa35a7065ed1d86446a3b1d6110f4fb85e7b9dd5.jpg",
+        "image_caption": [
+            "表 1",
+            "图 2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            179,
+            570,
+            551,
+            709
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）已知该市高中学生共 万人，试估计在该项测评中被评为 $A$ 类学生的人数；（Ⅱ）某 5 人得分分别为 ．从这 5 人中随机选取 2 人组成甲组，另外 3 人组成乙组，求“甲、乙两组各有 1 名 $B$ 类学生”的概率；",
+        "bbox": [
+            147,
+            757,
+            840,
+            873
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第 5 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）在这 名学生中，男生占总数的比例为 $5 1 \\%$ ， $B$ 类女生占女生总数的比例为 ，$B$ 类男生占男生总数的比例为 $k _ { 2 }$ ．判断 $k _ { 1 }$ 与 $k _ { 2 }$ 的大小．（只需写出结论）",
+        "bbox": [
+            149,
+            95,
+            842,
+            153
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "18．（本小题满分 14 分）",
+        "bbox": [
+            141,
+            204,
+            337,
+            222
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "如图，在三棱柱 $A B C \\cdot \\ A _ { 1 } B _ { 1 } C _ { 1 }$ 中， $A B \\perp$ 平面 $A A _ { 1 } C _ { 1 } C$ ， $A A _ { \\mathrm { { q } } } = A C$ . 过 $A A _ { 1 }$ 的平面交$B _ { 1 } C _ { 1 }$ 于点 $E$ ，交 $B C$ 于点 $F$ .",
+        "bbox": [
+            141,
+            242,
+            853,
+            319
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "V =1 （Ⅲ）记四棱锥 $B _ { 1 } \\cdot \\ A A _ { 1 } E F$ 的体积为 $V _ { 1 }$ ，三棱柱 $A B C \\cdot \\ A _ { 1 } B _ { 1 } C _ { 1 }$ 的体积为 .若 $V \\_ { \\mathrm { ~ ~ 6 ~ } }$ ，求 ",
+        "bbox": [
+            149,
+            439,
+            852,
+            478
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "BF BC 的值. ",
+        "bbox": [
+            191,
+            523,
+            277,
+            560
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/fc7682374a9a181c0b47c60c2eb464d7fda0d5f1c9abb53be53996b062f67e22.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            579,
+            487,
+            845,
+            611
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "19．（本小题满分 14 分）",
+        "bbox": [
+            141,
+            714,
+            336,
+            731
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/66159691ca353aa4bcf79e7157e7c278919cb0fb383be0dc93aba62416efa781.jpg",
+        "text": "$$\nC : \\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > b > 0 ) \\mathop { \\mathrm { \\Large ~ \\cdot ~ } } _ { \\mathrm { \\Large ~ \\cdot ~ } } A ( 2 , 0 ) \\mathop { \\mathrm { \\Large ~ \\cdot ~ } } _ { \\mathrm { \\Large ~ \\cdot ~ } } \\ : B ( 0 , 1 ) _ { \\widehat { \\mathrm { \\tiny ~ \\cdot ~ } } \\mathrm { \\Large ~ \\cdot ~ } } { \\mit \\overbrace { \\mathrm { \\Large ~ \\cdot ~ } } } \\ : \n$$",
+        "text_format": "latex",
+        "bbox": [
+            247,
+            750,
+            621,
+            789
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求椭圆 $C$ 的方程及离心率；",
+        "bbox": [
+            149,
+            807,
+            401,
+            829
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）设点 $Q$ 在椭圆 $C$ 上．试问直线 $x + y - 4 = 0$ 上是否存在点 $P$ ，使得四边形 $P A Q B$ 是平",
+        "bbox": [
+            147,
+            858,
+            845,
+            881
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "第 6 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "行四边形？若存在，求出点 $P$ 的坐标；若不存在，说明理由．",
+        "bbox": [
+            186,
+            96,
+            660,
+            114
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "20．（本小题满分 13 分）",
+        "bbox": [
+            139,
+            195,
+            336,
+            212
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "已知函数",
+        "bbox": [
+            174,
+            239,
+            398,
+            262
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求曲线 $y = f ( x )$ 在点 $( 1 , f ( 1 ) )$ 处的切线方程；",
+        "bbox": [
+            149,
+            297,
+            531,
+            318
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）求证：存在唯一的 $x _ { 0 } \\in ( 1 , 2 )$ ，使得曲线 $y = f ( x )$ 在点 $( x _ { 0 } , f ( x _ { 0 } ) )$ 处的切线的斜率为$f ( 2 ) - f ( 1 ) ;$ ",
+        "bbox": [
+            147,
+            347,
+            836,
+            413
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）比较 $f ( 1 . 0 1 ) _ { \\underline { { { \\sf E } } } } - 2 . 0 1$ 的大小，并加以证明．",
+        "bbox": [
+            149,
+            434,
+            522,
+            456
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "北京市西城区 2017 — 2018 学年度第一学期期末",
+        "text_level": 1,
+        "bbox": [
+            226,
+            541,
+            764,
+            562
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "高三数学（文科）参考答案及评分标准",
+        "text_level": 1,
+        "bbox": [
+            236,
+            586,
+            761,
+            612
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "2018.1 ",
+        "bbox": [
+            788,
+            634,
+            840,
+            649
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "一、选择题：本大题共 8 小题，每小题 5 分，共 40 分.",
+        "text_level": 1,
+        "bbox": [
+            137,
+            676,
+            557,
+            695
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "1．A 2．B 3．D 4．C ",
+        "bbox": [
+            139,
+            725,
+            726,
+            740
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "5．C 6．B 7．C 8．B ",
+        "bbox": [
+            137,
+            774,
+            722,
+            788
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "二、填空题：本大题共 6 小题，每小题 5 分，共 30 分.",
+        "text_level": 1,
+        "bbox": [
+            137,
+            845,
+            557,
+            863
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第 7 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "9． 10． $x ^ { 2 } - { \\frac { y ^ { 2 } } { 3 } } = 1$ 11． ",
+        "bbox": [
+            144,
+            84,
+            677,
+            122
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "12． ； 13． \\$\\r ac }\\$ 14． $[ - \\frac { 1 } { 4 } , + \\infty ) , \\ [ \\frac { 1 } { 2 } , 1 ]$ ",
+        "bbox": [
+            139,
+            149,
+            796,
+            193
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "注：第 12，14 题第一空 2 分，第二空 3 分.",
+        "bbox": [
+            141,
+            221,
+            470,
+            240
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "三、解答题：本大题共 6 小题，共 80 分. 其他正确解答过程，请参照评分标准给分.",
+        "text_level": 1,
+        "bbox": [
+            136,
+            294,
+            788,
+            313
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "15．（本小题满分 13 分）",
+        "bbox": [
+            141,
+            343,
+            336,
+            361
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）因为 $f ( x ) = 2 \\sin ^ { 2 } x - \\cos ( 2 x + \\frac { \\pi } { 3 } )$ ",
+        "bbox": [
+            137,
+            382,
+            485,
+            417
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/dec04a6da7762dfe6aea8c064390d6e7e7365bb0133f28a257b02e098442f0fc.jpg",
+        "text": "$$\n\\begin{array} { l } { { \\displaystyle = 1 \\cdot \\cos 2 x - ( \\cos 2 x \\cdot \\cos { \\frac { \\pi } { 3 } } \\cdot \\sin 2 x \\cdot \\sin { \\frac { \\pi } { 3 } } ) } } \\\\ { { { } } } \\\\ { { \\displaystyle = { \\frac { \\sqrt 3 } { 2 } } \\sin 2 x - { \\frac { 3 } { 2 } } \\cos 2 x + 1 } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            292,
+            429,
+            616,
+            514
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "[ 4 分] ",
+        "bbox": [
+            789,
+            448,
+            848,
+            466
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "[ 5 分] ",
+        "bbox": [
+            791,
+            499,
+            850,
+            518
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1b5fbd8552ea168b8564922dcd48a5e7089004b8c821c38181d1f3902e13265f.jpg",
+        "text": "$$\n= \\sqrt { 3 } \\sin ( 2 x - \\frac { \\pi } { 3 } ) + 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            302,
+            546,
+            457,
+            580
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "[ 7 ",
+        "bbox": [
+            818,
+            564,
+            850,
+            581
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            595,
+            171,
+            612
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "所以 $f ( x )$ 的最小正周期 $T = { \\frac { 2 \\pi } { 2 } } = \\pi$ ",
+        "bbox": [
+            216,
+            623,
+            509,
+            661
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "[ 8 分] ",
+        "bbox": [
+            789,
+            643,
+            848,
+            661
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）因为 $0 \\leq x \\leq \\frac { \\pi } { 2 } , \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ }  \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm { ~ } \\mathrm  ~$ ",
+        "bbox": [
+            174,
+            671,
+            569,
+            709
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "[10 ",
+        "bbox": [
+            820,
+            692,
+            850,
+            708
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            722,
+            169,
+            739
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "所以 ",
+        "bbox": [
+            216,
+            749,
+            502,
+            791
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "[12 ",
+        "bbox": [
+            820,
+            775,
+            850,
+            791
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            806,
+            169,
+            822
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "所以 $f ( x ) \\geq - \\frac { 1 } { 2 } .$ ",
+        "bbox": [
+            216,
+            833,
+            368,
+            871
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            885,
+            169,
+            902
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "第 8 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "[13 ",
+        "bbox": [
+            820,
+            854,
+            850,
+            870
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "16．（本小题满分 13 分）",
+        "bbox": [
+            141,
+            147,
+            336,
+            165
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）因为 $a _ { \\scriptscriptstyle 2 } + 6$ 是 $a _ { \\scriptscriptstyle 1 }$ 和 $a _ { 3 }$ 的等差中项，",
+        "bbox": [
+            137,
+            203,
+            499,
+            224
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            338,
+            169,
+            355
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "所以 $2 ( a _ { 2 } + 6 ) = a _ { 1 } + a _ { 3 }$ ",
+        "bbox": [
+            216,
+            260,
+            411,
+            281
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "1因为数列 $\\{ a _ { n } \\}$ 是公比为 $3$ 的等比数列，",
+        "bbox": [
+            218,
+            386,
+            512,
+            423
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "所以 $2 ( \\frac { a _ { 1 } } { 3 } + 6 ) = a _ { 1 } + \\frac { a _ { 1 } } { 9 } ,$ ",
+        "bbox": [
+            218,
+            464,
+            416,
+            499
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            564,
+            169,
+            582
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            697,
+            169,
+            714
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "解得_₁=27",
+        "bbox": [
+            216,
+            620,
+            336,
+            640
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "所以 $a _ { n } = a _ { 1 } \\cdot q ^ { n - 1 } = ( { \\frac { 1 } { 3 } } ) ^ { n - 4 } \\qquad .$ ",
+        "bbox": [
+            218,
+            745,
+            430,
+            782
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            848,
+            169,
+            865
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "第 9 页 共 16 页",
+        "bbox": [
+            431,
+            926,
+            557,
+            941
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            820,
+            267,
+            850,
+            280
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "[ 8 ",
+        "bbox": [
+            820,
+            765,
+            850,
+            781
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "[ 4 ",
+        "bbox": [
+            820,
+            482,
+            852,
+            498
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "[ 6 ",
+        "bbox": [
+            820,
+            625,
+            850,
+            640
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）令 $a _ { n } \\geq 1$ ，即 $( { \\frac { 1 } { 3 } } ) ^ { n - 4 } \\geq 1$ ，得 $n \\leq 4$ ，",
+        "bbox": [
+            174,
+            87,
+            497,
+            123
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            189,
+            169,
+            206
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "故正项数列 $\\{ a _ { n } \\}$ 的前 项大于 1，第 $^ 4$ 项等于 1，以后各项均小于 1． [11 分]",
+        "bbox": [
+            215,
+            244,
+            845,
+            265
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "所以 当 $n = 3$ ，或 $n = 4$ 时， $T _ { n }$ 取得最大值，",
+        "bbox": [
+            218,
+            303,
+            556,
+            323
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "[12 分] ",
+        "bbox": [
+            793,
+            305,
+            850,
+            323
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "$T _ { n }$ 的最大值为 $\\scriptstyle { T _ { 3 } = T _ { 4 } = a _ { 1 } \\cdot a _ { 2 } \\cdot a _ { 3 } = 7 2 9 }$ ",
+        "bbox": [
+            220,
+            351,
+            536,
+            374
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            437,
+            171,
+            454
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "17．（本小题满分 13 分）",
+        "bbox": [
+            141,
+            520,
+            336,
+            538
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）依题意得，样本中 类学生所占比例为 ，",
+        "bbox": [
+            137,
+            564,
+            727,
+            587
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            643,
+            169,
+            659
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "所以 $A$ 类学生所占比例为 $4 0 \\%$ ．",
+        "bbox": [
+            218,
+            699,
+            468,
+            718
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            775,
+            169,
+            791
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "因为全市高中学生共 万人，",
+        "bbox": [
+            218,
+            832,
+            447,
+            850
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "第 10 页 共 16 页",
+        "bbox": [
+            428,
+            926,
+            561,
+            941
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "[ 3 ",
+        "bbox": [
+            820,
+            702,
+            850,
+            717
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "[10 ",
+        "bbox": [
+            820,
+            107,
+            850,
+            122
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "[ 2 ",
+        "bbox": [
+            820,
+            570,
+            850,
+            586
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "[13 ",
+        "bbox": [
+            821,
+            359,
+            850,
+            374
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            171,
+            169,
+            187
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）由表 1 得，在 5 人（记为 $a , b , c , d , e$ ）中， $B$ 类学生有 2 人（不妨设为 $b , d$ ）",
+        "bbox": [
+            176,
+            217,
+            806,
+            237
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "将他们按要求分成两组，分组的方法数为 $1 0$ 种．",
+        "bbox": [
+            221,
+            260,
+            601,
+            280
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            304,
+            169,
+            322
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "依次为： $( a b , c d e ) , ( a c , b d e ) , ( a d , b c e ) , ( a e , b c d ) , ( b c , a d e ) , ( b d , a c e ) , ( b e , a c d ) , ( c d , a b e ) ,$ ",
+        "bbox": [
+            226,
+            342,
+            850,
+            361
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "[ 8 ",
+        "bbox": [
+            820,
+            391,
+            850,
+            406
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            218,
+            431,
+            250,
+            449
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "63所以“甲、乙两组各有一名 $B$ 类学生”的概率为 $1 0 \\_ 5$ ．",
+        "bbox": [
+            220,
+            470,
+            667,
+            508
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            532,
+            171,
+            549
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ） $k _ { 1 } < k _ { 2 }$ ",
+        "bbox": [
+            176,
+            577,
+            278,
+            601
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            637,
+            169,
+            655
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "18．（本小题满分 14 分）",
+        "bbox": [
+            141,
+            684,
+            336,
+            702
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ） 因为 $A B \\perp$ 平面 $A A _ { \\mathrm { q } } C _ { \\mathrm { 1 } } C$ ，所以 $A _ { \\mathsf { q } } C \\perp A B$ ",
+        "bbox": [
+            136,
+            728,
+            581,
+            751
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            788,
+            169,
+            804
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "在三棱柱 $A B C \\cdot \\ A _ { 1 } B _ { 1 } C _ { 1 }$ 中，因为 $A A _ { \\mathrm { { q } } } = A C$ ，所以 四边形 $A A _ { 1 } C _ { 1 } C$ 为菱形，所以 $A _ { \\mathrm { q } } C \\perp A C _ { \\mathrm { 1 } }$ ．",
+        "bbox": [
+            216,
+            831,
+            806,
+            902
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第 11 页 共 16 页",
+        "bbox": [
+            426,
+            926,
+            563,
+            941
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "[ 4 ",
+        "bbox": [
+            820,
+            98,
+            850,
+            112
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "所以在该项测评中被评为 $A$ 类学生的人数约为 8 万人",
+        "bbox": [
+            216,
+            96,
+            645,
+            114
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "[ 3 ",
+        "bbox": [
+            820,
+            885,
+            852,
+            900
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "[ 2 ",
+        "bbox": [
+            820,
+            734,
+            850,
+            750
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "[ 6 ",
+        "bbox": [
+            820,
+            262,
+            850,
+            279
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "[13 ",
+        "bbox": [
+            798,
+            585,
+            826,
+            600
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "[10 ",
+        "bbox": [
+            820,
+            491,
+            850,
+            506
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            96,
+            169,
+            114
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "所以 $A _ { \\mathbb { { C } } } \\perp$ 平面 $A B C _ { 1 }$ ．",
+        "bbox": [
+            220,
+            140,
+            411,
+            161
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            199,
+            171,
+            217
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）在 三棱柱 $A B C \\cdot \\ A _ { 1 } B _ { 1 } C _ { 1 }$ 中，",
+        "bbox": [
+            176,
+            243,
+            438,
+            265
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "因为 $A _ { 1 } A / / B _ { 1 } B$ ， $A _ { 1 } A \\neq$ 平面 $B B _ { 1 } C _ { 1 } C$ ，",
+        "bbox": [
+            218,
+            290,
+            519,
+            312
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            350,
+            171,
+            367
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "所以 $A _ { 1 } A / /$ 平面 $B B _ { 1 } C _ { 1 } C$ ",
+        "bbox": [
+            218,
+            393,
+            421,
+            416
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            453,
+            169,
+            470
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "因为 平面 平面 ，所以",
+        "bbox": [
+            216,
+            495,
+            531,
+            567
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "[10 分] ",
+        "bbox": [
+            789,
+            549,
+            850,
+            567
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）记三棱锥 $B _ { 1 } - A B F$ 的体积为 $V _ { 2 }$ ，三棱柱 $A B F \\cdot A _ { 1 } B _ { 1 } E$ 的体积为 .",
+        "bbox": [
+            176,
+            592,
+            742,
+            614
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "因为三棱锥 $B _ { 1 } - A B F$ 与三棱柱 $A B F \\cdot A _ { 1 } B _ { 1 } E$ 同底等高，所以 $\\frac { V _ { 2 } } { V _ { 3 } } = \\frac { 1 } { 3 }$ ",
+        "bbox": [
+            216,
+            639,
+            648,
+            720
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "[11 分] ",
+        "bbox": [
+            791,
+            701,
+            852,
+            719
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "所以 $\\frac { V _ { 1 } } { V _ { 3 } } = 1 - \\frac { V _ { 2 } } { V _ { 3 } } = \\frac { 2 } { 3 } \\ :$ ",
+        "bbox": [
+            218,
+            745,
+            386,
+            784
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\frac { V _ { 1 } } { V } = \\frac { 1 } { 6 }$ \\$√\\fa}\\$ \\$\\fac{}\\$因为 所以",
+        "bbox": [
+            218,
+            810,
+            531,
+            850
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "[12 分] ",
+        "bbox": [
+            789,
+            832,
+            848,
+            848
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "因为 三棱柱 $A B F \\cdot A _ { 1 } B _ { 1 } E$ 与三棱柱 $A B C \\cdot \\ A _ { 1 } B _ { 1 } C _ { 1 }$ 等高，",
+        "bbox": [
+            216,
+            884,
+            652,
+            907
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "第 12 页 共 16 页",
+        "bbox": [
+            428,
+            926,
+            563,
+            941
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "[ 5 ",
+        "bbox": [
+            820,
+            146,
+            850,
+            161
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "[ 8 ",
+        "bbox": [
+            820,
+            399,
+            852,
+            414
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "[ 6 ",
+        "bbox": [
+            820,
+            296,
+            852,
+            312
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "1所以 $\\triangle \\ A B F$ 与 $\\triangle A B C$ 的面积之比为 ，所以 ${ \\frac { B F } { B C } } = { \\frac { 1 } { 4 } }$ ．",
+        "bbox": [
+            215,
+            85,
+            526,
+            189
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "[13 分] ",
+        "bbox": [
+            774,
+            104,
+            833,
+            122
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "[14 分] ",
+        "bbox": [
+            791,
+            171,
+            850,
+            189
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "19．（本小题满分 14 分）",
+        "bbox": [
+            141,
+            258,
+            336,
+            274
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）由题意得， $a = 2 , b = 1$ ．",
+        "bbox": [
+            139,
+            313,
+            428,
+            332
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            390,
+            169,
+            406
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "\\$x^2}\\$ + y2 =1所以椭圆 $C$ 的方程为",
+        "bbox": [
+            216,
+            438,
+            475,
+            476
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "[ 3 分] ",
+        "bbox": [
+            791,
+            458,
+            850,
+            476
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "设椭圆 $C$ 的半焦距为 $c$ ，则 $c = { \\sqrt { a ^ { 2 } - b ^ { 2 } } } = { \\sqrt { 3 } }$ ，",
+        "bbox": [
+            216,
+            513,
+            584,
+            538
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "[ 4 分] ",
+        "bbox": [
+            791,
+            520,
+            850,
+            538
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "所以椭圆 $C$ 的离心率 $e = \\frac { c } { a } = \\frac { \\sqrt { 3 } } { 2 } \\ .$ ",
+        "bbox": [
+            216,
+            570,
+            475,
+            611
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "[ 5 分] ",
+        "bbox": [
+            791,
+            593,
+            848,
+            611
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）由已知，设 $P ( t , 4 - t )$ ， $Q ( x _ { 0 } , y _ { 0 } )$ ．",
+        "bbox": [
+            174,
+            682,
+            494,
+            705
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            749,
+            169,
+            765
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "LLL LUU 若 $P A Q B$ 是平行四边形，则 $P A + P B = P Q$ ，",
+        "bbox": [
+            216,
+            783,
+            568,
+            813
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            859,
+            169,
+            877
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "第 13 页 共 16 页",
+        "bbox": [
+            428,
+            926,
+            561,
+            941
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "[ 8 ",
+        "bbox": [
+            794,
+            797,
+            825,
+            810
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "[ 6 ",
+        "bbox": [
+            820,
+            689,
+            850,
+            703
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "[ 2 ",
+        "bbox": [
+            820,
+            317,
+            850,
+            331
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "$( 2 \\cdot ~ t , t - 4 ) + ( - t , t - 3 ) = ~ ( x _ { 0 } - t , y _ { 0 } - 4 + t ) ~ _ { \\cdot }$ ，所以",
+        "bbox": [
+            216,
+            87,
+            598,
+            120
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            215,
+            171,
+            231
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "整理得x0 =2- t，y0=t- 3. ",
+        "bbox": [
+            218,
+            149,
+            448,
+            171
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "${ x _ { 0 } } ^ { 2 } + 4 { y _ { 0 } } ^ { 2 } = 4$ 将上式代入",
+        "bbox": [
+            216,
+            256,
+            438,
+            288
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            384,
+            169,
+            401
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "得 $( 2 - \\ t ) ^ { 2 } + 4 ( t - \\ 3 ) ^ { 2 } = 4$ ，",
+        "bbox": [
+            216,
+            318,
+            428,
+            342
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "[11 ",
+        "bbox": [
+            794,
+            325,
+            825,
+            342
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "整理得 $5 t ^ { 2 } - 2 8 t + 3 6 = 0$ ， 解得 $t = \\frac { 1 8 } { 5 } \\quad \\not \\equiv t = 2 \\ .$ ． ",
+        "bbox": [
+            216,
+            430,
+            430,
+            517
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            564,
+            169,
+            582
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "此时 $P ( \\frac { 1 8 } { 5 } , \\frac { 2 } { 5 } )$ ，或 $P ( 2 , 2 )$ ．经检验，符合四边形 是平行四边形，所以存在 $P ( \\frac { 1 8 } { 5 } , \\frac { 2 } { 5 } )$ ，或 $P ( 2 , 2 )$ 满足题意．",
+        "bbox": [
+            216,
+            605,
+            781,
+            713
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            765,
+            169,
+            782
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "20．（本小题满分 13 分）",
+        "bbox": [
+            139,
+            852,
+            336,
+            869
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "第 14 页 共 16 页",
+        "bbox": [
+            428,
+            926,
+            561,
+            941
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "[14 ",
+        "bbox": [
+            801,
+            695,
+            830,
+            711
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "[13 ",
+        "bbox": [
+            796,
+            494,
+            826,
+            510
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "[10 ",
+        "bbox": [
+            798,
+            155,
+            830,
+            171
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "解：（Ⅰ）函数 $f ( x ) = x ^ { 2 } \\ln x - 2 x$ 的定义域是 $( 0 , + \\infty )$ ，",
+        "bbox": [
+            137,
+            92,
+            564,
+            116
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "导函数为 ．",
+        "bbox": [
+            220,
+            139,
+            465,
+            162
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            199,
+            171,
+            217
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "所以 $f ^ { \\prime } ( 1 ) = - 1$ ， $\\bigtriangledown f ^ { ( 1 ) = - 2 }$ ，",
+        "bbox": [
+            218,
+            241,
+            472,
+            265
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "所以曲线 $y = f ( x )$ 在点 $( 1 , f ( 1 ) )$ 处的切线方程为 $y = - x - 1$ ",
+        "bbox": [
+            216,
+            290,
+            687,
+            313
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            791,
+            350,
+            823,
+            368
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）由已知 ．",
+        "bbox": [
+            174,
+            392,
+            457,
+            416
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "[ 4 ",
+        "bbox": [
+            820,
+            398,
+            852,
+            414
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            453,
+            169,
+            470
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "所以只需证明方程 $2 x \\ln x + x - 2 = 4 \\ln 2 - 2$ 在区间 $( 1 , 2 )$ 有唯一解．",
+        "bbox": [
+            216,
+            497,
+            734,
+            519
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "即方程 $2 x \\ln x + x - 4 \\ln 2 = 0$ 在区间 $( 1 , 2 )$ 有唯一解． ",
+        "bbox": [
+            216,
+            544,
+            625,
+            567
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            210,
+            604,
+            242,
+            621
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "设函数 ，",
+        "bbox": [
+            218,
+            646,
+            480,
+            669
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            707,
+            169,
+            724
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "则 g(x) =21nx +3. ",
+        "bbox": [
+            216,
+            750,
+            384,
+            772
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "当 $x \\in ( 1 , 2 )$ 时， $g ^ { \\prime } ( x ) > 0$ ，故 $g ( x )$ 在区间 $( 1 , 2 )$ 单调递增．",
+        "bbox": [
+            216,
+            797,
+            680,
+            821
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            858,
+            169,
+            875
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "第 15 页 共 16 页",
+        "bbox": [
+            428,
+            926,
+            563,
+            941
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "[ 7 ",
+        "bbox": [
+            818,
+            803,
+            850,
+            820
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "[ 6 ",
+        "bbox": [
+            820,
+            652,
+            852,
+            669
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "[ 5 ",
+        "bbox": [
+            818,
+            549,
+            852,
+            567
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "[ 1 ",
+        "bbox": [
+            820,
+            146,
+            850,
+            161
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "[ 3 ",
+        "bbox": [
+            818,
+            296,
+            852,
+            312
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "又 $g ( 1 ) = 1 - 4 \\ln 2 < 0$ ， $g ( 2 ) = 2 > 0$ ，",
+        "bbox": [
+            216,
+            91,
+            510,
+            112
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "所以 存在唯一的 $x _ { 0 } \\in ( 1 , 2 )$ ，使得 $g ( x _ { 0 } ) = 0$ ",
+        "bbox": [
+            216,
+            140,
+            568,
+            162
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            139,
+            199,
+            171,
+            217
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "综上，存在唯一的 $x _ { 0 } \\in ( 1 , 2 )$ ，使得曲线 $y = f ( x )$ 在点 $( x _ { 0 } , f ( x _ { 0 } ) )$ 处的切线的斜率为",
+        "bbox": [
+            206,
+            236,
+            842,
+            290
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d1da78e3fec274e4475ad425e7d67734e87ac10b1aa7eea9052a0682db59da54.jpg",
+        "text": "$$\nf ( 2 ) - f ( 1 ) .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            223,
+            299,
+            327,
+            321
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "[ 9 分] ",
+        "bbox": [
+            791,
+            305,
+            852,
+            323
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ） $f ( 1 . 0 1 ) > - 2 . 0 1$ ．证明如下：",
+        "bbox": [
+            176,
+            354,
+            442,
+            376
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "[10 分] ",
+        "bbox": [
+            789,
+            359,
+            848,
+            378
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "首先证明：当 时，",
+        "bbox": [
+            218,
+            401,
+            510,
+            424
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "设h(x) =f(x)−(−x− 1)=x2lnx-x+1, ",
+        "bbox": [
+            216,
+            450,
+            534,
+            474
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "[11 ",
+        "bbox": [
+            820,
+            456,
+            850,
+            474
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            191,
+            510,
+            223,
+            526
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "则h(x) =x +2xlnx- 1. ",
+        "bbox": [
+            218,
+            554,
+            410,
+            574
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "当 $\\chi > 1$ 时， $\\chi - 1 > 0$ ， $2 x \\ln x > 0$ ，",
+        "bbox": [
+            218,
+            601,
+            497,
+            621
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "所以 $h ^ { \\prime } ( x ) > 0$ ，故 $h ( x )$ 在 $( 1 , + \\infty )$ 单调递增，",
+        "bbox": [
+            216,
+            648,
+            569,
+            671
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "分]",
+        "bbox": [
+            210,
+            708,
+            242,
+            725
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "所以 时，有 ，即当 时，有所以 f(1.01)>-1.01- 1 =- 2.01.",
+        "bbox": [
+            215,
+            750,
+            482,
+            869
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "[13 分] ",
+        "bbox": [
+            791,
+            851,
+            850,
+            869
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "第 16 页 共 16 页",
+        "bbox": [
+            428,
+            926,
+            563,
+            941
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "[ 8 ",
+        "bbox": [
+            820,
+            146,
+            852,
+            161
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "[12 ",
+        "bbox": [
+            820,
+            655,
+            850,
+            670
+        ],
+        "page_idx": 15
+    }
+]

@@ -1943,3 +1943,32 @@
 {"id": "math.hd-qm.2023.q4", "source": "hd-qm-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:26:23Z"}
 {"id": "math.hd-qm.2023.q15", "source": "hd-qm-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:26:23Z"}
 {"id": "math.hd-qm.2023.q6", "source": "hd-qm-2023", "page": 1, "exact": true, "first_exact": false, "problems": ["题干缺字：原图为“记{b_n}的前n项和为S_n”，记录漏掉了“记”字。"], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:26:25Z", "note": "checker miss: record already reads '记$\\{b_n\\}$的前$n$项和为$S_n$'"}
+{"id": "math.xc-qm.2018-wen.q18.3", "source": "xc-qm-2018-wen", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:16Z"}
+{"id": "math.xc-qm.2018-wen.q11", "source": "xc-qm-2018-wen", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:16Z"}
+{"id": "math.xc-qm.2018-wen.q9", "source": "xc-qm-2018-wen", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:16Z"}
+{"id": "math.xc-qm.2018-wen.q5", "source": "xc-qm-2018-wen", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:16Z"}
+{"id": "math.xc-qm.2018-wen.q15.2", "source": "xc-qm-2018-wen", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:16Z"}
+{"id": "math.xc-qm.2018-wen.q13", "source": "xc-qm-2018-wen", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:16Z"}
+{"id": "math.xc-qm.2018-wen.q18.1", "source": "xc-qm-2018-wen", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:17Z"}
+{"id": "math.xc-qm.2018-wen.q17.1", "source": "xc-qm-2018-wen", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:16Z"}
+{"id": "math.xc-qm.2018-wen.q12", "source": "xc-qm-2018-wen", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:18Z"}
+{"id": "math.xc-qm.2018-wen.q14", "source": "xc-qm-2018-wen", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:19Z"}
+{"id": "math.xc-qm.2018-wen.q19.2", "source": "xc-qm-2018-wen", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:19Z"}
+{"id": "math.xc-qm.2018-wen.q20.2", "source": "xc-qm-2018-wen", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:18Z"}
+{"id": "math.xc-qm.2018-wen.q4", "source": "xc-qm-2018-wen", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:18Z"}
+{"id": "math.xc-qm.2018-wen.q7", "source": "xc-qm-2018-wen", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:21Z", "first_problems": ["题干中原图为 f′(0)=f(π)，记录误写为 f(0)=f(π)，漏掉导数符号。"], "fixed_tried": true}
+{"id": "math.xc-qm.2018-wen.q1", "source": "xc-qm-2018-wen", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:18Z"}
+{"id": "math.xc-qm.2018-wen.q2", "source": "xc-qm-2018-wen", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:19Z"}
+{"id": "math.xc-qm.2018-wen.q15.1", "source": "xc-qm-2018-wen", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:21Z"}
+{"id": "math.xc-qm.2018-wen.q18.2", "source": "xc-qm-2018-wen", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:21Z"}
+{"id": "math.xc-qm.2018-wen.q6", "source": "xc-qm-2018-wen", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:21Z"}
+{"id": "math.xc-qm.2018-wen.q16.2", "source": "xc-qm-2018-wen", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:21Z"}
+{"id": "math.xc-qm.2018-wen.q20.3", "source": "xc-qm-2018-wen", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:21Z"}
+{"id": "math.xc-qm.2018-wen.q16.1", "source": "xc-qm-2018-wen", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:22Z"}
+{"id": "math.xc-qm.2018-wen.q8", "source": "xc-qm-2018-wen", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:23Z"}
+{"id": "math.xc-qm.2018-wen.q17.2", "source": "xc-qm-2018-wen", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:23Z"}
+{"id": "math.xc-qm.2018-wen.q19.1", "source": "xc-qm-2018-wen", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:23Z"}
+{"id": "math.xc-qm.2018-wen.q3", "source": "xc-qm-2018-wen", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:23Z"}
+{"id": "math.xc-qm.2018-wen.q20.1", "source": "xc-qm-2018-wen", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:23Z"}
+{"id": "math.xc-qm.2018-wen.q10", "source": "xc-qm-2018-wen", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T06:59:23Z"}
+{"id": "math.xc-qm.2018-wen.q17.3", "source": "xc-qm-2018-wen", "page": 6, "exact": false, "first_exact": false, "problems": ["比例符号与原图不符：原图为 k₁¹、k₁²，记录写成了 k₁、k₂；后文比较的符号也有同样错误。"], "model": "gpt-6-sol", "ts": "2026-12-04T07:00:07Z"}

@@ -375,3 +375,9 @@
 {"id": "math.hd-qm.2023.p4", "source": "hd-qm-2023", "title": "19", "text": "已知函数$f(x)=x\\ln(x+1)$．", "fidelity": 1.0}
 {"id": "math.hd-qm.2023.p5", "source": "hd-qm-2023", "title": "20", "text": "已知椭圆$E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$过点$P(-2,1)$和$Q(2\\sqrt{2},0)$．", "fidelity": 1.0}
 {"id": "math.hd-qm.2023.p6", "source": "hd-qm-2023", "title": "21", "text": "对于一个有穷正整数数列$Q$，设其各项为$a_1,a_2,\\cdots,a_n$，各项和为$S(Q)$，集合$\\{(i,j)\\mid a_i>a_j,1\\leqslant i<j\\leqslant n\\}$中元素的个数为$T(Q)$．", "fidelity": 0.979}
+{"id": "math.xc-qm.2018-wen.p1", "source": "xc-qm-2018-wen", "title": "15", "text": "已知函数$f(x)=2\\sin^2x-\\cos(2x+\\frac{\\pi}{3})$．", "fidelity": 0.667}
+{"id": "math.xc-qm.2018-wen.p2", "source": "xc-qm-2018-wen", "title": "16", "text": "已知数列$\\{a_n\\}$是公比为$\\frac{1}{3}$的等比数列，且$a_2+6$是$a_1$和$a_3$的等差中项．", "fidelity": 0.655}
+{"id": "math.xc-qm.2018-wen.p3", "source": "xc-qm-2018-wen", "title": "17", "text": "某市高中全体学生参加某项测评，按得分评为$A$，$B$两类（评定标准见表$1$）．根据男女学生比例，使用分层抽样的方法随机抽取了$10000$名学生的得分数据，其中等级为$A_1$的学生中有$40\\%$是男生，等级为$A_2$的学生中有一半是女生．等级为$A_1$和$A_2$的学生统称为$A$类学生，等级为$B_1$和$B_2$的学生统称为$B$类学生．整理这$10000$名学生的得分数据，得到如图$2$所示的频率分布直方图．\n![](images/4deb72ef6173a42a46fd6cc3fa35a7065ed1d86446a3b1d6110f4fb85e7b9dd5.jpg)\n表$1$　图$2$", "fidelity": 0.018}
+{"id": "math.xc-qm.2018-wen.p4", "source": "xc-qm-2018-wen", "title": "18", "text": "如图，在三棱柱$ABC-A_1B_1C_1$中，$AB\\perp$平面$AA_1C_1C$，$AA_1=AC$．过$AA_1$的平面交$B_1C_1$于点$E$，交$BC$于点$F$．\n![](images/fc7682374a9a181c0b47c60c2eb464d7fda0d5f1c9abb53be53996b062f67e22.jpg)", "fidelity": 0.0}
+{"id": "math.xc-qm.2018-wen.p5", "source": "xc-qm-2018-wen", "title": "19", "text": "已知椭圆$C:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1(a>b>0)$过$A(2,0)$，$B(0,1)$两点．", "fidelity": 0.13}
+{"id": "math.xc-qm.2018-wen.p6", "source": "xc-qm-2018-wen", "title": "20", "text": "已知函数$f(x)=x^2\\ln x-2x$．", "fidelity": 0.375}
