@@ -2106,7 +2106,7 @@
 {"id": "math.xc-ym.2017-li.q19.2", "source": "xc-ym-2017-li", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:05:33Z"}
 {"id": "math.xc-ym.2017-li.q1", "source": "xc-ym-2017-li", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:05:33Z"}
 {"id": "math.xc-ym.2017-li.q18.1", "source": "xc-ym-2017-li", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:05:33Z"}
-{"id": "math.xc-ym.2017-li.q7", "source": "xc-ym-2017-li", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:05:33Z", "first_problems": ["题干中记录为“c≤1”，原图为“c<1”。"], "fixed_tried": true}
+{"id": "math.xc-ym.2017-li.q7", "source": "xc-ym-2017-li", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:05:33Z", "first_problems": ["题干中记录为“c≤1”，原图为“c<1”。"], "fixed_tried": true, "fixed_by": "manual 2026-12-04: the page image reading 'c<1' was the checker's misread; the source doc text and solution use c≤1"}
 {"id": "math.hd-ym.2017-wen.q17.2", "source": "hd-ym-2017-wen", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:09:56Z"}
 {"id": "math.hd-ym.2017-wen.q2", "source": "hd-ym-2017-wen", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:09:55Z"}
 {"id": "math.hd-ym.2017-wen.q4", "source": "hd-ym-2017-wen", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T08:09:55Z"}
