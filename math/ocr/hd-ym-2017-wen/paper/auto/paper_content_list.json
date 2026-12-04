@@ -1,0 +1,3060 @@
+[
+    {
+        "type": "text",
+        "text": "一、选择题：本大题共 8 个小题，每小题 5 分，共 40 分.在每小题给出的四个选项中，只有一项是符合题目要求的.",
+        "bbox": [
+            146,
+            175,
+            853,
+            254
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1．设集合 $\\mathsf { A } { = } \\{ { \\mathsf { x } } | 1 < { \\mathsf { x } } < 3 \\}$ ，集合 $B = \\{ { \\sf x } | { \\sf x } ^ { 2 } > 4 \\}$ ，则集合 $\\mathsf { A } \\cap \\mathsf { B }$ 等于（　　）",
+        "bbox": [
+            142,
+            280,
+            833,
+            302
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/88ad5b6d0e233a22644d1466ee5e03e4577b23f02343e35e782b5dc6e160d629.jpg",
+        "text": "$$\n\\{ { \\mathsf X } | 2 < { \\mathsf X } < 3 \\} \\quad { \\mathsf B } _ { . } \\quad \\{ { \\mathsf X } | { \\mathsf X } > 1 \\} \\quad { \\mathsf C } _ { . } \\quad \\{ { \\mathsf X } | 1 < { \\mathsf X } < 2 \\} \\quad { \\mathsf D } _ { . } \\quad \\{ { \\mathsf X } | { \\mathsf X } > 2 \\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            176,
+            329,
+            773,
+            350
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2．圆心为（0，1）且与直线 $\\mathsf { y } = 2$ 相切的圆的方程为（　　）",
+        "bbox": [
+            147,
+            380,
+            694,
+            400
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/47262be62d4fc98ce0ca351a1d82f33f97a68ef44b072b46afef32c2a168aa32.jpg",
+        "text": "$$\n( \\mathsf { x } \\cdot 1 ) ^ { 2 } + \\mathsf { y } ^ { 2 } = 1 \\mathsf { B } _ { \\cdot } \\ ( \\mathsf { x } + 1 ) ^ { 2 } + \\mathsf { y } ^ { 2 } = 1 \\mathsf { C } _ { \\cdot } \\mathsf { x } ^ { 2 } + ( \\mathsf { y } \\cdot 1 ) ^ { 2 } = 1 \\mathsf { D } _ { \\cdot } \\mathsf { x } ^ { 2 } + ( \\mathsf { y } + 1 ) ^ { 2 } = 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            176,
+            428,
+            853,
+            449
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3．执行如图所示的程序框图，输出的 $\\times$ 的值为（ ）",
+        "bbox": [
+            146,
+            479,
+            640,
+            499
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/ac4d4a4ed6f30b2b9665e53b15c244dd8cc8409599b3c7f83f0a996d22d7f490.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            514,
+            347,
+            803
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．4 B．3 C．2 D．1 ",
+        "bbox": [
+            147,
+            829,
+            411,
+            850
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "4．若实数 a，b 满足 $\\mathsf { a } > 0$ ， $\\mathsf { b } > 0$ ，则 $\" \\mathtt { a } > \\mathsf { b } \"$ 是 $\" \\mathsf { a } + \\mathsf { I n a } > \\mathsf { b } + \\mathsf { I n b } ^ { \\prime }$ 的（　　）",
+        "bbox": [
+            142,
+            878,
+            842,
+            901
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页（共34页）",
+        "bbox": [
+            430,
+            912,
+            559,
+            929
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2017 年北京市海淀区高考数学一模试卷（文科）",
+        "bbox": [
+            220,
+            93,
+            764,
+            117
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．充分不必要条件 B．必要不充分条件C．充分必要条件 D．既不充分也不必要条件",
+        "bbox": [
+            146,
+            93,
+            568,
+            165
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5．某三棱锥的三视图如图所示，则该三棱锥中最长棱的长度为（　　）",
+        "bbox": [
+            146,
+            192,
+            779,
+            214
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/a5279ea5317be0d1da5d682a9455e0029940d584f61f76ff4c1ed338084f81eb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            149,
+            230,
+            379,
+            376
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A． B． C． D．3 ",
+        "bbox": [
+            146,
+            395,
+            415,
+            428
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6．在 $\\triangle \\mathsf { A B C }$ 上，点 D 满足 $\\overrightarrow { A D } = 2 \\overrightarrow { A B } - \\overrightarrow { A C } ^ { \\prime }$ ，则（　　）",
+        "bbox": [
+            146,
+            445,
+            600,
+            474
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．点 D 不在直线 BC 上 B．点 $\\mathsf { D }$ 在 BC 的延长线上C．点 D 在线段 BC 上 D．点 D 在 CB 的延长线上",
+        "bbox": [
+            146,
+            494,
+            601,
+            565
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "$\\mathbf { f } \\left( \\mathbf { x } \\right) = \\left\\{ \\begin{array} { l l } { \\mathtt { c o s x } , } & { \\mathtt { x } \\leqslant } \\\\ { \\frac { 1 } { \\mathtt { x } } , } & { \\mathtt { x } > \\mathtt { a } } \\end{array} \\right.$ a7．若函数 的值域为[﹣1，1]，则实数 a 的取值范围是（　　）",
+        "bbox": [
+            147,
+            600,
+            847,
+            657
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．[1，+∞）B．（﹣∞，﹣1] C．（0，1] D．（﹣1，0）",
+        "bbox": [
+            146,
+            677,
+            638,
+            701
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "8．如图，在公路 MN 两侧分别有 ${ \\sf A } _ { 1 }$ ，A2，…， $\\mathsf { A } _ { 7 }$ 七个工厂，各工厂与公路 MN（图中粗线）之间有小公路连接．现在需要在公路 MN 上设置一个车站，选择站址的标准是“使各工厂到车站的距离之和越小越好”．则下面结论中正确的是",
+        "bbox": [
+            146,
+            727,
+            855,
+            863
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页（共34页）",
+        "bbox": [
+            430,
+            913,
+            559,
+            928
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "（　　）",
+        "bbox": [
+            159,
+            97,
+            221,
+            115
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 车站的位置设在 C 点好于 B 点；  \n$\\textcircled{2}$ 车站的位置设在 B 点与 C 点之间公路上任何一点效果一样；$\\textcircled{3}$ 车站位置的设置与各段小公路的长度无关",
+        "bbox": [
+            146,
+            142,
+            692,
+            263
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/eaca31ed2c00065a96f1158e861c3d8b58b828db9b0c67fca97f0d1ca07625c6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            149,
+            280,
+            351,
+            438
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．① B．② C．①③ D．②③ ",
+        "bbox": [
+            147,
+            463,
+            442,
+            487
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "二、填空题（每题 5 分，满分 30 分，将答案填在答题纸上）",
+        "text_level": 1,
+        "bbox": [
+            146,
+            544,
+            684,
+            564
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9．已知复数 $z = a$ （1+i）﹣2 为纯虚数，则实数 $\\mathsf { a } = \\_$ ",
+        "bbox": [
+            147,
+            593,
+            665,
+            613
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10．已知等比数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 中， $\\mathtt { a } _ { 2 } \\mathtt { a } _ { 4 } = \\mathtt { a } _ { 5 }$ ， $\\mathtt { a } _ { 4 } = 8$ ，则公比 $\\mathsf { q } = \\mathsf { \\Phi } _ { - }$ ，其前 4 项和 $\\mathsf { S } _ { 4 } \\mathrm { = }$ (ci:)",
+        "bbox": [
+            147,
+            642,
+            852,
+            720
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "11．若抛物线 $\\mathsf { y } ^ { 2 } \\mathsf { = } 2 \\mathsf { p } \\mathsf { x }$ 的准线经过双曲线 $x ^ { 2 } - \\frac { y ^ { 2 } } { 3 } = 1$ 的左焦点，则实数 $\\mathsf { p } = \\mathsf { \\Phi } _ { \\mathsf { m } }$ ",
+        "bbox": [
+            147,
+            756,
+            842,
+            793
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": ")−i: (id:)12．若 $\\times$ ，y 满足 则 的最大值是x≥1",
+        "bbox": [
+            147,
+            840,
+            591,
+            900
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页（共34页）",
+        "bbox": [
+            430,
+            912,
+            559,
+            929
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "13．已知函数 f（x）=sinωx（ $( \\omega > 0 )$ ），若函数 $\\mathsf { y } = \\mathsf { f } \\ ( \\mathsf { x } + \\mathsf { a } ) \\ ( \\mathsf { a } > 0 )$ ）的部分图象如图所示，则 $\\omega = .$ ，a 的最小值是",
+        "bbox": [
+            146,
+            93,
+            853,
+            172
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/3a07524ea09167e8cad22879524ca500c59848fa61f1864bb080551d61171799.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            152,
+            189,
+            349,
+            282
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "14．阅读下列材料，回答后面问题：",
+        "bbox": [
+            151,
+            318,
+            470,
+            338
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在 2014 年 12 月 30 日 CCTV13 播出的“新闻直播间”节目中，主持人说：“…加入此次亚航失联航班 QZ8501 被证实失事的话，2014 年航空事故死亡人数将达到1320 人．尽管如此，航空安全专家还是提醒：飞机仍是相对安全的交通工具． $\\textcircled{1}$ 世界卫生组织去年公布的数据显示，每年大约有 124 万人死于车祸，而即使在航空事故死亡人数最多的一年，也就是 1972 年，其死亡数字也仅为3346 人； $\\textcircled{2}$ 截至 2014 年 9 月，每百万架次中有 2.1 次（指飞机失事），乘坐汽车的百万人中其死亡人数在 100 人左右．”",
+        "bbox": [
+            144,
+            366,
+            857,
+            726
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "对上述航空专家给出的 $\\textcircled{1}$ 、 $\\textcircled{2}$ 两段表述（划线部分），你认为不能够支持“飞机仍是相对安全的交通工具”的所有表述序号为　　，你的理由是",
+        "bbox": [
+            146,
+            750,
+            853,
+            827
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页（共34页）",
+        "bbox": [
+            430,
+            913,
+            559,
+            928
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "三、解答题（本大题共 6 小题，共 80 分.解答应写出文字说明、证明过程或演算步骤.）",
+        "text_level": 1,
+        "bbox": [
+            146,
+            93,
+            852,
+            172
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "15．已知等差数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 满足 $\\mathtt { a } _ { 1 } + \\mathtt { a } _ { 2 } = 6$ ， $a _ { 2 } + a _ { 3 } = 1 0$ ．（Ⅰ）求数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 的通项公式；（Ⅱ）求数列 $\\{ a _ { n } + a _ { n + 1 } \\}$ 的前 $\\mathsf { n }$ 项和．",
+        "bbox": [
+            147,
+            198,
+            623,
+            219
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            247,
+            484,
+            318
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "16．某地区以“绿色出行”为宗旨开展“共享单车”业务．该地有 a，b 两种“共享单车”（以下简称 a 型车，b 型车）．某学习小组 7 名同学调查了该地区共享单车的使用情况．",
+        "bbox": [
+            147,
+            346,
+            855,
+            479
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）某日该学习小组进行一次市场体验，其中 4 人租到 a 型车，3 人租到 b 型车如果从组内随机抽取 2 人，求抽取的 2 人中至少有一人在市场体验过程中租到 a型车的概率；",
+        "bbox": [
+            147,
+            506,
+            853,
+            639
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）根据已公布的 2016 年该地区全年市场调查报告，小组同学发现 3 月，4 月的用户租车情况城现如表使用规律．例如，第 3 个月租 a 型车的用户中，在第 4个月有 $60 \\%$ 的用户仍租 a 型车",
+        "bbox": [
+            147,
+            667,
+            853,
+            799
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/128c5b6d1ce1dab88e608c7711977ec80fa2f928b85b5eb28b4545f490af0b31.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>第3个月</td><td>租用a型车</td><td>租用b型车</td></tr><tr><td colspan=\"1\" rowspan=\"1\">第4个月</td><td colspan=\"1\" rowspan=\"1\"></td><td colspan=\"1\" rowspan=\"1\"></td></tr><tr><td colspan=\"1\" rowspan=\"1\">租用a型车</td><td colspan=\"1\" rowspan=\"1\">60%</td><td colspan=\"1\" rowspan=\"1\">50%</td></tr><tr><td colspan=\"1\" rowspan=\"1\">租用b型车</td><td colspan=\"1\" rowspan=\"1\">40%</td><td colspan=\"1\" rowspan=\"1\">50%</td></tr></table>",
+        "bbox": [
+            141,
+            816,
+            781,
+            885
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第5页（共34页）",
+        "bbox": [
+            430,
+            913,
+            559,
+            929
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "",
+        "table_caption": [],
+        "table_footnote": [],
+        "bbox": [
+            139,
+            83,
+            783,
+            222
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "若认为 2017 年该地区租用单车情况与 2016 年大致相同．已知 2017 年 3 月该地区租用 a，b 两种车型的用户比例为 1：1，根据表格提供的信息，估计 2017 年4 月该地区租用两种车型的用户比例",
+        "bbox": [
+            146,
+            229,
+            853,
+            365
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "17．在 $\\triangle \\mathsf { A B C }$ 中， $\\mathtt { A } = 2 \\mathtt { B }$ ．（Ⅰ）求证： $\\mathtt { a } =$ 2bcosB；（Ⅱ）若 $\\mathtt { b } = 2$ ， $\\mathtt { C } = 4$ ，求 B 的值．",
+        "bbox": [
+            149,
+            390,
+            383,
+            410
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            438,
+            452,
+            511
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "18．在四棱锥 P ABCD ﹣ 中，底面 ABCD 为正方形，PA⊥平面 ABCD，$\\mathsf { P A } { = } \\mathsf { A B } { = } 2$ ，E，F 分别是 PB，PD 的中点．",
+        "bbox": [
+            147,
+            537,
+            840,
+            615
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求证： $\\mathsf { P B } _ { | | }$ 平面 FAC；（Ⅱ）求三棱锥 P EAD ﹣ 的体积；（Ⅲ）求证：平面 EAD⊥平面 FAC",
+        "bbox": [
+            157,
+            642,
+            470,
+            763
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "第6页（共34页）",
+        "bbox": [
+            430,
+            913,
+            559,
+            928
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/1220519885ed787f4a1a1b3b69ae9d5aa636b6066c62285411e662018fadbf18.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            83,
+            423,
+            262
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "19．已知椭圆 C： $\\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > b > 0 )$ ）的左、右顶点分别为 A，B，且 $| \\mathsf { A B } | = 4$ ，",
+        "bbox": [
+            147,
+            296,
+            847,
+            338
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "离心率为 $\\frac { 1 } { 2 }$ ",
+        "bbox": [
+            147,
+            399,
+            257,
+            430
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求椭圆 C 的方程；  \n（Ⅱ）设点 Q（4，0），若点 P 在直线 $\\mathsf { x } { = } 4$ 上，直线 BP 与椭圆交于另一点 M．判断  \n是否存在点 P，使得四边形 APQM 为梯形？若存在，求出点 P 的坐标；若不存在，  \n说明理由",
+        "bbox": [
+            149,
+            456,
+            855,
+            639
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "20．已知函数 $f ( x ) = e ^ { x } - x ^ { 2 } + a x$ ，曲线 ${ \\mathsf { y } } { = } { \\mathsf { f } } \\left( { \\mathsf { x } } \\right)$ ）在点（0，f（0））处的切线与 x 轴 平行． ",
+        "bbox": [
+            146,
+            664,
+            853,
+            743
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求 a 的值；（Ⅱ）若 ${ \\texttt { g } } ( { \\boldsymbol { \\mathsf { X } } } ) = { \\boldsymbol { \\mathsf { e } } } ^ { \\times } \\cdot 2 { \\boldsymbol { \\mathsf { x } } } \\cdot 1$ ，求函数 g（x）的最小值；（Ⅲ）求证：存在 ${ \\mathsf C } < 0$ ，当 ${ \\mathsf X } > { \\mathsf C }$ 时， ${ \\textbf { \\textsf { f } } } ( \\mathbf { \\textsf { X } } ) \\mathbf { \\Sigma } > 0$ ．",
+        "bbox": [
+            157,
+            771,
+            657,
+            891
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第7页（共34页）",
+        "bbox": [
+            430,
+            912,
+            559,
+            929
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第8页（共34页）",
+        "bbox": [
+            430,
+            913,
+            559,
+            928
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "2017 年北京市海淀区高考数学一模试卷（文科）",
+        "text_level": 1,
+        "bbox": [
+            181,
+            118,
+            800,
+            146
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "参考答案与试题解析",
+        "bbox": [
+            436,
+            167,
+            561,
+            183
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "一、选择题：本大题共 8 个小题，每小题 5 分，共 40 分.在每小题给出的四个选项中，只有一项是符合题目要求的.",
+        "bbox": [
+            146,
+            230,
+            852,
+            309
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "1．设集合 $\\mathsf { A } { = } \\{ { \\mathsf { x } } | 1 < { \\mathsf { x } } < 3 \\}$ ，集合 $B = \\{ { \\sf x } | { \\sf x } ^ { 2 } > 4 \\}$ ，则集合 $\\mathsf { A } \\cap \\mathsf { B }$ 等于（　　）",
+        "bbox": [
+            146,
+            334,
+            833,
+            356
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ed9a66a29544e913ba826d99e91243b95903ed7382490614dc2af5b113e3ca4d.jpg",
+        "text": "$$\n\\{ { \\mathsf X } | 2 < { \\mathsf X } < 3 \\} \\quad { \\mathsf B } _ { . } \\quad \\{ { \\mathsf X } | { \\mathsf X } > 1 \\} \\quad { \\mathsf C } _ { . } \\quad \\{ { \\mathsf X } | 1 < { \\mathsf X } < 2 \\} \\quad { \\mathsf D } _ { . } \\quad \\{ { \\mathsf X } | { \\mathsf X } > 2 \\}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            176,
+            384,
+            771,
+            404
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【考点】交集及其运算．",
+        "bbox": [
+            156,
+            435,
+            361,
+            455
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【分析】解不等式求出集合 $\\mathsf { B }$ ，根据交集的定义写出 $\\mathsf { A } \\cap \\mathsf { B }$ ． ",
+        "bbox": [
+            156,
+            483,
+            668,
+            504
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：集合 $\\mathsf { A } { = } \\{ { \\mathsf { x } } | 1 < { \\mathsf { x } } < 3 \\}$ ，  \n集合 $B = \\{ x | x ^ { 2 } > 4 \\} = \\{ x | x < - 2$ 或 $x > 2 \\}$ ，  \n则集合 $\\mathsf { A } \\cap \\mathsf { B } = \\{ \\mathsf { x } | 2 < \\mathsf { x } < 3 \\}$   \n故选：A",
+        "bbox": [
+            146,
+            531,
+            532,
+            700
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "2．圆心为（0，1）且与直线 $\\mathsf { y } = 2$ 相切的圆的方程为（　　）",
+        "bbox": [
+            147,
+            759,
+            692,
+            780
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "A． $( x \\cdot 1 ) { } ^ { 2 } + y ^ { 2 } = 1 \\textsf { B }$ $( \\mathsf { x } + 1 ) \\mathbf { \\xi } ^ { 2 } + \\mathsf { y } ^ { 2 } = 1 \\mathsf { C } _ { \\cdot } \\mathsf { x } ^ { 2 } + ( \\mathsf { y } - 1 ) \\mathbf { \\xi } ^ { 2 } = 1 \\mathsf { D } _ { \\cdot } \\mathsf { x } ^ { 2 } + ( \\mathsf { y } + 1 ) \\mathbf { \\xi } ^ { 2 } = 1$ ",
+        "bbox": [
+            144,
+            806,
+            852,
+            828
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【考点】直线与圆的位置关系．",
+        "bbox": [
+            157,
+            858,
+            423,
+            878
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "第9页（共34页）",
+        "bbox": [
+            430,
+            912,
+            559,
+            928
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【分析】根据题意设圆方程为 $\\mathsf { x } ^ { 2 } + ( \\mathsf { y } - 1 ) \\mathsf { \\Omega } ^ { 2 } = \\mathsf { r } ^ { 2 }$ ，由圆心到直线的距离得到半径 r，代入即可得到所求圆的方程",
+        "bbox": [
+            146,
+            93,
+            848,
+            171
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：设圆方程为 $\\mathsf { x } ^ { 2 } + ( \\mathsf { y } - \\mathsf { 1 } ) \\mathsf { \\Sigma } ^ { 2 } = \\mathsf { r } ^ { 2 }$ ，∵直线 $\\mathsf { y } = 2$ 与圆相切，∴圆心到直线的  \n距离等于半径r， $\\cdot \\boldsymbol { \\mathsf { r } } \\boldsymbol { = } \\boldsymbol { 1 }$   \n故圆的方程为： $x ^ { 2 } + \\ ( y - 1 ) \\ ^ { 2 } = 1$ ，故选：C",
+        "bbox": [
+            146,
+            198,
+            853,
+            325
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "3．执行如图所示的程序框图，输出的 x 的值为（ ）",
+        "bbox": [
+            146,
+            384,
+            638,
+            404
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/8ad1de749e4283b5618617a6fc7e871aaf8e035bbc4bdce3f1ae76a426738bdd.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            422,
+            347,
+            707
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A．4 B．3 C．2 D．1 【考点】程序框图． ",
+        "bbox": [
+            147,
+            734,
+            411,
+            756
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            787,
+            322,
+            806
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【分析】由已知中的程序语句可知：该程序的功能是利用循环结构计算并输出变量 $\\times$ 的值，模拟程序的运行过程，分析循环中各变量值的变化情况，可得答案【解答】解：模拟程序的运行，可得$\\scriptstyle \\mathsf { x } = 0 , \\mathsf { y } = 5$ 不满足条件 $\\scriptstyle { \\frac { x + y } { 2 } } = { \\sqrt { \\mathrm { ~ x y ~ } } }$ ，执行循环体， $\\mathbf { \\boldsymbol { x } } = \\mathbf { \\boldsymbol { 1 } }$ ， $\\mathsf { y } = 4$ 不满足条件 $\\scriptstyle { \\frac { x + y } { 2 } } = { \\sqrt { \\mathrm { ~ x y ~ } } }$ ，执行循环体， $\\times = 2$ ， $\\mathsf { y } = 2$ 满足条件 $\\scriptstyle { \\frac { x + y } { 2 } } = { \\sqrt { \\mathrm { ~ x y ~ } } }$ ，退出循环，输出 $\\times$ 的值为 2．",
+        "bbox": [
+            151,
+            835,
+            850,
+            856
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "第10页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            928
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            144,
+            93,
+            840,
+            115
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            142,
+            591,
+            419
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "故选：C． ",
+        "bbox": [
+            147,
+            444,
+            235,
+            464
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "4．若实数 a，b 满足 $\\mathsf { a } > 0$ ， $\\mathsf { b } > 0$ ，则 $\" \\mathtt { a } > \\mathsf { b } \"$ 是 $\" \\mathsf { a } + \\mathsf { I n } \\mathsf { a } > \\mathsf { b } + \\mathsf { I n } \\mathsf { b } ^ { \\prime }$ 的（　　）",
+        "bbox": [
+            144,
+            521,
+            840,
+            544
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "A．充分不必要条件 B．必要不充分条件C．充分必要条件 D．既不充分也不必要条件【考点】必要条件、充分条件与充要条件的判断．【分析】据 a，b 的范围结合函数的单调性确定充分条件，还是必要条件即可",
+        "bbox": [
+            146,
+            573,
+            568,
+            644
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            671,
+            584,
+            693
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            152,
+            720,
+            836,
+            741
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：设 ${ \\textsf { f } } \\ ( { \\mathsf { x } } ) \\ = { \\mathsf { x } } + { \\mathsf { l n } } { \\mathsf { x } }$ ，显然 f（x）在 $( 0 , \\ + \\infty )$ ）上单调递增，  \n$\\therefore a > b$ ，  \n∴f（a）＞f（b），  \n∴a+lna＞b+lnb，  \n故充分性成立，  \n$\\cdot \\mathsf { a } + \\mathsf { I n a } > \\mathsf { b } + \\mathsf { I n b } ^ { \\prime \\prime }$ ，  \n∴f（a）＞f（b），  \n$\\therefore a > b ,$ ，  \n故必要性成立，  \n故 $\" a > \\mathsf { b } \"$ 是“a+lna＞b+lnb”的充要条件，",
+        "bbox": [
+            147,
+            768,
+            796,
+            890
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第11页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            92,
+            556,
+            416
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "故选：C ",
+        "bbox": [
+            147,
+            438,
+            228,
+            457
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "5．某三棱锥的三视图如图所示，则该三棱锥中最长棱的长度为（　　）",
+        "bbox": [
+            146,
+            517,
+            779,
+            538
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/c6fcdc18bdb16907a07f6143f304067ece903e288eee0a3d04bf201e2dce0a92.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            149,
+            556,
+            379,
+            701
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "A． B． C． D．3 【考点】由三视图求面积、体积 ",
+        "bbox": [
+            147,
+            720,
+            413,
+            751
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            771,
+            442,
+            791
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【分析】将该几何体放入在长方体中，且长、宽、高为 2、1、1，该三棱锥中最长棱为长方体的一条对角线，即可得出结论．",
+        "bbox": [
+            147,
+            819,
+            853,
+            896
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "第12页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：将该几何体放入在长方体中，且长、宽、高为 2、1、1，该三棱锥中最长棱为长方体的一条对角线，长度为 = ，故选 B．",
+        "bbox": [
+            147,
+            93,
+            768,
+            214
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "6．在△ABC 上，点 D 满足 ，则（　　）",
+        "bbox": [
+            146,
+            271,
+            600,
+            300
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "A．点 D 不在直线 BC 上 B．点 D 在 BC 的延长线上C．点 D 在线段 BC 上 D．点 D 在 CB 的延长线上【考点】向量的三角形法则",
+        "bbox": [
+            146,
+            319,
+            601,
+            391
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            419,
+            403,
+            439
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【分析】据条件，容易得出 $\\overrightarrow { A D } = \\overrightarrow { A B } + \\overrightarrow { C B } ^ { \\prime }$ ，可作出图形，并作 $\\overrightarrow { B D ^ { \\prime } } = \\overrightarrow { C B } ^ { \\prime }$ ，并连接 AD′，这样便可说明点 D 和点 D′重合，从而得出点 D 在 CB 的延长线上",
+        "bbox": [
+            147,
+            468,
+            853,
+            546
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【解答】解： =AB+AB-AC   \n= ；   \n如图， ",
+        "bbox": [
+            146,
+            573,
+            381,
+            738
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "\\$BD^=CB\\$ ",
+        "bbox": [
+            386,
+            772,
+            472,
+            794
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/c9c05b5cfc8f0524f874eb12021f3128aba1cd731ece45d8d85278260b72cb05.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            146,
+            772,
+            369,
+            891
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "作 ，连接 AD′，则：",
+        "bbox": [
+            364,
+            821,
+            616,
+            843
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "第13页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "AB+CB=AB+BD=AD=AD∴D′和 D 重合；  \n∴点 D 在 CB 的延长线上．  \n故选 D．",
+        "bbox": [
+            146,
+            97,
+            405,
+            263
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "$\\mathbf { f } \\left( \\mathbf { x } \\right) = \\left\\{ \\begin{array} { l l } { \\mathtt { c o s x } , } & { \\mathtt { x } \\leqslant } \\\\ { \\frac { 1 } { \\mathtt { x } } , } & { \\mathtt { x } > \\mathtt { a } } \\end{array} \\right.$ a7．若函数 的值域为[﹣1，1]，则实数 a 的取值范围是（　　）",
+        "bbox": [
+            147,
+            328,
+            845,
+            386
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ac0498001aeff8d1de4be533ab3591c92e664b5e5616c7989c7df0ae6771977d.jpg",
+        "text": "$$\n\\mathsf { A } . \\left[ 1 , + \\infty \\right) \\mathsf { B } . \\mathrm { ~ ( ~ - ~ \\infty ~ , ~ - ~ 1 ] ~ C } . \\mathrm { ~ \\ } ( 0 , \\mathrm { ~ 1 ] ~ D } . \\mathrm { ~ ( ~ - ~ 1 , ~ 0 ) ~ }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            146,
+            405,
+            638,
+            429
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【考点】分段函数的应用",
+        "bbox": [
+            156,
+            456,
+            383,
+            478
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【分析】根据函数 ${ \\sf f } \\left( { \\sf X } \\right)$ ）的解析式，讨论 ${ \\tt X } \\leq \\tt a$ 和 ${ \\sf X } > \\sf a$ 时， $\\mathsf { f } \\left( \\mathsf { x } \\right) \\in [ \\mathsf { - 1 } , 1 ]$ ，即可求出 a 的取值范围．",
+        "bbox": [
+            147,
+            504,
+            852,
+            583
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "$\\mathbf { f } \\left( \\mathbf { x } \\right) = \\left\\{ \\begin{array} { l l } { \\mathrm { c o s x , } } & { \\mathrm { x \\leqslant } } \\\\ { \\displaystyle { \\frac { 1 } { \\mathbf { x } } } , } & { \\mathrm { x > _ { \\bar { \\mathbf { a } } } } } \\end{array} \\right.$ a【解答】解：函数 的值域为[﹣1，1]，当 ${ \\tt X } \\leq \\tt a$ 时， ${ \\textsf { f } } \\ ( { \\mathsf { X } } ) \\ = { \\mathsf { c o s x } } { \\in } [ \\ - \\ 1 , \\ 1 ]$ ，满足题意；当 ${ \\sf X } > \\sf { a }$ 时， ${ \\textsf { f } } \\left( { \\mathsf { x } } \\right) = \\textstyle { \\frac { 1 } { \\mathtt { x } } } { \\in } [ { \\textsf { - 1 } } , \\ 1 ] ,$ ，应满足 $0 < \\underline { { { 1 } } } \\leq 1$ ，解得 $\\mathsf { x } \\geq 1$ ；$\\underline { { \\texttt { X } } }$ ∴a 的取值范围是 $[ 1 , \\ + \\infty )$ ）",
+        "bbox": [
+            146,
+            615,
+            653,
+            902
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "第14页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "故选：A",
+        "bbox": [
+            147,
+            96,
+            233,
+            114
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "8．如图，在公路 MN 两侧分别有 ${ \\sf A } _ { 1 }$ ， ${ \\sf A } _ { 2 }$ ，…， $\\mathsf { A } _ { 7 }$ 七个工厂，各工厂与公路 MN（图中粗线）之间有小公路连接．现在需要在公路 MN 上设置一个车站，选择站址的标准是“使各工厂到车站的距离之和越小越好”．则下面结论中正确的是（　　）",
+        "bbox": [
+            146,
+            173,
+            853,
+            362
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 车站的位置设在 C 点好于 B 点；",
+        "bbox": [
+            147,
+            391,
+            448,
+            410
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 车站的位置设在 B 点与 C 点之间公路上任何一点效果一样；",
+        "bbox": [
+            147,
+            439,
+            689,
+            460
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3}$ 车站位置的设置与各段小公路的长度无关",
+        "bbox": [
+            147,
+            489,
+            544,
+            508
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "image",
+        "img_path": "images/aef717db3ae5664b50bef219928fffecede9563ec8885db77dbe8a35de2fb4a4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            526,
+            351,
+            684
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "A． $\\textcircled{1}$ B． $\\textcircled{2}$ C．①③ D．②③【考点】进行简单的合情推理．【分析】根据最优化问题，即可判断出正确答案．【解答】解：因为A、D、E 点各有一个工厂相连，B，C，各有两个工厂相连，把工厂",
+        "bbox": [
+            149,
+            711,
+            442,
+            733
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            760,
+            423,
+            781
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            810,
+            583,
+            829
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            858,
+            848,
+            878
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "第15页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            928
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "看作“人”．",
+        "bbox": [
+            147,
+            96,
+            260,
+            114
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "可简化为 $\" \\mathsf { A }$ ，B，C，D，E 处分别站着 1，2，2，1，1 个人（如图），求一点，使所有  \n人走到这一点的距离和最小”．把人尽量靠拢，显然把人聚到 B、C 最合适，靠拢  \n完的结果变成了 $\\mathsf { B } = 4$ ， ${ \\mathsf { C } } { = } 3$ ，最好是移动 3 个人而不要移动 4 个人  \n所以车站设在 C 点，且与各段小公路的长度无关  \n故选 C．",
+        "bbox": [
+            146,
+            141,
+            855,
+            374
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/fc6706441bba69fdb3477c20026c2701170e42d6b30cfcfaaf7e3604bdae6e46.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            152,
+            391,
+            351,
+            548
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "二、填空题（每题 5 分，满分 30 分，将答案填在答题纸上）",
+        "text_level": 1,
+        "bbox": [
+            147,
+            607,
+            684,
+            627
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "9．已知复数 $z = a$ （1+i）﹣2 为纯虚数，则实数 a= 2【考点】复数代数形式的乘除运算【分析】利用纯虚数的定义即可得出【解答】解：复数 $z = a$ （ $( 1 + \\mathrm { i } )$ ）﹣ $2 = a - 2 + a i$ 为纯虚数，$\\therefore a - 2 = 0 , \\mathsf { a } \\neq 0 ,$ ，",
+        "bbox": [
+            147,
+            655,
+            678,
+            676
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            705,
+            462,
+            725
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            755,
+            484,
+            775
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            151,
+            802,
+            657,
+            872
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "第16页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "则实数 $\\mathtt { a } = 2$ 故答案为：2．",
+        "bbox": [
+            147,
+            95,
+            260,
+            114
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            143,
+            273,
+            164
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "10．已知等比数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 中， $\\mathtt { a } _ { 2 } \\mathtt { a } _ { 4 } = \\mathtt { a } _ { 5 }$ ， $\\mathtt { a } _ { 4 } = 8$ ，则公比 ${ \\mathsf { q } } = { \\mathsf { } } _ { \\mathsf { \\Omega } }$ 2 ，其前4 项和 $\\mathsf { S } _ { 4 } \\bumpeq$   \n15 ．",
+        "bbox": [
+            147,
+            222,
+            852,
+            299
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【考点】等比数列的前 n 项和；等比数列的通项公式【分析】设等比数列{an}的公比为q，由 $\\mathtt { a } _ { 2 } \\mathtt { a } _ { 4 } = \\mathtt { a } _ { 5 }$ ， $\\mathtt { a } _ { 4 } = 8$ ，可得 $\\bar { \\mathsf { a } } _ { 2 } ^ { 2 } \\mathsf { q } ^ { 2 } = \\mathsf { a } _ { 2 } \\mathsf { q } ^ { 3 } , \\mathsf { \\Pi } _ { \\mathsf { a } _ { 2 } \\mathsf { q } } ^ { 2 }$ ${ = } 8$ ，解得 $\\mathtt { a } _ { 2 }$ ，q，利用求和公式即可得出．",
+        "bbox": [
+            154,
+            328,
+            625,
+            349
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            385,
+            853,
+            473
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：设等比数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 的公比为 $\\mathsf { q }$ ，∵ $\\cdot \\mathsf { a } _ { 2 } \\mathsf { a } _ { 4 } \\mathsf { = } \\mathsf { a } _ { 5 }$ ， $\\mathtt { a } _ { 4 } = 8$ ，   \n$\\therefore a _ { 2 } ^ { 2 } a ^ { 2 } = a _ { 2 } q ^ { 3 } , a _ { 2 } q ^ { 2 } = 8$ ， =8，解得 a2=q=2．   \n$\\mathbf { \\partial } \\cdot \\mathsf { a } _ { 1 } = 1$ ． ",
+        "bbox": [
+            149,
+            499,
+            707,
+            637
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "其前 $4$ 项和 ${ \\mathsf { S } } _ { 4 } = 1 \\times ( 2 ^ { 4 } - 1 ) = 1 5$ ．2-1",
+        "bbox": [
+            147,
+            674,
+            448,
+            713
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "故答案为：2，15．",
+        "bbox": [
+            147,
+            733,
+            321,
+            753
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "11．若抛物线 $\\mathsf { y } ^ { 2 } \\mathsf { = } 2 \\mathsf { p } \\mathsf { x }$ 的准线经过双曲线 $x ^ { 2 } - \\frac { y ^ { 2 } } { 3 } = 1$ 的左焦点，则实数 ${ \\mathsf { p } } = { \\mathsf { } } .$ 4 ",
+        "bbox": [
+            146,
+            821,
+            852,
+            860
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "第17页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【考点】抛物线的简单性质．",
+        "bbox": [
+            156,
+            143,
+            403,
+            164
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【分析】求出抛物线的准线 x=﹣ 经过双曲线的右焦点（﹣2，0），即可求出 p\\$2",
+        "bbox": [
+            151,
+            200,
+            843,
+            233
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：因为抛物线 y2=2px 的准线经过双曲线 $x ^ { 2 } - \\frac { y ^ { 2 } } { 3 } = 1$ 的左焦点， $\\cdot . \\mathsf { p } > 0$ ，",
+        "bbox": [
+            149,
+            268,
+            842,
+            305
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "所以抛物线的准线为 $x = - \\frac { p } { 2 } ,$ 依题意，直线 $\\mathbf { x } =$ ﹣ 经过双曲线的右焦点（﹣2，0），2",
+        "bbox": [
+            147,
+            370,
+            411,
+            404
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            437,
+            638,
+            472
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "所以 ${ \\mathsf p } { = } 4$ 故答案为：4．",
+        "bbox": [
+            147,
+            498,
+            240,
+            517
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            546,
+            272,
+            567
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "12．若 x，y 满足 则 的最大值是 (x+2y−4=0_y \\$\\frac}\\$x1",
+        "bbox": [
+            147,
+            632,
+            606,
+            693
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【考点】简单线性规划",
+        "bbox": [
+            156,
+            713,
+            363,
+            733
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【分析】根据已知的约束条件画出满足约束条件的可行域，再用角点法，求出目标函数的最大值．",
+        "bbox": [
+            147,
+            760,
+            853,
+            838
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：满足约束条件的可行域如下图中阴影部分所示：",
+        "bbox": [
+            156,
+            866,
+            685,
+            888
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "第18页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "x ",
+        "bbox": [
+            171,
+            126,
+            186,
+            136
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "与点（0，0）的斜率的最大值，由 $\\scriptstyle \\left\\{ \\begin{array} { l } { { \\mathbf { x } } = 1 } \\\\ { { \\mathbf { x } } + 2 { \\mathbf { y } } - 4 = 0 } \\end{array} \\right.$ ",
+        "bbox": [
+            147,
+            170,
+            556,
+            209
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "解得 A（1， ）",
+        "bbox": [
+            146,
+            237,
+            289,
+            269
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "显然过 A 时，斜率最大，最大值是 ，2",
+        "bbox": [
+            147,
+            305,
+            480,
+            338
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "故答案为： $\\frac { 3 } { 2 }$ ",
+        "bbox": [
+            147,
+            373,
+            275,
+            406
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/1c6b2370cb8dad9e122074a7d24f7ff9a149424b5d4f37ae1b3b4cc1bafbf8b4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            147,
+            418,
+            475,
+            625
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "13．已知函数 f（x）=sinωx（ $\\langle \\omega > 0 \\rangle$ ），若函数 $\\mathsf { y } = \\mathsf { f } \\ ( \\mathsf { x } + \\mathsf { a } ) \\ ( \\mathsf { a } > 0 )$ ）的部分图象如图所示，则 $\\omega = \\_ 2$ ，a 的最小值是 $\\frac { \\pi } { 1 2 } -$ 【考点】由 y=Asin $( \\omega x + \\mathbb { \\varphi } )$ ）的部分图象确定其解析式．【分析】首先由图象最高点横坐标与零点的距离求函数的周期，从而由周期公式求 $\\boldsymbol { \\omega }$ ，然后由图象过的已知点求出 a",
+        "bbox": [
+            142,
+            674,
+            852,
+            695
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            747,
+            554,
+            781
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/d3647600058cbfdb958bd7b93c52fb292374ee0f3aedbe74562c30528f3dc9e0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            796,
+            347,
+            891
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "第19页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "则 的几何意义表示平面区域内的点",
+        "bbox": [
+            147,
+            104,
+            472,
+            123
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            95,
+            658,
+            115
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            149,
+            143,
+            853,
+            221
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：由已知函数图象得到 π，所以 ${ \\mathsf { T } } { = } { \\boldsymbol { \\pi } }$ ，所以 $\\omega = \\frac { 2 \\pi } { \\pi }$ $^ { = 2 }$ ，",
+        "bbox": [
+            147,
+            255,
+            853,
+            344
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "又 $y = f ( x + a ) ) = \\sin ( x + a )$ 且 $( { \\frac { \\pi } { 6 } } , \\ 1 )$ ）在图象上，所以 sin2 $( \\frac { \\pi } { 6 } + \\mathtt { a } ) \\ = 1$ ，所以 $\\frac { \\pi } { 3 } + 2 \\mathsf { a } = 2 \\mathsf { k } \\pi _ { + \\frac { \\pi } { 2 } } , \\mathsf { k } \\in \\mathsf { Z } ,$ ，所以 $\\mathsf { k }$ 取 0 时 a 的最小值为 ${ \\frac { \\pi } { 1 2 } } ;$ (cid:)",
+        "bbox": [
+            146,
+            379,
+            667,
+            413
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            445,
+            658,
+            480
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            514,
+            431,
+            548
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "故答案为：2；12",
+        "bbox": [
+            147,
+            582,
+            321,
+            615
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "14．阅读下列材料，回答后面问题：",
+        "bbox": [
+            149,
+            673,
+            468,
+            693
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "在 2014 年 12 月 30 日 CCTV13 播出的“新闻直播间”节目中，主持人说：“…加入此次亚航失联航班 QZ8501 被证实失事的话，2014 年航空事故死亡人数将达到 1320 人．尽管如此，航空安全专家还是提醒：飞机仍是相对安全的交通工具． $\\textcircled{1}$ 世界卫生组织去年公布的数据显示，每年大约有 124 万人死于车祸，而即使在航空事故死亡人数最多的一年，也就是 1972 年，其死亡数字也仅为3346 人； $\\textcircled{2}$ 截至 2014 年 9 月，每百万架次中有 2.1 次（指飞机失事），乘坐汽车的百万人中其死亡人数在 100 人左右．”",
+        "bbox": [
+            146,
+            719,
+            853,
+            856
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "第20页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            93,
+            855,
+            282
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "对上述航空专家给出的 $\\textcircled{1}$ 、 $\\textcircled{2}$ 两段表述（划线部分），你认为不能够支持“飞机仍是相对安全的交通工具”的所有表述序号为 ① ，你的理由是 　数据 ① 虽是同类数据，但反映不出乘车出行和乘飞机出行的总人数的关系；数据 ② 两个数据不是同一类数据，这与每架次飞机的乘机人数有关；但是可以做如下大致估算，考虑平均每架次飞机的乘机人数为 x ，这样每百万人乘机死亡人数 2.1 人，要远远少于乘车每百万人中死亡人数　．",
+        "bbox": [
+            144,
+            311,
+            855,
+            604
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【考点】收集数据的方法．",
+        "bbox": [
+            157,
+            632,
+            383,
+            652
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【分析】根据题意，利用数据的收集，分类，归纳，分析可得结论【解答】解：选 $\\textcircled{1}$ ，理由为：数据 $\\textcircled{1}$ 虽是同类数据，但反映不出乘车出行和乘飞机出行的总人数的关系；",
+        "bbox": [
+            154,
+            681,
+            741,
+            701
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            730,
+            852,
+            804
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "数据 $\\textcircled{2}$ 两个数据不是同一类数据，这与每架次飞机的乘机人数有关；但是可以做如下大致估算，考虑平均每架次飞机的乘机人数为 x，这样每百万人乘机死亡人数 2.1 人，要远远少于乘车每百万人中死亡人数．故答案为： $\\textcircled{1}$ ；数据 $\\textcircled{1}$ 虽是同类数据，但反映不出乘车出行和乘飞机出行的总人",
+        "bbox": [
+            151,
+            834,
+            850,
+            856
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "第21页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            928
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            95,
+            850,
+            115
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            149,
+            605,
+            171
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            199,
+            850,
+            221
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "数的关系；",
+        "bbox": [
+            147,
+            256,
+            242,
+            275
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "数据 $\\textcircled{2}$ 两个数据不是同一类数据，这与每架次飞机的乘机人数有关；但是可以做如下大致估算，考虑平均每架次飞机的乘机人数为 x，这样每百万人乘机死亡人数 2.1 人，要远远少于乘车每百万人中死亡人数",
+        "bbox": [
+            146,
+            303,
+            853,
+            436
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "三、解答题（本大题共 6 小题，共 80 分.解答应写出文字说明、证明过程或演算步骤.）",
+        "bbox": [
+            146,
+            494,
+            852,
+            571
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "15．已知等差数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 满足 $\\mathtt { a } _ { 1 } + \\mathtt { a } _ { 2 } = 6$ ， $a _ { 2 } + a _ { 3 } = 1 0$ ．（Ⅰ）求数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 的通项公式；（Ⅱ）求数列 $\\{ a _ { n } + a _ { n + 1 } \\}$ 的前 $\\mathsf { n }$ 项和．【考点】数列的求和；数列递推式【分析】 （I）利用等差数列的通项公式即可得出．（II）利用等差数列的通项公式与求和公式即可得出",
+        "bbox": [
+            147,
+            599,
+            623,
+            619
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            159,
+            648,
+            482,
+            719
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            747,
+            462,
+            766
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            796,
+            589,
+            815
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            159,
+            845,
+            616,
+            865
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "第22页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            928
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：（Ⅰ）设数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 的公差为 d，  \n因为 $\\mathtt { a } _ { 1 } + \\mathtt { a } _ { 2 } = 6$ ， $a _ { 2 } + a _ { 3 } = 1 0$ ，所以 $\\mathtt { a } _ { 3 } - \\mathtt { a } _ { 1 } = 4$ ，  \n所以 ${ 2 0 = 4 }$ ， ${ \\mathsf { d } } = 2$ ．  \n又 $a _ { 1 } + a _ { 1 } + d = 6$ ，所以 $\\mathtt { a } _ { 1 } = 2$ ，  \n所以 $\\mathsf { a } _ { \\mathsf { n } } { = } \\mathsf { a } _ { 1 } { + } ~ ( \\mathsf { n } - 1 ) ~ \\mathsf { d } { = } 2 \\mathsf { n }$ ．  \n（Ⅱ）记 $\\mathsf { b } _ { \\mathsf { n } } = \\mathsf { a } _ { \\mathsf { n } } + \\mathsf { a } _ { \\mathsf { n } + 1 }$ ，所以 $b _ { \\mathsf { n } } { = } 2 { \\mathsf { n } } { + } 2 { \\mathsf { \\Omega } } ( { \\mathsf { n } } { + } 1 ) \\ { = } 4 { \\mathsf { n } } { + } 2$ ，  \n又 $b _ { n + 1 } - b _ { n } = 4 ( n + 1 ) + 2 - 4 n - 2 = 4 ,$ ，  \n所以 $\\{ \\boldsymbol { \\mathsf { b } } _ { \\mathsf { n } } \\}$ 是首项为 6，公差为 4 的等差数列，  \n其前 $\\mathsf { n }$ 项和 $S _ { n } = \\frac { n ( b _ { 1 } + b _ { n } ) } { 2 } = \\frac { n ( 6 + 4 n + 2 ) } { 2 } = 2 n ^ { 2 } + 4 n \\cdot$ ．",
+        "bbox": [
+            146,
+            93,
+            673,
+            535
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "16．某地区以“绿色出行”为宗旨开展“共享单车”业务．该地有 a，b 两种“共享单车”（以下简称 a 型车，b 型车）．某学习小组 7 名同学调查了该地区共享单车的使用情况．",
+        "bbox": [
+            147,
+            585,
+            855,
+            719
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）某日该学习小组进行一次市场体验，其中 4 人租到 a 型车，3 人租到 b 型车如果从组内随机抽取 2 人，求抽取的 2 人中至少有一人在市场体验过程中租到 a型车的概率；",
+        "bbox": [
+            146,
+            745,
+            855,
+            879
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "第23页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            928
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）根据已公布的 2016 年该地区全年市场调查报告，小组同学发现 3 月，4 月的用户租车情况城现如表使用规律．例如，第3 个月租a 型车的用户中，在第4个月有 $60 \\%$ 的用户仍租 a 型车．",
+        "bbox": [
+            147,
+            93,
+            853,
+            225
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "table",
+        "img_path": "images/fb783729657cbdded90f331c8d801195471b79a21ca620cad56f5813fd345568.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>第3个月第4个月</td><td rowspan=1 colspan=1>租用a型车</td><td rowspan=1 colspan=1>租用b型车</td></tr><tr><td rowspan=1 colspan=1>租用a型车</td><td rowspan=1 colspan=1>60%</td><td rowspan=1 colspan=1>50%</td></tr><tr><td rowspan=1 colspan=1>租用b型车</td><td rowspan=1 colspan=1>40%</td><td rowspan=1 colspan=1>50%</td></tr></table>",
+        "bbox": [
+            139,
+            243,
+            783,
+            453
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "若认为 2017 年该地区租用单车情况与 2016 年大致相同．已知 2017 年 3 月该地区租用 a，b 两种车型的用户比例为 1：1，根据表格提供的信息，估计 2017 年4 月该地区租用两种车型的用户比例．",
+        "bbox": [
+            146,
+            461,
+            853,
+            595
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【考点】列举法计算基本事件数及事件发生的概率【分析】（Ⅰ）依题意租到 a 型车的 4 人为 ${ \\sf A } _ { 1 }$ ， $\\mathsf { A } _ { 2 }$ ，A3， ${ \\mathsf A } _ { 4 }$ ；租到 b 型车的 3 人为B1，B2，B3；设事件 A 为“7 人中抽到 2 人，至少有一人租到 a 型车”，则事件为“7 人中抽到 2 人都租到 b 型车”．利用列举法能求出抽取的 2 人中至少有一人在市场体验过程中租到 a 型车的概率．",
+        "bbox": [
+            154,
+            623,
+            606,
+            643
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            670,
+            855,
+            859
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "第24页（共34页）",
+        "bbox": [
+            423,
+            913,
+            566,
+            928
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）依题意，市场 4 月份租用 a 型车的比例为 $5 0 \\% 6 0 \\% + 5 0 \\% 5 0 \\% = 5 5 \\%$ ，租用 b 型车的比例为 $5 0 \\% 4 0 \\% + 5 0 \\% 5 0 \\% = 4 5 \\%$ ，由此能同市场 4 月租用 a，b型车的用户比例",
+        "bbox": [
+            147,
+            93,
+            855,
+            227
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：（Ⅰ）依题意租到 a 型车的 4 人为 $\\mathsf { A } _ { 1 } , \\mathsf { A } _ { 2 } , \\mathsf { A } _ { 3 } , \\mathsf { A } _ { 4 }$ ；租到 b 型车的 3 人为 $\\mathsf { B } _ { 1 }$ ，B2， ${ \\sf B } _ { 3 }$ ；  \n设事件 $\\mathsf { A }$ 为 $\" 7$ 人中抽到 2 人，至少有一人租到 a 型车”，  \n则事件 为 $\" 7$ 人中抽到 2 人都租到 b 型车”．",
+        "bbox": [
+            146,
+            254,
+            852,
+            435
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "如下列表格所示：",
+        "bbox": [
+            147,
+            458,
+            302,
+            478
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/808428b4a84463e31daa86596262960a915d21601c189c0164a7e06ea97f9e9a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            152,
+            499,
+            393,
+            668
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "从 7 人中抽出 2 人共有 21 种情况，事件 发生共有 3 种情况，所以事件 A 概率 ．（Ⅱ）依题意，市场 4 月份租用 a 型车的比例为 $5 0 \\% 6 0 \\% + 5 0 \\% 5 0 \\% = 5 5 \\%$ ，租用 b 型车的比例为 $5 0 \\% 4 0 \\% + 5 0 \\% 5 0 \\% = 4 5 \\%$ ，",
+        "bbox": [
+            146,
+            699,
+            692,
+            724
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            757,
+            507,
+            789
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            815,
+            842,
+            885
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "第25页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "所以市场4 月租用a，b 型车的用户比例为 $\\frac { 5 5 \\% } { 4 5 \\% } = \\frac { 1 1 } { 9 }$ (cid:)",
+        "bbox": [
+            146,
+            102,
+            613,
+            136
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "17．在 $\\triangle \\mathsf { A B C }$ 中， $\\mathtt { A } = 2 \\mathtt { B }$ ．（Ⅰ）求证： $\\mathtt { a } =$ 2bcosB；（Ⅱ）若 $\\mathtt { b } = 2$ ， $\\mathtt { C } = 4$ ，求 B 的值．【考点】余弦定理的应用．",
+        "bbox": [
+            149,
+            191,
+            383,
+            211
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            241,
+            452,
+            312
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            340,
+            383,
+            360
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【分析】（Ⅰ）由正弦定理 ，得 ，即可证明： $\\mathtt { a } =$ 2bcosB；sinA sinB sinA sin2B",
+        "bbox": [
+            151,
+            397,
+            847,
+            431
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）若 $\\mathtt { b } = 2$ ， $\\mathtt { C } = 4$ ，利用余弦定理，即可求 B 的值．【解答】（Ⅰ）证明：因为 $\\mathtt { A } = 2 \\mathtt { B }$ ，所以由正弦定理 ，得 asinA sinB sinAsin2B得 $\\frac { a } { 2 \\sin B \\cos B } = \\frac { b } { \\sin B }$ ，所以 $\\mathtt { a } =$ 2bcosB．",
+        "bbox": [
+            159,
+            456,
+            633,
+            478
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            505,
+            564,
+            665
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）解：由余弦定理， $\\mathsf { a } ^ { 2 } { = } \\mathsf { b } ^ { 2 } { + } \\mathsf { c } ^ { 2 }$ ﹣2bccosA，  \n因为 $\\mathtt { b } = 2$ ， $\\mathtt { C } = 4$ ， $\\mathtt { A } = 2 \\mathtt { B }$ ，  \n所以 $1 6 \\cos ^ { 2 } \\mathrm { B } = 4 + 1 6 \\cdot 1 6 \\cos 2 \\mathrm { B } ,$ ，  \n所以 $\\cos ^ { 2 } B = \\frac { 3 } { 4 }$ ，",
+        "bbox": [
+            146,
+            688,
+            579,
+            879
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "第26页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "因为 $_ { A + B = 2 B + B } < \\pi$ ，所以 $B < \\frac { \\pi } { 3 } ,$ 所以 $\\cos B = \\frac { \\sqrt { 3 } } { 2 }$ ，所以 $B = \\frac { \\pi } { 6 }$ ",
+        "bbox": [
+            147,
+            102,
+            475,
+            135
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            168,
+            391,
+            205
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "18．在四棱锥 P ABCD ﹣ 中，底面 ABCD 为正方形， $\\mathsf { P A \\bot }$ 平面 ABCD，$\\mathsf { P A } { = } \\mathsf { A B } { = } 2$ ，E，F 分别是 PB，PD 的中点．",
+        "bbox": [
+            147,
+            259,
+            840,
+            337
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求证： $\\mathsf { P B } _ { | | }$ 平面FAC；（Ⅱ）求三棱锥 P EAD ﹣ 的体积；（Ⅲ）求证：平面EAD⊥平面FAC【考点】棱柱、棱锥、棱台的体积；平面与平面垂直的判定【分析】（Ⅰ）连接 BD，与 AC 交于点 O，连接 OF，推导出 ${ \\tt O F } _ { | | } \\mathsf { P B }$ ，由此能证明PB∥平面 FAC．",
+        "bbox": [
+            157,
+            363,
+            470,
+            483
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/8aac1a644167f00ec91d053ce07b99dd6a0c55e26b562437228907f6019d1c8a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            501,
+            421,
+            678
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            705,
+            685,
+            726
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            149,
+            752,
+            852,
+            831
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）由 $\\mathsf { P A \\bot }$ 平面 ABCD，知 PA 为棱锥 P ABD ﹣ 的高．由 $\\mathsf { S } _ { \\mathsf { \\Delta P A E } } { = } \\mathsf { S } _ { \\mathsf { \\Delta A B E } }$ ，知",
+        "bbox": [
+            154,
+            857,
+            852,
+            879
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "第27页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "$V _ { P - E A D } = \\frac { 1 } { 2 } \\times V _ { P - B D } /$ ，由此能求出结果．",
+        "bbox": [
+            151,
+            103,
+            484,
+            135
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）推导出 AD⊥PB， $\\mathsf { A E \\bot P B }$ ，从而 PB⊥平面 EAD，进而 OF⊥平面 EAD，由此能证明平面 EAD⊥平面 FAC",
+        "bbox": [
+            151,
+            160,
+            853,
+            239
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【解答】证明：（Ⅰ）连接 BD，与 AC 交于点 O，连接 OF，  \n在△PBD 中，O，F 分别是 BD，PD 的中点，  \n所以 ${ \\tt O F } _ { | | } \\mathsf { P B }$ ，  \n又因为 $\\mathsf { O F } \\subset$ 平面 FAC， $\\mathsf { P B } \\notin$ 平面 FAC，  \n所以 $\\mathsf { P B } _ { \\mathsf { I I } }$ 平面 FAC  \n解：（Ⅱ）因为 $\\mathsf { P A \\bot }$ 平面 ABCD，所以 PA 为棱锥 P ABD ﹣ 的高．  \n因为 $\\mathsf { P A } { = } \\mathsf { A B } { = } 2$ ，底面 ABCD 是正方形，  \n所以 $V _ { P - \\Delta B D } = \\frac { 1 } { 3 } \\times S _ { \\Delta B D } \\times P A = \\frac { 1 } { 3 } \\times \\frac { 1 } { 2 } \\times 2 \\times 2 \\times 2 = \\frac { 4 } { 3 } ,$   \n因为 E 为 PB 中点，所以 $\\mathsf { S } _ { \\mathsf { \\Delta P A E } } { = } \\mathsf { S } _ { \\mathsf { \\Delta A B E } }$ ，  \n所以 $V _ { P - E A D } = \\frac { 1 } { 2 } \\times V _ { P - A B D } = \\frac { 2 } { 3 } \\cdot$ ．",
+        "bbox": [
+            146,
+            265,
+            685,
+            485
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            510,
+            729,
+            770
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "证明：（Ⅲ）因为 $\\mathsf { A D \\perp }$ 平面 PAB，PB⊂平面 PAB， 所以 $\\mathsf { A D \\perp P B }$ ， ",
+        "bbox": [
+            146,
+            793,
+            606,
+            864
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "第28页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "在等腰直角△PAB 中，AE⊥PB，  \n又 AE∩AD=A， $\\mathsf { A E } \\subset$ 平面 EAD，AD⊂平面 EAD，  \n所以 $\\mathsf { P B \\bot }$ 平面 EAD，  \n又 ${ \\tt O F } _ { | | } \\mathsf { P B }$ ，  \n所以 OF⊥平面 EAD，  \n又 $\\mathsf { O F } \\subset$ 平面 FAC，  \n所以平面EAD⊥平面FAC",
+        "bbox": [
+            146,
+            92,
+            591,
+            410
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/177cf33c9671753783affb4c55b30def49b95658968ccb8ea5f95738100245ea.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            151,
+            428,
+            457,
+            631
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "19．已知椭圆 C： $\\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > b > 0 )$ ）的左、右顶点分别为 A，B，且 $| \\mathsf { A B } | = 4$ ，离心率为 $\\textstyle { \\frac { 1 } { 2 } }$ ．",
+        "bbox": [
+            146,
+            687,
+            848,
+            824
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求椭圆 C 的方程；",
+        "bbox": [
+            159,
+            850,
+            364,
+            870
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "第29页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            928
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）设点 Q（4，0），若点 $\\mathsf { P }$ 在直线 $\\mathsf { x } { = } 4$ 上，直线 BP 与椭圆交于另一点 M．判断是否存在点 P，使得四边形 APQM 为梯形？若存在，求出点 P 的坐标；若不存在，说明理由．",
+        "bbox": [
+            147,
+            92,
+            852,
+            228
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "【考点】直线与椭圆的位置关系．",
+        "bbox": [
+            156,
+            255,
+            442,
+            275
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "【分析】（Ⅰ）由 $| \\mathsf { A B } | = 4$ ，得 $\\mathtt { a } = 2$ ．又 $e = \\frac { c } { a } = \\frac { 1 } { 2 } , b ^ { 2 } = a ^ { 2 } - c ^ { 2 }$ ，联立解出即可得出（Ⅱ）假设存在点 P，使得四边形 APQM 为梯形．由题意知，显然 AM，PQ 不平行，可得 $\\mathsf { A P } _ { | | } \\mathsf { M Q }$ ， ， ．设点 $\\mathsf { M } _ { \\mathrm { \\Omega } } ( \\mathsf { x } _ { 1 } , \\mathsf { y } _ { 1 } )$ ），P（4，t），过点 M 作AB|-|BP| BP|2\\$",
+        "bbox": [
+            151,
+            311,
+            843,
+            344
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            149,
+            370,
+            848,
+            392
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            149,
+            442,
+            853,
+            479
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "$M H \\bot A B$ 于 H，可得 $\\frac { \\vert B H \\vert } { \\vert B Q \\vert } = \\frac { \\vert B M \\vert } { \\vert B P \\vert } = \\frac { 1 } { 2 } ,$ ，解得 $\\mathsf { X } _ { 1 }$ ，代入椭圆方程，即可得出．【解答】解：（Ⅰ）由 $| \\mathsf { A B } | = 4$ ，得 $\\mathtt { a } = 2$ 又因为 $e = \\frac { c } { a } = \\frac { 1 } { 2 }$ ，所以 $\\mathsf { C } = \\mathsf { 1 }$ ，所以 $\\mathsf { b } ^ { 2 } { = } \\mathsf { a } ^ { 2 } \\cdot \\mathsf { c } ^ { 2 } { = } 3$ ，所以椭圆 C 的方程为 $\\frac { x ^ { 2 } } { 4 } + \\frac { y ^ { 2 } } { 3 } = 1$ ",
+        "bbox": [
+            146,
+            526,
+            803,
+            562
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            586,
+            586,
+            752
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）假设存在点 P，使得四边形 APQM 为梯形．由题意知，显然 AM，PQ 不平行，所以 $\\mathsf { A P } _ { | | } \\mathsf { M Q }$ ，",
+        "bbox": [
+            149,
+            789,
+            589,
+            860
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "第30页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "所以 ，所以 ． AB| |BP| BP| =2  \n设点 M（x1，y1），P（4，t），  \n过点 $\\mathsf { M }$ 作 $M H \\bot A B$ 于H，则有 ，BQ=BP -2  \n所以 $| \\mathsf { B H } | = 1$ ，所以 H（1，0），所以 $\\mathsf { x } _ { 1 } = 1$ ，  \n代入椭圆方程，求得 $\\mathbf { y } _ { 1 } = \\pm \\frac { 3 } { 2 } ,$   \n所以 $^ { \\circ } ( 4 , \\pm 3 )$ ．",
+        "bbox": [
+            146,
+            99,
+            571,
+            418
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "20．已知函数 $f ( x ) = e ^ { x } - x ^ { 2 } + a x$ ，曲线 ${ \\mathsf { y } } { = } { \\mathsf { f } } \\left( { \\mathsf { x } } \\right)$ ）在点（0，f（0））处的切线与 x 轴 平行． ",
+        "bbox": [
+            146,
+            473,
+            853,
+            551
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "（Ⅰ）求 a 的值；（Ⅱ）若 ${ \\texttt { g } } ( { \\boldsymbol { \\mathsf { X } } } ) = { \\boldsymbol { \\mathsf { e } } } ^ { \\times } \\cdot 2 { \\boldsymbol { \\mathsf { x } } } \\cdot 1$ ，求函数 g（x）的最小值；（Ⅲ）求证：存在 ${ \\mathsf C } < 0$ ，当 ${ \\mathsf X } > { \\mathsf C }$ 时， ${ \\textbf { \\textsf { f } } } ( \\mathbf { \\textsf { X } } ) \\mathbf { \\Sigma } > 0$ ．",
+        "bbox": [
+            157,
+            580,
+            658,
+            700
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【考点】利用导数研究曲线上某点切线方程；利用导数求闭区间上函数的最值．【分析】（Ⅰ）求得 f（x）的导数，可得切线的斜率，由条件可得 a 的方程，解方程可得 a 的值；",
+        "bbox": [
+            152,
+            727,
+            843,
+            749
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            147,
+            775,
+            853,
+            853
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）求出 g（x）的导数，可得单调区间和极值，且为最值；",
+        "bbox": [
+            157,
+            881,
+            694,
+            902
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "第31页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）显然 ${ \\mathfrak { g } } \\left( \\times \\right) { = } { \\mathfrak { f } } ^ { \\mathfrak { n } } \\left( \\times \\right)$ ），且 ${ \\mathfrak { g } } ( 0 ) = 0$ ，运用零点存在定理可得 g（x）的零点范围，可设 ${ \\mathfrak { g } } \\left( \\times \\right) { = } { \\mathfrak { f } } ^ { \\mathfrak { n } } \\left( \\times \\right)$ ）存在两个零点，分别为 0， $\\mathsf { X } _ { 0 }$ ．讨论 $\\mathsf { x } < 0$ 时， $0 < x < x _ { 0 }$ 时， $\\mathsf { X } >$ $\\mathsf { X } _ { 0 }$ 时，g（x）的符号，可得 ${ \\sf f } \\left( { \\sf X } \\right)$ ）的极值，进而得到 ${ \\sf f } \\left( { \\sf X } \\right)$ ）在 $( \\mathbf { \\partial } - \\infty , 0 )$ ）上单调递增，即可得证．",
+        "bbox": [
+            146,
+            93,
+            848,
+            284
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【解答】解：（Ⅰ）函数 ${ \\textsf { f } } \\left( { \\boldsymbol { \\mathsf { X } } } \\right) \\ { = } { \\mathsf { e } } ^ { { \\boldsymbol { \\mathsf { X } } } } \\cdot { \\boldsymbol { \\mathsf { X } } } ^ { 2 } { + } { \\mathsf { a } } { \\boldsymbol { \\mathsf { X } } }$ 的导数为：f′ $( { \\mathsf { x } } ) \\ { = } { \\mathsf { e } } ^ { \\mathsf { x } } \\cdot 2 { \\mathsf { x } } { + } { \\mathsf { a } }$ ，由已知可得 ${ \\textbf { f } } ^ { \\prime } ( 0 ) = 0$ ，所以 $\\mathtt { 1 + a = 0 }$ ，得 $\\mathsf { a } = \\mathsf { - } \\mathsf { 1 }$ ．（Ⅱ） ${ \\mathfrak { g ^ { \\prime } } } ( { \\mathfrak { x } } ) = { \\mathfrak { e ^ { \\times } } } - 2$ ，令 ${ \\mathfrak { g } } ^ { \\prime } \\ ( { \\mathsf { x } } ) \\ { = } 0$ ，得 $_ { \\tt X } { = } \\ln 2$ ，所以 x， ${ \\mathfrak { g } } ^ { \\prime }$ （x），g（x）的变化情况如表所示：",
+        "bbox": [
+            144,
+            310,
+            647,
+            527
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "table",
+        "img_path": "images/82d7ce2e7bfa80b96515e5c5d95db2979dc7ca9149ff5d23115ee19b8b01565d.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>( - ∞， ln2)</td><td rowspan=1 colspan=1>In2</td><td rowspan=1 colspan=1>(ln2，+∞)</td></tr><tr><td rowspan=1 colspan=1>g&#x27;(×)</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1>g(×)</td><td rowspan=1 colspan=1>递减</td><td rowspan=1 colspan=1>极小值</td><td rowspan=1 colspan=1>递增</td></tr></table>",
+        "bbox": [
+            139,
+            544,
+            752,
+            682
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "所以 g（x）的极小值，且为最小值为 g（ln2） $\\mathtt { = e } ^ { \\mathsf { I n } 2 }$ ﹣ ﹣ ﹣ 2ln2 1=1 2ln2．（Ⅲ）证明：显然 ${ \\mathfrak { g } } \\ ( \\times ) \\ = { \\mathfrak { f } } ^ { \\prime } \\ $ （x），且 ${ \\texttt { g } } ( { 0 } ) \\ { = } 0$ ，由（Ⅱ）知， ${ \\textsf { 9 } } \\left( \\times \\right)$ 在 $( \\mathbf { \\partial } - \\infty$ ，ln2）上单调递减，在（ $( \\mathsf { I n } 2 , + \\infty )$ ）上单调递增．",
+        "bbox": [
+            144,
+            690,
+            820,
+            712
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            156,
+            739,
+            613,
+            760
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            146,
+            788,
+            842,
+            810
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "又 g（ln2） $< 0$ ，g（2）=e2﹣5＞0，",
+        "bbox": [
+            146,
+            837,
+            492,
+            859
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "第32页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8187c7093fa3490701121bcb7e7e6dc385a0cf95f3b3260c011dd9b970559b3c.jpg",
+        "text": "$$\n\\mathbf { f } ( \\mathbf { \\Delta x } _ { 0 } ) = { \\mathrm e } ^ { { \\mathrm x } _ { 0 } } - { { \\mathrm x } _ { 0 } } ^ { 2 } - { { \\mathrm x } _ { 0 } } = 2 \\mathbf { x } _ { 0 } + 1 - { { \\mathrm x } _ { 0 } } ^ { 2 } - { { \\mathrm x } _ { 0 } } = - { { \\mathrm x } _ { 0 } } ^ { 2 } + { { \\mathrm x } _ { 0 } } + 1 = - ( \\mathbf { \\Delta x } _ { 0 } - \\frac { 1 } { 2 } ) ^ { 2 } + \\frac { 5 } { 4 } ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            149,
+            481,
+            741,
+            513
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "因为 $1 ( 1 ) = e - 3 < 0 , g ( \\frac { 3 } { 2 } ) = e ^ { \\frac { 3 } { 2 } } - 4 > 0 ,$ ",
+        "bbox": [
+            146,
+            548,
+            529,
+            590
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "所以 $\\mathbf { x } _ { 0 } \\in ( 1 , \\frac { 3 } { 2 } )$ ，所以 $\\textbf { f } \\left( \\mathbf { \\mathsf { X } } _ { 0 } \\right) \\mathbf { \\Psi } > 0$ ，  \n因此 $\\mathsf { x } \\geq 0$ 时， ${ \\textbf { \\textsf { f } } } ( \\mathbf { \\textsf { X } } ) \\mathbf { \\Sigma } > 0$ ．  \n因为 ${ \\textsf { f } } \\ ( 0 ) \\ = 1$ 且 f（x）在 $( \\mathbf { \\nabla } - \\infty , \\mathbf { \\nabla } 0 )$ ）上单调递增，  \n所以一定存在 ${ \\mathsf { C } } < 0$ 满足 ${ \\textbf { \\textsf { f } } } ( { \\mathsf { c } } ) { \\mathsf { \\Sigma } } > 0$ ，  \n所以存在 ${ \\mathsf C } < 0$ ，当 ${ \\mathsf X } > { \\mathsf C }$ 时， ${ \\textbf { \\textsf { f } } } ( \\mathbf { \\textsf { X } } ) \\mathbf { \\Sigma } > 0$ ．",
+        "bbox": [
+            144,
+            634,
+            620,
+            863
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "第33页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "第34页（共34页）",
+        "bbox": [
+            423,
+            912,
+            566,
+            929
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "2017 年 4 月 25 日",
+        "bbox": [
+            147,
+            120,
+            332,
+            140
+        ],
+        "page_idx": 33
+    }
+]
