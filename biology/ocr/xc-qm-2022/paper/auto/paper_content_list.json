@@ -1,0 +1,2003 @@
+[
+    {
+        "type": "text",
+        "text": "北京市西城区 2021—2022 学年度第一学期期末试卷",
+        "text_level": 1,
+        "bbox": [
+            211,
+            95,
+            786,
+            116
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "高三生物",
+        "text_level": 1,
+        "bbox": [
+            423,
+            137,
+            576,
+            168
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷共 10 页，100 分。考试时长 90 分钟。考生务必将答案答在答题卡上，在试卷上作答无效。考试结束后，将本试卷和答题卡一并交回。",
+        "bbox": [
+            147,
+            206,
+            850,
+            262
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            448,
+            279,
+            547,
+            302
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共 15 题，每题 2 分，共 30 分。在每题列出的四个选项中，选出最符合题目要求的一项。",
+        "bbox": [
+            147,
+            318,
+            842,
+            373
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1．细胞内的马达蛋白与囊泡结合，沿细胞骨架定向移动，其机理如图所示。以下叙述错误的是",
+        "bbox": [
+            147,
+            392,
+            852,
+            447
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/250f62afb0eda82321f87c5697e4e40781755605bffaaa12b3bb6c19a3da79be.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            147,
+            455,
+            850,
+            612
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A．马达蛋白和 ATP 相同的元素有 C、H、O、NB．合成马达蛋白的场所是核糖体C．ATP 水解可引起马达蛋白空间结构改变D．浆细胞中马达蛋白功能异常不影响抗体分泌",
+        "bbox": [
+            163,
+            633,
+            541,
+            763
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2．甲、乙分别为正常细胞线粒体和胶质母细胞瘤线粒体的电镜照片，下列叙述错误的是 ",
+        "bbox": [
+            144,
+            782,
+            831,
+            801
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2022.1 ",
+        "bbox": [
+            796,
+            179,
+            850,
+            195
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/44e1e02cea484cf6cf183bdfea27311f1287d35cb6daa0ebe4619e0439e1f91e.jpg",
+        "image_caption": [
+            "甲"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            156,
+            86,
+            452,
+            280
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/054790ba0a59e166e3cc45a2cfeec119ba910458dc3ff755b48635e0888f5918.jpg",
+        "image_caption": [
+            ""
+        ],
+        "image_footnote": [],
+        "bbox": [
+            478,
+            86,
+            845,
+            281
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.箭头所指为线粒体内膜  \nB.甲图细胞产生ATP的主要场所是线粒体C.葡萄糖在线粒体中被分解  \nD.乙图线粒体发生嵴融合影响细胞有氧呼吸",
+        "bbox": [
+            164,
+            318,
+            507,
+            449
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3.2021 年 ， 中 国 科 学 家 在 人 工 合 成 淀 粉 方 面 取 得 突 破 性 进 展 ， 首 次 实 现$\\mathrm { C O _ { 2 } {  } C _ { 1 } {  } C _ { 3 } {  } C _ { 6 } {  } \\Psi }$ 淀粉过程，合成淀粉的速率是玉米的 8.5 倍。下列叙述错误的是",
+        "bbox": [
+            147,
+            485,
+            850,
+            542
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.淀粉是植物细胞的储能物质B.玉米合成淀粉的能量来自 $\\mathrm { C O } _ { 2 }$ 和 $_ \\mathrm { H _ { 2 } O }$ C.人工合成淀粉为解决粮食危机提供了新思路D.酶用于人工合成淀粉体现了生物的直接价值",
+        "bbox": [
+            164,
+            560,
+            527,
+            690
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4.下列关于某生物( $2 \\mathrm { n } { = } 2$ ) 细胞分裂模式图的分析，错误的是",
+        "bbox": [
+            147,
+            708,
+            631,
+            726
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/28025022df28aa69f225f1139e25bccef97ec8cd6df094d5dac7962d6cd1a233.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            189,
+            732,
+            826,
+            843
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.图中显示的是动物细胞的有丝分裂 ",
+        "bbox": [
+            166,
+            857,
+            455,
+            875
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "B.甲、乙细胞中核DNA的含量相同 C.乙细胞同源染色体和染色体组都加倍 D.丙细胞出现细胞板实现胞质分裂 ",
+        "bbox": [
+            164,
+            95,
+            473,
+            189
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5.鸡的雄羽和母羽由常染色体上一对基因(H/h) 控制，母鸡只有母羽一种表现型。表现型均为母羽的亲本交配， $\\mathrm { F } _ { 1 }$ 母羽母鸡:母羽公鸡:雄羽公鸡 ${ _ { 1 } } \\mathrm { = } 4 \\mathrm { : } 3 { : } 1$ .据此判断",
+        "bbox": [
+            149,
+            206,
+            852,
+            263
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.母羽鸡亲本基因型为 Hh 和 hhB.F1雄羽公鸡存在部分致死现象$\\mathrm { C . F _ { 1 } }$ 母鸡隐性纯合子表现为显性性状D.雄羽和母羽性状的遗传与性别无关",
+        "bbox": [
+            164,
+            281,
+            460,
+            411
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "6.显微镜下观察豌豆花药的临时装片，下列观察到的现象与做出的推测不匹配的是",
+        "bbox": [
+            146,
+            430,
+            788,
+            448
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "table",
+        "img_path": "images/0170096dd98e64fe265744f29cf28e97803519b56379f0d96323c82e98feb0ac.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>选项</td><td rowspan=1 colspan=1>观察到的现象</td><td rowspan=1 colspan=1>推测</td></tr><tr><td rowspan=1 colspan=1>A</td><td rowspan=1 colspan=1>7个四分体</td><td rowspan=1 colspan=1>豌豆的染色体数目为14条</td></tr><tr><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>每对同源染体形态彼此相同</td><td rowspan=1 colspan=1>性别决定方式为ZW型</td></tr><tr><td rowspan=1 colspan=1>c</td><td rowspan=1 colspan=1>同源染体相应段交换</td><td rowspan=1 colspan=1>发生基因重组</td></tr><tr><td rowspan=1 colspan=1>D</td><td rowspan=1 colspan=1>含姐妹染色单体的染色体移向两极</td><td rowspan=1 colspan=1>该细胞处于减I后期</td></tr></table>",
+        "bbox": [
+            184,
+            458,
+            811,
+            581
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/f6b205db4cab0a80676717dac58b8480387b69e57943631e7b37ece522858045.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            579,
+            590,
+            842,
+            680
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "7.慢性粒细胞白血病(CML)病人白细胞中常出现“费城染色体”(如图),其上的 BCR-Abl 融合 基因表达 BCR-Abl 融合蛋白，使酪氨酸激酶直保持活性，抑制了细胞凋亡。相关叙述正确的是",
+        "bbox": [
+            151,
+            596,
+            569,
+            727
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.费城染色体的出现是非同源染色体易位的结果B.CML 病人白细胞中的费城染色体可以遗传给子代C.融合蛋白氨基酸数是 BCR 和 Abl 蛋白氨基酸数之和D.提高细胞中的酪氨酸激酶活性的药物可治疗 CML",
+        "bbox": [
+            164,
+            745,
+            593,
+            875
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "8.关于温度感知和触觉分子机制的研究获得 2021年诺贝尔生理学或医学奖。细胞膜上的TRPV1通道蛋白能被辣椒素或 $4 2 ^ { \\circ } \\mathsf { C }$ 以上高温激活，提高膜对 $\\mathrm { C a ^ { 2 + } }$ 的通透性，使人产生热辣的感觉。下列叙述错误的是",
+        "bbox": [
+            147,
+            96,
+            852,
+            189
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.TRPV1 通道蛋白是一种跨膜蛋白B.TRPV1 激活后引起 $\\mathrm { C a ^ { 2 + } }$ 的自由扩散C.通过TRPV1可将辣椒素或高温刺激转化为电信号D.该发现可解释喝冷饮能缓解吃辣椒产生的热辣感",
+        "bbox": [
+            164,
+            206,
+            574,
+            337
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "9.生长激素对软骨细胞生长的调节过程如右图所示。下列叙述错误的是",
+        "bbox": [
+            146,
+            355,
+            605,
+            411
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/5559b89eda5cee0489e48cc07fa601c01b3c47fe94034cb68f23ce0dc295e72d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            613,
+            317,
+            793,
+            435
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.GH 经体液运输至肝脏和软骨细胞B.垂体和软骨细胞上有 IGF-1 受体C.IGF-1含量降低时促进垂体分泌GHD.GH 与 IGF-1 具有协同作用",
+        "bbox": [
+            164,
+            430,
+            472,
+            560
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "10.人乳头瘤病毒(HPV) 持续感染易引发女性宫颈癌。我国自主研制的 HPV疫苗获得世卫组织 PQ 认证，成为首个由发展中国家拥有完全自主知识产权并获国际认可的 HPV疫苗。下列叙述错误的是",
+        "bbox": [
+            147,
+            577,
+            853,
+            671
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A. HPV 侵入人体可能引起细胞发生基因突变B.人体主要通过体液免疫清除侵染的 HPVC.HPV 疫苗能诱导人体产生抗体和记忆细胞D.给适龄女性注射 HPV 疫苗可预防宫颈癌",
+        "bbox": [
+            164,
+            689,
+            522,
+            819
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "11.大多植物种子成熟后需经过休眠才能萌发，从休眠到萌发阶段种子内脱落酸(ABA)和赤霉素(GA)含量变化如图所示。有些突变体的",
+        "bbox": [
+            149,
+            838,
+            853,
+            894
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/2524df96dc3c3c826000475b5d6669ff069e9c886f15983ce2a8d9dc952b712c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            549,
+            875,
+            845,
+            940
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "种子未脱离母体就发芽的现象称为胎萌。下列叙述错误的是",
+        "bbox": [
+            163,
+            96,
+            630,
+            114
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A.与 ABA 合成相关的酶基因突变可引起胎萌B.外施 ABA 可抑制 ABA 受体缺失突变体胎萌C.外施 GA 合成抑制剂可抑制种子的萌发D.环境因素可影响植物激素比例的变化",
+        "bbox": [
+            164,
+            133,
+            529,
+            262
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "12.灰鹤是我国Ⅱ级保护动物，在北京属于冬候鸟。研究者利用高倍望远镜在固定位置定期观察野鸭湖灰鹤数量，结果如右图。相关叙述正确的是",
+        "bbox": [
+            149,
+            280,
+            605,
+            374
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A.该调查数据可用于分析灰鹤的迁徙规律B.研究者采用了标记重捕法统计灰鹤数量C.10 月下旬北京野鸭湖灰鹤种群数量为 23 只D.调查结果显示灰鹤的种群数量呈J形增长",
+        "bbox": [
+            164,
+            392,
+            529,
+            523
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/4201bd044d19b047f39d5a0d874d2b473a049197d6590d629b7f7fdaa13270b6.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            620,
+            274,
+            855,
+            399
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "13.噬菌体展示技术(如图)可将某些蛋白质呈递至噬菌体表面，便于对目标蛋白进行筛选、鉴定。以下对该技术的分析错误的是",
+        "bbox": [
+            149,
+            541,
+            840,
+            595
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/b008b0230a04217f220860d7f91b5a58eea8900c27f581e6442cb255a60b6d93.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            220,
+            604,
+            773,
+            734
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A.建立噬菌体展示库需限制性内切核酸酶和 DNA 连接酶B.可利用抗原一抗体杂交技术筛选 目标蛋白C.用含有碳源、氮源等营养物质的培养基培养噬菌体D.该技术可用于获得与抗原亲和力更强的抗体及其基因",
+        "bbox": [
+            164,
+            763,
+            605,
+            894
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "14.束顶病毒是香蕉的严重病害之一 ，常用感病植株的茎尖作外植体以获得脱毒苗。科研人员进行相关实验的结果如下表所示，叙述错误的是",
+        "bbox": [
+            149,
+            114,
+            850,
+            170
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "table",
+        "img_path": "images/2e9b3d1c9a7baa5d6d105e62eafefbff01ef5d59e9bee867d78528772d37863b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>茎尖预处理</td><td rowspan=1 colspan=1>茎尖数量</td><td rowspan=1 colspan=1>成活茎尖数</td><td rowspan=1 colspan=1>成活率 (%)</td><td rowspan=1 colspan=1>脱毒茎尖数</td><td rowspan=1 colspan=1>脱毒率 (%)</td></tr><tr><td rowspan=1 colspan=1>未低温保存</td><td rowspan=1 colspan=1>32</td><td rowspan=1 colspan=1>30</td><td rowspan=1 colspan=1>93.75</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>26.67</td></tr><tr><td rowspan=1 colspan=1>超低温保存</td><td rowspan=1 colspan=1>60</td><td rowspan=1 colspan=1>33</td><td rowspan=1 colspan=1>55.00</td><td rowspan=1 colspan=1>20</td><td rowspan=1 colspan=1>60.61</td></tr></table>",
+        "bbox": [
+            152,
+            179,
+            843,
+            253
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.获得脱毒苗利用植物细胞具有全能性的原理B.培养基中常添加生长素、细胞分裂素等激素C.结果显示超低温保存茎尖可以提高脱毒率D.用光学显微镜观察病毒颗粒检测茎尖脱毒率",
+        "bbox": [
+            164,
+            281,
+            527,
+            411
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "5.下列实验目的不能实现的是",
+        "bbox": [
+            147,
+            430,
+            383,
+            447
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.利用双缩脲试剂检测蛋白质是否变性B.利用PCR技术快速检测新冠病毒感染C.利用酵母菌和醋酸菌进行果醋发酵D.利用核移植和胚胎移植繁育良种家畜",
+        "bbox": [
+            164,
+            467,
+            482,
+            596
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            448,
+            614,
+            547,
+            634
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "本部分共 6 题，共 70 分。",
+        "text_level": 1,
+        "bbox": [
+            184,
+            652,
+            383,
+            670
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "16. (10 分)",
+        "bbox": [
+            149,
+            690,
+            247,
+            707
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "随着膳食营养的丰富，血清总胆固醇含量高的人数逐年增加。研究人员拟从酸笋发酵液中筛选能降解胆固醇的乳酸菌，为开发降胆固醇功能产品提供益生菌。",
+        "bbox": [
+            149,
+            727,
+            852,
+            782
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）胆固醇属于 类有机物。",
+        "bbox": [
+            159,
+            801,
+            426,
+            819
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（2）传统酸笋发酵中水封腌制的目的是 。将酸笋发酵液稀释后用 法接种到含有 $\\mathrm { C a C O _ { 3 } }$ 的固体培养基上，以 (填选项前字母)为最佳指标，初步分离出",
+        "bbox": [
+            157,
+            838,
+            852,
+            894
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "目标菌株。",
+        "bbox": [
+            184,
+            97,
+            265,
+            112
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A.菌落直径大小 B.溶钙圈大小 C.溶钙圈直径与菌落直径的比值 ",
+        "bbox": [
+            174,
+            134,
+            826,
+            151
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）通过观察菌落的 ，初步鉴定为乳酸菌。为进一步鉴定类群，扩增其 16SrDNA 序列并测序，从 水平确定其为植物乳杆菌。再从中筛选出降解胆固醇能力最强的菌株 L。",
+        "bbox": [
+            157,
+            171,
+            853,
+            262
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（4）科研人员研究不同碳源和温度对菌株 L 降解胆固醇的影响，结果如下图。",
+        "bbox": [
+            156,
+            281,
+            752,
+            299
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/f5d4ba2da9844c7bee784e64299c2e6485bfa64b4fa0e0f6c7c41de44ba47d67.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            161,
+            305,
+            842,
+            464
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "根据上述结果，有人认为可确定菌株 L 适合开发为人体降胆固醇的功能性菌剂，有人认为不能确定，请评价这两种观点。",
+        "bbox": [
+            147,
+            485,
+            850,
+            541
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "17. (13 分)",
+        "text_level": 1,
+        "bbox": [
+            149,
+            596,
+            252,
+            614
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "蓝藻细胞色素 C6 能提高光反应中电子传递效率，SBP 酶可促进卡尔文循环中 C5 的再生。研究人员为提高植物光合效率，尝试将 C6 和 $S B P$ 两个基因分别导入烟草中。",
+        "bbox": [
+            149,
+            633,
+            852,
+            689
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1）光合色素吸收的光能，可将 $_ \\mathrm { H _ { 2 } O }$ 分解为 和 $\\mathrm { H ^ { + } }$ , 产生的电子传递给NADP+。转基因烟草细胞中 SBP 酶发挥作用的场所为_",
+        "bbox": [
+            157,
+            708,
+            842,
+            763
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（2）采用 法将两个目的基因分别导入烟草细胞中，再通过 技术获得转基因植株 TO 代,分别记为 $C _ { 6 }$ 和 $\\mathrm { S _ { B } }$ 株系。写出利用 $C _ { 6 }$ 和 $\\mathrm { S _ { B } }$ 株系快速获得纯合双转基因$\\mathrm { C } _ { \\mathrm { 6 } } \\mathrm { S } _ { \\mathrm { B } }$ 株系的育种方案。(用文字或流程图均可)",
+        "bbox": [
+            157,
+            782,
+            852,
+            875
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）在温室提供一定浓度 $\\mathrm { C O } _ { 2 }$ 的条件下，检测四种株系的相关指标，结果如下表。",
+        "bbox": [
+            156,
+            96,
+            794,
+            114
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "table",
+        "img_path": "images/6a3a53c1882acdc647bb27977cca154dc7e15382492c2aa30c58b2d714f78e48.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>电子传递效率（相对值）</td><td rowspan=1 colspan=1>C5再生效率(μmol·m^²•s1)</td><td rowspan=1 colspan=1>光合效率(μmol·m^²•s1)</td></tr><tr><td rowspan=1 colspan=1>野生型</td><td rowspan=1 colspan=1>0.118</td><td rowspan=1 colspan=1>121.5</td><td rowspan=1 colspan=1>24.6</td></tr><tr><td rowspan=1 colspan=1>C6株系</td><td rowspan=1 colspan=1>0.123</td><td rowspan=1 colspan=1>124.8</td><td rowspan=1 colspan=1>25.6</td></tr><tr><td rowspan=1 colspan=1>SB株系</td><td rowspan=1 colspan=1>0.130</td><td rowspan=1 colspan=1>128.7</td><td rowspan=1 colspan=1>27.0</td></tr><tr><td rowspan=1 colspan=1>C6SB株系</td><td rowspan=1 colspan=1>0.140</td><td rowspan=1 colspan=1>132.0</td><td rowspan=1 colspan=1>27.4</td></tr></table>",
+        "bbox": [
+            203,
+            123,
+            793,
+            248
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1} \\textcircled{1}$ 株系的电子传递效率并未高于 $\\mathrm { S _ { B } }$ 株系的原因是 受限导致。",
+        "bbox": [
+            183,
+            262,
+            715,
+            280
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 写出 $\\mathrm { C } _ { 6 } \\mathrm { S } _ { \\mathrm { B } }$ 株系光合速率明显提高的原理流程图。(用文字和 $\" \\longrightarrow \"$ 表示)",
+        "bbox": [
+            181,
+            299,
+            763,
+            318
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（4）研究人员还发现 $\\mathrm { C } _ { \\mathrm { 6 } } \\mathrm { S } _ { \\mathrm { B } }$ 植株的气孔开放度小，胞间 $\\mathrm { C O } _ { 2 }$ 浓度低。请据此推测 $\\mathrm { C } _ { \\mathrm { 6 } } \\mathrm { S } _ { \\mathrm { B } }$ 适合推广的地域环境，并说明理由。",
+        "bbox": [
+            159,
+            336,
+            848,
+            392
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "18. (12 分)",
+        "bbox": [
+            149,
+            542,
+            247,
+            558
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "生长素(IAA)调控其响应基因(ARF)表达的机制如图 1 所示。A 蛋白基因突变植株的花蕊发育异常，研究者对此进行了研究。",
+        "bbox": [
+            147,
+            579,
+            850,
+            633
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/32682f0ad2b3cd4c2330d8fe1bf08ba19e850c0efd9d74e37523d665ff077745.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            157,
+            644,
+            741,
+            814
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（1）IAA 与受体结合，通过系列 传递过程， 植物伸长生长、花果发育等生命活动。A 蛋白与 ARF 调控因子结合可抑制 ARF 的表达，A 蛋白与 IAA-受体复合物结合后被蛋白酶体降解。请据此简述 IAA 促进 ARF 高表达的机制。",
+        "bbox": [
+            154,
+            857,
+            850,
+            875
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            183,
+            96,
+            852,
+            152
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）将正常 A 蛋白基因(A)和突变的 A 蛋白基因(mA) 转入野生型拟南芥，获得甲、乙转基因植株，相关检测结果如图 2、图 3。结合图 1，研究者提出两种猜想，解释乙组花发育异常的原因。",
+        "bbox": [
+            157,
+            170,
+            853,
+            262
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/e218eb6c4e27ac15d9c7bf3f88451a2ac330e1529674cb698583b59be6482350.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            173,
+            273,
+            396,
+            486
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/2b2251aff24ef350654c8be96a88f993366f136c1e2803e09c82c166c73b1b47.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            442,
+            287,
+            754,
+            483
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（3）用 MG132 (蛋白酶体抑制剂)处理相应植株，得到支持猜想 2 的结果。请在图 3 中补充实验分组处理及结果。若要进一步否定猜想 1,需检测 的含量。",
+        "bbox": [
+            157,
+            523,
+            852,
+            579
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（4）检测发现乙组植株茉莉酸合成基因(DAD1)表达量和茉莉酸(JA)含量均低于野生型和甲组植株，提出“IAA 通过 JA 影响花发育”的假说。现有材料及试剂：野生型植株A 突变体植株、DADI 突变体植株、NAA 溶液(生长素类似物)、JA 溶液、蒸馏水。请补充验证假说的实验。",
+        "bbox": [
+            157,
+            596,
+            853,
+            727
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "19. (12 分)学习以下材料,回答(1)-(4)题。",
+        "bbox": [
+            151,
+            337,
+            472,
+            354
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "Polθ 的发现丰富了中心法则的内涵",
+        "text_level": 1,
+        "bbox": [
+            357,
+            374,
+            640,
+            392
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "发现 RNA 病毒后，科学家完善了克里克提出的“中心法则”，揭示了遗传信息传递的一般规律。真核细胞内“聚合酶 θ（Polθ）”的发现又丰富了传统认知。Polθ 主要承担检测和修复",
+        "bbox": [
+            147,
+            411,
+            453,
+            580
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/a2584708489b5c1242bf8cbd779ebadfde8de8c97d8b9ab6438004095a20ab8c.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            477,
+            413,
+            836,
+            576
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "DNA 双链断裂的工作。当 DNA 双链",
+        "bbox": [
+            149,
+            598,
+            452,
+            614
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "断裂时，断裂处的 5′端被某些酶切后，出现局部单链 DNA（ssDNA 悬臂），其上有些区域的碱基可互补配对，称为微同源区。微同源区结合后，Polθ 可延伸微同源区的 3′端，促进双链断裂处 DNA 的连接（图 1），但该过程极易出现突变等错误。Polθ 在大多数组织细胞中不表达，但在许多癌细胞中高表达，促进癌细胞生长，同时使其产生耐药性。",
+        "bbox": [
+            146,
+            633,
+            852,
+            764
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "为验证 Polθ 具有图 1 所示功能，开发了一种绿色荧光蛋白 (GFP) 报告基因检测法，原理如图 2 实验组 1 所示。为进一步探究 Polθ 是否还有其他功能，在此基础上，将实验组 1 中甲片段分别替换为掺入部分 RNA 的乙、丙片段，导入受体细胞，记为实验组",
+        "bbox": [
+            149,
+            782,
+            845,
+            838
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            144,
+            96,
+            830,
+            114
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "2、3。观察到三组细胞均发出绿色荧光。",
+        "text_level": 1,
+        "bbox": [
+            147,
+            134,
+            458,
+            151
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/f7f3071014015ae6760b4e01d7b1605ba4e273bfb3e45a29cf65a2c5325e399a.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            152,
+            158,
+            850,
+            336
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "上述研究证明 Polθ 也能够将 RNA 序列“写入”DNA，是遗传信息在分子间传递的重大发现，这一发现再次丰富了中心法则的内涵。",
+        "bbox": [
+            149,
+            355,
+            826,
+            411
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（1）根据所学知识，用箭头和文字写出中心法则的内容。",
+        "bbox": [
+            157,
+            430,
+            593,
+            448
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（2）分析 Polθ 修复 DNA 过程中产生突变的原因可能有 ",
+        "bbox": [
+            156,
+            467,
+            660,
+            485
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "A．微同源区的形成造成断裂部位碱基对缺失B．Polθ 在催化蛋白质合成过程中不遵循碱基互补配对原则C．延伸微同源区的 3′端时，碱基对错配引起基因突变D．将不同来源的 DNA 片段连接在一起，引起 DNA 序列改变（3）图 2 所示实验中，导入受体细胞的核酸片段并未与载体相连，则含有 GFP 基因上、下游的片段还应该有 ____。实验组 2 的结果说明 Polθ 还具有____ _功能。阐释实验组 3 的细胞发绿色荧光的机制 ",
+        "bbox": [
+            198,
+            504,
+            704,
+            634
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            157,
+            652,
+            843,
+            745
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "（4）说出 Polθ 酶的发现在医学领域的应用前景。",
+        "bbox": [
+            157,
+            763,
+            536,
+            782
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "20.(11 分)",
+        "bbox": [
+            147,
+            857,
+            238,
+            873
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/0c52e8a346632c779a9bb4d7763c45153967c94940ab8aedc21fb1373dc7b18c.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            638,
+            839,
+            789,
+            963
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "榕树的榕果由隐头花序（图 1）发育而来。一个花序内着生若干小花，雌花成熟时吸引传粉榕小蜂前来传粉和产卵至子房，榕小蜂幼虫在子房内发育，子代雌蜂离开榕果时采集成熟 花粉，寻找其它正处于雌花期的榕果。",
+        "bbox": [
+            147,
+            96,
+            845,
+            189
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（1）榕小蜂和榕树的种间关系是 ",
+        "bbox": [
+            161,
+            206,
+            467,
+            225
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）榕树有雌雄同株和功能性雌雄异株两种类型，两类植株的 花序结构及功能如下表所示。",
+        "bbox": [
+            151,
+            244,
+            842,
+            298
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/7cdddb9207026a39d3135a79f45b4d663533fa3f57dff8f8d5f99fdd6860c464.jpg",
+        "table_caption": [],
+        "table_footnote": [
+            "注：“ $^ +$ ”表示有，“_”表示无"
+        ],
+        "table_body": "<table><tr><td rowspan=2 colspan=2></td><td rowspan=2 colspan=1>花序结构</td><td rowspan=2 colspan=1>成熟花粉</td><td rowspan=1 colspan=2>雌花的子房</td></tr><tr><td rowspan=1 colspan=1>产生种子</td><td rowspan=1 colspan=1>养育榕小蜂</td></tr><tr><td rowspan=1 colspan=2>雌雄同株</td><td rowspan=1 colspan=1>有雄花和雌花</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=2 colspan=1>功能性雌雄异株</td><td rowspan=1 colspan=1>雄株</td><td rowspan=1 colspan=1>有雄花和雌花</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>-</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1>雌株</td><td rowspan=1 colspan=1>只有雌花</td><td rowspan=1 colspan=1>-</td><td rowspan=1 colspan=1>+</td><td rowspan=1 colspan=1>-</td></tr></table>",
+        "bbox": [
+            166,
+            311,
+            825,
+            410
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "传粉榕小蜂产卵时，只有将产卵器通过花柱插入子房，卵才能在子房内发育为幼虫。试从花柱长短角度解释： $\\textcircled{1}$ 雌、雄株上的雌花功能差异的原因； $\\textcircled{2}$ 雌雄同株的雌花有的能产生种子有的能养育榕小蜂的原因。（任选其中一个，在答题纸标注序号并解释）",
+        "bbox": [
+            147,
+            448,
+            842,
+            542
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）关于传粉榕小蜂和榕树的叙述，正确的是 _o",
+        "bbox": [
+            156,
+            560,
+            574,
+            577
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "A．传粉榕小蜂保证了榕树种群的繁衍  \nB．榕树保证榕小蜂繁殖后代所需的场所和营养来源  \nC．传粉榕小蜂可能倾向于分辨雌、雄株，找到与出生时类型相同的植株产卵  \nD．雌株通过模仿雄株的挥发物成功吸引传粉榕小蜂  \nE．雄株通过模仿雌株的挥发物成功吸引传粉榕小蜂",
+        "bbox": [
+            181,
+            596,
+            784,
+            763
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（4）2015 年，在云南发现榕果中共存着传粉榕小蜂和一种新的欺骗性榕小蜂，欺骗者的花粉筐退化、花粉刷消失。进一步以雌雄同株榕树、传粉者及欺骗者为对象开展实验，甲组每个雌花中引入一个传粉者或一个欺骗者，乙组每个雌花中引入一个传粉者和一个欺骗者。各做三组平行实验，检测小蜂子代数量，结果如图 2。",
+        "bbox": [
+            159,
+            782,
+            845,
+            838
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "+ ",
+        "bbox": [
+            825,
+            417,
+            840,
+            428
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            184,
+            96,
+            840,
+            151
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/226e5ceb2065d88c936d58b29bcf206ac66ddd4ad5947bf464f6a84914d3d8e8.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            226,
+            158,
+            768,
+            284
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "乙组实验目的是探究 。依据实验结果，从进化的角度预测，新的欺骗性格小蜂种群数量随时间推移的变化趋势并阐述理由。",
+        "bbox": [
+            147,
+            318,
+            850,
+            374
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "21. (12 分)",
+        "bbox": [
+            147,
+            393,
+            253,
+            410
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "植物叶片颜色变异会影响光合速率。叶片颜色变黄的机制是作物育种研究的重要课题。",
+        "bbox": [
+            176,
+            430,
+            847,
+            448
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（1）叶片变黄主要是由于分生区细胞发生基因突变或 ，导致色素代谢系统中关键酶活性改变，光合色素合成受阻。",
+        "bbox": [
+            159,
+            485,
+            843,
+            541
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（2）中国农科院在培育的黄瓜（雌雄同株，单性花）中发现一叶色突变体甲，表现为“苗期黄”。甲与野生型黄瓜正反交的 F1 均为野生型，F1 自交，F2 植株表现苗期黄的比例为 1/4。仅从实验结果分析，能得出的结论有_____。该研究设计正反交实验的目的是 ",
+        "bbox": [
+            157,
+            560,
+            850,
+            689
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（3）发现另一叶色黄化的单基因隐性突变体乙，表现为“心叶黄”。杂交实验证明这两种黄叶突变性状是由位于非同源染色体上的非等位基因控制的，请用遗传图解阐释该杂交过程及结果（相关基因用 A/a、B/b…..表示）。",
+        "bbox": [
+            157,
+            708,
+            848,
+            801
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（4）SSR 是染色体上的一段特异性短核苷酸序列，可作为基因定位的遗传标记。取（2）中 F2 代绿、黄植株各 100 株，提取 DNA 并将表现型一致的植株 DNA 混合。PCR扩增不同样本的 SSR 遗传标记，电泳结果如图 1。据F2苗期黄植株混合DNA未检测出 SSR-B 判断:苗期黄基因位于 6 号染色体上(不考虑交叉互换)，其理由是 _o",
+        "bbox": [
+            157,
+            820,
+            847,
+            875
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            184,
+            96,
+            848,
+            152
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/6d569c99a82622b44f37ecf6cba8ad0d91664f371f2f49f83c0dc065d4151c5d.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            280,
+            164,
+            704,
+            248
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "据 F2 苗期黄植株混合 DNA 未检测出 SSR-B 判断：苗期黄基因位于 6 号染色体上（不 考虑交叉互换），其理由是",
+        "bbox": [
+            157,
+            281,
+            843,
+            336
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（5）为进一步验证（3）的结论，选择 6 号染色体上的另一 SSR 设计引物。对（2）中F2 突变体 100 株进行 SSR 扩增，结果如图 2；用突变体乙重复（2）的操作，对获得的 F2 突变体 100 株进行 SSR 扩增，结果如图 3。图 2 和图 3 结果是否支持",
+        "bbox": [
+            157,
+            355,
+            843,
+            449
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（3）的结论？请阐述理由。",
+        "bbox": [
+            193,
+            468,
+            396,
+            485
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/c6b8daedb863a74f95d53724e430860f3b01bc55aae3c49665f77df59bb59894.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            157,
+            499,
+            458,
+            595
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/8a677d5f4549da7c51c540287ae2ee528f6b9462e0032ef0e970c98654a13b7c.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            502,
+            499,
+            842,
+            595
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/f1c016a4591676191d790db5478d4d7814b31200c9e4fc90b9c52828b0a2d583.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            243,
+            407,
+            418,
+            531
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "扫码关注 ",
+        "text_level": 1,
+        "bbox": [
+            243,
+            544,
+            423,
+            579
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "可免费领取180套PPT教学模版",
+        "bbox": [
+            243,
+            583,
+            647,
+            607
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "海量教育资源一触即达新鲜活动资讯即时上线",
+        "bbox": [
+            243,
+            684,
+            574,
+            737
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网",
+        "bbox": [
+            652,
+            840,
+            752,
+            864
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网中小学资源库",
+        "bbox": [
+            242,
+            374,
+            489,
+            398
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            231,
+            203,
+            504,
+            306
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            783,
+            83,
+            833,
+            887
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "北京市西城区 2021—2022 学年度第一学期期末试卷",
+        "text_level": 1,
+        "bbox": [
+            193,
+            135,
+            803,
+            156
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "高三生物答案及评分参考",
+        "text_level": 1,
+        "bbox": [
+            289,
+            172,
+            699,
+            202
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "一、选择题（共 30 分）",
+        "text_level": 1,
+        "bbox": [
+            152,
+            223,
+            334,
+            239
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "1．D 2．C 3．B 4．D 5．C   \n6．B 7．A 8．B 9．C 10．B   \n11．B 12．A 13．C 14．D 15．A ",
+        "bbox": [
+            149,
+            241,
+            771,
+            287
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "二、非选择题（共 70分）",
+        "text_level": 1,
+        "bbox": [
+            152,
+            288,
+            349,
+            304
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "16. （10 分）",
+        "bbox": [
+            152,
+            306,
+            257,
+            321
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（1）脂（固醇）",
+        "bbox": [
+            161,
+            324,
+            280,
+            340
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（3）形态特征",
+        "bbox": [
+            161,
+            362,
+            270,
+            376
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（4）均有道理但不全面。结果显示菌种 L 降解胆固醇的最优碳源是人体内含量多的葡萄糖，最适温度是人体体温，但缺乏安全性评估等结果。",
+        "bbox": [
+            163,
+            380,
+            843,
+            414
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "17．（13 分）",
+        "bbox": [
+            152,
+            417,
+            262,
+            431
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（1） $\\mathrm { O } _ { 2 }$ ",
+        "bbox": [
+            161,
+            435,
+            220,
+            449
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "叶绿体基质（2）农杆菌转化（花粉管通道） 植物组织培养",
+        "bbox": [
+            161,
+            438,
+            628,
+            467
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "T0 代 $C _ { 6 }$ 和 $\\mathrm { S _ { B } }$ 株系分别自交，获得纯合 $\\mathrm { C } _ { 6 }$ 和 $\\mathrm { S _ { B } }$ 植株，二者再杂交，取子代 $\\mathrm { F } _ { 1 }$ 的花药离体培养，幼苗期秋水仙素处理后筛选纯合 $\\mathrm { C } _ { 6 } \\mathrm { S } _ { \\mathrm { B } }$ 株系。",
+        "bbox": [
+            169,
+            470,
+            823,
+            505
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（3） $\\textcircled{1} \\mathrm { C } _ { 5 }$ 再生速率$\\textcircled{2}$ C6 增加 $\\twoheadrightarrow$ 电子传递效率增强 $\\twoheadrightarrow$ 光反应产生 ATP 和 NADPH 增加 ${  } \\mathrm { C } _ { 3 }$ 还原速率提高暗反应增强SBP 酶增多 ${  } \\mathrm { C } _ { 5 }$ 再生效率提高 ${  } \\mathrm { C O } _ { 2 }$ 固定增强光合速率增强（4）高温干旱 $\\mathrm { C } _ { 6 } \\mathrm { S } _ { \\mathrm { B } }$ 气孔开放度小，减少水分过度蒸腾，利于保水。胞间 $\\mathrm { C O } _ { 2 }$ 浓度低，但光合效率高，说明利用低浓度 $\\mathrm { C O } _ { 2 }$ 能力强。",
+        "bbox": [
+            161,
+            507,
+            862,
+            564
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            159,
+            573,
+            858,
+            607
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "18．（12 分）",
+        "bbox": [
+            154,
+            611,
+            262,
+            624
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（1）信息",
+        "bbox": [
+            161,
+            629,
+            235,
+            643
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "调节 ",
+        "text_level": 1,
+        "bbox": [
+            435,
+            629,
+            472,
+            643
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "IAA-受体复合物竞争性结合 A 蛋白，A 蛋白被降解后解除其对 $A R F$ 表达的抑制",
+        "bbox": [
+            178,
+            646,
+            813,
+            663
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（2）高",
+        "bbox": [
+            161,
+            665,
+            218,
+            680
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/a24186ea11961471df17ab41a1e01d10adc35acbddcffadc48733f2a5abac5f3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            161,
+            684,
+            425,
+            815
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "野生型、甲、乙中 $A$ 和 $m A$ 转录的 mRNA",
+        "bbox": [
+            470,
+            795,
+            793,
+            812
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（4） $\\textcircled{1} D A D I$ 突变体植株 $\\textcircled { 2 } \\mathrm { N A A }$ 溶液 $\\textcircled { 3 } \\mathrm { N A A }$ 溶液 $\\textcircled{4}$ 花发育情况（雌雄蕊长度）或 $\\textcircled{1}$ 野生型植株 $\\textcircled{2}$ 蒸馏水 $\\textcircled{3}$ JA 溶液 $\\textcircled{4}$ 花发育情况（雌雄蕊长度）",
+        "bbox": [
+            163,
+            822,
+            815,
+            858
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "北京市西城区 2021—2022 学年度第一学期期末试卷 高三生物答案及评分参考 第 1页（共 2页）",
+        "bbox": [
+            166,
+            885,
+            825,
+            901
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "2022.1 ",
+        "bbox": [
+            788,
+            184,
+            838,
+            199
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "19．（12 分）",
+        "bbox": [
+            152,
+            135,
+            262,
+            151
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（1） 复制（2）ACD",
+        "bbox": [
+            161,
+            155,
+            245,
+            170
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/dee9da7377b475d00187845d14337e5c467aa57fd87485cdeb837395cd26170c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            184,
+            155,
+            539,
+            200
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            161,
+            202,
+            236,
+            215
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（3）启动子和终止子 逆转录Polθ以 RNA 片段的正确序列为模板，使合成的转录模板链中原引入的编码终止密码子序列被正确序列替换，表达出 GFP 蛋白",
+        "bbox": [
+            161,
+            218,
+            848,
+            272
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（4）治疗癌症、遗传病的基因治疗（合理即可）",
+        "bbox": [
+            161,
+            274,
+            527,
+            290
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "20．（11 分）",
+        "bbox": [
+            152,
+            294,
+            258,
+            309
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（1）互利共生",
+        "bbox": [
+            161,
+            312,
+            268,
+            326
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（2） $\\textcircled{1}$ 雄株雌花花柱长度 $\\leqslant$ 产卵器，榕小蜂产卵至子房，幼虫争夺子房中营养，胚珠无法形成种子。雌株雌花花柱长度大于产卵器，榕小蜂无法产卵至子房，子房为种子发育提供营养。$\\textcircled{2}$ 雌雄同株有的雌花花柱长度≤产卵器，有的雌花花柱长度大于产卵器……",
+        "bbox": [
+            161,
+            330,
+            850,
+            401
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（3）ABCD",
+        "bbox": [
+            161,
+            406,
+            248,
+            419
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（4）传粉者和欺骗者在直接竞争条件下产生雌性后代数量的差异先增加后下降（后相对稳定）欺骗性榕小蜂竞争能力与传粉榕小蜂相当甚至更强，短期内欺骗者种群数量会增加，在协同进化过程中，对欺骗行为有“惩罚”或对传粉行为有“奖励”机制的榕树基因频率逐渐增加，导致欺骗者种群数量下降。（欺骗者进化出传粉机制后稳定）",
+        "bbox": [
+            161,
+            423,
+            848,
+            513
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "21．（12 分）",
+        "bbox": [
+            152,
+            517,
+            262,
+            531
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（1）染色体变异",
+        "bbox": [
+            163,
+            535,
+            287,
+            549
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（2）苗期黄为隐性性状，该相对性状由一对等位基因控制（遵循分离定律）研究控制性状的基因是核基因还是细胞质基因",
+        "bbox": [
+            163,
+            552,
+            741,
+            587
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/ee3b8156baab966f22170800cdbd5b420cf6874c4b9825a659684c0c89224a36.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            161,
+            590,
+            739,
+            712
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（4）结果说明野生型基因与 SSR-B 位于 6 号染色体上，则其等位基因苗期黄基因也位于6号染色体上。",
+        "bbox": [
+            159,
+            719,
+            838,
+            753
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（5）支持。图 2 显示： $\\mathrm { F } _ { 2 }$ 苗期黄突变体 6号染色体的 SSR 扩增结果绝大多数与甲一致，说明苗期黄及其等位基因位于 6 号染色体上；图 3 显示： $\\mathrm { F } _ { 2 }$ 心叶黄突变体 6号染色体的 SSR 扩增结果有 3 种类型，比例是 1:2:1，说明心叶黄及其等位基因与 6 号染色体的 SSR 自由组合，即心叶黄及其等位基因不位于 6号染色体上。",
+        "bbox": [
+            161,
+            757,
+            847,
+            828
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "北京市西城区 2021—2022 学年度第一学期期末试卷 高三生物答案及评分参考 第 2页（共 2页）",
+        "bbox": [
+            164,
+            885,
+            825,
+            901
+        ],
+        "page_idx": 16
+    }
+]

@@ -1439,3 +1439,43 @@
 {"id": "biology.xc-ym.2023.q19.3", "source": "xc-ym-2023", "page": 12, "exact": false, "first_exact": false, "problems": ["所给页面未显示本题有关S6和CDH1的图1、图2；第二页的图1、图2属于第20题，与本题不符。"], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:16:12Z", "first_problems": ["所给页面未显示本小题所需的S6、CDH1相关图1和图2；第二页的图1、图2属于第20题，并非本小题配图。"], "fixed_tried": true}
 {"id": "biology.xc-ym.2023.q18.1", "source": "xc-ym-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:16:08Z"}
 {"id": "biology.xc-ym.2023.q5", "source": "xc-ym-2023", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-04T06:16:12Z", "first_problems": ["表格第三个杂交组合原图为“乙×丁”，记录误为“Z×丁”。", "D项原图为“自交后代发生性状分离”，记录为“自交后代不发生性状分离”，多了“不”字。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q17.3", "source": "xc-qm-2022", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:00Z", "first_problems": ["表格中两列效率的单位应为 μmol·m⁻²·s⁻¹，记录误写为 μmol·m²·s1。", "第①问开头应为“① C₆株系”，记录误写为两个“①”，漏掉了“C₆”。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q21.5", "source": "xc-qm-2022", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:32:58Z"}
+{"id": "biology.xc-qm.2022.q18.3", "source": "xc-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:32:58Z"}
+{"id": "biology.xc-qm.2022.q3", "source": "xc-qm-2022", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:32:59Z", "first_problems": ["题干中“CO₂→C₁→C₃→C₆→淀粉”被识别为缺少箭头且多出“Ψ”的表达式。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q7", "source": "xc-qm-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:00Z"}
+{"id": "biology.xc-qm.2022.q21.3", "source": "xc-qm-2022", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:00Z"}
+{"id": "biology.xc-qm.2022.q5", "source": "xc-qm-2022", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:00Z", "first_problems": ["题干比例式中，“雄羽公鸡”与“=4:3:1”之间多出“₁”；原图为“雄羽公鸡=4:3:1”。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q17.4", "source": "xc-qm-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:32:59Z"}
+{"id": "biology.xc-qm.2022.q4", "source": "xc-qm-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:02Z"}
+{"id": "biology.xc-qm.2022.q1", "source": "xc-qm-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:01Z"}
+{"id": "biology.xc-qm.2022.q17.1", "source": "xc-qm-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:02Z"}
+{"id": "biology.xc-qm.2022.q13", "source": "xc-qm-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:02Z"}
+{"id": "biology.xc-qm.2022.q21.4", "source": "xc-qm-2022", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:06Z", "first_problems": ["首处填空被记为“_o”，其中多出字母“o”；原页为填空横线。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q14", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:03Z"}
+{"id": "biology.xc-qm.2022.q16.3", "source": "xc-qm-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:03Z"}
+{"id": "biology.xc-qm.2022.q20.2", "source": "xc-qm-2022", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:05Z", "first_problems": ["表下注释中，原图为“‘-’表示无”，记录误写为“‘_’表示无”。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q21.1", "source": "xc-qm-2022", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:03Z"}
+{"id": "biology.xc-qm.2022.q19.1", "source": "xc-qm-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:04Z"}
+{"id": "biology.xc-qm.2022.q12", "source": "xc-qm-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:05Z"}
+{"id": "biology.xc-qm.2022.q16.2", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:05Z"}
+{"id": "biology.xc-qm.2022.q20.3", "source": "xc-qm-2022", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:09Z", "first_problems": ["题干末尾的“_o”多出了字母“o”；原页为填空横线后接句号。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q9", "source": "xc-qm-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:06Z"}
+{"id": "biology.xc-qm.2022.q16.4", "source": "xc-qm-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:07Z"}
+{"id": "biology.xc-qm.2022.q15", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:07Z"}
+{"id": "biology.xc-qm.2022.q20.1", "source": "xc-qm-2022", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:09Z"}
+{"id": "biology.xc-qm.2022.q18.1", "source": "xc-qm-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:09Z"}
+{"id": "biology.xc-qm.2022.q17.2", "source": "xc-qm-2022", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:11Z", "first_problems": ["记录将“转基因植株 T₀ 代”写成了“转基因植株 TO 代”（数字 0 误为字母 O）。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q16.1", "source": "xc-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:08Z"}
+{"id": "biology.xc-qm.2022.q6", "source": "xc-qm-2022", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:11Z", "first_problems": ["B项观察现象中，原图为“同源染色体”，记录误作“同源染体”。", "C项观察现象中，原图为“同源染色体相应片段交换”，记录误作“同源染体相应段交换”。", "C项选项字母在记录中误作小写“c”。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q10", "source": "xc-qm-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:09Z"}
+{"id": "biology.xc-qm.2022.q2", "source": "xc-qm-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:12Z"}
+{"id": "biology.xc-qm.2022.q19.4", "source": "xc-qm-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:11Z"}
+{"id": "biology.xc-qm.2022.q19.2", "source": "xc-qm-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:12Z"}
+{"id": "biology.xc-qm.2022.q8", "source": "xc-qm-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:11Z"}
+{"id": "biology.xc-qm.2022.q18.2", "source": "xc-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:13Z"}
+{"id": "biology.xc-qm.2022.q20.4", "source": "xc-qm-2022", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:14Z", "first_problems": ["末句中的“新的欺骗性格小蜂”与原图不符，原图为“新的欺骗性榕小蜂”。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2022.q21.2", "source": "xc-qm-2022", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:13Z"}
+{"id": "biology.xc-qm.2022.q19.3", "source": "xc-qm-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:15Z"}
+{"id": "biology.xc-qm.2022.q18.4", "source": "xc-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:17Z"}
+{"id": "biology.xc-qm.2022.q11", "source": "xc-qm-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-04T07:33:15Z"}
