@@ -1,0 +1,5240 @@
+[
+    {
+        "type": "text",
+        "text": "2023 届北京市西城区高三下学期统一测试物理试题",
+        "text_level": 1,
+        "bbox": [
+            198,
+            102,
+            800,
+            127
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "一.选择题",
+        "text_level": 1,
+        "bbox": [
+            87,
+            158,
+            178,
+            177
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1. 下列核反应方程式中，属于 $_ \\alpha$ 衰变的是（　　）",
+        "bbox": [
+            87,
+            206,
+            477,
+            224
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. $^ { 2 3 8 } _ { 9 2 } \\mathrm { U }  _ { 9 0 } ^ { 2 3 4 } \\mathrm { T h } + _ { 2 } ^ { 4 } \\mathrm { H e }$   \nB. $_ { 9 0 } ^ { 2 3 4 } \\mathrm { T h } \\to _ { 9 1 } ^ { 2 3 4 } \\mathrm { P a } + _ { - 1 } ^ { 0 } \\mathrm { e }$   \nC. $\\mathbf { \\ } _ { 7 } ^ { 1 4 } \\mathbf { N } + \\mathbf { \\ } _ { 2 } ^ { 4 } \\mathbf { H e }  \\mathbf { \\ } _ { 8 } ^ { 1 7 } \\mathbf { O } + \\mathbf { \\ } _ { 1 } ^ { 1 } \\mathbf { H }$   \nD. $\\mathbf { \\omega } _ { 5 } ^ { 1 1 } \\mathbf { B } + \\mathbf { \\frac { 4 } { 2 } } \\mathbf { H } \\mathbf { e }  \\mathbf { \\frac { 1 4 } { 7 } } \\mathbf { N } + \\mathbf { \\frac { 1 } { 0 } } \\mathbf { n }$ ",
+        "bbox": [
+            85,
+            242,
+            297,
+            401
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            431,
+            176,
+            449
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            480,
+            154,
+            497
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．反应核只有一个核，生成核中有 $_ \\alpha$ 粒子，属于 $_ \\alpha$ 衰变，A 正确；  \nB．反应核只有一个核，生成核中有 $\\beta$ 粒子，属于 $\\beta$ 衰变，B 错误  \nCD．反应核中的 粒子均用来作为“炮弹”轰击相应原子核，属于人工核转变，CD 错误。故选 A。",
+        "bbox": [
+            87,
+            525,
+            791,
+            687
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. 有关光的现象，下列说法正确的是（ ）",
+        "bbox": [
+            85,
+            717,
+            440,
+            734
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. 干涉现象说明光是横波B. 偏振现象说明光具有粒子性C. 发生折射现象时，光的频率发生变化",
+        "bbox": [
+            87,
+            763,
+            401,
+            878
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "答疑巩固学情分析",
+        "bbox": [
+            729,
+            3,
+            910,
+            54
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页/共35页",
+        "bbox": [
+            447,
+            909,
+            552,
+            926
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "D. 发生光电效应现象时，有电子从金属表面逸出",
+        "bbox": [
+            87,
+            104,
+            472,
+            122
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            152,
+            176,
+            168
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            199,
+            154,
+            217
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．光的偏振现象说明光是横波，故A 错误；B．偏振是横波特有的现象，所以光的偏振现象说明光是一种横波，故 B 错误；C．发生折射现象时，光的频率不发生变化，故 C 错误；D．发生光电效应时，有电子从金属表面逸出，故 D 正确。故选 D。",
+        "bbox": [
+            87,
+            246,
+            695,
+            455
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3. 一个白炽灯泡额定电压为 ，额定功率为 $2 0 \\mathrm { W }$ ，接在交流电源上正常工作，则（ ）",
+        "bbox": [
+            90,
+            482,
+            815,
+            502
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. 灯泡电压的峰值为 B. 流过灯丝的电流有效值约为 C. 内灯泡消耗的电能是 1min 20J D. 内灯丝产生的热量是 ",
+        "bbox": [
+            85,
+            529,
+            401,
+            693
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            722,
+            174,
+            739
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            770,
+            154,
+            787
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．白炽灯泡额定电压 $2 2 0 \\mathrm { V }$ 为有效值，则灯泡电压的峰值大于 $2 2 0 \\mathrm { v }$ ，故 A 错误；",
+        "bbox": [
+            92,
+            814,
+            793,
+            835
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "B．流过灯丝的电流有效值约为",
+        "bbox": [
+            87,
+            864,
+            334,
+            883
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页/共35页",
+        "bbox": [
+            447,
+            910,
+            552,
+            926
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f6b4085c300b037e9eeb2c70daf729ca62c6f1f714b8210465a96866f7c98943.jpg",
+        "text": "$$\nI = { \\frac { P } { U } } = { \\frac { 2 0 } { 2 2 0 } } \\mathbf { A } = 0 . 0 9 \\mathbf { A }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            400,
+            93,
+            598,
+            129
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "故 B 错误；",
+        "bbox": [
+            87,
+            149,
+            171,
+            166
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "CD．灯泡为纯电阻用电器，消耗的电能全部转化为热量， 内灯泡消耗的电能即产生的热量是",
+        "bbox": [
+            87,
+            195,
+            852,
+            215
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1e9990e7759379c9bb9c5f629cd26863b0f753ba8a2e6b22bcfd8db46b4d82bf.jpg",
+        "text": "$$\n\\mathcal { Q } = P t = 2 0 \\times 6 0 \\mathbf { J } = 1 . 2 { \\times } 1 0 ^ { 3 } \\mathbf { J }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            233,
+            620,
+            253
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "故 C 正确，D 错误。",
+        "bbox": [
+            87,
+            288,
+            240,
+            305
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "故选 C。",
+        "bbox": [
+            87,
+            336,
+            147,
+            353
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4. 一定质量的理想气体从状态 $A$ 开始，经历两个过程，先后到达状态 $B$ 和 $C$ ，A、 $B$ 和 $C$ 三个状态的体积分别为 V 和 ．状态变化过程中气体的压强与热力学温度的关系如图所示，下列说法正确的是（）",
+        "bbox": [
+            85,
+            381,
+            897,
+            513
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/edd3d2a81d2f06fc00a5350aa5fcd20b88cb673528ec543e7b53d17cf5f7f437.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            530,
+            383,
+            681
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. ，  \nB $\\begin{array} { r } { V _ { A } < V _ { B } \\quad V _ { B } = V _ { C } } \\\\ { . } \\end{array}$   \nC. 状态 $A$ 到状态 $B$ 的过程中气体的内能增大  \nD. 状态 $B$ 到状态 $C$ 的过程中气体分子的平均动能减小",
+        "bbox": [
+            85,
+            706,
+            510,
+            877
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页/共35页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            104,
+            176,
+            121
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            152,
+            154,
+            170
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【详解】AB．根据一定质量的理想气体的状态方程 $p V = C T$ 可知，从 $A {  } B$ 的过程中，气体体积不变，即",
+        "bbox": [
+            94,
+            196,
+            902,
+            217
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c65a851f0dba885d8c5e45e0ab73331773a22c825c97cfa0982ae545e1b02a24.jpg",
+        "text": "$$\nV _ { _ A } = V _ { _ B }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            467,
+            237,
+            532,
+            256
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "从 $B {  } C$ 的过程中，体积增大，即",
+        "bbox": [
+            87,
+            291,
+            349,
+            310
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c2e91018d80dd3cff5fb8de9ba3928a4d15fa6cff74f493abf21f40ada8549fc.jpg",
+        "text": "$$\nV _ { _ B } < V _ { _ C }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            467,
+            329,
+            532,
+            348
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "故 AB 错误；",
+        "bbox": [
+            87,
+            384,
+            183,
+            400
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "C．状态 $A$ 到状态 $B$ 的过程中气体的温度升高，则内能增大，故C 正确；  \nD．状态 $B$ 到状态 $C$ 的过程中气体的温度不变，气体分子的平均动能不变，故 D 错误；",
+        "bbox": [
+            85,
+            428,
+            756,
+            497
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "故选 C。",
+        "bbox": [
+            87,
+            535,
+            147,
+            551
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "5. 一列沿 $x$ 轴正方向传播的简谐横波某时刻的波形图如图所示，下列判断正确的是（ ）",
+        "bbox": [
+            84,
+            581,
+            789,
+            600
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/10e90a3df9a18e010b26c648fd44386d3c509cfbae67929e664184e19de90eb7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            615,
+            352,
+            718
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A. 此时质点 $K$ 的速度方向沿 $y$ 轴负方向B. 此时质点 $M$ 的加速度方向沿 y 轴正方向C. 此时质点 $K$ 的速度比质点 $L$ 的小",
+        "bbox": [
+            85,
+            746,
+            420,
+            862
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页/共35页",
+        "bbox": [
+            445,
+            910,
+            552,
+            926
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "D. 此时质点 K 和质点 M 的相位相同",
+        "bbox": [
+            87,
+            104,
+            371,
+            122
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            152,
+            176,
+            170
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            199,
+            154,
+            217
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．根据同侧法可知此时质点 $K$ 的速度方向沿y 轴负方向，故A 正确；B．由图可知，此时质点 $M$ 的位移为正，则质点 M 所受的回复力方向指向 y 轴负方向，结合牛顿第二定律可知此时质点 $M$ 的加速度方向沿 y 轴负方向，故 $\\mathrm { B }$ 错误；C．由图可知，此时质点 $L$ 处于位移最大处速度为零，质点 $K$ 还没有到最大位移处，速度不为零，此时质点 $K$ 的速度比质点 $L$ 的大，故 $\\textrm { C }$ 错误；D．根据同侧法可知 $K$ 的速度方向沿 y 轴负方向，质点 $M$ 的速度方向沿 y 轴正方向，则此时质点 $K$ 和质点$M$ 的相位不相同，故 D 错误。故选 A。",
+        "bbox": [
+            84,
+            247,
+            904,
+            627
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "6. 木星有多颗卫星，下表列出了其中两颗卫星的轨道半径和质量，两颗卫星绕木星的运动均可看作匀速圆周运动。由表中数据可知（ ）",
+        "bbox": [
+            84,
+            650,
+            910,
+            726
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/096bd8afd7461cefd7dfa7fa994c3c4c661c88d4c6bbeef3463fb3e0b1ee6cb0.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>卫星</td><td rowspan=1 colspan=1>轨道半径r/km</td><td rowspan=1 colspan=1>卫星质量m/kg</td></tr><tr><td rowspan=1 colspan=1>木卫一</td><td rowspan=1 colspan=1>4.217×105</td><td rowspan=1 colspan=1>8.93×1022</td></tr><tr><td rowspan=1 colspan=1>木卫二</td><td rowspan=1 colspan=1>6.710×105</td><td rowspan=1 colspan=1>4.80×1022</td></tr></table>",
+        "bbox": [
+            89,
+            743,
+            463,
+            900
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第5页/共35页",
+        "bbox": [
+            445,
+            910,
+            552,
+            927
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "table",
+        "img_path": "images/422d3c26136cbe98c8ba16e2893c7ccaccbe1400bbd80040c045af91355e28ea.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "bbox": [
+            87,
+            92,
+            463,
+            130
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A. 木星对木卫一的万有引力小于木星对木卫二的万有引力B. 木卫一绕木星运动的线速度小于木卫二绕木星运动的线速度C. 木卫一绕木星运动的向心加速度大于木卫二绕木星运动的向心加速度D. 木卫一绕木星运动的周期大于木卫二绕木星运动的周期",
+        "bbox": [
+            85,
+            166,
+            648,
+            329
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            356,
+            174,
+            374
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            405,
+            154,
+            422
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．根据万有引力表达式",
+        "bbox": [
+            95,
+            451,
+            354,
+            470
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/684ea339ad7e244ccabb826bf98f70a5a6ae71ccc431d6aed984826ab70d79f1.jpg",
+        "text": "$$\nF = G { \\frac { M m } { r ^ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            453,
+            488,
+            547,
+            523
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "可知木卫一质量大、轨道半径小，所以木星对木卫一的万有引力大于木星对木卫二的万有引力，故 $\\mathtt { A }$ 错误；",
+        "bbox": [
+            85,
+            543,
+            912,
+            562
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "B．由牛顿第二定律",
+        "bbox": [
+            87,
+            590,
+            245,
+            608
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/23802d970820db25ac7ba48907bc60881973e7091b41a1ecd41d2962af5631aa.jpg",
+        "text": "$$\nG { \\frac { M m } { r ^ { 2 } } } = m { \\frac { v ^ { 2 } } { r } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            627,
+            557,
+            665
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "可得",
+        "bbox": [
+            87,
+            702,
+            129,
+            719
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "equation",
+        "img_path": "images/873d3c73e726dcd43e0b8bb20ab09f89a5cf552a20692d6095e5a2227dcc84fe.jpg",
+        "text": "$$\n\\nu = { \\sqrt { \\frac { G M } { r } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            738,
+            544,
+            778
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "因为木卫一的轨道半径小于木卫二的轨道半径，所以木卫一绕木星运动的线速度大于木卫二绕木星运动的",
+        "bbox": [
+            85,
+            810,
+            907,
+            831
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "线速度，故 B 错误；",
+        "bbox": [
+            87,
+            868,
+            242,
+            885
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            299,
+            77
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "第6页/共35页",
+        "bbox": [
+            447,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "C．由牛顿第二定律",
+        "bbox": [
+            87,
+            104,
+            245,
+            122
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9f79c2ade28bcf990e1582155c838517a3958319891e9401b7cb2c1f59362e11.jpg",
+        "text": "$$\nG { \\frac { M m } { r ^ { 2 } } } = m a\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            142,
+            549,
+            177
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "可得",
+        "bbox": [
+            87,
+            197,
+            129,
+            214
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/25530e5da264c7454a0b47d42dbdafe40635cb5edaf8a838f404a15f62a60940.jpg",
+        "text": "$$\na = G { \\frac { M } { r ^ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            233,
+            539,
+            268
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "因为木卫一的轨道半径小于木卫二的轨道半径，所以木卫一绕木星运动的向心加速度大于木卫二绕木星运",
+        "bbox": [
+            87,
+            287,
+            907,
+            306
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "动的向心加速度，故 C 正确；",
+        "bbox": [
+            87,
+            343,
+            312,
+            361
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "D．由牛顿第二定律",
+        "bbox": [
+            87,
+            391,
+            247,
+            409
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4ff961bdbe95a915b385ee791b52b470d02884476af5012ab1ed79728c51e1e8.jpg",
+        "text": "$$\nG { \\frac { M m } { r ^ { 2 } } } = m { \\frac { 4 \\pi ^ { 2 } } { T ^ { 2 } } } r\n$$",
+        "text_format": "latex",
+        "bbox": [
+            428,
+            430,
+            569,
+            466
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "可得",
+        "bbox": [
+            87,
+            502,
+            129,
+            519
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4190d2633d2107feb05fdd8ed81092062cb731373c9773813c6204772ddd216f.jpg",
+        "text": "$$\nT = { \\sqrt { \\frac { 4 \\pi ^ { 2 } r ^ { 3 } } { G M } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            537,
+            552,
+            580
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "因为木卫一的轨道半径小于木卫二的轨道半径，所以木卫一绕木星运动的周期小于木卫二绕木星运动的周期，故 D 错误。",
+        "bbox": [
+            84,
+            611,
+            907,
+            687
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "故选 C。",
+        "bbox": [
+            87,
+            717,
+            147,
+            732
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "7. 如图所示，圆形区域内有垂直纸面向里的匀强磁场，一带电粒子从圆周上的 $P$ 点沿半径方向射入磁场．  \n若粒子射入磁场时的速度大小为 ，运动轨迹为 ；若粒子射入磁场时的速度大小为 ，运动轨迹为  \nPM．不计粒子的重力．下列判断正确的是（ ）  \nA. 粒子带负电  \nB. 速度 大于速度V  \nC. 粒子以速度 射入时，在磁场中运动时间较长  \nD. 粒子以速度 射入时，在磁场中受到的洛伦兹力较大",
+        "bbox": [
+            85,
+            762,
+            895,
+            892
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第7页/共35页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/798e7e52df861424b533ab078147c8d8ac4cb2ac4696d9c6f9377eaf64860fb3.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            91,
+            376,
+            272
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            296,
+            527,
+            460
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            487,
+            174,
+            505
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            536,
+            154,
+            552
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．根据左手定则可知粒子带正电，故 $\\mathtt { A }$ 错误；",
+        "bbox": [
+            94,
+            582,
+            519,
+            600
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "B．根据牛顿第二定律有",
+        "bbox": [
+            87,
+            630,
+            280,
+            648
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/beb72c085081088ccdfeaad065a5758123417d219ab45a6e0b5cdd84de40e528.jpg",
+        "text": "$$\nq \\nu B = \\frac { m \\nu ^ { 2 } } { R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            450,
+            667,
+            549,
+            705
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            87,
+            740,
+            127,
+            757
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/79da14acf397312b87096aa28243971e9b81f563ed317cb676e49a6bcec07986.jpg",
+        "text": "$$\n\\nu = \\frac { q B R } { m }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            460,
+            777,
+            537,
+            815
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "根据图中轨迹可知， ，则有",
+        "bbox": [
+            87,
+            841,
+            368,
+            869
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "第8页/共35页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7759bb88beaae89be5528aa504c7dac7334b906a8a81dd0c2d2d1101f98ecdbe.jpg",
+        "text": "$$\n\\nu _ { 1 } < \\nu _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            472,
+            97,
+            524,
+            114
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "故 B 错误；",
+        "bbox": [
+            87,
+            149,
+            169,
+            166
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "C．粒子在磁场中的运动周期为",
+        "bbox": [
+            87,
+            196,
+            334,
+            214
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/94725498344a269628f223674caecc045863cfee3560b5eca61a75d66a60599a.jpg",
+        "text": "$$\nT = \\frac { 2 \\pi R } { \\nu } = \\frac { 2 \\pi m } { q B }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            428,
+            234,
+            569,
+            271
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "粒子在磁场中的运动时间为",
+        "bbox": [
+            87,
+            306,
+            305,
+            324
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6583bd99771cec903c13d1846a7470b7bd36ad7b4d75efbc38a88b85b2efea33.jpg",
+        "text": "$$\nt = { \\frac { \\alpha } { 2 \\pi } } T\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            348,
+            536,
+            379
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/053283a1cfaafae9b140b528ae96b7285f1ddc44803bb0c6132665713da25d63.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            386,
+            368,
+            573
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "由图可知运动轨迹为 对应的圆心角大于运动轨迹为 $P M$ 对应的圆心角，故粒子以速度 射入时，在磁",
+        "bbox": [
+            85,
+            586,
+            914,
+            634
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "场中运动时间较长，故 C 正确；",
+        "bbox": [
+            87,
+            646,
+            332,
+            664
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "D．粒子在磁场中受到的洛伦兹力大小为",
+        "bbox": [
+            87,
+            694,
+            406,
+            712
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "equation",
+        "img_path": "images/488ffc054b73cfafd3fe5616d46176d96ec7ca020bebe76baf867608252b3c04.jpg",
+        "text": "$$\nF = q \\nu B\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            731,
+            537,
+            749
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "，可 知 ，故粒子以速度 射入时，在磁场中受到的洛伦兹力较小，故 D 错误。  \n故选 $\\mathrm { C } _ { \\circ }$ 。",
+        "bbox": [
+            85,
+            777,
+            801,
+            852
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "第9页/共35页",
+        "bbox": [
+            447,
+            910,
+            552,
+            926
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "8. 2022 年 12 月 4 日，神舟十四号乘组与十五号乘组完成在轨轮换后，返回地球．载人飞船返回舱进入大气层后，距地面 $1 0 \\mathbf { k m }$ 左右时开启降落伞，速度减至约 $8 \\mathbf { m } / \\mathbf { s }$ ，接下来以这个速度在大气中降落，在距地面 $1 . 2 \\mathbf { m }$ 时，返回舱的四台缓冲发动机开始向下喷气，舱体再次减速，到达地面时速度约为 $2 \\mathbf { m } / \\mathbf { s }$ ，已知",
+        "bbox": [
+            84,
+            104,
+            899,
+            272
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "重力加速度为 $g$ 。由以上信息可知（ ）",
+        "bbox": [
+            87,
+            271,
+            413,
+            290
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A. 开启降落伞减速的过程中，舱体处于失重状态B. 在大气中匀速降落过程中，舱体的机械能保持不变C. 缓冲发动机开启过程中，航天员的加速度约为D. 舱体与地面撞击的过程中，撞击力的冲量大于舱体重力的冲量",
+        "bbox": [
+            85,
+            317,
+            594,
+            481
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            510,
+            176,
+            526
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            557,
+            154,
+            574
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．开启降落伞减速的过程中，加速度向上，舱体处于超重状态，A 错误；B．在大气中匀速降落过程中，动能不变，重力势能减少，机械能减少，B 错误；C．缓冲发动机开启过程中，根据运动学公式",
+        "bbox": [
+            89,
+            602,
+            729,
+            718
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0dde6c8afc82e79a863a44d1a081b7c1581305f3d4d167bc27ac8e859f5f0c28.jpg",
+        "text": "$$\n\\nu ^ { 2 } - \\nu _ { 0 } ^ { 2 } = 2 a h\n$$",
+        "text_format": "latex",
+        "bbox": [
+            443,
+            736,
+            554,
+            756
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "代入数据解得",
+        "bbox": [
+            87,
+            791,
+            198,
+            808
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "equation",
+        "img_path": "images/62b18429bced206aac4a0de9f09c249d134254a762c5dd7ae30b8726f353ddac.jpg",
+        "text": "$$\na = 2 5 \\mathbf { m } / \\mathbf { s } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            453,
+            827,
+            546,
+            846
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "第10页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "可知航天员的加速度约为 ，C 错误；",
+        "bbox": [
+            89,
+            102,
+            406,
+            122
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "D．根据题意可知，舱体与地面撞击的过程中，撞击力的冲量竖直向上，重力的重力竖直向下，物体的动量变化量向上，撞击力的冲量大于舱体重力的冲量，D 正确。",
+        "bbox": [
+            87,
+            152,
+            900,
+            171
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            206,
+            554,
+            225
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "故选 D。",
+        "bbox": [
+            87,
+            255,
+            149,
+            273
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "9. 如图所示，将拱形桥面近似看作圆弧面，一辆汽车以恒定速率通过桥面 $a b c$ ，其中 a、c 两点高度相同，$^ { b }$ 点为桥面的最高点．假设整个过程中汽车所受空气阻力和摩擦阻力的大小之和保持不变．下列说法正确的是（ ）",
+        "bbox": [
+            84,
+            300,
+            904,
+            435
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/5928be21b7de0a55ada024224f28e7df13784073946f2176c8f8901f92d60c14.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            448,
+            524,
+            516
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "A. 在 $a b$ 段汽车对桥面的压力大小不变B. 在 $b c$ 段汽车对桥面的压力逐渐增大C. 在 $a b$ 段汽车的输出功率逐渐增大D. 在 $a b$ 段汽车发动机做功比 $b c$ 段多",
+        "bbox": [
+            85,
+            541,
+            393,
+            705
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            733,
+            176,
+            750
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            782,
+            154,
+            797
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【详解】AB．汽车以恒定速率通过桥面 $a b c$ ，在 $a b$ 段、 $^ b$ 点、 $b c$ 段的受力分析如题 1、图 2、图 3 所示设汽车在运动过程中所受阻力为 $F$ ，在 $a b$ 段时支持力与竖直方向的夹角为 $\\theta$ ，在 $b c$ 段时，支持力与竖直方向的夹角为 $_ \\alpha$ ，对 $a b$ 段、 $b c$ 段和则由牛顿第二定律有",
+        "bbox": [
+            90,
+            825,
+            899,
+            847
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第11页/共35页",
+        "bbox": [
+            442,
+            910,
+            556,
+            926
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/3ab47272f2f03b3545a3e912f4a511159d9cecaec4e4b29cdf3f1564ed3df72e.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            92,
+            262,
+            191
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/f5bb8976181644220f75795f2a8b1c58adcffd924bf7cdffdeb244886c695c43.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            275,
+            91,
+            413,
+            184
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/efcd4f68e7c7118f3db266212edc6b79ef3bf234cc0a6a50651fd734eaa55d22.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            428,
+            91,
+            549,
+            185
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            239,
+            912,
+            316
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/81cfb9e570d65362ae6af7aa7a01a5c7a73f2c6df96e419c8f06ea7d56bb13d1.jpg",
+        "text": "$$\nm g \\cos \\theta - N _ { 1 } = m \\frac { \\nu ^ { 2 } } { R } , m g \\cos \\alpha - N _ { 2 } = m \\frac { \\nu ^ { 2 } } { R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            314,
+            334,
+            684,
+            372
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "从 到 的过程中，角 逐渐减小，角 逐渐增大，由此可知， 逐渐增大， 逐渐减小，故 AB 错误；",
+        "bbox": [
+            89,
+            401,
+            904,
+            430
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "C．设在 $a b$ 段牵引力与水平方向的夹角为 $\\beta$ ，汽车在 $a b$ 段时发动机的功率为",
+        "bbox": [
+            87,
+            481,
+            692,
+            502
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4a5637d440c07a2604abf8357244f18e4df6a24beb24d772aa4e53b9b540d6c3.jpg",
+        "text": "$$\nP _ { _ { a b } } = F _ { 1 } \\nu = ( m g \\sin \\beta + F ) \\nu\n$$",
+        "text_format": "latex",
+        "bbox": [
+            388,
+            521,
+            610,
+            541
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "从 到 过程中，夹角 在逐渐减小，因此可知 逐渐减小，故 C 错误；  \nD．在 $a b$ 段汽车发动机要克服阻力和重力做功，在 $b c$ 段汽车发动机只克服阻力做功做功，整个过程中汽车的动能不变，两段过程克服阻力做功相同，因此在 $a b$ 段汽车发动机做功比 $b c$ 段多，故 D 正确。故选 D。",
+        "bbox": [
+            84,
+            567,
+            915,
+            746
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "10. 具有相同质子数和不同中子数的原子称为同位素．让氢的三种同位素原子核 （ 、 和 3 H ） 以相同的速度从带电平行板间的 $P$ 点沿垂直于电场的方向射入电场，其中氘核 $\\left( ^ { 2 } _ { 1 } \\mathrm { H } \\right)$ 恰好能离开电场，轨迹如",
+        "bbox": [
+            85,
+            763,
+            900,
+            851
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZxXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "第12页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "图所示．不计粒子的重力，则（ ）",
+        "bbox": [
+            85,
+            104,
+            381,
+            123
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "image",
+        "img_path": "images/e1706f7cd002be685a1f11aca0165049117dde59b0ca92600878b776eff5ac9d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            137,
+            349,
+            215
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "A. 1H 不能离开电场3H  \nB. 在电场中受到的电场力最大  \nC. 在电场中运动的时间最短  \nD. 在电场中运动的过程中电场力对 $_ 1 ^ { 1 } \\mathrm { H }$ 做功最少",
+        "bbox": [
+            85,
+            224,
+            462,
+            395
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            424,
+            176,
+            441
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            472,
+            154,
+            488
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【详解】A. 三种粒子在电场中均做类平抛运动，设金属板的长度为 $L$ ， $P$ 点距底板的距离为 $h$ ，则由平抛",
+        "bbox": [
+            92,
+            518,
+            902,
+            537
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "运动的相关知识可得",
+        "bbox": [
+            87,
+            574,
+            252,
+            592
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cd891e6bfaeb98a3af402a2c8966dddeddc2a1306c136bb276cb445653c72a9b.jpg",
+        "text": "$$\nh = \\frac { 1 } { 2 } \\bullet \\frac { E q } { m } t ^ { 2 } , L = \\nu t\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            611,
+            584,
+            648
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "联立解得",
+        "bbox": [
+            87,
+            688,
+            163,
+            706
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5a819e17dff1d30787c8c20d4ed59cadf1da452ba078ca5e27248adcbc02ea93.jpg",
+        "text": "$$\nh = \\frac { E q L ^ { 2 } } { 2 m \\nu ^ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            458,
+            725,
+            541,
+            763
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "分析可知，能否离开电场与比荷有关，氘核 $\\left( ^ { 2 } _ { 1 } \\mathrm { H } \\right)$ 恰好能离开电场，则可知 $^ { 1 } _ { 1 } \\mathrm { H }$ 不能离开电场，故 A 正确；",
+        "bbox": [
+            85,
+            788,
+            897,
+            816
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "B. 电场力",
+        "bbox": [
+            87,
+            846,
+            171,
+            863
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7e88241a3a997ba169e3e84321137fdf7212b68c396b775250e22d840ff7d4cd.jpg",
+        "text": "$$\nF = E q\n$$",
+        "text_format": "latex",
+        "bbox": [
+            472,
+            882,
+            526,
+            897
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "第13页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "同一电场，所带电荷量相同，故三种粒子在电场中所受电场力大小相等，故 B 错误；",
+        "bbox": [
+            84,
+            104,
+            739,
+            123
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "C. 三种粒子的初速度相同， 不能离开电场，故可知 1H 在电场中运动的时间最短， 和 都能离开电场，则在电场中运动的时间相同，故 C 错误；",
+        "bbox": [
+            85,
+            145,
+            915,
+            227
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "D. 电场力做功",
+        "bbox": [
+            85,
+            255,
+            206,
+            273
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2a37f509a63fb8d9b5701b0fea085d3f6523ba8535eead22c944fb004e20f39f.jpg",
+        "text": "$$\nW = E q d\n$$",
+        "text_format": "latex",
+        "bbox": [
+            458,
+            291,
+            539,
+            309
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "1H H 3H电荷量相同，电场强度相同，分析可知 和 在电场中运动的竖直位移相等，而 在电场中运动的竖3H直位移较小，因此在电场中运动的过程中电场力对 做功最少，故 D 错误。故选 A。",
+        "bbox": [
+            84,
+            335,
+            915,
+            469
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "11. 如图 1，变压器是由闭合铁芯和绕在铁芯上的两个线圈组成的．如图 2，原线圈与交流电源连接，副线圈与负载 $R$ 连接．已知，原、副线圈的匝数分别为 n2 原线圈的输入功率为 、电压为 、 电流为、频率为 ，副线圈的输出功率为 、电压为 、电流为 、频率为 ．下列说法正确的是",
+        "bbox": [
+            85,
+            497,
+            912,
+            573
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            599,
+            912,
+            684
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/02d46e32b2fe7d2eb3a062285b2e9cb488e5b3d6014e4e6c74ee15dae7561c2c.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            699,
+            352,
+            812
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/66c1e6efd23b55b0a1480d57aa41d100c66e1ba72a2f5cff5ae47929fb85346e.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            378,
+            717,
+            564,
+            804
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "A. 若变压器为理想变压器，且 ，则 ，",
+        "bbox": [
+            87,
+            840,
+            566,
+            868
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "第14页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "B. 若变压器为理想变压器，且 ，则 $I _ { 1 } < I _ { 2 } , f _ { I } = f _ { 2 }$ C. 若仅考虑 产生的磁场不能完全局限在铁芯内，则 $P _ { 1 } > P _ { 2 }$ D. 若仅考虑变压器线圈通过电流时会发热，则 $\\frac { I _ { 1 } } { I _ { 2 } } < \\frac { n _ { 2 } } { n _ { 1 } }$ ",
+        "bbox": [
+            85,
+            93,
+            563,
+            229
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            266,
+            174,
+            282
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            313,
+            154,
+            330
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【详解】AB．若变压器为理想变压器，且 $n _ { 1 } > n _ { 2 }$ ，则根据",
+        "bbox": [
+            94,
+            355,
+            547,
+            379
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2e4dfdd0602bc33de11d5560f3055fd277069eb16f0e994b28717e70fac54b0f.jpg",
+        "text": "$$\n{ \\frac { U _ { 1 } } { U _ { 2 } } } = { \\frac { n _ { 1 } } { n _ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            397,
+            536,
+            437
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "可知",
+        "bbox": [
+            87,
+            472,
+            127,
+            488
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/743b9a06ae3c04a644d61c471e5811fd71464d20a21b4d7402f62a45ecd01d5f.jpg",
+        "text": "$$\nU _ { 1 } > U _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            510,
+            531,
+            527
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "若",
+        "bbox": [
+            87,
+            563,
+            110,
+            580
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b77533479a94a1955cc92e506edc5b35138991d2c50b09d4f3a57b4f34f71d26.jpg",
+        "text": "$$\nn _ { 1 } < n _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            473,
+            604,
+            524,
+            617
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "根据",
+        "bbox": [
+            87,
+            655,
+            127,
+            671
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d74e61926684d16d146b7cd4a78ae6032790b14f5b25e0341b293ba862f4782b.jpg",
+        "text": "$$\n\\frac { I _ { 1 } } { I _ { 2 } } = \\frac { n _ { 2 } } { n _ { 1 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            693,
+            532,
+            731
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "可知",
+        "bbox": [
+            87,
+            765,
+            127,
+            782
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e5667968d63c838dae2a8671c202ebd22bb74561b801a0f544e80aecd933e243.jpg",
+        "text": "$$\nI _ { 1 } > I _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            472,
+            802,
+            527,
+            821
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "由于原线圈的电流变化频率决定了铁芯中磁场的变化频率；磁场的变化频率决定了副线圈的电流变化频率，",
+        "bbox": [
+            87,
+            857,
+            910,
+            875
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "第15页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "所以原、副线圈中的交流电频率一定相等，故 AB 错误；",
+        "bbox": [
+            85,
+            104,
+            521,
+            122
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "C．若仅考虑 产生的磁场不能完全局限在铁芯内，变压器中存在漏磁损耗，故原线圈的输入功率大于副线圈的输出功率，故 C 正确；",
+        "bbox": [
+            85,
+            142,
+            904,
+            227
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "D．若仅考虑变压器线圈通过电流时会发热，则",
+        "bbox": [
+            87,
+            254,
+            460,
+            273
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ad39c04dd02727aff8ee44e9dd45ca4d6678bc9b7473b6b5ac42f6e7a59532e9.jpg",
+        "text": "$$\nU _ { 1 } = U _ { 1 } { ' } + I _ { 1 } r _ { 1 } , U _ { 2 } { ' } = U _ { 2 } + I _ { 2 } r _ { 2 } , \\frac { U _ { 1 } ^ { ' } } { U _ { 2 } { ' } } = \\frac { n _ { 1 } } { n _ { 2 } } , U _ { 1 } { ' } I _ { 1 } = U _ { 2 } { ' } I _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            268,
+            291,
+            729,
+            334
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "即 ",
+        "bbox": [
+            87,
+            367,
+            110,
+            382
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2c31951efeb5327327498bf22327423c2d271b228b479b9dd0e2cf5c0946fc8e.jpg",
+        "text": "$$\n\\frac { I _ { 1 } } { I _ { 2 } } { = } \\frac { U _ { 2 } } { U _ { 1 } } { > } \\frac { U _ { 2 } } { U _ { 1 } } { = } \\frac { n _ { 2 } } { n _ { 1 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            401,
+            584,
+            441
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "故 D 错误。",
+        "bbox": [
+            87,
+            476,
+            169,
+            493
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "故选 C。",
+        "bbox": [
+            87,
+            524,
+            147,
+            541
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "12. 跳台滑雪主要分为4 个阶段，助滑阶段、起跳阶段、飞行阶段和落地阶段．在飞行阶段，运动员会采取一种身体向前倾，同时滑雪板向前分开呈“V”字型的经典姿势，如图所示．这种姿势能够加大运动员与下方空气接触的面积，并且还可以让身体和雪板与水平方向呈最为理想的夹角，就像飞机起飞一样，从而获得较大的空气托举力．关于运动员在飞行阶段采用“V”字型姿势，下列说法正确的是（ ）",
+        "bbox": [
+            85,
+            569,
+            907,
+            757
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "第16页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            99,
+            771,
+            268,
+            883
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "A. 可以增加水平方向的飞行速度B. 可以增加竖直方向的加速度C. 可以增加运动员的机械能D. 可以获得更长的飞行时间",
+        "bbox": [
+            85,
+            104,
+            347,
+            265
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            294,
+            176,
+            311
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            342,
+            154,
+            360
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【详解】运动员在飞行阶段采用“V”字型姿势是为了增加身体与下方空气的接触面积，从而增加空气对身体的“托举力”，根据牛顿第二定律可知，运动员在竖直方向做加速运动的加速度将减小，从而增加了在空中飞行的时间。  \n故选 D。  \n13. 某同学根据查阅到的某种热敏电阻的 $R - t$ 特性曲线（如图1），设计了图2 所示的恒温箱温度控制电  \n路。图 2 中， $R _ { \\mathrm { t } }$ 为热敏电阻 ， 为可变电阻，控制系统可视作 的电阻，电源的电动势  \n$E = 9 . 0 \\mathrm { V }$ 2mA，内阻不计。当通过控制系统的电流小于 时，加热系统将开启，为恒温箱加热；当通过控  \n制系统的电流等于 $2 \\mathbf { m } \\mathbf { A }$ 时，加热系统将关闭。下列说法正确的是（　　）",
+        "bbox": [
+            85,
+            387,
+            907,
+            568
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            594,
+            909,
+            782
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "第17页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/961f99feb0aa97c5e0772c0c2699ed96fb6b5252506baad0416a386367844767.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            95,
+            445,
+            225
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "image",
+        "img_path": "images/8fd93e58342a222143b7d50f9823de58cc31c24537c473ab2666ce10edaf45ea.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            455,
+            91,
+            680,
+            224
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "A. 若要使恒温箱内温度保持 $2 0 ^ { \\circ } \\mathrm { C }$ ，应将 调为 $5 0 0 \\Omega$ B. 若要使恒温箱内温度升高，应将 增大C. 若恒温箱内温度降低，通过控制系统的电流将增大D. 保持 不变，通过控制系统的电流大小随恒温箱内的温度均匀变化",
+        "bbox": [
+            85,
+            271,
+            638,
+            441
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            469,
+            174,
+            486
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            517,
+            154,
+            533
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【详解】A．制系统的电流等于 $2 \\mathbf { m } \\mathbf { A }$ 时，电路中的总电阻",
+        "bbox": [
+            94,
+            562,
+            541,
+            581
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3a449171d972f41aac8a1e5bf7f3e8f36b02c732e39508be057d9656bf03f07f.jpg",
+        "text": "$$\nR _ { _ { \\perp } ^ { * } } = \\frac { 9 . 0 } { 2 \\times 1 0 ^ { - 3 } } \\Omega = 4 5 0 0 \\Omega\n$$",
+        "text_format": "latex",
+        "bbox": [
+            394,
+            600,
+            605,
+            637
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "$2 0 ^ { \\circ } \\mathrm { C }$ 热敏电阻的阻值为 ",
+        "bbox": [
+            87,
+            656,
+            272,
+            674
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5245e5012ddea234dd946f9051a97e7328fd09f6b7233775748cac7c7d888f9b.jpg",
+        "text": "$$\nR _ { \\mathrm { t l } } = 4 0 0 0 \\Omega\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            693,
+            552,
+            712
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "若要使恒温箱内温度保持 $2 0 ^ { \\circ } \\mathrm { C }$ ，应将 $R _ { \\mathfrak { r } }$ 调为",
+        "bbox": [
+            87,
+            740,
+            442,
+            765
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/61233cb1cf28da940d299f5919de04a3ab7194673ec118188fdd8570d03dcafb.jpg",
+        "text": "$$\n4 5 0 0 \\Omega - 4 0 0 0 \\Omega - 2 0 0 \\Omega = 3 0 0 \\Omega\n$$",
+        "text_format": "latex",
+        "bbox": [
+            366,
+            783,
+            631,
+            800
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "A 错误；B．由于加热系统关闭的电流临界值 2mA 一定，即加热系统关闭的电路中临界的总电阻始终 $4 5 0 0 \\Omega$ 。可知",
+        "bbox": [
+            85,
+            821,
+            909,
+            888
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "第18页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            87,
+            51,
+            299,
+            77
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "若要使恒温箱内保持的温度值升高，即热敏电阻的阻值减小，则必须使 增大，B 正确；C．若恒温箱内温度降低，热敏电阻阻值增大，通过控制系统的电流减小，C 错误；D．根据图 $1$ 可知，恒温箱内的温度与热敏电阻的阻值成线性关系，通过控制系统的电流",
+        "bbox": [
+            85,
+            96,
+            776,
+            218
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/29ee3f472c68ea2bf36f6208d1e82c621071cc27e25acb909988afb2e51a2177.jpg",
+        "text": "$$\nI = { \\frac { E } { R + R _ { 1 } + R _ { \\mathrm { t } } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            236,
+            563,
+            275
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "可知，通过控制系统的电流大小与热敏电阻的阻值不是线性关系，即保持 不变，通过控制系统的电流大小随恒温箱内的温度不是均匀变化，D 错误。  \n故选 B。",
+        "bbox": [
+            85,
+            300,
+            912,
+            432
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "14. 2023 年春节期间，中国科幻电影《流浪地球2》热映．《流浪地球》系列影片设定：若干年后，太阳上的氢元素将被耗尽，太阳由“氢核聚变”阶段进入“氦核聚变”阶段，并成为一颗红巨星，地球将被太阳吞没、气化．因此，人类启动了“流浪地球”计划．人类的自救之旅的第一阶段是“刹车阶段”，利用2000 台安装在地球赤道上的“转向式行星发动机”，通过喷射高能高压的粒子流，推动地球停止自转；第二阶段是“逃逸阶段”，利用“推进式行星发动机”推动地球加速，增大公转速度，逐渐脱离太阳系，开启“流浪”之旅",
+        "bbox": [
+            84,
+            460,
+            907,
+            759
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "根据以上素材，结合所学，判断下列说法正确的是（ ）",
+        "bbox": [
+            85,
+            787,
+            541,
+            803
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "A. 不考虑其它因素，地球停止自转的过程中，赤道上的物体所受重力逐渐减小",
+        "bbox": [
+            89,
+            834,
+            700,
+            851
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "第19页/共35页",
+        "bbox": [
+            442,
+            910,
+            556,
+            926
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "B. 不考虑其它因素，地球停止自转的过程中，南北极处的物体所受重力逐渐增大C. “转向式行星发动机”的喷口方向应该与自转速度方向相反，“推进式行星发动机”的喷口方向应该与公转速度方向相反D. 聚变要克服原子核之间的库仑斥力，因此氦核聚变比氢核聚变需要的温度更高",
+        "bbox": [
+            85,
+            102,
+            904,
+            274
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            303,
+            176,
+            321
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            350,
+            154,
+            367
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【详解】AB．不考虑其它因素，地球停止自转的过程中，赤道上的物体所受重力逐渐增大，而南北极处的物体本身不受地球自转的影响，因此在地球停止自转的过程南北极处物体的重力不变，故 AB 错误；C．“转向式行星发动机”的喷口方向应该与自转速度方向相同，“推进式行星发动机”的喷口方向应该与公转速度方向相反，以使地球在公转轨道实现跃迁，逃离太阳系，故 C 错误；D．聚变要克服原子核之间的库仑斥力，因此氦核聚变比氢核聚变需要的温度更高，故 D 正确。故选 D。",
+        "bbox": [
+            85,
+            395,
+            912,
+            673
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "二.非选择题",
+        "text_level": 1,
+        "bbox": [
+            87,
+            699,
+            198,
+            718
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "15. 物理实验一般都涉及实验目的、实验原理、实验仪器、实验方法、实验操作、数据分析等。",
+        "bbox": [
+            89,
+            749,
+            818,
+            765
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "（1）用游标卡尺测量某金属管的外径，示数如图 1 所示，则该金属管的外径为 mm",
+        "bbox": [
+            92,
+            795,
+            786,
+            813
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "第20页/共35页",
+        "bbox": [
+            442,
+            910,
+            556,
+            926
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/d1d1cb2a5f71f83c6cee1ae3169e04799d5ff0d8a9b86046d11224d9a6697d0e.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            92,
+            505,
+            248
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "流表的示数，并在坐标纸上标出，如图 3 所示．请作出该电池的 $U - I$ 图线_ _，并根据图线得出该电",
+        "bbox": [
+            87,
+            350,
+            907,
+            395
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "池的电动势 $E = \\mathrm { ~ \\small ~ \\mathscr ~ { ~ V ~ } ~ }$ （结果保留 3 位有效数字），内电阻 $r =$ _ （结果保留 2 位有效数字）。",
+        "bbox": [
+            87,
+            407,
+            887,
+            428
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/99b332d7b2c3b57652973763897c6073c356faea3e5ecfa961ce0a75ca62f631.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            521,
+            302,
+            625
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/d729e3345a56607482e7568f25697ff9f2201545dce80f72d54b83bdbd0313c5.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            326,
+            443,
+            670,
+            624
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "（3）某同学做“用油膜法估测油酸分子的大小”实验，获得图 4 所示的油膜轮廓．在计算油膜面积时，他",
+        "bbox": [
+            99,
+            667,
+            910,
+            686
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "把凡是半格左右的油膜都算成了一格，这一操作会导致实验测得的油酸分子直径偏大还是偏小 ？",
+        "bbox": [
+            84,
+            722,
+            892,
+            741
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "请分析说明理由 0",
+        "bbox": [
+            87,
+            778,
+            292,
+            796
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            87,
+            51,
+            299,
+            77
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "第21页/共35页",
+        "bbox": [
+            442,
+            910,
+            556,
+            926
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/79c6cf6d457de975af405e35cda7bb51972ff242c15ffedceb30b66f9046fde4.jpg",
+        "image_caption": [
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            109,
+            93,
+            368,
+            302
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1}$ . 21.7 .②",
+        "bbox": [
+            95,
+            436,
+            327,
+            454
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/cfbb7b65422d80dcd9dbde837a0a76c7cb6cebe98a69ef7810d7721f03cce141.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            346,
+            340,
+            726,
+            538
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": ". ③ 1.48（1.47～",
+        "bbox": [
+            774,
+            436,
+            905,
+            453
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "1.49） ④. 0.73（0.70～0.74） $\\textcircled{5}$ . 偏小 $\\textcircled{6}$ . 凡是半格左右的油膜都算成了一格，面积增大，计",
+        "bbox": [
+            92,
+            575,
+            909,
+            594
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "算得到的油酸分子的直径将偏小",
+        "bbox": [
+            87,
+            631,
+            341,
+            649
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            680,
+            154,
+            696
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）[1]由图 1 可知孩游标卡尺有标尺为 10 分度，则最小刻度为 $0 . 1 \\mathrm { m m }$ ，故可知该金属管的内径",
+        "bbox": [
+            90,
+            725,
+            907,
+            745
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "为",
+        "bbox": [
+            87,
+            783,
+            110,
+            799
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5151ec187b5e635b784cfafcca3d32aa97a3e42d4eee81bbb9fc373237daaa67.jpg",
+        "text": "$$\n2 1 \\mathbf { m } \\mathbf { m } + 7 \\times 0 . 1 \\mathbf { m } \\mathbf { m } = 2 1 . 7 \\mathbf { m } \\mathbf { m }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            376,
+            818,
+            620,
+            835
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "（2）[2][3][4]由图像可知",
+        "bbox": [
+            97,
+            854,
+            287,
+            872
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZxXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "第22页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "image",
+        "img_path": "images/b34f9bae96ba5673fd65330134f60d390b54abfce61cd52a8f1e804100af373c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            91,
+            363,
+            246
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "图线与纵轴的交点表示电源的电动势，图线的斜率表示电源的内阻，故可得",
+        "bbox": [
+            85,
+            279,
+            675,
+            297
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "img_path": "images/23ed48263fcc367df77774cee99e87044da23bdcffc35abb1f3dd3fefc80af29.jpg",
+        "text": "$$\n\\sum _ { E = 1 . 4 8 \\mathrm { { V } } , } \\ r = \\frac { 1 . 4 8 - 1 . 0 4 } { 0 . 6 } \\Omega = 0 . 7 3 \\Omega\n$$",
+        "text_format": "latex",
+        "bbox": [
+            351,
+            315,
+            647,
+            353
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "（3）[5][6]根据体积公式",
+        "bbox": [
+            97,
+            392,
+            284,
+            410
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "img_path": "images/547a1559ce47a0a213ea5e55e3f45eb4488b68218b0a53b9d85f931fdd273c17.jpg",
+        "text": "$$\nV = d S\n$$",
+        "text_format": "latex",
+        "bbox": [
+            468,
+            429,
+            529,
+            444
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "油酸分子的直径为",
+        "bbox": [
+            87,
+            466,
+            233,
+            483
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ed270c01a3b85147e326fb2a513a097f23d1c2ac95eb4ff64ec1b220e2aa7a8f.jpg",
+        "text": "$$\nd = \\frac { V } { S }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            472,
+            502,
+            527,
+            537
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "可知，凡是半格左右的油膜都算成了一格，则面积增大，因此计算得到的油酸分子的直径将偏小。",
+        "bbox": [
+            85,
+            557,
+            840,
+            575
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "16. 利用图 1 所示的装置做“验证机械能守恒定律”实验（1）除带夹子的重物、纸带、铁架台（含铁夹）、打点计时器、导线及开关外，在下列器材中，还必须使用的器材是",
+        "bbox": [
+            87,
+            605,
+            534,
+            623
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/79100e24ed27d7c6744ec2e475fa6da5a2c28a671ba77a45acb6283711f4a68b.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            639,
+            319,
+            865
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZxXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "第23页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            104,
+            897,
+            179
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "A．低压交流电源 B．刻度尺 C．天平（含砝码）",
+        "bbox": [
+            87,
+            206,
+            552,
+            224
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（2）实验中，先接通电源，再释放重物，得到图 2 所示的一条纸带．在纸带上选取三个连续打出的点 A、",
+        "bbox": [
+            95,
+            255,
+            895,
+            273
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "B、C，测得它们到起始点 $O$ 的距离分别为 、 、 ．已知当地重力加速度为 g，计时器打点周期为",
+        "bbox": [
+            85,
+            302,
+            892,
+            329
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "$T _ { \\perp }$ ，若从 $O$ 点到 $B$ 点的过程中机械能守恒，应满足的关系式为",
+        "bbox": [
+            87,
+            366,
+            621,
+            385
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "image",
+        "img_path": "images/70a91b16542360d95c964cd6f1b8feff3e436d05a9143656107b7a0fd14658e7.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            405,
+            702,
+            483
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（3）大多数学生的实验结果显示，重力势能的减少量略大于动能的增加量，关于这个误差下列说法正确的是_",
+        "bbox": [
+            87,
+            531,
+            897,
+            607
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "A．该误差属于偶然误差，可以通过多次测量取平均值的方法来减小该误差B．该误差属于系统误差，可以通过多次测量取平均值的方法来减小该误差C．该误差属于偶然误差，可以通过减小空气阻力和摩擦阻力来减小该误差D．该误差属于系统误差，可以通过减小空气阻力和摩擦阻力来减小该误差（4）某同学想用图 3 所示的装置验证机械能守恒定律。他将一条轻质细绳跨过定滑轮，绳的两端各系一个小球 $a$ 和b，b 球的质量是 $a$ 球的3 倍，用手托住 $^ { b }$ 球， $a$ 球静止于地面。当绳刚好被拉紧时，释放 $^ { b }$ 球他想仅利用刻度尺验证 $^ { b }$ 球落地前瞬间两球的机械能之和与释放时相等，请写出他需要测量的物理量以及",
+        "bbox": [
+            85,
+            634,
+            675,
+            797
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            92,
+            825,
+            909,
+            845
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "第24页/共35页",
+        "bbox": [
+            442,
+            910,
+            556,
+            926
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            104,
+            889,
+            122
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            159,
+            905,
+            179
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "这些物理量应满足的关系式",
+        "bbox": [
+            85,
+            215,
+            374,
+            234
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "image",
+        "img_path": "images/c2092ce2b1b37345b2da460337fc2cb76ca301e25e16e2f4311618e0554e0389.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            248,
+            247,
+            388
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1}$ . AB##BA . ② $\\textcircled{3}$ .  D $\\textcircled{4}$ .  需要测量的物理量：释放时 $^ { b }$ 球距",
+        "bbox": [
+            90,
+            429,
+            909,
+            469
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "h 度 ，以上物理量应满足的关系式是 h=1.5h地面的高度 和 $a$ 球上升的最高点距地面的高",
+        "bbox": [
+            85,
+            502,
+            810,
+            531
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            560,
+            154,
+            577
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）[1]电磁打点计时器需要用到低压交流电源，而处理实验数据时需要用刻度尺测量出计数点",
+        "bbox": [
+            92,
+            606,
+            904,
+            626
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "之间的距离，根据机械能守恒定律得到",
+        "bbox": [
+            87,
+            662,
+            393,
+            681
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/78a9952c2af08a53efa4b18f3464c345b98bde0ec549b763eae682de6ec06ce0.jpg",
+        "text": "$$\nm g h = \\frac { 1 } { 2 } m \\nu ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            699,
+            552,
+            734
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "以便验证实验表达式",
+        "bbox": [
+            87,
+            755,
+            252,
+            772
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0562a45c80574096a8f40dc03d71a729b25a565f3417ed92bb269c3557fd63ac.jpg",
+        "text": "$$\ng h = \\frac { 1 } { 2 } \\nu ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            460,
+            791,
+            539,
+            826
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "故实验不需要测量重物的质量，因此不需要天平。",
+        "bbox": [
+            85,
+            846,
+            470,
+            864
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "第25页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "故选 AB。",
+        "bbox": [
+            87,
+            104,
+            161,
+            121
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（2）[2]重物下落过程做匀加速直线运动，由匀变速直线运动的推论可知，打 $B$ 点时的速度为",
+        "bbox": [
+            94,
+            152,
+            810,
+            171
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/90956fb8bb4b3d3140f8060ba93bc3ad48f8d71e1e6711394c928747676fae74.jpg",
+        "text": "$$\n\\nu = \\frac { h _ { c } - h _ { A } } { 2 T }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            450,
+            189,
+            547,
+            224
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "若从打 $O$ 点到打 $B$ 点的过程中，机械能守恒，应满足的关系式为",
+        "bbox": [
+            87,
+            243,
+            589,
+            262
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/fb103d341918f82323cbc0fd59365548ab060df250b1014f7dfdfb669144a52f.jpg",
+        "text": "$$\nm g h _ { _ B } = \\frac { 1 } { 2 } m \\nu ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            280,
+            557,
+            317
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "即满足 ",
+        "bbox": [
+            87,
+            335,
+            146,
+            353
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b8fcd8d951e36744c38c16c06a150c98597a174f547b5ddadeea9344c3b4e150.jpg",
+        "text": "$$\ng h _ { \\scriptscriptstyle B } = \\frac { \\left( h _ { \\scriptscriptstyle C } - h _ { \\scriptscriptstyle A } \\right) ^ { 2 } } { 8 T ^ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            430,
+            373,
+            571,
+            413
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（3）[3]此实验因空气阻力以及摩擦力的存在，总会使减小的重力势能略大于增加的动能，这属于系统误差，是不可避免的，但想要实验结果更加准确，可以通过减小空气阻力和摩擦阻力来减小该误差。故选 D。",
+        "bbox": [
+            85,
+            444,
+            902,
+            568
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（4）[4]该实验的原理是 $^ { b }$ 球落地瞬间两球速度大小相同，然后 $^ { a }$ 球继续上升到最高点，分别测出 $^ b$ 球离地面的高度和 $^ { a }$ 球上升的高度，用高度差计算出 $^ { a }$ 球做竖直上抛运动时的初速度，从而验证系统机械能守恒，方案需要测量的物理量有：释放时 $^ { b }$ 球距地面的高度 和 $a$ 球上升的最高点距地面的高度 。设 球竖直上抛时的初速度为 ，则有",
+        "bbox": [
+            84,
+            594,
+            914,
+            783
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/399cff81fe29998799a96ebf6bd42d1e6ef03d3c303e408780a338e324703108.jpg",
+        "text": "$$\n2 g ( h _ { 2 } - h _ { 1 } ) = \\nu ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            800,
+            564,
+            821
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "在小球 $^ b$ 落地前有",
+        "bbox": [
+            87,
+            856,
+            231,
+            873
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            299,
+            77
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "第26页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "equation",
+        "img_path": "images/209679592c2fff97983393da4b57e63852b02a76a153a48a4f66b41719313b26.jpg",
+        "text": "$$\n( 3 m - m ) g h _ { 1 } = \\frac { 1 } { 2 } ( 3 m + m ) \\nu ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            386,
+            96,
+            611,
+            129
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "两式联立可得 ",
+        "bbox": [
+            85,
+            149,
+            198,
+            167
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "equation",
+        "img_path": "images/078506588fde93ee1e30a566336b5e2bc3a9a9f78d0057163043af5d967b86ca.jpg",
+        "text": "$$\nh _ { 2 } = 1 . 5 h _ { 1 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            458,
+            185,
+            539,
+            205
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "故以上物理量应满足的关系式是 (id $h _ { 2 } = 1 . 5 h _ { 1 }$ ",
+        "bbox": [
+            85,
+            231,
+            425,
+            259
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "17. 滑雪是人们喜爱的一项冬季户外运动．如图所示，一位滑雪者，人与装备的总质量为 $7 5 \\mathbf { k g }$ ，沿着倾角$\\theta = 3 0 ^ { \\circ }$ 的平直山坡直线滑下，当速度达到 $2 \\mathbf { m } / \\mathbf { s }$ 时他收起雪杖自由下滑，在此后 的时间内滑下的路程为 。将这 内滑雪者的运动看作匀加速直线运动， $g$ 取 求这 内",
+        "bbox": [
+            85,
+            284,
+            907,
+            419
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "（1）滑雪者的加速度大小 $a$ ；",
+        "bbox": [
+            99,
+            447,
+            315,
+            464
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "（2）滑雪者受到的阻力大小 $F$ ；",
+        "bbox": [
+            97,
+            494,
+            336,
+            513
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "（3）滑雪者损失的机械能 $\\Delta E$ 。",
+        "bbox": [
+            97,
+            541,
+            334,
+            560
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "image",
+        "img_path": "images/8452e3d51f93fc84473e56965b29dd8abf892826f2140dcca5d42b5c6b2bd113.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            576,
+            310,
+            642
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） $4 \\mathbf { m } / \\mathbf { s } ^ { 2 }$ ；（2） $7 5 N$ ；（3）",
+        "bbox": [
+            94,
+            667,
+            489,
+            689
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            719,
+            154,
+            736
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）滑雪者做匀加速直线运动，则由位移与时间的关系式可得",
+        "bbox": [
+            94,
+            765,
+            652,
+            784
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "equation",
+        "img_path": "images/86a6db4ade6d2040eeb52f2008940ecc5462036d59756e2a9993e919dc67945c.jpg",
+        "text": "$$\nx = \\nu _ { 0 } t + { \\frac { 1 } { 2 } } a t ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            442,
+            802,
+            557,
+            838
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            87,
+            858,
+            127,
+            875
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "第27页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "equation",
+        "img_path": "images/abca8205da8dbdd0eb87e642fbca420304e7aaec061d41dee375e44a4423d24a.jpg",
+        "text": "$$\na = 4 \\mathbf { m } / \\mathbf { s } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            93,
+            542,
+            115
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（2）根据牛顿第二定律，有",
+        "bbox": [
+            99,
+            149,
+            314,
+            166
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "equation",
+        "img_path": "images/7ea32ada8f3d7d540d9845bfa2b4d8d297f479b59d747ed65240a7e82b47fbc2.jpg",
+        "text": "$$\nm g \\sin \\theta - F = m a\n$$",
+        "text_format": "latex",
+        "bbox": [
+            425,
+            185,
+            574,
+            203
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            87,
+            241,
+            129,
+            258
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d1fdbd2f98af49c2b79dc10e03e8a25c118c15354e45e3d7ddce4304cf4b678f.jpg",
+        "text": "$$\nF = 7 5 \\mathrm { N }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            460,
+            277,
+            537,
+            293
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（3）滑雪者损失的机械能",
+        "bbox": [
+            99,
+            313,
+            297,
+            332
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "equation",
+        "img_path": "images/edca277fb024d004a2059c8689d34b8bb7eb566a090da4724bb8eefac9100be6.jpg",
+        "text": "$$\n\\Delta E = F x = 4 5 0 0 \\mathrm { J }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            350,
+            571,
+            366
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "18. 如图 1 所示，边长为 l、总电阻为 $R$ 的正方形导线框 $a b c d$ ，以恒定速度 $v$ 沿 $x$ 轴运动，并穿过图中所示的宽度为 的匀强磁场区域，磁感应强度为 $B$ 。",
+        "bbox": [
+            87,
+            385,
+            897,
+            462
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（1）求 $a b$ 边刚进入磁场时，线框中产生的电动势 $E$ ；",
+        "bbox": [
+            97,
+            488,
+            504,
+            508
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（2）求 $a b$ 边刚进入磁场时，线框受到的安培力的大小 $F$ ；",
+        "bbox": [
+            95,
+            536,
+            539,
+            557
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（3）以顺时针方向为电流的正方向，由线框在图示位置的时刻开始计时，在图 2 中画出线框中的电流随时",
+        "bbox": [
+            94,
+            585,
+            909,
+            605
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "电间变化的图像，并求线框穿过磁场区域的全过程产生的电能 ",
+        "bbox": [
+            87,
+            632,
+            589,
+            659
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/86a7c553cbd0984e71f439caf17e7a6e4f70355badcdc9508c1060b0412c16fe.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            107,
+            682,
+            423,
+            775
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "image",
+        "img_path": "images/8b12e99fdd18290249a7f8e32e28209346ef4566713ebc8b3b8fdcb84c10a457.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            443,
+            677,
+            680,
+            778
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            87,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "第28页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） ；（2） ；（3）Blv $\\frac { B ^ { 2 } l ^ { 2 } \\nu } { R }$ ",
+        "bbox": [
+            94,
+            155,
+            406,
+            221
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/5ae5368b6580034e68ed4661c30af8483acd400b34a944a6e97c35a2921c3583.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            430,
+            93,
+            727,
+            219
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            263,
+            154,
+            280
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1） $a b$ 边刚进入磁场时，线框中产生的电动势",
+        "bbox": [
+            94,
+            310,
+            534,
+            329
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "（2） $a b$ 边刚进入磁场时，线框中的电流",
+        "bbox": [
+            97,
+            382,
+            411,
+            403
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/23d0cab6458b4807a60e285b7f24a5eb4ade8ae66a1f5b4589ab61498b2f26dd.jpg",
+        "text": "$$\nE = B l \\nu\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            348,
+            534,
+            363
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bec5cd0695da1dd825e46f2790ff5804c894deee8055dc590a24e992da396b96.jpg",
+        "text": "$$\nI = { \\frac { E } { R } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            472,
+            420,
+            527,
+            456
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "线框受到的安培力",
+        "bbox": [
+            87,
+            476,
+            233,
+            493
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "联立解得",
+        "bbox": [
+            87,
+            549,
+            163,
+            567
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f89d02dea811bf4b360160f08272c592c2a97fd18e85ebf48a9a597dd10ee5c4.jpg",
+        "text": "$$\nF = B I l\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            512,
+            532,
+            527
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/588013d7009bc3b5bfd730ba2937bd46d341da9615dbfc39c58980be310322a5.jpg",
+        "text": "$$\nF = \\frac { B ^ { 2 } l ^ { 2 } \\nu } { R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            586,
+            544,
+            624
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "（3）线框中的电流随时间变化的图像见答图",
+        "bbox": [
+            95,
+            659,
+            438,
+            677
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/3baf4d1f0cdc84f05a56f078110a7fc7ffc5650c98332088269bb38c3869fab0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            695,
+            394,
+            820
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "线框穿过磁场区域的全过程产生的电能 ",
+        "bbox": [
+            87,
+            845,
+            393,
+            862
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            87,
+            51,
+            299,
+            77
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "第29页/共35页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c5dd88174b497709acd74b3bebdd0e8c6029eb5fbaef81063310a748630db64f.jpg",
+        "text": "$$\nE _ { \\mathrm { { \\scriptscriptstyle H } } } = E I t\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            96,
+            536,
+            114
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "其中",
+        "bbox": [
+            87,
+            149,
+            127,
+            166
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/9c8bd26855636cc96b7c926e8aaee0a56ebd808f8731e44615bdc9d1aef85c8a.jpg",
+        "text": "$$\nt = \\frac { 2 l } { \\nu }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            473,
+            185,
+            526,
+            221
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "得",
+        "bbox": [
+            85,
+            241,
+            110,
+            258
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/286d8d41563dd8f873d44a3d548465fbd5160f679a030a8f11bc315c569a9641.jpg",
+        "text": "$$\nE _ { \\mathrm { \\oplus } } = \\frac { 2 B ^ { 2 } l ^ { 3 } \\nu } { R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            278,
+            554,
+            316
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "19. 动量守恒定律的适用范围非常广泛，不仅适用于低速、宏观的问题，也适用于近代物理研究的高速",
+        "bbox": [
+            87,
+            350,
+            884,
+            369
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "（接近光速）、微观（小到分子、原子的尺度）领域．",
+        "bbox": [
+            95,
+            406,
+            504,
+            424
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "（1）质量为 、速度为 v 的 $\\mathtt { A }$ 球跟质量为 $m$ 的静止 B 球发生弹性正碰．求碰后 $\\mathtt { A }$ 球的速度大小．",
+        "bbox": [
+            95,
+            453,
+            850,
+            472
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "（2）核反应堆里的中子速度不能太快，否则不易被铀核“捕获”，因此，在反应堆内要放“慢化剂”，",
+        "bbox": [
+            92,
+            500,
+            887,
+            520
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "让中子与慢化剂中的原子核碰撞，以便把中子的速度降下来．若认为碰撞前慢化剂中的原子核都是静止的，",
+        "bbox": [
+            87,
+            556,
+            907,
+            575
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "且将中子与原子核的碰撞看作弹性正碰，慢化剂应该选用质量较大的还是质量较小的原子核？请分析说明",
+        "bbox": [
+            85,
+            612,
+            905,
+            632
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "理由． ",
+        "bbox": [
+            87,
+            669,
+            132,
+            686
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "（3）光子不仅具有能量，而且具有动量．科学家在实验中观察到，一个电子和一个正电子以相同的动能",
+        "bbox": [
+            95,
+            715,
+            895,
+            734
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "对心碰撞发生湮灭，转化为光子．有人认为这个过程可能只生成一个光子，也有人认为这个过程至少生成",
+        "bbox": [
+            85,
+            770,
+            907,
+            790
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "两个光子．你赞同哪个观点？请分析说明理由",
+        "bbox": [
+            87,
+            827,
+            452,
+            846
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "第30页/共35页",
+        "bbox": [
+            442,
+            910,
+            556,
+            926
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） ；（2）慢化剂应该选用质量较小的原子核；（3）赞成“这个过程至少生成两个光子”",
+        "bbox": [
+            87,
+            97,
+            900,
+            133
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "的观点",
+        "bbox": [
+            87,
+            179,
+            146,
+            196
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            227,
+            154,
+            243
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【详解】（1）两球发生弹性正碰，设碰后 $\\mathtt { A }$ 球速度为 ，B 球速度为 $\\nu _ { 2 }$ ，则",
+        "bbox": [
+            94,
+            268,
+            687,
+            292
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ef92477e2b5e75a3c192242c7c3c2e0a693a2609c6b9a9aec630790b76547198.jpg",
+        "text": "$$\n3 m \\nu = 3 m \\nu _ { { 1 } } + m \\nu _ { { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            426,
+            311,
+            573,
+            330
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/01c9ad46f22820d4b326daad6c476aca211e91f37d668cf97ebc13f79c5eec74.jpg",
+        "text": "$$\n\\frac { 3 m \\nu ^ { 2 } } { 2 } = \\frac { 3 m \\nu _ { 1 } ^ { 2 } } { 2 } + \\frac { m \\nu _ { 2 } ^ { 2 } } { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            413,
+            355,
+            584,
+            393
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "得",
+        "bbox": [
+            87,
+            429,
+            110,
+            445
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c7927956ce30db632423315b01c340e0381d847a43f158a8c18f09e443717bfe.jpg",
+        "text": "$$\n\\nu _ { 1 } = \\frac { 1 } { 2 } \\nu\n$$",
+        "text_format": "latex",
+        "bbox": [
+            470,
+            466,
+            529,
+            497
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "（2）设中子质量为 $m$ ，碰前速度为 ，碰后速度为 ，原子核质量为 $M$ ，碰后速度为 ，中子与原子核",
+        "bbox": [
+            95,
+            514,
+            900,
+            539
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "发生弹性正碰，则",
+        "bbox": [
+            87,
+            576,
+            235,
+            594
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6284b514021d45d08ca5a49a3eebd704e24969c80da2cf346a45b0451948a1fb.jpg",
+        "text": "$$\nm \\nu _ { 0 } = m \\nu _ { 1 } + M \\nu _ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            431,
+            613,
+            568,
+            632
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/091da194608e4676183d4409f7e0a0e4a125596dec948b223d59b22db540b572.jpg",
+        "text": "$$\n{ \\frac { 1 } { 2 } } m \\nu _ { 0 } ^ { 2 } = { \\frac { 1 } { 2 } } m \\nu _ { 1 } ^ { 2 } + { \\frac { 1 } { 2 } } M \\nu _ { 2 } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            403,
+            658,
+            593,
+            692
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "得",
+        "bbox": [
+            87,
+            713,
+            110,
+            730
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5a52bd9cd170feacfd5f22748404a2770bcf13034563c8e0b2838552971797d6.jpg",
+        "text": "$$\n\\nu _ { 1 } = \\frac { m - M } { m + M } \\nu _ { 0 } = - \\Biggl ( 1 - \\frac { 2 m } { m + M } \\Biggr ) \\nu _ { 0 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            366,
+            747,
+            633,
+            788
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "可见，原子核质量 $M$ 越小，碰后中子速度 越小，因此，慢化剂应该选用质量较小的原子核；",
+        "bbox": [
+            89,
+            818,
+            811,
+            841
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "（3）我赞成“这个过程至少生成两个光子”的观点，正负电子对撞过程遵循动量守恒定律．对撞前正负",
+        "bbox": [
+            94,
+            869,
+            895,
+            889
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "第31页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "电子组成的系统总动量为 0，若只生成一个光子，则对撞后动量不可能为 0，只有生成两个及两个以上的光",
+        "bbox": [
+            87,
+            104,
+            909,
+            123
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "子时系统总动量才有可能为 0，因此“这个过程至少生成两个光子”的观点正确。",
+        "bbox": [
+            85,
+            160,
+            712,
+            178
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "20. 流量是指单位时间内通过管道横截面的流体体积，在生活中经常需要测量流量来解决实际问题。环保人员在检查时发现一根排污管正在向外满口排出大量污水，如图所示。他测出水平管口距落点的竖直高度为h，管口的直径为 $d$ ，污水落点距管口的水平距离为 $l$ ，重力加速度为 $g$ 。请根据这些测量量估算：",
+        "bbox": [
+            84,
+            206,
+            909,
+            337
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "a．污水离开管口时的速度大小 v；",
+        "bbox": [
+            87,
+            366,
+            349,
+            385
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "b．排出污水的流量 Q。",
+        "bbox": [
+            87,
+            413,
+            265,
+            431
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "image",
+        "img_path": "images/242edc00fddb7595d229c15a90c251502f5daa4673964f9f0a135bb40c12296c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            107,
+            449,
+            332,
+            552
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【答案】a． $\\nu = l \\sqrt { \\frac { g } { 2 h } } \\ ; \\ \\mathrm { b } _ { \\cdot } \\ Q = \\frac { 1 } { 4 } \\pi l d ^ { 2 } \\sqrt { \\frac { g } { 2 h } }$ ",
+        "bbox": [
+            95,
+            569,
+            448,
+            611
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            648,
+            154,
+            663
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【详解】a．污水由管口流出后可近似认为做平抛运动，有",
+        "bbox": [
+            94,
+            693,
+            542,
+            712
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "equation",
+        "img_path": "images/45435ed7a1f2a5889a7465e050890f2ef7e5878629a4c6cb7f699cf0437061a5.jpg",
+        "text": "$$\n\\begin{array} { c } { { l = \\displaystyle \\nu t } } \\\\ { { \\displaystyle h = \\frac { 1 } { 2 } g t ^ { 2 } } } \\end{array}\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            726,
+            539,
+            793
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "得",
+        "bbox": [
+            87,
+            813,
+            110,
+            828
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f75f86e98cb9572d1f06a871b18c80290fb78c8063621fd3d2443cff1bdc1228.jpg",
+        "text": "$$\n\\nu = l \\sqrt { \\frac { g } { 2 h } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            458,
+            847,
+            539,
+            889
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "第32页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "b．排出污水的流量",
+        "bbox": [
+            87,
+            104,
+            242,
+            122
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4384a58706a3ad1d35b47dd18268213c10a00d7c0c7f1be7c7281c094c494ac2.jpg",
+        "text": "$$\n\\mathcal { Q } = S \\nu\n$$",
+        "text_format": "latex",
+        "bbox": [
+            470,
+            141,
+            529,
+            159
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "其中",
+        "bbox": [
+            87,
+            197,
+            127,
+            214
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "equation",
+        "img_path": "images/dbfce71d3ff9ad13e7ae7f67cb1c0b32cd45b650ae4fa595d330fc6ed5e443d5.jpg",
+        "text": "$$\nS = { \\frac { 1 } { 4 } } \\pi d ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            457,
+            235,
+            541,
+            268
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "得",
+        "bbox": [
+            87,
+            288,
+            110,
+            305
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6172de729d48ba2788e8a9ce91da597c418ba802e76325b3fe5705b45ca8558e.jpg",
+        "text": "$$\nQ = { \\frac { 1 } { 4 } } \\pi l d ^ { 2 } { \\sqrt { \\frac { g } { 2 h } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            431,
+            324,
+            568,
+            365
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "21. 电磁流量计可以快速、方便地测量导电流体（如污水、自来水等）的流量，其简化示意图如图所示，它是一段横截面为长方形的管道，其中空部分的长、宽、高分别为 a、b、c，流量计的左右两端与输送流体的管道相连接（如虚线所示），其上下两面是金属材料，前后两面是绝缘材料。流量计处于磁感应强度为 $B$ 的匀强磁场中，磁场方向垂直于前后两面。流量计的上、下两表面分别与电压表的两端相连接（图中未画），当污水满管通过流量计时，电压表就会显示读数。",
+        "bbox": [
+            82,
+            397,
+            904,
+            643
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "a．求电压表示数为 $U$ 时管道中的污水流量 $Q$ ",
+        "bbox": [
+            87,
+            669,
+            440,
+            687
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "b．某同学想利用电磁流量计设计一个便于调节的浇花装置，如图 3 所示，花坛中紧密摆放着相同的花盆，它们由内向外以 $O$ 为圆心摆放在半径不同的圆周上。在圆心 $O$ 处安装一个竖直的输水管，管的末端安装一个可以水平 $3 6 0 ^ { \\circ }$ 自动匀速旋转的喷水龙头，其旋转周期 $T$ 可调，该同学把图 2 中的电磁流量计安装在龙头的末端，作为水平喷口，并且通过改进使电磁流量计的边长 $^ { b }$ 大小可调（其他参数不变）。如果龙头喷出水的流量 $Q$ 是恒定的，为了使龙头旋转每周每个花盆的浇水量相同，当浇灌半径由 $R _ { \\mathfrak { r } }$ 增大到 $R _ { 2 }$ 时，需要U调节 $^ { b }$ 和 $T _ { \\circ }$ 。不计水喷出时旋转方向的速度，求调节前后的电压表的示数之比 $U _ { 2 }$ 及龙头旋转的周期之比$T _ { 2 }$ 。",
+        "bbox": [
+            84,
+            715,
+            909,
+            847
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            299,
+            77
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "第33页/共35页",
+        "bbox": [
+            442,
+            910,
+            556,
+            926
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            104,
+            904,
+            340
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "image",
+        "img_path": "images/7cf3867e2a15ca4787951685929ff8de33d75de102c41adaa962f1712c56e726.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            382,
+            326,
+            443
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "image",
+        "img_path": "images/3b912e2fdac2c39c0898a0a6ba21630a862992c04d37990f7827a46f424b91b2.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            356,
+            362,
+            615,
+            444
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\mathrm {  ~ \\sf ~ a . } \\mathcal { Q } = \\frac { U b } { B } ; \\mathrm {  ~ \\sf ~ b . } \\quad \\frac { U _ { 1 } } { U _ { 2 } } = \\frac { R _ { 1 } } { R _ { 2 } } \\quad \\frac { T _ { 1 } } { T _ { 2 } } = \\frac { R _ { 1 } } { R _ { 2 } }$ ",
+        "bbox": [
+            95,
+            482,
+            453,
+            524
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            560,
+            154,
+            576
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "【详解】a．流量计上下表面的电势差",
+        "bbox": [
+            95,
+            607,
+            384,
+            625
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6e96435043b79c2e2f354beb9ac0483c53bb1f092d410a164b89a9b0554c8e15.jpg",
+        "text": "$$\nU = B c \\nu\n$$",
+        "text_format": "latex",
+        "bbox": [
+            463,
+            643,
+            534,
+            658
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "流量",
+        "bbox": [
+            87,
+            681,
+            127,
+            697
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b2f058eea209708e7fe725599a90cb478c1ead1bee6c25498d50adb6d53c5996.jpg",
+        "text": "$$\n\\mathcal { Q } = S \\nu\n$$",
+        "text_format": "latex",
+        "bbox": [
+            468,
+            717,
+            529,
+            734
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "其中",
+        "bbox": [
+            87,
+            772,
+            127,
+            789
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6c9c6a1babd7f951b3da38350957aa25638ee5ceb90b853cbf0990b3d06580b6.jpg",
+        "text": "$$\nS = b c\n$$",
+        "text_format": "latex",
+        "bbox": [
+            472,
+            808,
+            527,
+            825
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "得",
+        "bbox": [
+            87,
+            846,
+            110,
+            862
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "第34页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "equation",
+        "img_path": "images/20bdc0cc11cdd85780fcada67e44a96db68afcdcde8ab5bb87f3b06524a54405.jpg",
+        "text": "$$\nQ = { \\frac { U b } { B } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            93,
+            534,
+            129
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "b．要使浇灌半径由 增大到 $R _ { 2 }$ ，则水由龙头喷出的速度",
+        "bbox": [
+            85,
+            141,
+            539,
+            167
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "又因为",
+        "bbox": [
+            87,
+            260,
+            146,
+            277
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f5c7f4617a0b428be8ed71ce30197a5d0f7ed0e078c54815994670c488194098.jpg",
+        "text": "$$\n\\frac { \\nu _ { 1 } } { \\nu _ { 2 } } { = } \\frac { R _ { 1 } } { R _ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            185,
+            536,
+            224
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "equation",
+        "img_path": "images/c7cce6b535101385f6abbc94f320b920c14c0479633030c891d5973b7dc79429.jpg",
+        "text": "$$\n\\frac { U _ { 1 } } { U _ { 2 } } = \\frac { \\nu _ { 1 } } { \\nu _ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            463,
+            297,
+            536,
+            335
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            87,
+            370,
+            129,
+            387
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2df96f53a7a39518df8f3283bc3f5debebc31b5337e38208ed2674824312a0ee.jpg",
+        "text": "$$\n\\frac { U _ { 1 } } { U _ { 2 } } = \\frac { R _ { 1 } } { R _ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            406,
+            537,
+            445
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "浇灌半径为 和 $R _ { 2 }$ 的两个圆周上花盆的数量",
+        "bbox": [
+            85,
+            473,
+            442,
+            498
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f459fac7819fc9ca5b0ffbb0f192416e7fe7fdff16d8041c01cc676412e9cee5.jpg",
+        "text": "$$\n\\frac { n _ { 1 } } { n _ { 2 } } = \\frac { R _ { 1 } } { R _ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            463,
+            517,
+            534,
+            556
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "若要使每个花盆的浇水量相同，则 ",
+        "bbox": [
+            87,
+            590,
+            357,
+            608
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            87,
+            701,
+            127,
+            718
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a8f8d6f38e15ed4ee06fc0d2e6edc2ff37217fae6a4f96bd9aa9df75693fde03.jpg",
+        "text": "$$\n\\frac { Q T _ { 1 } } { Q T _ { 2 } } { = } \\frac { n _ { 1 } } { n _ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            458,
+            627,
+            539,
+            667
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8edc25391aa407e2823b6b1623df1affc78fb0be2f295e98b2f1b3204b10ce65.jpg",
+        "text": "$$\n\\frac { T _ { 1 } } { T _ { 2 } } = \\frac { R _ { 1 } } { R _ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            463,
+            738,
+            534,
+            777
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "第35页/共35页",
+        "bbox": [
+            442,
+            909,
+            557,
+            926
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 34
+    }
+]
