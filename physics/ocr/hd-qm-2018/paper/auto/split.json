@@ -1,0 +1,525 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "11",
+   "text": "某同学想测量一段导体的阻值。"
+  },
+  {
+   "pid": "p2",
+   "title": "12",
+   "text": "某同学测量一节干电池的电动势和内阻，现有待测电池、电流表（量程$0 { \\sim } 0 . 6 \\mathrm { A }$ ，内阻约 $0 . 1 \\Omega$ ）、电压表（量程 $0 { \\sim } 3 \\mathrm { V }$ ，内阻约 $3 \\mathrm { k } \\Omega$ ）、滑动变阻器（阻值$0 { \\sim } 1 0 \\Omega$ ，额定电流 2A）、开关各一个、导线若干。为了防止实验测量时数据过密（即要求电压变化范围相对大一些），另外还配有一个定值电阻 $R _ { 0 }$ （阻值为 1Ω、额定功率为 5W）。"
+  },
+  {
+   "pid": "p3",
+   "title": "13",
+   "text": "兔兔15所示，两根平行光滑金属导轨MN和PQ放置在水平面内，其间距 $L { = } 0$ . 2m， 磁感应强度 $B { = } 0 . 5 \\mathrm { T }$ 的匀强磁场垂直轨道平面向下，两导轨之间连接的电阻 $R { = } 4 . 8 \\Omega$ ，M a N 在导轨上有一金属棒 $a b$ ，其电阻 $r { = } 0 . 2 \\Omega$ ， 金属棒与导轨垂直且接触良好， 如图 15 所示，× × × × ×× × × × × BR v 在 ab 棒上施加水平拉力使其以速度 $\\scriptstyle { v = 0 . 5 \\mathrm { m } / \\mathrm { s } }$ 向右匀速运动，设金属导轨足够长。求：P Q"
+  },
+  {
+   "pid": "p4",
+   "title": "14",
+   "text": "如图 16 所示，在沿水平方向的匀强电场中，有一长度$l { = } 0 . 5 \\mathrm { m }$ 的绝缘轻绳上端固定在 $O$ 点，下端系一质量 $m { = } 1 . 0 { \\times } 1 0 ^ { - 2 } \\mathrm { k g }$ 、带电量 $q { = } 2 . 0 { \\times } 1 0 ^ { - 8 } \\mathrm { C }$ 的小球（小球的大小可以忽略）在位置 $B$ 点处于静止状态，此时轻绳与竖直方向的夹角 $\\scriptstyle \\alpha = 3 7 ^ { \\underline { { 0 } } }$ ，空气阻力不计，$\\mathrm { { s i n 3 7 ^ { \\underline { { 0 } } } = 0 . 6 } }$ ,cos $3 7 ^ { \\underline { { 0 } } } \\ = 0 . 8$ ， $g { = } 1 0 \\mathrm { m } / s ^ { 2 }$ 。\n\n![](images/b6ef7c448f9ef44f61ce8b6bbc0b263b62b599b98d52b45d1a28570855b0251e.jpg)\n图 16"
+  },
+  {
+   "pid": "p5",
+   "title": "15",
+   "text": "示波器的核心部件是示波管，其内部抽成真空，图 17 是它内部结构的简化原理图。它由电子枪、偏转电极和荧光屏组成。炽热的金属丝可以连续发射电子，电子质量为 $m$ ，电荷量为e。发射出的电子由静止经电压 $U _ { 1 }$ 加速后，从金属板的小孔O射出，沿OO′进入偏转电场，经偏转电场后打在荧光屏上。偏转电场是由两个平行的相同金属极板M、 $N$ 组成，已知极板的长度为 $l$ ，两板间的距离为 d，极板间电压为 $U _ { 2 }$ ，偏转电场极板的右端到荧光屏的距离为 $L$ 。不计电子受到的重力和电子之间的相互作用。\n\n![](images/e11407ad147a866f5b356ba8e6d5cff011779d91174a7fe9f213f5e82fb0315b.jpg)"
+  },
+  {
+   "pid": "p6",
+   "title": "16",
+   "text": "电流天平可以用来测量匀强磁场的磁感应强度的大小。测量前天平已调至平衡，测量时，在左边托盘中放入质量 $m _ { 1 } { = } 1 5 . 0 \\mathrm { g }$ 的砝码，右边托盘中不放砝码，将一个质$m _ { 0 } { = } 1 0 . 0 9$ ，匝数 $n { = } 1 0$ ，下边长 $l { = } 1 0 . 0 \\mathrm { c m }$ 的矩形线圈挂在右边托盘的底部，再将此矩形线圈的下部分放在待测磁场中，如图 18 甲所示，线圈的两头连在如图 18 乙所示的电路中，不计连接导线对线圈的作用力，电源电动势 $E { = } 1 . 5 \\mathrm { V }$ ，内阻 $r { = } 1 . 0 \\Omega$ 。开关 S 闭合后，调节可变电阻使理想电压表示数 $U { = } 1 . 4 \\mathrm { V }$ 时， $R _ { 1 } { = } 1 0 \\Omega$ ，此时天平正好平衡。 $g { = } 1 0 \\mathrm { m } / \\mathrm { s } ^ { 2 }$ ，求：\n\n![](images/ed8bf14673920f3ae1fd74355cbf532e02d176018f124f7109d6e177bcf78b19.jpg)\n图 18"
+  },
+  {
+   "pid": "p7",
+   "title": "17",
+   "text": "如图 19 甲所示，圆盒为电子发射器，厚度为 h， $M$ 处是电子出射口，它是宽度为 $d$ 、长为圆盒厚度的狭缝。其正视截面如图 19乙所示， $D$ 为绝缘外壳，整个装置处于真空中，半径为 $a$ 的金属圆柱 A 可沿半径向外均匀发射速率为$\\nu$ 的低能电子；与 A 同轴放置的金属网 $C$ 的半径为b。不需要电子射出时，可用磁场将电子封闭在金属网以内；若需要低能电子射出时，可撤去磁场，让电子直接射出；若需要高能电子，撤去磁场，并在 A、 C 间加一径向电场，使其加速后射出。不考虑 A、 $C$ 的静电感应电荷对电子的作用和电子之间的相互作用，忽略电子所受重力和相对论效应，已知电子质量为 $m$ ，电荷量为 $e _ { \\circ }$ 。\n\n![](images/b5bb035f8bf13c67d1e379d6ebe14c9c86052e8bdc6e81b07be6f5757782bcc4.jpg)\n图 19"
+  },
+  {
+   "pid": "p8",
+   "title": "18",
+   "text": "电磁弹射技术是一种新兴的直线推进技术，适宜于短行程发射大载荷，在军事、民用和工业领域具有广泛应用前景。我国已成功研制出用于航空母舰舰载机起飞的电磁弹射器。它由发电机、直线电机、强迫储能装置和控制系统等部分组成。\n\n电磁弹射器可以简化为如图 20 所示的装置以说明其基本原理。电源和一对足够长平行金属导轨 M、 $N$ 分别通过单刀双掷开关 K 与电容器相连。电源的电动势 $\\scriptstyle { E = 1 0 \\mathrm { V } }$ ，内阻不计。两条足够长的导轨相距 $L { = } 0 . 1 \\mathrm { m }$ 且水平放置，处于磁感应强度 $B { = } 0 . 5 \\mathrm { T }$ 的匀强磁场中，磁场方向垂直于导轨平面且竖直向下，电容器的电容 $C { = } 1 0 \\mathrm { F }$ 。现将一质量 $m { = } 0 . 1 \\mathrm { k g }$ 、电阻$r { = } 0 . 1 \\Omega$ 的金属滑块垂直放置于导轨的滑槽内，分别与两导轨良好接触。将开关 K 置于 $a$ 使电容器充电，充电结束后，再将开关K置于 $^ { b }$ ，金属滑块会在电磁力的驱动下运动，不计导轨和电路其他部分的电阻，且忽略金属滑块运动过程中的一切阻力，不计电容充放电过程中该装置向外辐射的电磁能量及导轨中电流产生的磁场对滑块的作用。\n\n![](images/6e517180a84fd16af36c8289b411e911ff303b0d08617556bce9015281682223.jpg)\n图 20"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "放在绝缘支架上的两个相同金属球相距为 d，球的半径比 $d$ 小得多，分别带有 $q$ 和- ${ \\cdot } 3 q$ 的电荷，相互作用力为 $F$ 。现将这两个金属球接触，然后分开，仍放回原处，则它们的相互作用力将为 （ ）",
+   "choices": [
+    "A．引力且大小为 3F",
+    "B. 斥力且大小为 F/3",
+    "C．斥力且大小为 2F",
+    "D. 斥力且大小为 3F"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 3,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图1所示，用金属网把不带电的验电器罩起来，再使带电金属球靠近金属网，则下列说法正确的是（ ）\n\n![](images/92c6bcc1931e7868df00e8091a7b159093aa372b17c592263eb022b40ef2c76a.jpg)\n图 1",
+   "choices": [
+    "A．箔片张开",
+    "B．箔片不张开",
+    "C．金属球带电电荷足够大时才会张开",
+    "D．金属网罩内部电场强度为零"
+   ],
+   "passage": null,
+   "answer": "BD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 2 所示的交流电路中，灯 $\\mathrm { L } _ { 1 }$ 、 $\\mathrm { L } _ { 2 }$ 和 $\\mathrm { L } _ { 3 }$ 均发光，如果保持交变电源两端电压的有效值\n\n![](images/fe371d5159ae9f021a7404ed0f3951e60d0a334ec8428899a761a815f1fea158.jpg)\n图 2",
+   "choices": [
+    "A. 灯 $\\mathrm { L } _ { 1 }$ 、 $\\mathrm { L } _ { 2 }$ 均变亮，灯 $\\mathrm { L } _ { 3 }$ 变暗",
+    "B. 灯 $\\mathrm { L } _ { 1 }$ 、 $\\mathrm { L } _ { 2 } .$ 、 $\\mathrm { L } _ { 3 }$ 均变暗",
+    "C. 灯 $\\mathrm { L } _ { 1 }$ 不变，灯 $\\mathrm { L } _ { 2 }$ 变暗，灯 $\\mathrm { L } _ { 3 }$ 变亮",
+    "D. 灯 $\\mathrm { L } _ { 1 }$ 不变，灯 $\\mathrm { L } _ { 2 }$ 变亮，灯 $\\mathrm { L } _ { 3 }$ 变暗"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 3 所示的电路中，闭合开关 S，当滑动变阻器 $R$ 的滑片 P向上移动时，下列说法中正确的是 （ ）\n\n![](images/4a00cc1b14c51a27c44ac0540fdb9d96d81b9f9c87dbf82e6024b23c8a3f67cf.jpg)\n图 3",
+   "choices": [
+    "A.电流表示数变大",
+    "B.电压表示数变小",
+    "C.电阻 $R _ { 0 }$ 的电功率变大",
+    "D.电源的总功率变小"
+   ],
+   "passage": null,
+   "answer": "CD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 4 所示，理想变压器原线圈匝数 $n _ { 1 } { = } 1 1 0 0$ 匝，副线 圈 匝 数 n2=220 匝 ， 交 流 电 源 的 电 压 u=220√2$\\sin 1 0 0 \\pi t ( \\mathrm { V } )$ ，电阻 $R { = } 4 4 \\Omega$ ，电表均为理想交流电表。则下列说法中正确的是（ ）\n\n![](images/a22cf33cad3f7991a205afacbc64bc3bd4f9603c79cac89e975e6dcb3bdaf0b4.jpg)\n图 4",
+   "choices": [
+    "A.交流电的频率为 $5 0 \\mathrm { H z }$",
+    "B.电流表 $\\mathsf { A } _ { 1 }$ 的示数为 0.20A",
+    "C.变压器的输入功率为88W",
+    "D.电压表的示数为44V"
+   ],
+   "passage": null,
+   "answer": "ABD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "图5甲是洛伦兹力演示仪。图 5乙是演示仪结构图，玻璃泡内充有稀薄的气体，由电子枪发射电子束，在电子束通过时能够显示电子的径迹。图 5 丙是励磁线圈的原理图，两线圈之间产生近似匀强磁场，线圈中电流越大磁场越强，磁场的方向与两个线圈中心的连线平行。电子速度的大小和磁感应强度可以分别通过电子枪的加速电压和励磁线圈的电流来调节。若电子枪垂直磁场方向发射电子，给励磁线圈通电后，能看到电子束的径迹呈圆形关于电子束的轨道半径，下列说法正确的是 （ ）\n\n![](images/508ee65550cd50ff0dab1ec2265cb70d3212b6b8530754395eb7aa179310a9e8.jpg)",
+   "choices": [
+    "A．只增大电子枪的加速电压，轨道半径不变",
+    "B．只增大电子枪的加速电压，轨道半径变小",
+    "C．只增大励磁线圈中的电流，轨道半径不变",
+    "D．只增大励磁线圈中的电流，轨道半径变小"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 6 所示， KLMN 是一个竖直的匝数为 $n$ 的矩形导线框，全部处磁感应强度为 B 的水平方向的匀强磁场中，线框面积为 S，MN 边水线框绕竖直固定轴以角速度 $\\omega$ 匀速转动。当 MN 边与磁场方向的夹角 $3 0 ^ { \\underline { { 0 } } }$ 时（图示位置），下列说法正确的是 （ ）\n\n![](images/f896c8f4ac4dedba947857820494dfc81e23045d4582d0ec4eecaee74336137e.jpg)\n图 6",
+   "choices": [
+    "A．导线框中产生的瞬时电动势的大小是 $n B S \\omega / 2$",
+    "B．导线框中产生的瞬时电动势的大小是 $\\sqrt { 3 } n B S \\omega / 2$",
+    "C．线框中电流的方向是 $K  L  M  N  K$",
+    "D．线框中电流的方向是 $K  N  M  L  K$"
+   ],
+   "passage": null,
+   "answer": "BD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 7 甲所示，在某电场中建立 $x$ 坐标轴，一个电子仅在电场力作用下沿 $x$ 轴正方向运动，经过 A、B、C三点，已知 $x _ { \\mathrm { C } } \\ - \\ x _ { \\mathrm { B } } = \\ X _ { \\mathrm { B } } \\ - \\ X _ { \\mathrm { A } }$ 。该电子的电势能 $E _ { \\mathrm { p } }$ 随坐标 $x$ 变化的关系如图乙所示。则下列说法中正确的是（）\n\n![](images/c168c2d044d9862633bbad81df451604e6a3e5290d8bab8e5b81163297bb07e8.jpg)\n图 7",
+   "choices": [
+    "A．A点电势低于 $B$ 点电势",
+    "B．A 点的电场强度小于 B 点的电场强度",
+    "C．A、B 两点电势差 $U _ { \\mathrm { A B } }$ 等于 B、 $C$ 两点电势差 $U _ { \\mathrm { B C } }$",
+    "D．电子经过 A 点的速率小于经过 $B$ 点的速率"
+   ],
+   "passage": null,
+   "answer": "AD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 8 甲所示，电阻为 $5 \\Omega$ 、匝数为 100 匝的线圈（图中只画了 2 匝）两端 A、 $B$ 与电阻 $R$ 相连， $R { = } 9 5 \\Omega$ 。线圈图 8 内有方向垂直于纸面向里的磁场，线圈中的磁通量在按图乙所示规律变化。则 （ ）\n\n![](images/1bf1a602dcd1e4cd4241c24353932db88ab89b881c01468f338c28f60062e893.jpg)",
+   "choices": [
+    "A．A 点的电势小于 $B$ 点的电势",
+    "B．在线圈位置上感应电场沿逆时针方向",
+    "C．0.1s 时间内通过电阻 $R$ 的电荷量为 0.05C",
+    "D．0.1s 时间内非静电力所做的功为 2.5J"
+   ],
+   "passage": null,
+   "answer": "BCD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图 9 所示，李辉用多用电表的欧姆挡测量一个变压器线圈的电阻，以判断它是否断路。刘伟为了使李辉操作方便，用两手分别握住线圈裸露的两端让李辉测量。测量时表针摆过了一定角度，李辉由此确认线圈没有断路。 正当李辉把多用表的表笔与被测线圈脱离时，刘伟突然惊叫起来，觉得有电击感。下列说法正确的是\n\n![](images/294cfb60532b9c2ba1f3f610e395da435e69f9204d0b6e112b52d3de947dc7b3.jpg)\n图 9",
+   "choices": [
+    "A．刘伟被电击时变压器线圈中的电流瞬间变大",
+    "B．刘伟有电击感是因为两手之间瞬间有高电压",
+    "C．刘伟受到电击的同时多用电表也可能被烧坏",
+    "D．实验过程中若李辉两手分别握住红黑表笔的金属杆，他也会受到电击"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）他先用多用电表进行初步测量，主要的操作过程分以下几个步骤，请将第④步操作填写完整：\n\n$\\textcircled{1}$ 将红、黑表笔分别插入多用电表的 $\" + \"$ 、“－”插孔；选择电阻挡 $\" \\times 1 0 \"$ ；\n\n$\\textcircled{2}$ 将红、黑表笔短接，调整欧姆调零旋钮，使指针指向“0”；\n\n$\\textcircled{3}$ 将红、黑表笔分别与导体的两端相接，发现指针示数接近 $\" 0 \"$ ”；\n\n$\\textcircled{4}$ 选择电阻挡 (选填 $\" \\times 1 0 0 \"$ 或 $\" \\mathrm { \\times } 1 \\mathrm { ‰ }$ ，将红、黑表笔短接，调整欧姆调零旋钮调零后；重新将红、黑表笔分别与导体的两端相接，读取导体的阻值。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "“×1”",
+   "score": 1,
+   "q_points": 7,
+   "figure": false
+  },
+  {
+   "q": "11.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）采用上述的操作步骤后，多用电表的指针位置如图 10 所示。则该段导体的电阻测量值为 。\n\n![](images/a2d0ba48e3a926889a15a2f5622bc19a0d5fd8137316ff1d748fe6988bc6f173.jpg)\n图 10",
+   "choices": [],
+   "passage": "p1",
+   "answer": "8",
+   "score": 1,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "11.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为了比较精确地测量这个导体的电阻值，他采用伏安法继续进行实验测量，现有实验器材如下：\n\nA．电源 $E$ （电动势 $4 . 0 \\mathrm { V }$ ，内阻约 0.5Ω）；\nB．电压表（ $\\mathrm { \\Delta } [ 0 \\sim 3 \\mathrm { \\Delta V }$ ，内阻 $3 \\mathrm { k } \\Omega$ ）;\nC．电压表（ $\\mathrm { D } \\sim 1 5 \\mathrm { V }$ ，内阻 $1 5 \\mathrm { k } \\Omega \\mathrm { \\Omega }$ ）；\nD．电流表（ $\\mathrm { 0 \\sim 0 . 6 A }$ ，内阻 0.1Ω）E．电流表（ $\\mathrm { \\Delta } 0 \\sim 3 \\mathrm { A \\Omega }$ ，内阻 0.02Ω）；\nF．滑动变阻器 $R _ { 1 }$ （ $\\mathrm { 0 } \\sim 5 0 \\Omega$ ，1.5A）；\nG．滑动变阻器 $R _ { 2 }$ （ $0 \\sim 2 0 0 0 \\Omega$ ，0.3A）；\nH．开关S和导线若干。\n\n![](images/df3163ef15ce3dd590ec40d04d8cc506115a24dad652117762708b9fb94c088c.jpg)\n图 11\n\n为了调节方便，测量准确，在实验中，滑动变阻器应选用 （选填序号字母）。连接电路时，电压表应选 （选填序号字母）、电流表应选（选填序号字母）。实验电路应采用图 11 中的 （选填“甲”或“乙”）。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "F……1 分，B……1 分，D……1 分；甲 ……1 分；",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "11.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）若在上问中选用甲电路，产生误差的主要原因是 。（选填选项前的字母）",
+   "choices": [
+    "A．电流表测量值小于流经 $R _ { \\mathrm { x } }$ 的电流值",
+    "B．电流表测量值大于流经 $R _ { \\mathrm { x } }$ 的电流值",
+    "C．电压表测量值小于 $R _ { \\mathrm { x } }$ 两端的电压值",
+    "D．电压表测量值大于 $R _ { \\mathrm { x } }$ 两端的电压值"
+   ],
+   "passage": "p1",
+   "answer": "B",
+   "score": 1,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "12.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "(1)请按照图 12 甲设计的电路图用笔画线将图乙实物电路图补充完整。\n\n![](images/9a58b0fc1cc84c76ce04161b0278659f12f00b07a2df89b8ff51fd7943e28208.jpg)\n图 12",
+   "choices": [],
+   "passage": "p2",
+   "answer": "如图 1 或图 2 所示\n\n![](images/127e0372fca0160a74e6e12847ee33287a2f99b050aea8a3fbb12a81e720692d.jpg)\n图1\n\n![](images/b18c6dc2cdfe3d2042377e5ffed8bb9abc0a2bbf3e728f8c1e664f8b5c662aec.jpg)\n图2",
+   "score": 2,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "12.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "(2)该同学按照要求连接好电路并进行实验，根据实验数据绘出了图 13 所示$U \\textmd { - } I$ 图像，则电源的电动势 $E = \\mathrm { ~ \\small ~ \\mathscr ~ { ~ V ~ } ~ }$ ，电源内$r = \\mathrm { ~ \\small ~ \\Omega ~ } \\Omega _ { \\circ }$\n\n![](images/a73ebd638995b71335aa026ef5982a20ffe28d1f1b4a6eaf9766688b95c22af9.jpg)\n图 13",
+   "choices": [],
+   "passage": "p2",
+   "answer": "1.5V……2 分, 0.6Ω……2 分；",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "12.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）在上述实验过程中存在系统误差。在图所绘图像中，虚线代表没有误差情况下，电压表两端电压的真实值与通过电源电流真实值关系的图像，实线是根据测量数据绘出的图像，则图14中能正确表示二者关系的是 （选填选项下面的字母）。\n\n![](images/605a5a1cf39780786e9a66988c7eb6c6d8a87abb54cfc8dd315ba8fba36b3ce1.jpg)",
+   "choices": [],
+   "passage": "p2",
+   "answer": "A",
+   "score": 2,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "13.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）金属棒ab产生的感应电动势；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "设金属棒中感应电动势为 $\\boldsymbol { \\varepsilon }$ $E { = } B L$ V... …….2分带入数值得 $E { = } 0 . 0 5 \\vee .$ …… ……1 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "13.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）通过电阻 $R$ 的电流大小和方向；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "设过电阻 $R$ 的电流大小为 I\n$I { = } \\frac { E } { R + r }$ ……1分\n带入数值得 $\\ I { = } 0 . 0 1 \\mathsf { A }$ ， ……1 分\n方向：从 $M$ 通过 $R$ 流向 $P .$ … ……1 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "13.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）金属棒a、 $^ { b }$ 两点间的电势差。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "设 $^ { a , }$ 、 $^ { b }$ 两点间的电势差为 $\\upsilon$ $U _ { a b } { = } I R .$ ……2分带入数值得 Uab=0.048V… ……1 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "14.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求该电场场强大小；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "带电小球静止，受到合力等于零，电场力与重力的关系是Eq=mgtana.….2分$E { = } \\frac { m g } { q } \\mathrm { t a n } \\alpha$ 带入数值计算得： ${ \\cal E } { = } 3 . 7 5 { \\times } 1 0 ^ { 6 } \\mathrm { N } / \\mathrm { C } .$ …… ……1 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "14.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）在始终垂直于 l 的外力作用下将小球从 $B$ 位置缓慢拉动到细绳竖直位置的 A 点，求外力对带电小球做的功；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "带入数值得： $W _ { \\mathrm { F } } { = } 1 . 2 5 { \\times } 1 0 ^ { - 2 } \\mathrm { J }$",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "14.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）过 $B$ 点做一等势面交电场线于 $C$ 点，论证沿电场线方向电势 $\\varphi _ { \\mathrm { A } } { > } \\varphi _ { \\mathrm { C } { \\circ } }$",
+   "choices": [],
+   "passage": "p4",
+   "answer": "如图，设一带电量为 $+ q$ 电荷在电场力作用下由 $A$ 点移动到 $C$ 点，电场力做功为 W （1 分）\n\n$W { = } q U _ { \\mathrm { A B } } { = } q ( \\varphi _ { \\mathrm { A } } { - } \\varphi _ { \\mathrm { B } } )$ （1 分）\n因为 $W { > } 0$\n所以 $\\varphi _ { \\mathrm { A } } { > } \\varphi _ { \\mathrm { C } }$ （1 分）",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求电子从小孔 $O$ 穿出时的速度大小 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ ；",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$U _ { 1 } e { = } \\frac { 1 } { 2 } m v _ { 0 } ^ { 2 } { - } 0$ 1分$\\nu _ { \\scriptscriptstyle 0 } = \\sqrt { \\frac { 2 U _ { \\scriptscriptstyle 1 } e } { m } }$ …1 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求电子离开偏转电场时沿垂直于板面方向偏移的距离 y；",
+   "choices": [],
+   "passage": "p5",
+   "answer": "${ y } = \\frac { 1 } { 2 } a t ^ { 2 } = \\frac { { U } _ { 2 } l ^ { 2 } } { 4 { U } _ { 1 } d }$",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "15.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "2 π（3）若将极板 M、 $N$ 间所加的直流电压 $U _ { 2 }$ 改为交变电压 $\\scriptstyle { \\boldsymbol { u = U } } _ { \\mathrm { m } } \\sin { \\textit { T } } _ { t } ,$ ，电子穿过偏转电场的时间远小于交流电的周期T，且电子能全部打到荧光屏上，求电子打在荧光屏内范围的长度 $s _ { \\circ }$ 。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "设电子打在荧光屏内范围的长度为 $s ,$ ，则$s { = } 2 ( y _ { \\mathrm { m } } { + } y _ { \\mathrm { l } } ) { = } \\frac { U _ { m } l } { 2 U _ { 1 } d } ( l { + } 2 L ) \\ . . . . . . . .$ …1 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）线圈下边所受安培力的大小 $F$ ，以及线圈中电流的方向；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "天平两侧平衡，因此有 $m _ { 1 } g = m _ { 0 } g + F$ …1 分可得： $F =$ m1g-m0g=0.05N… …1 分$F$ 的方向竖直向下，根据左手定则可判断出线框电流方向为顺时针. ….1分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）矩形线圈的电阻 $R ;$ ；",
+   "choices": [],
+   "passage": "p6",
+   "answer": "线圈中电流的大小为： $I { = } ( E { - } U ) / r { = } 0 . 1 \\mathrm { A }$ … ……1 分根据电路规律： $U { = } I ( R _ { 1 } { + } R )$ …1 分联立两式可得： $R { = } 4 \\Omega$ ……… ……1 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）该匀强磁场的磁感应强度 $B$ 的大小。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "矩形线圈下边所受安培力为： $F { = } n B I I$ …… ………2 分将数值代入可得： $B { = } F / n I I { = } 0 . 5 \\mathrm { T }$ ……（1 分）",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）若需要速度为 $k v$ $( k \\ > 1 )$ 的电子通过金属网 $C$ 发射出来，在 A、 $C$ 间所加电压 $U$ 是多大？",
+   "choices": [],
+   "passage": "p7",
+   "answer": "$$\nU { = } \\frac { ( k ^ { 2 } { - } 1 ) \\ m v ^ { 2 } } { 2 e } . . . . . . . . . . . . . . . . . . . .\n$$",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）若A $C$ 间不加电压，要使由 $A$ 发射的电子不从金属网 $C$ 射出，可在金属网内环形区域加垂直于圆盒平面向里的匀强磁场，求所加磁场磁感应强度 $B$ 的最小值；",
+   "choices": [],
+   "passage": "p7",
+   "answer": "解得最小磁感应强度为：$B _ { c } { = } \\frac { 2 b m v } { \\left( b ^ { 2 } { - } a ^ { 2 } \\right) e }$",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）若在C A间不加磁场，也不加径向电场时，检测到电子从 $M$ 射出形成的电流为 $I$ ，忽略电子碰撞到 C $D$ 上的反射效应和金属网对电子的吸收，以及金属网 $C$ 与绝缘壳 $D$ 间的距离，求圆柱体 A 发射电子的功率 $P$ 。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "圆柱体 $A$ 发射电子的功率为$P = N { \\frac { 1 } { 2 } } m v ^ { 2 } = { \\frac { \\pi b m I v ^ { 2 } } { d e } } . . . . . . . . . . . . . . . . . . .$ 分",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）在电容器放电过程中，金属滑块两端电压与电容器两极间电压始终相等。求在开关 K置于 $^ { b }$ 瞬间，金属滑块的加速度的大小 a；",
+   "choices": [],
+   "passage": "p8",
+   "answer": "$a { = } \\frac { B E L } { m r } { = } 5 0 ~ \\mathrm { m / s ^ { 2 } } ~ . . . . . . . . . 1 \\ s$ (",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求金属滑块最大速度 v；",
+   "choices": [],
+   "passage": "p8",
+   "answer": "联立以上各式，可得： $V { = } 4 0 \\mathrm { m } / \\mathrm { s }$",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）a.电容器是一种储能装置，当电容两极间电压为 $U$ 时，它所储存的电能 $A { = } C U ^ { 2 } / 2$ 。求金属滑块在运动过程中产生的焦耳热 $Q$ ；\n\nb.金属滑块在运动时会产生反电动势，使金属滑块中大量定向运动的自由电子又受到一个阻力作用。请分析并计算在金属滑块运动过程中这个阻力所做的总功 W。",
+   "choices": [],
+   "passage": "p8",
+   "answer": "a. 由 $U { = } B L V$ 可知电容器两端最终电压 $U { = } 2 \\mathrm { { V } }$ 由能量守恒定律有 ${ \\frac { 1 } { 2 } } C E ^ { 2 } - { \\frac { 1 } { 2 } } C U ^ { 2 } { = } { \\frac { 1 } { 2 } } m v ^ { 2 } + Q . . . . . . . . . . . 1 \\nonumber _ { \\mathcal { I } }$ 分解得： $Q { = } 4 0 0 \\mathrm { J }$ …1 分\n\nb.因金属滑块做切割磁感线运动产生反电动势，由此使滑块中的自由电荷受到阻碍其定向运动的洛伦兹力 $f _ { 1 }$ （即阻力）；同时由于金属滑块中的自由电荷定向运动还使其受到洛伦兹力 $\\scriptstyle { f _ { 2 { \\circ } } }$ 。金属滑块中的所有自由电荷所受 $\\mathcal { f } _ { 2 }$ 的合力在宏观上表现为金属滑块的安培力。\n\n由动能定理可知安培力做功$W _ { \\mathrm { { F } } } { = } { \\frac { 1 } { 2 } } m v ^ { 2 } { \\ldots } { \\ldots } 1 3$ 分\n\n$f _ { 1 }$ 与 $\\mathscr { f } _ { 2 }$ 的合力即洛伦茲力 $\\boldsymbol { f }$ 不做功。所以金属滑块运动过程中阻力 $f _ { 1 }$ 所做的总功$W { = } { - } W _ { F } = - 8 0 \\mathrm { J }$ ……1分",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  }
+ ]
+}
