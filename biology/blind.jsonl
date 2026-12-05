@@ -1619,3 +1619,33 @@
 {"id": "biology.hd-qm.2022.q8", "source": "hd-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:23:27Z"}
 {"id": "biology.hd-qm.2022.q17.1", "source": "hd-qm-2022", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:30:39Z", "first_problems": ["②中原页为“筛选得到W基因突变体 思路是”，记录写为“筛选得到W基因突变体的思路是”，多了“的”字。"], "fixed_tried": true, "note": "false miss: pdftotext shows the displaced '的' belongs in the stem"}
 {"id": "biology.hd-qm.2022.q17.2", "source": "hd-qm-2022", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:30:36Z"}
+{"id": "biology.xc-qm.2025.q13.2", "source": "xc-qm-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:19Z"}
+{"id": "biology.xc-qm.2025.q16.2", "source": "xc-qm-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:20Z"}
+{"id": "biology.xc-qm.2025.q15.1", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:20Z"}
+{"id": "biology.xc-qm.2025.q16.1", "source": "xc-qm-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:20Z"}
+{"id": "biology.xc-qm.2025.q8", "source": "xc-qm-2025", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:23Z"}
+{"id": "biology.xc-qm.2025.q14.3", "source": "xc-qm-2025", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:24Z"}
+{"id": "biology.xc-qm.2025.q12.3", "source": "xc-qm-2025", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:24Z"}
+{"id": "biology.xc-qm.2025.q13.1", "source": "xc-qm-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:24Z"}
+{"id": "biology.xc-qm.2025.q16.3", "source": "xc-qm-2025", "page": 29, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:30Z", "first_problems": ["题干缺少第②小题的实验描述：“将乙进行多代繁殖，在12代内交替用0或1 mmol·L⁻¹硫代硫酸盐处理，结果表明，乙繁殖多代后依然能有效应答硫代硫酸盐。”"], "fixed_tried": true}
+{"id": "biology.xc-qm.2025.q13.3", "source": "xc-qm-2025", "page": 18, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:30Z", "first_problems": ["题干多出“只”字：原文为“科研人员改变WT所处环境的光照强度”，记录为“科研人员只改变WT所处环境的光照强度”。"], "fixed_tried": true}
+{"id": "biology.xc-qm.2025.q2", "source": "xc-qm-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:27Z"}
+{"id": "biology.xc-qm.2025.q12.2", "source": "xc-qm-2025", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:28Z"}
+{"id": "biology.xc-qm.2025.q11", "source": "xc-qm-2025", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:31Z"}
+{"id": "biology.xc-qm.2025.q7", "source": "xc-qm-2025", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:31Z"}
+{"id": "biology.xc-qm.2025.q15.3", "source": "xc-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:32Z"}
+{"id": "biology.xc-qm.2025.q3", "source": "xc-qm-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:33Z"}
+{"id": "biology.xc-qm.2025.q5", "source": "xc-qm-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:35Z"}
+{"id": "biology.xc-qm.2025.q10", "source": "xc-qm-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:33Z"}
+{"id": "biology.xc-qm.2025.q15.5", "source": "xc-qm-2025", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:38Z"}
+{"id": "biology.xc-qm.2025.q4", "source": "xc-qm-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:36Z"}
+{"id": "biology.xc-qm.2025.q14.4", "source": "xc-qm-2025", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:37Z"}
+{"id": "biology.xc-qm.2025.q16.4", "source": "xc-qm-2025", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:40Z"}
+{"id": "biology.xc-qm.2025.q12.4", "source": "xc-qm-2025", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:39Z"}
+{"id": "biology.xc-qm.2025.q14.2", "source": "xc-qm-2025", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:42Z"}
+{"id": "biology.xc-qm.2025.q14.1", "source": "xc-qm-2025", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:42Z"}
+{"id": "biology.xc-qm.2025.q12.1", "source": "xc-qm-2025", "page": 14, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:47Z", "first_problems": ["题干缺少第（1）问开头的“食蚜蝇幼虫可捕食蚜虫。”"], "fixed_tried": true}
+{"id": "biology.xc-qm.2025.q9", "source": "xc-qm-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:43Z"}
+{"id": "biology.xc-qm.2025.q15.2", "source": "xc-qm-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:46Z"}
+{"id": "biology.xc-qm.2025.q6", "source": "xc-qm-2025", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:46Z"}
+{"id": "biology.xc-qm.2025.q1", "source": "xc-qm-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:32:46Z"}

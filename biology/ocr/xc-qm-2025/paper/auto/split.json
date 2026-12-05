@@ -1,0 +1,478 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "12",
+   "text": "草地贪夜蛾幼虫啃食玉米等作物，研究者探究食蚜蝇是否可用来防治草地贪夜蛾。"
+  },
+  {
+   "pid": "p2",
+   "title": "13",
+   "text": "科研人员尝试揭示植物感知光照强度变化调整能量代谢的机理，以期提高作物产量。"
+  },
+  {
+   "pid": "p3",
+   "title": "14",
+   "text": "学习以下材料，回答（1）～（4）题。\n\n记忆 B 细胞再分化方向的调控机制\n\n当病原体突破了机体前两道防线时，初始 B 淋巴细胞增殖分化为浆细胞（PC）和记忆 B 细胞（MBC）。\n\n别同种病原体的不同变异株类型也增加。\n\nP1 和 H2 是 B 细胞分化所需的两个转录因子。以往研究发现，与乙型 MBC 相比，甲型 MBC 表现出更低的 H2 水平和更高的 P1 水平。近期，我国科研人员用 RFP（红色荧光蛋白）基因原位替代 $\\mathrm { H } 2$ 基因，获得小鼠 R，同时获得转入 P1-YFP（黄色荧光蛋白）融合基因的小鼠 Y。小鼠 R 与小鼠 Y 杂交子代免疫接种后，监测 $1 4 { \\sim } 2 8$ 天 MBC 和 GC 分化为 PC 过程中的荧光强度，MBC 结果如下图，GC 分化为 PC 过程荧光变化趋势与 MBC 相同。\n\n![](images/726c56f660da175543b74c7b7aa95b881248b113664dd0d390964d87e76e8b5e.jpg)\n免疫接种天数\n\n![](images/f94430b3841e9a0617ceb9a8b2ed4a4ee880ccec9b3ef05afa699866d7d9fef2.jpg)\n免疫接种天数\n\n![](images/8adefa9b22f360efa94092f1a51c58732e7a31d1131cce36c06934140579986d.jpg)\n免疫接种天数\n\nP1 和H2 相对表达量是如何被调控的呢?抗原刺激可促进转录因子IRF4 表达。研究人员检测了从初始B 细胞，到MBC、GC，再到PC 的染色质开放程度，发现被IRF4 结合的位点（包括P1 基因附近的位点）逐步变得松散。这一研究成果，阐明了 MBC 再分化命运调控的分子机制，为设计针对诸如 HIV 等高变异率病毒的疫苗提供了重要理论基础。"
+  },
+  {
+   "pid": "p4",
+   "title": "15",
+   "text": "棉花是一种喜光作物，以自花传粉为主，叶片大多为绿色。突变株（经典红株）新生叶为红色，常作为棉花育种的标记性状，但经典红株光合速率低于绿株。"
+  },
+  {
+   "pid": "p5",
+   "title": "16",
+   "text": "近年来，压力大、饮食不规律等原因造成的胃肠道慢性炎症患者不断增加。传统的胃肠镜侵入诊断会给患者造成创伤，研究者尝试开发智能益生菌，以实现肠炎早期诊断。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "剪接体由多种蛋白质和小 RNA 组成。基因转录出的前体 mRNA 经剪接体作用，形成成熟 mRNA 后进入细胞质。下列关于剪接体的叙述，错误的是（ ）",
+   "choices": [
+    "A. 组成元素有 C、H、O、N、P 等",
+    "B. 组成单体包括氨基酸和核苷酸",
+    "C. 由以碳链为骨架的大分子组成",
+    "D. 发挥剪接作用的场所为核糖体"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "溶酶体内含多种水解酶，能分解衰老、损伤的细胞器，溶酶体膜蛋白因糖基化修饰而不会被其水解酶分解。下列关于溶酶体的叙述错误的是（ ）",
+   "choices": [
+    "A. 由单层磷脂分子和蛋白质组成",
+    "B. 分解衰老细胞器需要适宜 pH",
+    "C. 糖基化可能发生在高尔基体中",
+    "D. 能杀死侵入细胞的细菌或病毒"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "对焦虑模型鼠进行14 天跑步机运动训练，发现其血液、大脑某区域乳酸水平较运动前明显升高，接近正常鼠，焦虑症状得以缓解。根据该研究结果可得出（ ）",
+   "choices": [
+    "A. 乳酸主要由脑细胞无氧呼吸产生",
+    "B. 乳酸增多可使血浆 $\\mathrm { p H }$ 持续下降",
+    "C. 大脑皮层有调节运动的高级中枢",
+    "D. 乳酸可能在运动抗焦虑中发挥作用"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "我国科学家将2 型糖尿病患者的外周血细胞诱导成iPSC（诱导多能干细胞），体外培养成胰岛后移植回患者体内，成功治愈糖尿病。下列叙述错误的是（ ）",
+   "choices": [
+    "A. 体外获得胰岛的过程涉及细胞分裂和分化",
+    "B. 再生胰岛细胞的基因组成与 iPSC 不同",
+    "C. 自体移植胰岛发生免疫排斥的几率很小",
+    "D. 患者血糖水平可作为是否治愈的检测指标"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "多数动物体内存在 piRNA。piRNA 与 $\\mathrm { P }$ 蛋白结合形成的复合物能锁定目标mRNA，并对其进行切割，产物小片段 RNA 可与 $\\mathrm { P }$ 蛋白结合进一步促进更多 piRNA 生成、P 蛋白还可进入细胞核，对 DNA 进行甲基化修饰，抑制基因表达，下列叙述错误的是（ ）",
+   "choices": [
+    "A. piRNA 可通过碱基互补配对锁定目标 mRNA",
+    "B. piRNA 与 $\\mathrm { P }$ 蛋白的复合物可导致基因突变",
+    "C. piRNA 与 P 蛋白可影响基因的表达",
+    "D. piRNA 与 P 蛋白调节基因表达存在反馈调节"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究人员靶向敲除二倍体西瓜中调控孢子母细胞（相当于精原或卵原细胞）发育的关键基因M，获得杂合植株 Mm（ $\\left( \\mathrm { T } _ { 0 } \\right)$ ）。从 $\\mathrm { T } _ { 0 }$ 自交后代中筛选出 mm 植株，授以野生型西瓜花粉，可获得二倍体无子西瓜。下列叙述正确的是（ ）",
+   "choices": [
+    "A. mm 植株能产生正常有性生殖细胞",
+    "B. 授以野生型花粉可促进果实发育",
+    "C. $\\mathrm { T } _ { 0 }$ 自交子代中的杂合植株无育种价值",
+    "D. 该育种原理与三倍体无子西瓜相同"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "脑干某区域有两类神经元调控血压和骨骼肌收缩（如图）。下列叙述错误的是（ ）\n\n![](images/64c0ef9ec10b025e99041d4b1340ed7a5270340f31e3d6359090c1604965cd82.jpg)",
+   "choices": [
+    "A. 两类神经元都由胞体和突起构成",
+    "B. 两类神经元兴奋时膜电位均改变",
+    "C. 两类神经元分别调控躯体运动和血管收缩",
+    "D. 神经系统对内脏活动和躯体运动有分级调节"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为花粉导致机体产生过敏反应的过程，相关叙述错误的是（ ）\n\n![](images/98eca38ac89d9a01710e704834f8772a8467a3a21668ecb205b7e8cf0db5cb98.jpg)",
+   "choices": [
+    "A. 浆细胞能特异性识别过敏原",
+    "B. 肥大细胞表面有抗体的受体",
+    "C. 机体再次接触过敏原时出现症状",
+    "D. 可用抗组胺类药物缓解过敏症状"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "单细胞蛋白即微生物菌体，是一种新型的蛋白质来源，利用发酵工程能提高其产量和品质。下列工艺流程中不合理的是（ ）",
+   "choices": [
+    "A. 可通过诱变育种等手段获得优良菌种",
+    "B. 培养基和发酵设备均需高温消毒",
+    "C. 发酵过程需控制合适的温度和 $\\mathrm { p H }$",
+    "D. 采用过滤、沉淀、干燥等方法获得菌体"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "甜叶菊中所含的甜菊糖是一种低热量、高甜度的天然甜味剂，可用于预防肥胖症、儿童龋齿等。研究不同激素浓度对甜叶菊组培产生不定芽的影响，结果如下表。相关叙述错误的是（ ）\n\n<table><tr><td rowspan=2 colspan=1>分组</td><td rowspan=1 colspan=2>激素浓度/(mg·L1)</td><td rowspan=2 colspan=1>芽分化率/%</td></tr><tr><td rowspan=1 colspan=1>6-BA</td><td rowspan=1 colspan=1>NAA</td></tr><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>0.5</td><td rowspan=1 colspan=1>0.1</td><td rowspan=1 colspan=1>20.0</td></tr><tr><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>1.0</td><td rowspan=1 colspan=1>0.1</td><td rowspan=1 colspan=1>51.1</td></tr><tr><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>1.5</td><td rowspan=1 colspan=1>0.1</td><td rowspan=1 colspan=1>70.0</td></tr><tr><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>0.1</td><td rowspan=1 colspan=1>71.4</td></tr><tr><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>0.2</td><td rowspan=1 colspan=1>71.4</td></tr><tr><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>0.3</td><td rowspan=1 colspan=1>75.8</td></tr><tr><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>2.0</td><td rowspan=1 colspan=1>0.4</td><td rowspan=1 colspan=1>78.8</td></tr></table>",
+   "choices": [
+    "A. 细胞的全能性是植物组培的理论基础",
+    "B. 利用组培技术可快速繁殖大量甜叶菊",
+    "C. 6-BA 与 NAA 比值越高越利于芽分化",
+    "D. 应补充一组不施加外源激素的对照组"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "酵母菌是高中生物学实验常用的材料，下列实验中，需要使用显微镜的是（ ）",
+   "choices": [
+    "A. 探究培养液中酵母菌种群数量的变化",
+    "B. 利用天然酵母菌制作葡萄酒",
+    "C. 探究酵母菌细胞的呼吸方式",
+    "D. 用马铃薯琼脂培养基对酵母菌进行纯培养"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）食蚜蝇幼虫可捕食蚜虫。只有当蚜虫吸食叶片汁液刺激植物释放挥发性物质时，才能吸引食蚜蝇成虫前来产卵，这一现象体现生态系统具有 的功能。据此写出涉及上述 4 种生物的食物网，以表示能量流动的渠道。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 信息传递 $\\textcircled{2}$ 植物→蚜虫→食蚜蝇幼虫",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）贪夜蛾和食蚜蝇的发育均经历受精卵 幼虫 蛹 成虫四个阶段，幼虫每蜕皮一次，虫龄增加一龄。\n\n将贪夜蛾幼虫和玉米叶放于同一培养皿中，2h 后再将饥饿的食蚜蝇幼虫投入其中，统计贪夜蛾幼虫被捕食情况，实验分组及结果如图 1。\n\n■被2龄食蚜蝇幼虫捕食□被3龄食蚜蝇幼虫捕食\n\n![](images/e1052c9be02a7e7d2fa85d11b22f269544a1a241445c4a7043fa07a0af2cb64c.jpg)\n贪夜蛾密度/只·株-1\n\n![](images/eca9798eb435082086041ad7efd11eaed5c865a3267468844d82be4569c18e9a.jpg)\n图1\n贪夜蛾密度/只·株-1\n\n结果显示，贪夜蛾幼虫被捕食量与 有关。另有实验发现，3 龄及以上的贪夜蛾幼虫可反向捕食食蚜蝇所有虫龄幼虫。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "贪夜蛾幼虫的密度、虫龄及食蚜蝇幼虫虫龄",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）在培养皿中，分别用蚜虫、1～2 龄贪夜蛾幼虫饲喂 2 龄食蚜蝇幼虫，统计各阶段食蚜蝇的存活率，结果如图 2，图中各期存活率峰值后的变化与虫龄转化和死亡有关。\n\n![](images/a98bbf70b998ff04e117d3007755825d4a79a512f6220ee15b36b1dade0205fc.jpg)\n时间/天\n\n![](images/1c023387b194010b1c829bae5492b1e6405537a2d28dc0bb4468ca38491b1d01.jpg)\n时间/天\n图2\n\n结果表明，与以贪夜蛾幼虫为食相比，以蚜虫为食对食蚜蝇种群繁衍更有利，判断依据是 -o",
+   "choices": [],
+   "passage": "p1",
+   "answer": "以蚜虫为食的食蚜蝇幼虫发育为成虫的比例高，成虫存活时间长",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）综合上述研究结果，研究者认为食蚜蝇可能不适合用于防治贪夜蛾，理由是 ，需补充在_进行的实验才能确认。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 贪夜蛾幼虫可反向捕食食蚜蝇幼虫；食蚜蝇产卵需要引入蚜虫后的刺激，而蚜虫引入 又增加了田间害虫；食蚜蝇幼虫以贪夜蛾幼虫为食对发育不利 $\\textcircled{2}$ . 田间",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）在一定范围内，随光照强度增加，类囊体膜上的 _捕获光能增多，将__ _分解为 $\\mathrm { O } _ { 2 }$ 和 $\\mathrm { H } ^ { + }$ 。类囊体膜内外 $\\mathrm { H } ^ { + }$ 浓度梯度（内高外低）驱动 ATP 合成，但当光照过强时，会诱发植物的非光化学淬灭机制（NPQ），耗散过剩的光能，以保护叶绿体结构。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 光合色素 $\\textcircled{2}$ . 水",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）类囊体膜上有蛋白 K，科研人员构建了拟南芥 K 基因缺失突变体（甲）、K 基因过表达突变体（乙）。利用_ _技术检测野生型拟南芥（WT）及甲、乙基因表达情况，结果如图 1。同时检测从强光转为弱光过程中的 NPQ，图 2 结果表明：K 蛋白的功能是在强光转为弱光时，___\n\n![](images/f7199ac0dde7bd7c30bd6d75c4b2a904a1291666ca56ed3b139190d0db329ab0.jpg)\n图1\n\n![](images/a2edd1b440cf5cfc86f992c70dc9f10daad8a137531d222e0645ca6615939612.jpg)\n图2",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 抗原—抗体杂交 $\\textcircled{2}$ . 使拟南芥 NPQ 快速降低",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）蛋白 K 可跨膜运输 $\\mathrm { H } ^ { + }$ 。科研人员改变 WT 所处环境的光照强度，检测叶绿体基质 $\\mathrm { p H }$ 和 K 蛋白活性的变化，结果如图3。\n\n![](images/7a9acbaca8891c36622dc1e70fe9099c36422314fa217a06577893780ad4d70d.jpg)\n图3\n\n$\\textcircled{1}$ 据此推测，有活性的 K 蛋白跨膜转运 $\\mathrm { H } ^ { + }$ 的方向是\n\n$\\textcircled{2}$ 当光照强度由强转弱时，K 蛋白活性先上升后迅速恢复正常。对其适应性意义的阐释，合理的是（填字母）。",
+   "choices": [
+    "A．K 蛋白活性先增强，利于减少光能耗散",
+    "B．随 K 蛋白活性的变化，NPQ 先减弱后增强",
+    "C．利于维持用于 ATP 合成的 $\\mathrm { H } ^ { + }$ 浓度梯度",
+    "D．K 蛋白灵敏调整 NPQ，实现能量利用最大化"
+   ],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 由类囊体腔运输到叶绿体基质 $\\textcircled{2}$ . ACD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）B 细胞活化需要两个信号的刺激，一个是来自抗原，一个是来自_____表面特定分子发生变化并与 B细胞结合，此外还需要细胞因子的作用。依赖 PC 产生抗体的特异性免疫过程称为_____免疫。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 辅助性 T 细胞 $\\textcircled{2}$ . 体液",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14.2",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（2）基于对文中内容的理解，下列叙述正确的是 （填字母）。",
+   "choices": [
+    "A. 初始 B细胞→→MBC→→GC→PC 表示了细胞间的转化关系↑",
+    "B. RFP、YFP 用来监测或追踪 H2、P1 基因的表达",
+    "C. 过表达 P1 基因的乙型 MBC 将分化为 PC",
+    "D. PC 染色质上 $\\mathbf { P } 1$ 附近的 IRF4 结合位点开放程度低于 GC"
+   ],
+   "passage": "p3",
+   "answer": "ABC",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）科研人员认为：MBC 分化为 PC 的调控属于表观遗传，作出此判断的依据是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "MBC 分化为 PC 的过程中，P1 和 H2 基因序列并未改变，只是通过影响染色质松散（开放）程度影响其表达，且可以传递给子代细胞",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）流感病毒变异率高，导致有些人在接种流感疫苗后依然会患流感。请根据本文信息，提出提高流感疫苗防护效力的思路 -0",
+   "choices": [],
+   "passage": "p3",
+   "answer": "促进 MBC 形成 GC，使 GC 反复接受刺激而增殖，抑制 IRF4/P1 表达，促进 H2 表达",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）研究发现，棉花叶色的经典红/绿色性状由16 号染色体上的一对基因控制。经典红株与绿株杂交， $\\mathrm { F } _ { 1 }$ 新生叶呈红色，其中隐性性状为",
+   "choices": [],
+   "passage": "p4",
+   "answer": "绿株",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员发现另一新生叶微红的突变株（亚红株），与绿株杂交结果如图 1。亚红株与经典红株正反交， $\\mathrm { F } _ { 1 }$ 叶色均为红色，将 F1_____，子代绿株所占比例为____，由此判断亚红叶基因不位于 16 号染色体上，后将其定位到 7 号染色体上，用 $\\mathrm { R } / \\mathrm { r }$ 表示。\n\n![](images/6459ae247106508daa76f767a78350f89f8760f27cd6c635f9ad3d8d5528cfe2.jpg)\n图1\n\n![](images/e5736cb99bad101591d39ca43e8e1e0e9fb5b08904e3c3b93ccf81a06fdfa004.jpg)\n图2",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ . 自交（与绿株测交） ②. 1/16（1/4）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）测定亚红株、绿株及二者杂交子代 $\\mathrm { F } _ { 1 }$ 的光合速率，结果如图 2。实验结果说明",
+   "choices": [],
+   "passage": "p4",
+   "answer": "与绿株相比，亚红株在强光下光合速率高，F1 强光下光合速率高于双亲",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）棉花花瓣有红心和白心之分，棉絮颜色有棕色和白色。将纯合亚红、白心、棕絮品系与纯合绿叶、红心、白絮品系杂交， $\\mathrm { F } _ { 1 }$ 均表现为亚红、红心、棕絮。统计 $\\mathrm { F } _ { 1 }$ 的测交子代表型及数量，结果如下表。\n\n<table><tr><td rowspan=1 colspan=1>表型</td><td rowspan=1 colspan=1>亚红白心棕絮</td><td rowspan=1 colspan=1>绿叶红心白絮</td><td rowspan=1 colspan=1>亚红白心白絮</td><td rowspan=1 colspan=1>绿叶红心棕絮</td><td rowspan=1 colspan=1>亚红红心棕絮</td><td rowspan=1 colspan=1>绿叶白心白絮</td><td rowspan=1 colspan=1>亚红红心白絮</td><td rowspan=1 colspan=1>绿叶白心棕絮</td></tr><tr><td rowspan=1 colspan=1>株数</td><td rowspan=1 colspan=1>272</td><td rowspan=1 colspan=1>280</td><td rowspan=1 colspan=1>180</td><td rowspan=1 colspan=1>178</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td></tr></table>\n\n请在答题卡上标注 $\\mathrm { F } _ { 1 }$ 花瓣红心/白心基因（A/a）和棕絮/白絮（B/b）基因的位置",
+   "choices": [],
+   "passage": "p4",
+   "answer": "![](images/394c2340803ae34439dfdd728f67372368cfc61c365561276bb5fc650bda910b.jpg)",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）利用棕絮棉花（彩棉）生产天然有色纤维，可避免因化学染色造成的污染。已知棕絮棉与白絮棉杂交，杂种一代产量明显优于双亲。科研人员以纯合棕絮亚红株为父本，白絮绿株为母本杂交制种，获得的种子用于大田生产。在大田生产中，会在苗期拔除绿叶棉保留亚红叶棉，该田间操作的目的是 -0",
+   "choices": [],
+   "passage": "p4",
+   "answer": "避免因母本自交产生的白棉混于彩色杂交棉群体中，影响杂交棉纯度和产量",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）开发智能益生菌常以_____作载体，将目的基因导入用_____处理过的大肠杆菌中。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ . 质粒 ②. Ca2+/ CaCl2",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）临床上将肠炎患者肠道内产生的硫代硫酸盐作为疾病标志物。某海洋菌细胞膜上的蛋白激酶 S 能接受硫代硫酸盐刺激，通过系列信号转导调控基因表达。研究人员将 S、R 和 GFP（绿色荧光蛋白）基因转入大肠杆菌，构建可用于早期诊断的工程菌甲，机理如图 1。\n\n![](images/a5a48d00a4a210ad4744b0d10fdf45a3c0385a45bf923f23b61eab69ffbceedb.jpg)\n图1\n\n![](images/1b5289c5c9098a96afd5b85647f48ee6bb46f660aca008f831f6b2f250c47621.jpg)\n图2\n\n将甲置于不同浓度的硫代硫酸盐溶液中，荧光检测结果如图2。初步判断甲研制成功，理由是 -0",
+   "choices": [],
+   "passage": "p5",
+   "answer": "在硫代硫酸盐低浓度范围内即出现荧光，强度随其浓度的增加而增强，灵敏度高",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）将工程菌定植到小鼠肠道中，通过粪便分离菌落，检测相关指标。因GFP 和硫代硫酸盐易被分解，为准确记录曾发生过的炎症，在甲的基础上进一步改造工程菌。\n\n$\\textcircled{1}$ 正常 LacZ 基因编码的蛋白可使菌落在含 X-gal（无色）的培养基上呈现蓝色。BE2 基因编辑系统中的 BE2 蛋白可在 sgRNA 引导下，将特定 DNA 序列中 C 定向编辑为 T。将突变的 LacZ 基因和 BE2 编辑系统（图3）转入甲中，得到工程菌乙。与被编辑前相比，该方法使LacZ 基因表达过程中的_ _能正常进行，从而可通过检测菌落颜色对炎症情况进行诊断。\n\n![](images/24bcb2046023995759669e065c42721ce4918fea3face34583657dfecb622673.jpg)\n注：AUG为起始密码子图3\n\n$\\textcircled{2}$ 将乙进行多代繁殖，在 12 代内交替用 0 或 1mmol·L-1硫代硫酸盐处理，结果表明，乙繁殖多代后依然能有效应答硫代硫酸盐。请在答题卡图中补充实验组的结果",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ 翻 译\n\n![](images/7af0d0c20b81b390e6ee16ad38482b678fb40336e5364581ede9b83854bc530b.jpg)\n\n![](images/41fec2bb4771267f68751537a3746e4b9385ee5967195bf2c62242e4753ce491.jpg)\n\n注： $\" + \"$ “−”表示培养环境中有无硫代硫酸盐",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（4）免疫调节剂Av 蛋白能减缓炎症反应，科研人员将 $\\mathrm { A } { \\sim } \\mathrm { E }$ 所示基因导入大肠杆菌，开发出集诊断、记录曾患病和改善炎症于一体的智能益生菌。请根据上述研究，从 $\\mathrm { A } { \\sim } \\mathrm { E }$ 选出需与诱导型启动子相连接的基因o",
+   "choices": [
+    "A. S 基因和 R 基因",
+    "B. GFP 基因",
+    "C. 突变的 lacZ 基因",
+    "D. sgRNA $^ +$ BE2 基因",
+    "E. Av 基因"
+   ],
+   "passage": "p5",
+   "answer": "BDE",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  }
+ ]
+}
