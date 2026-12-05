@@ -1575,3 +1575,18 @@
 {"id": "chemtry.hd-ym.2023.q9", "source": "hd-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:25:26Z"}
 {"id": "chemtry.hd-ym.2023.q18.1", "source": "hd-ym-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:25:28Z"}
 {"id": "chemtry.hd-ym.2023.q18.3", "source": "hd-ym-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:25:29Z"}
+{"id": "chemtry.xc-qm.2018.q17.2", "source": "xc-qm-2018", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:56Z"}
+{"id": "chemtry.xc-qm.2018.q19.1", "source": "xc-qm-2018", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:56Z"}
+{"id": "chemtry.xc-qm.2018.q8", "source": "xc-qm-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:41Z"}
+{"id": "chemtry.xc-qm.2018.q7", "source": "xc-qm-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:56Z"}
+{"id": "chemtry.xc-qm.2018.q18.1", "source": "xc-qm-2018", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:57Z"}
+{"id": "chemtry.xc-qm.2018.q11", "source": "xc-qm-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:57Z"}
+{"id": "chemtry.xc-qm.2018.q22.4", "source": "xc-qm-2018", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:57Z"}
+{"id": "chemtry.xc-qm.2018.q20.6", "source": "xc-qm-2018", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:56Z"}
+{"id": "chemtry.xc-qm.2018.q21.5", "source": "xc-qm-2018", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:46Z"}
+{"id": "chemtry.xc-qm.2018.q4", "source": "xc-qm-2018", "page": 3, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:51Z", "first_problems": ["C项多了“的”字：原图为“气态氢化物 稳定性：H₂O > H₂S”，记录为“气态氢化物的稳定性：H₂O > H₂S”。"], "fixed_tried": true}
+{"id": "chemtry.xc-qm.2018.q5", "source": "xc-qm-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:55Z"}
+{"id": "chemtry.xc-qm.2018.q20.4", "source": "xc-qm-2018", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:04:58Z"}
+{"id": "chemtry.xc-qm.2018.q22.5", "source": "xc-qm-2018", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:05:00Z"}
+{"id": "chemtry.xc-qm.2018.q20.7", "source": "xc-qm-2018", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:05:00Z"}
+{"id": "chemtry.xc-qm.2018.q1", "source": "xc-qm-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T09:05:01Z"}
