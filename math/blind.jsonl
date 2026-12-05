@@ -2194,3 +2194,18 @@
 {"id": "math.hd-qm.2022.q18.3", "source": "hd-qm-2022", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:46:06Z"}
 {"id": "math.hd-qm.2022.q21.2", "source": "hd-qm-2022", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:46:05Z"}
 {"id": "math.hd-qm.2022.q8", "source": "hd-qm-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:46:05Z"}
+{"id": "math.hd-qm-2021-mn.q18.2", "source": "hd-qm-2021-mn", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:47Z"}
+{"id": "math.hd-qm-2021-mn.q7", "source": "hd-qm-2021-mn", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:47Z"}
+{"id": "math.hd-qm-2021-mn.q6", "source": "hd-qm-2021-mn", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:32Z"}
+{"id": "math.hd-qm-2021-mn.q4", "source": "hd-qm-2021-mn", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:48Z"}
+{"id": "math.hd-qm-2021-mn.q15", "source": "hd-qm-2021-mn", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:47Z"}
+{"id": "math.hd-qm-2021-mn.q12", "source": "hd-qm-2021-mn", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:47Z"}
+{"id": "math.hd-qm-2021-mn.q13", "source": "hd-qm-2021-mn", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:47Z"}
+{"id": "math.hd-qm-2021-mn.q17.1", "source": "hd-qm-2021-mn", "page": 15, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但原页没有对应的图形，只有文字和公式。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:48Z", "first_problems": ["题干不符：原图为“（Ⅱ）求函数 f(x)=sin(x+A)+cos(x+B+C) 的最大值”，没有“（1）求证：AB∥FE；”。", "记录声明有图，但所给页面中没有相应的几何图形。"], "fixed_tried": true}
+{"id": "math.hd-qm-2021-mn.q3", "source": "hd-qm-2021-mn", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:36Z"}
+{"id": "math.hd-qm-2021-mn.q2", "source": "hd-qm-2021-mn", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:38Z"}
+{"id": "math.hd-qm-2021-mn.q20.1", "source": "hd-qm-2021-mn", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:42Z"}
+{"id": "math.hd-qm-2021-mn.q9", "source": "hd-qm-2021-mn", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:44Z"}
+{"id": "math.hd-qm-2021-mn.q19.1", "source": "hd-qm-2021-mn", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:48Z"}
+{"id": "math.hd-qm-2021-mn.q1", "source": "hd-qm-2021-mn", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:50Z"}
+{"id": "math.hd-qm-2021-mn.q19.2", "source": "hd-qm-2021-mn", "page": 23, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:51:52Z", "first_problems": ["题干原文为“证明”，记录为“求证”。"], "fixed_tried": true}
