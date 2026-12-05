@@ -1612,3 +1612,40 @@
 {"id": "chemtry.hd-ym.2017.q11", "source": "hd-ym-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:01:45Z"}
 {"id": "chemtry.hd-ym.2017.q7", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:01:44Z"}
 {"id": "chemtry.hd-ym.2017.q25.6", "source": "hd-ym-2017", "page": 1, "exact": false, "first_exact": false, "problems": ["原图中无记录所述的“（6）下列说法正确的是（选填字母序号）”题干，所示第6题为与“雷雨肥田”有关的元素选择题。", "记录中的a—d选项均未出现在原图中；原图第6题选项为A. K、B. N、C. P、D. C。", "原图未见记录所对应的涉及F、G、H的有机物转化图。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:01:47Z"}
+{"id": "chemtry.hd-qm.2016.q12", "source": "hd-qm-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:07:58Z"}
+{"id": "chemtry.hd-qm.2016.q18.1", "source": "hd-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:07:58Z"}
+{"id": "chemtry.hd-qm.2016.q19.2", "source": "hd-qm-2016", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:03Z", "first_problems": ["该小题原页没有配图，记录却列有三幅图；次页的化学结构式属于第15题，并非本小题的配图。"], "fixed_tried": true, "note": "false miss: the 3 figures (实验I table, 图1, 图2) are q19's own shared figures on the previous page (pdf p12), not q15's; q19.5 lead sentence restored"}
+{"id": "chemtry.hd-qm.2016.q19.3", "source": "hd-qm-2016", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:00Z", "first_problems": ["记录包含配图，但所给页面中未见本题对应的实验Ⅱ图1、图2等配图。"], "fixed_tried": true, "note": "false miss: the 3 figures (实验I table, 图1, 图2) are q19's own shared figures on the previous page (pdf p12), not q15's; q19.5 lead sentence restored"}
+{"id": "chemtry.hd-qm.2016.q1", "source": "hd-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:01Z"}
+{"id": "chemtry.hd-qm.2016.q9", "source": "hd-qm-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:02Z"}
+{"id": "chemtry.hd-qm.2016.q18.4", "source": "hd-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:03Z"}
+{"id": "chemtry.hd-qm.2016.q18.5", "source": "hd-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:06Z"}
+{"id": "chemtry.hd-qm.2016.q7", "source": "hd-qm-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:05Z"}
+{"id": "chemtry.hd-qm.2016.q19.5", "source": "hd-qm-2016", "page": 13, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:09Z", "first_problems": ["题干缺少“实验小组同学重新设计了一个实验证明（4）中结论一。”", "figures列有3张图片，但原页该小题没有对应插图；第二页的化学结构图属于第15题。"], "fixed_tried": true, "note": "false miss: the 3 figures (实验I table, 图1, 图2) are q19's own shared figures on the previous page (pdf p12), not q15's; q19.5 lead sentence restored"}
+{"id": "chemtry.hd-qm.2016.q15.5", "source": "hd-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:06Z"}
+{"id": "chemtry.hd-qm.2016.q16.3", "source": "hd-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:08Z"}
+{"id": "chemtry.hd-qm.2016.q10", "source": "hd-qm-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:09Z"}
+{"id": "chemtry.hd-qm.2016.q16.2", "source": "hd-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:08Z"}
+{"id": "chemtry.hd-qm.2016.q17.3", "source": "hd-qm-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:12Z"}
+{"id": "chemtry.hd-qm.2016.q4", "source": "hd-qm-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:12Z"}
+{"id": "chemtry.hd-qm.2016.q15.6", "source": "hd-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:12Z"}
+{"id": "chemtry.hd-qm.2016.q15.3", "source": "hd-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:12Z"}
+{"id": "chemtry.hd-qm.2016.q5", "source": "hd-qm-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:15Z"}
+{"id": "chemtry.hd-qm.2016.q19.1", "source": "hd-qm-2016", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:15Z"}
+{"id": "chemtry.hd-qm.2016.q18.3", "source": "hd-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:15Z"}
+{"id": "chemtry.hd-qm.2016.q16.4", "source": "hd-qm-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:14Z"}
+{"id": "chemtry.hd-qm.2016.q17.1", "source": "hd-qm-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:18Z"}
+{"id": "chemtry.hd-qm.2016.q8", "source": "hd-qm-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:18Z"}
+{"id": "chemtry.hd-qm.2016.q18.2", "source": "hd-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:17Z"}
+{"id": "chemtry.hd-qm.2016.q15.4", "source": "hd-qm-2016", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:20Z", "first_problems": ["题干多出“是”字：原图为“由D生成E的化学反应方程式____”，记录为“由D生成E的化学反应方程式是____”。"], "fixed_tried": true}
+{"id": "chemtry.hd-qm.2016.q16.1", "source": "hd-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:20Z"}
+{"id": "chemtry.hd-qm.2016.q11", "source": "hd-qm-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:22Z"}
+{"id": "chemtry.hd-qm.2016.q2", "source": "hd-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:21Z"}
+{"id": "chemtry.hd-qm.2016.q15.2", "source": "hd-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:22Z"}
+{"id": "chemtry.hd-qm.2016.q17.2", "source": "hd-qm-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:24Z"}
+{"id": "chemtry.hd-qm.2016.q6", "source": "hd-qm-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:23Z"}
+{"id": "chemtry.hd-qm.2016.q14", "source": "hd-qm-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:26Z"}
+{"id": "chemtry.hd-qm.2016.q15.1", "source": "hd-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:25Z"}
+{"id": "chemtry.hd-qm.2016.q3", "source": "hd-qm-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:26Z"}
+{"id": "chemtry.hd-qm.2016.q19.4", "source": "hd-qm-2016", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:27Z"}
+{"id": "chemtry.hd-qm.2016.q13", "source": "hd-qm-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:29Z"}
