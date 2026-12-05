@@ -1,0 +1,471 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "历史上，飞蝗引起的蝗灾在全球范围内曾造成严重的经济损失。我国科研人员确定了飞蝗的群聚激素。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "非编码小 RNA（PiRNA）在生殖细胞中高表达，与 W 蛋白结合，对动物生殖过程具有显著影响。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "原发肝癌术后复发率较高。为探究肝癌复发的免疫机制，科研人员进行了相关研究。\n\n树突状细胞比例注：宽度表示该比例对应的样品数量\n\n![](images/1cce882aa86e057e4141637a9c048c6fc6739de5fcad5ddb3067c1ebb6f338c1.jpg)"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "学习以下材料，回答问题（1）～（4）。\n\n植物光敏色素参与光调控响应\n\n光敏色素存在于绿色植物、某些细菌和真菌中，它们是在光可逆性现象的研究中被发现的。\n\n有活性的 Pfr 吸收远红光也可以转变成无活性的 Pr。\n\n植物光敏色素是一种可溶性的蛋白二聚体，其中每个亚基都与一个色素分子结合。植物有多种光敏色素，每种光敏色素都有两种形式，例如光敏色素 A 的无活性形式 PrA，有活性形式 PfrA。\n\n植物光敏色素合成时是无活性的 Pr，利用免疫定位和荧光标记，发现在黑暗条件下，Pr 定位在细胞质，光照可使 Pr 转变为 Pfr，来启动应答，Pfr 可从细胞质转移到细胞核。\n\n植物光敏色素是生物大分子，需要通过核孔进行主动转运。拟南芥的研究表明，PfrA 与 PfrB 进入细胞核的过程有所不同，如下图所示。PfrB 拥有一个核定位序列（NLS），会在 PrB 转变为 PfrB 发生构象变化时暴露出来，并与核输入蛋白结合，进入细胞核，PfrB 的转运过程通常可以持续几个小时。相比之下，PfrA缺少 NLS，PfrA 进入细胞核需要与 FHY1/FHL 蛋白结合。细胞质中的 FHY1/FHL 蛋白充足且带有 NLS，可以特异性地结合 PfrA，将 PfrA 转运到细胞核。PfrA 进入细胞核的速度非常快，光照几分钟内就可以检测到。\n\n![](images/d8b6296a7dd879d45dbb2585e0500974e0edcab3f690baf7e96e02e23a624903.jpg)\n\n在远红光照射下，PfrB 向 PrB 的逆转会导致 PrB 从细胞核输出。细胞质中的 PfrB 进入细胞核的同时，细胞核中的PrB 也会从细胞核中输出。值得注意的是，由于光转变相对于植物光敏色素的转运而言非常迅速，因此，在光下生长的植物，其细胞质和细胞核中Pfr 和Pr 这两种形式都有，它们共同参与植物的光调控应答。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "脂肪、葡萄糖和 ATP 的共性是（ ）",
+   "choices": [
+    "A. 均含有 C、H、O、N、P",
+    "B. 均在线粒体中被利用",
+    "C. 均可以在细胞中大量储存",
+    "D. 均为细胞的能源物质"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "神舟十三号在轨科学实验中，我国科研人员利用心肌细胞产生生物电激发出荧光进行观察，研究微重力对心肌细胞的影响。下列叙述正确的是（ ）",
+   "choices": [
+    "A. 心肌细胞是一种高度分化的细胞",
+    "B. 微重力是诱发基因突变的化学因素",
+    "C. $\\mathrm { K } ^ { + }$ 自由扩散运出细胞产生生物电",
+    "D. 太空培养细胞无需严格的无菌条件"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细胞周期包括分裂间期（ $\\mathrm { \\mathrm { ~ G } } _ { 1 }$ 、S、G2）和分裂期（M），如下图所示。下列叙述不正确的是（ ）\n\n![](images/58cfd230dec965e5a864484c9458a16f9a8bc0800395c55113ea31e3d67c60d1.jpg)",
+   "choices": [
+    "A. 分裂间期为分裂期的物质准备阶段",
+    "B. 分裂间期合成相关蛋白质需要核糖体的参与",
+    "C. S 期既可发生碱基互补配对，又可发生基因突变",
+    "D. 染色体与 DNA 的数目在分裂期始终保持一致"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "隐性基因 b（黑色体色）、st（鲜红眼色）和 h（钩状刚毛）是野生型果蝇三个常染色体基因的等位基因。用三对基因均为杂合的雌蝇进行测交实验，据表分析不合理的是（ ）\n\n<table><tr><td>测交实验</td><td>子代性状及其数量</td></tr><tr><td>杂合雌蝇×黑色鲜红</td><td>黑色鲜红 253、黑色256、鲜红 238、野生型253</td></tr><tr><td>杂合雌蝇×钩状鲜红</td><td>钩状鲜红 236、鲜红 255、钩状 250、野生型 259</td></tr><tr><td>杂合雌蝇×黑色钩状</td><td>黑色钩状25、黑色484、钩状461、野生型30</td></tr></table>",
+   "choices": [
+    "A. 基因 b 与基因 st 是连锁的",
+    "B. 测交子代中野生型个体为杂合子",
+    "C. 各组均发生过基因重组",
+    "D. 杂合雌蝇产生的配子中BH 少于Bh"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "图为 DNA 分子部分片段的示意图，下列有关叙述正确的是（　　）\n\n![](images/df68f63ccd614cf767f24089f53d97859c52ffab19dd2b38ce70d38d0b0ea51d.jpg)",
+   "choices": [
+    "A. $\\textcircled{1}$ 为 3’端， $\\textcircled{6}$ 为 5’端",
+    "B. 解旋酶作用于 $\\textcircled{4}$ ，DNA 聚合酶作用于 $\\textcircled{5}$",
+    "C. 该分子复制时， $\\textcircled{10}$ 与尿嘧啶配对",
+    "D. 若该分子中 G-C 碱基对比例高，则热稳定性较高"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列属于人体内环境的是（ ）",
+   "choices": [
+    "A. 鼻腔和肺泡腔内的气体",
+    "B. 血浆和大脑细胞间隙的液体",
+    "C. 细胞质基质和线粒体基质",
+    "D. 口腔中的唾液和膀胱内的尿液"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "女子单人雪车是 2022 年北京冬奥会新增小项之一。运动员单人驾驶雪车在赛道中进行，最高时速可达$1 6 0 \\mathrm { k m / h }$ 。下列对该项比赛中运动员机体生理功能调节的叙述，合理的是（ ）",
+   "choices": [
+    "A. 神经系统对躯体运动有分级调控，对内脏活动无调控",
+    "B. 交感神经和副交感神经同时兴奋，使心跳加快、支气管扩张",
+    "C. 下丘脑—垂体—靶腺轴兴奋，促进甲状腺激素等的分泌，提高代谢速率",
+    "D. 比赛在寒冷环境中进行，运动员机体的产热量和散热量无法维持平衡"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图所示的反射活动中， $\\textcircled{1} \\sim \\textcircled{6}$ 代表不同的结构，下列叙述不正确的是（ ）\n\n![](images/dbafe04c137f86e413a58b32a63cf80c378e9d52bcff93cf714241038a508293.jpg)",
+   "choices": [
+    "A. 完成该动作的反射弧为 $\\textcircled { 1 }  \\textcircled { 2 }  \\textcircled { 3 }  \\textcircled { 4 }  \\textcircled { 5 }$",
+    "B. 该动作的协调完成与 $\\textcircled{3}$ 处分析和综合信息有关",
+    "C. $\\textcircled{2} \\textcircled{4}$ 只能产生动作电位，不能释放神经递质",
+    "D. 通过 $\\textcircled{6}$ 将信息传向大脑皮层感觉中枢产生痛觉"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "火棘为我国传统观果植物，可作为春节的年宵花。科研人员单独喷施质量浓度均为 $2 0 \\mathrm { m g / L }$ 的三种生长调节剂，每 10 天 $1$ 次，连续喷施 3 次，结果如下图，该结果不能得出的结论是（ ）\n\n![](images/d67f31dc5a0e33ad020ed457ee5dab08e1ae33d1c6c86040f413486624fb0c31.jpg)",
+   "choices": [
+    "A. 三种生长调节剂对芽均起抑制作用",
+    "B. 培育火棘作年宵花时可选用赤霉素",
+    "C. 吲哚丁酸对开花和保果的作用相反",
+    "D. 三种生长调节剂均表现出来两重性"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "蚧壳虫是造成柑橘减产的害虫，某地引入黄金芽小峰，通过该蜂寄生来防治这种蚧壳虫。但进一步观察发现，有蚂蚁存在时，似乎能使蚧壳虫免遭寄生。为此，研究人员去除柑橘上的蚂蚁，得到图研究结果。下列分析错误的是（ ）\n\n![](images/ab1031b78a33f3e92ecb10a09aaa0295d804aed4788dffe5e748bb55e37c3304.jpg)",
+   "choices": [
+    "A. 该地蚧壳虫与蚂蚁之间存在种间竞争的关系",
+    "B. 寄生关系使黄金芽小蜂种群数量呈动态变化",
+    "C. 去除蚂蚁对二者寄生关系的短期影响比较大",
+    "D. 蚂蚁活动会降低黄金芽小蜂的生物防治效果"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列过程不符合负反馈调节机制的是（ ）",
+   "choices": [
+    "A. 淡水中 N、P 超标后引起水华",
+    "B. 猞猁与雪兔捕食关系造成的数量变化",
+    "C. 抗利尿激素调节渗透压的过程",
+    "D. 胰岛素和胰高血糖素调节血糖的过程"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "荧光假单胞菌野生型菌落为平滑型（SM），突变后可产生皱缩型（WS）和模糊型（FS）菌落。科研人员在液体培养基中静置培养野生型，其种群增长曲线如图 1 所示；在液体培养基中振荡培养野生型，其种群增长曲线如图 2 所示。下列相关分析不正确的是（ ）\n\n![](images/0c5c4b9860edd996546e445e0fb383be6798bfa2ff96a2e6c8c275dfa1c26a11.jpg)\n图1\n\n![](images/4baa7403e490501905e548b89c63ce9b87c66c1f1c1e315d089a9d5c87654efe.jpg)\n图2",
+   "choices": [
+    "A. 振荡培养时产生的 WS 和 FS 可能与溶氧量变化相适应",
+    "B. WS 第 4 天后在竞争中占有优势并会保持 S 形增长",
+    "C. 第 8 天后的变化与营养不足和代谢产物积累有关",
+    "D. SM 在振荡培养时的突变和适应有利于物种生存"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列实验需要利用光学显微镜进行观察或统计的是（ ）",
+   "choices": [
+    "A. 计数平板上尿素分解菌的菌落数量",
+    "B. 利用二苯胺鉴定 DNA 的粗提物",
+    "C. 用血细胞计数板计数培养液中酵母菌种群数量",
+    "D. 观察菊花外植体的生长状况"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "乳酸乙酯是白酒中重要的呈香物质，由乳酸脱氢酶催化产生，影响白酒品质和风格。科研人员将酿酒酵母质粒上的丙酮酸脱氢酶基因（PD）替换为植物乳杆菌中的乳酸脱氢酶基因（L-PG），可获得乳酸乙酯高产菌株，该过程如下图所示。下列关于该过程的分析不合理的是（ ）\n\n![](images/1479296871c5308b0d65844bf047cf1725e735dc8b977eb6c28dcd460421e739.jpg)",
+   "choices": [
+    "A. 转入的 L-PG 基因表达产物不能影响酿酒酵母活性",
+    "B. 可以利用 PCR 技术筛选含有 L-PG 基因的受体细胞",
+    "C. 通过同源重组实现酵母菌的 PD 基因被替换为 L-PG 基因",
+    "D. 标记基因 Ampr可检测是否成功构建乳酸乙酯高产菌株"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于生命安全与健康的做法，不合理的是（ ）",
+   "choices": [
+    "A. 为防止视网膜损伤和其他外伤，参加户外冰雪运动时选用合适的护具",
+    "B. 为达到减肥的目的，青少年可采取节食、熬夜和服用减肥药物的方式",
+    "C. 为防控核化生有害因子，应加强国门生物安全查验和口岸动植物检疫",
+    "D. 为提高食品安全性，商家和生产商应提供食品安全溯源和管理的信息"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）影响飞蝗种群数量变化的因素包括非生物因素和 _。研究表明，在群聚激素影响下，飞蝗种群由散居型可转变为群聚型，形成超大型种群，可导致蝗灾。从种群特征分析，群聚激素导致发生改变。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 生物因素 $\\textcircled{2}$ . 种群的空间特征",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）为确定飞蝗分泌的挥发性物质中，哪一种为群聚激素，科研人员分别向A 区和B 区通入不同物质，记录飞蝗在不同区域的停留时间，结果如下表所示。\n\n<table><tr><td>组别</td><td>A区</td><td>B区</td></tr></table>\n\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>通入物质</td><td rowspan=1 colspan=1>停留时间 (s)</td><td rowspan=1 colspan=1>通入挥发性物质</td><td rowspan=1 colspan=1>停留时间(s)</td></tr><tr><td rowspan=1 colspan=1>第1组</td><td rowspan=1 colspan=1>溶剂</td><td rowspan=1 colspan=1>430</td><td rowspan=1 colspan=1>苯乙腈 (PAN)</td><td rowspan=1 colspan=1>170</td></tr><tr><td rowspan=1 colspan=1>第2组</td><td rowspan=1 colspan=1>溶剂</td><td rowspan=1 colspan=1>190</td><td rowspan=1 colspan=1>4-乙烯基苯甲醚（4-VA)</td><td rowspan=1 colspan=1>410</td></tr><tr><td rowspan=1 colspan=1>第3组</td><td rowspan=1 colspan=1>溶剂</td><td rowspan=1 colspan=1>285</td><td rowspan=1 colspan=1>苯乙醇 (PhA)</td><td rowspan=1 colspan=1>315</td></tr></table>\n\n科研人员据此初步确定 4-VA 是群聚激素，判断依据是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "B 区通入的是挥发性物质，4-乙烯基苯甲醚（4-VA）后停留时间最长",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为进一步确定4-VA 的作用，科研人员利用4-VA 及其溶剂进行图1 所示的室外草地诱捕实验，结果如图 2 所示。\n\n□对照 4-VA\n\n![](images/99c7c60332c17ddc2923d1caf2c73e13cde76868f42027075f2cee04f58b11c3.jpg)\n图1\n\n![](images/d3f02418dced6ff7336f668c4bbf69824b915607ba3757520e73608664370dec.jpg)\n图2\n\n$\\textcircled{1}$ 据图1 分析，本实验采用的调查方法属于 法。为确保取样的随机性，本实验所采取的措施有_ （写出一点）。\n\n$\\textcircled{2}$ 据图 2 结果可得出的结论是 c",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 样方 $\\textcircled{2}$ . 每个样方距离中心点都是 3m，且每个样方之间都是 2m $\\textcircled{3}$ . 4-VA 是群聚激素",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）飞蝗在历史上曾造成大面积减产，有人提出要将其完全消灭，你认为该观点合理？\n\n理由是 0",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ . 不合理 $\\textcircled{2}$ . 若将飞蝗完全消灭，则会影响其天敌等其他生物，进而导致生物多样性降低",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）科研人员利用黄金仓鼠进行图 1 所示的实验。\n\n![](images/fd7b7ceb722b075afaafd705f51b3c3c09d24192cfc08195727210b2463ec732.jpg)\n\n$\\textcircled{1}$ 将野生型杂交，用 法将基因编辑相关的核酸片段等物质注入从雌鼠体内获得的2 细胞胚胎中，使胚胎细胞中的 W 基因被破坏。将处理后的 $^ 2$ 细胞胚胎利用 _技术转移到已受孕的白化个体子宫内，获得子代后进行筛选。\n\n$\\textcircled{2}$ 本实验中，科研人员从子代幼鼠中筛选得到W 基因突变体 思路是 。对其筛选得到的 W 基因突变体进行 PCR 检测，以确定基因编辑是否成功。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 显微注射 $\\textcircled{2}$ . 胚胎移植 $\\textcircled{3}$ . 保留子代中表现型为野生型的个体",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员观察野生型与 W 基因缺失突变体的卵裂过程，结果如图 2。\n\n![](images/48113997517dbd63ddd08924a7b10165e4d0d985d50ab926bfd7b16d8fe07753.jpg)\n图2\n\n$\\textcircled{1}$ 据图分析，突变体卵裂的异常表现是$\\textcircled{2}$ 为研究突变体卵裂异常 的原因，科研人员进一步对野生型与突变体卵裂过程中不同长度的 PiRNA 含量进行测定，结果如图 3。\n\n![](images/9d078be388afcfa6dea6997651e9f2bd7ac2e1fa059437bae6b6c09c67f92c3a.jpg)\n图 3\n\n结果显示，与野生型相比，突变体卵裂过程中，长度大于 20nt 的 PiRNA 的变化是 -0$\\textcircled{3}$ 综合上述结果推测，突变体卵裂异常的原因可能是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ . 卵裂 33h 后，停滞在二细胞胚胎期$\\textcircled{2}$ . 均低于野生型，且 9h 和 33h 与野生型的差异较 44h 和 52h 更大$\\textcircled{3}$ . W 蛋白不表达，长度大于 20nt 的 PiRNA 减少，二者结合量下降，卵裂停滞",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）树突状细胞在免疫调节中具有 和呈递抗原的功能。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "摄取、加工处理",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员分别测定原发肝癌（PT）和复发肝癌（RT）的多个组织样品中树突状细胞的数量，得到如图所示结果。与 PT 相比，RT 样品中树突状细胞",
+   "choices": [],
+   "passage": "p3",
+   "answer": "比例高的样品数量多",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）树突状细胞将抗原呈递给 ，后者分泌细胞因子，刺激细胞毒性T 细胞分裂、分化成新的细胞毒性T 细胞和记忆T 细胞。在RT 患者中，细胞毒性T 细胞活化后的功能是 0",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 辅助性 T 细胞 $\\textcircled{2}$ . 识别并裂解靶细胞/识别并裂解肿瘤细胞",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）科研人员对 PT 和 RT 组织样品中的细胞毒性 T 细胞进行检测。\n\n$\\textcircled{1}$ 结果显示，RT 中的细胞毒性 T 细胞数量仅为 PT 中细胞毒性 T 细胞数量的 $6 7 \\%$ ，这可能是由于 RT 组织中细胞毒性 T 细胞接受细胞因子刺激后， _造成的。\n\n$\\textcircled{2}$ 为进一步从分子水平探究在 RT 患者体内，细胞毒性 T 细胞数量发生变化的原因，科研人员查到如下资料。请以研究者的身份学习短文，参与实验设计。\n\n在正常细胞免疫中，对细胞毒性T 细胞的基因转录特征进行分析，发现klrb、il23a 等基因表达相对下调，而细胞因子基因表达上调，促进细胞毒性T 细胞被招募到肿瘤组织；ox40 基因表达上调，使细胞毒性T 细胞表现出更容易激活的状态；同时 pdgf 基因表达会相应下调，以解除对细胞毒性 T 细胞增殖的抑制作用。\n\n第一步：筛选目标基因。选择 基因并检测其表达量。\n\n第二步：预期结果。若 _，则支持①的实验结果和推测。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 增殖较少 $\\textcircled{2}$ . pdgf$\\textcircled{3}$ . RT 患者的细胞毒性 $\\mathrm { T }$ 细胞中，pdgf 基因表达比 $\\mathrm { P T }$ 患者高",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.5",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（5）基于特异性免疫相关知识，分析（2）（4）实验结果是否相互支持并说明理由： 由此提出一个可进一步探究的科学问题： -0",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 不能相互支持，树突状细胞比例高，本可以引起细胞毒性 T 细胞增多，但实际增殖减少$\\textcircled{2}$ . 树突状细胞的抗原呈递能力是否减弱? /细胞毒性T 细胞是否存在其他抑制增殖的基因?",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）在植物生长发育过程中，植物光敏色素可以 并传递信号，启动相关的生理反应。光除了作为信号参与调控外，还是植物进行 _的能量来源。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ . 接受光刺激 $\\textcircled{2}$ . 光合作用",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）Pfr 和 Pr 的活性不同，它们之间发生的可逆转化是光引起光敏色素 _改变导致的。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "空间结构",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "choice",
+   "stem": "（3）从文中信息分析，下列叙述合理的是",
+   "choices": [
+    "A. 绿色植物中，Pr 的合成与核糖体有关，Pfr 转运与线粒体有关",
+    "B. PrA 缺少 NLS，无法转变为 Pfr 形式，只能以 Pr 形式进入细胞核",
+    "C. 红光下，FHY1/FHL 蛋白对于 PrA 转变为 PfrA 至关重要",
+    "D. PfrA 和 PfrB 进细胞核时，所需的 NLS 来源不同",
+    "E. 光下生长的植物 Pr 和 Pfr 分别存在于细胞质和细胞核中"
+   ],
+   "passage": "p4",
+   "answer": "AD",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（4）从物质与能量的角度，用 30 字阐释仅由一种物质进行可逆转化响应光信号的意义 -0",
+   "choices": [],
+   "passage": "p4",
+   "answer": "可以减少物质合成量，节约能量的消耗；且单一物质可逆转化更快捷",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}
