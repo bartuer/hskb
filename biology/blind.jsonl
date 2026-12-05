@@ -1559,3 +1559,33 @@
 {"id": "biology.xc-qm.2020.q19.2", "source": "xc-qm-2020", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T01:52:05Z"}
 {"id": "biology.xc-qm.2020.q19.3", "source": "xc-qm-2020", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T01:52:07Z"}
 {"id": "biology.xc-qm.2020.q18.1", "source": "xc-qm-2020", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T01:52:08Z"}
+{"id": "biology.hd-qm.2020.q16.3", "source": "hd-qm-2020", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:43Z"}
+{"id": "biology.hd-qm.2020.q21.3", "source": "hd-qm-2020", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:43Z"}
+{"id": "biology.hd-qm.2020.q7", "source": "hd-qm-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:44Z"}
+{"id": "biology.hd-qm.2020.q11", "source": "hd-qm-2020", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:43Z"}
+{"id": "biology.hd-qm.2020.q22.3", "source": "hd-qm-2020", "page": 38, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:50Z", "first_problems": ["题干①末尾缺少“定期检测混合菌液培养板上两种菌的数量，得到图2所示结果。”"], "fixed_tried": true}
+{"id": "biology.hd-qm.2020.q20.5", "source": "hd-qm-2020", "page": 33, "exact": false, "first_exact": false, "problems": ["记录标注了两幅配图，但原页该小题没有配图。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:50Z", "first_problems": ["记录的 figures 非空，但原页中该小题没有配图。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2020.q17.1", "source": "hd-qm-2020", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:48Z"}
+{"id": "biology.hd-qm.2020.q5", "source": "hd-qm-2020", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:48Z"}
+{"id": "biology.hd-qm.2020.q19.2", "source": "hd-qm-2020", "page": 28, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:54Z", "first_problems": ["题干缺少“三区线虫数量统计结果如图所示”前的完整句子，原文为“三个区线虫数量统计结果如图所示。”"], "fixed_tried": true}
+{"id": "biology.hd-qm.2020.q20.3", "source": "hd-qm-2020", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:52Z"}
+{"id": "biology.hd-qm.2020.q13", "source": "hd-qm-2020", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:53Z"}
+{"id": "biology.hd-qm.2020.q14", "source": "hd-qm-2020", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:54Z"}
+{"id": "biology.hd-qm.2020.q18.1", "source": "hd-qm-2020", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:57Z"}
+{"id": "biology.hd-qm.2020.q21.1", "source": "hd-qm-2020", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:57Z"}
+{"id": "biology.hd-qm.2020.q21.2", "source": "hd-qm-2020", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:58Z"}
+{"id": "biology.hd-qm.2020.q6", "source": "hd-qm-2020", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:06:57Z"}
+{"id": "biology.hd-qm.2020.q20.2", "source": "hd-qm-2020", "page": 32, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:02Z", "first_problems": ["题干缺少原文句子：“用这种方法，可以确定TALE蛋白的氨基酸序列，进而人工合成TALE蛋白基因。”"], "fixed_tried": true}
+{"id": "biology.hd-qm.2020.q22.2", "source": "hd-qm-2020", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:02Z"}
+{"id": "biology.hd-qm.2020.q17.2", "source": "hd-qm-2020", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:02Z"}
+{"id": "biology.hd-qm.2020.q20.1", "source": "hd-qm-2020", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:04Z"}
+{"id": "biology.hd-qm.2020.q18.3", "source": "hd-qm-2020", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:05Z"}
+{"id": "biology.hd-qm.2020.q9", "source": "hd-qm-2020", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:06Z"}
+{"id": "biology.hd-qm.2020.q15", "source": "hd-qm-2020", "page": 18, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:08Z", "first_problems": ["题干中“将两种植物的体细胞”比原图“将两种植物体细胞”多了“的”字。"], "fixed_tried": true}
+{"id": "biology.hd-qm.2020.q10", "source": "hd-qm-2020", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:08Z"}
+{"id": "biology.hd-qm.2020.q19.4", "source": "hd-qm-2020", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:08Z"}
+{"id": "biology.hd-qm.2020.q18.4", "source": "hd-qm-2020", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:10Z"}
+{"id": "biology.hd-qm.2020.q22.1", "source": "hd-qm-2020", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:12Z"}
+{"id": "biology.hd-qm.2020.q8", "source": "hd-qm-2020", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:12Z"}
+{"id": "biology.hd-qm.2020.q12", "source": "hd-qm-2020", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:13Z"}
+{"id": "biology.hd-qm.2020.q18.2", "source": "hd-qm-2020", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:07:14Z"}

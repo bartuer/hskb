@@ -1,0 +1,600 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "16",
+   "text": "他莫昔芬（Tam）是一种治疗乳腺癌的药物，患者长期使用后药效降低，科研人员对此进行研究。"
+  },
+  {
+   "pid": "p2",
+   "title": "17",
+   "text": "亨廷顿舞蹈症（HD）患者是由于编码亨廷顿蛋白的基因（ $_ \\mathrm { H }$ 基因）序列中的三个核苷酸（CAG）发生多次重复所致。"
+  },
+  {
+   "pid": "p3",
+   "title": "18",
+   "text": "植物在受到机械损伤或病虫侵害时，会表达一种防御蛋白— —蛋白 P。为研究一种新的植物激素茉莉酸对蛋白 P 基因表达的影响，科研人员用番茄植株进行实验。"
+  },
+  {
+   "pid": "p4",
+   "title": "19",
+   "text": "为了解不同害虫防治策略对梨园土壤线虫的影响，科研人员将某梨园划分为三个区进行一年的实验研究。实验处理如下：\n常规区：频繁化学防治，喷施化学杀虫药剂 9 次；\n实验 $1$ 区：农药减施防治，喷施化学杀虫药剂 4 次；\n实验 2 区：植物源药物减施防治，喷施药剂 4 次。"
+  },
+  {
+   "pid": "p5",
+   "title": "20",
+   "text": "阅读下面的材料，完成（1）～（5）题。\n科研人员建立了一种新的靶向基因敲除技术——TALEN 技术（原理见下图）。TALEN 技术使用的基因敲除工具是由 DNA 识别域和核酸内切酶两个部分组成的蛋白质。科学家发现了一种细菌蛋白质（TALE），它的二连氨基酸（NI、NG、HD、NN，其中字母 N、I、G、H、D 分别代表了一种氨基酸）与四种碱基（A、G、C、T）有恒定的对应关系：NI 识别 A，NG 识别 T，HD 识别 C，NN 识别 G。FokⅠ 是一种形成二聚体后具有核酸内切酶活性的蛋白单体。因此，可以利用 TALE 作为 DNA 识别域，用 FokⅠ 二聚体定点切断 DNA。\n![](images/2de2b53815d28d88fa049c6c78c930a17e4ad3414443672211f712fe0612ffd1.jpg)\n图1\n科学家发现水稻植株无论是否具有光周期敏感蛋白基因 P，在短日照条件下均表现为雄性可育。在长日照条件下，具有光周期敏感蛋白的水稻才能雄性可育。基因 P 只在单倍体花粉细胞中表达，使其能够合成淀粉。科研人员使用 TALEN 技术对水稻基因 $\\mathrm { P }$ 进行靶向敲除，以得到光敏雄性不育水稻新品种。"
+  },
+  {
+   "pid": "p6",
+   "title": "21",
+   "text": "科研人员在杂交瘤细胞的基础上，获得了双杂交瘤细胞，能够产生双特异性抗体，该抗体可以同时结合两种抗原。"
+  },
+  {
+   "pid": "p7",
+   "title": "22",
+   "text": "为探究细菌间的相互作用，科研人员利用基因工程技术，对无法利用乳糖的大肠杆菌进行改造。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于生命活动的叙述中，正确的是",
+   "choices": [
+    "A. 噬菌体依靠自身核糖体合成蛋白质",
+    "B. 肺炎双球菌在细胞核中转录 mRNA",
+    "C. 蓝藻的高尔基体参与细胞壁的形成",
+    "D. 人的成熟红细胞依赖无氧呼吸供能"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将编号为甲、乙、丙的三个相同透光玻璃瓶放入池塘水深 $0 . 5 \\mathrm { m }$ 处，装入等量含有浮游植物的池塘水。甲瓶立即测定并记录水中氧含量，乙、丙瓶均密封，丙瓶装入不透光袋中，与乙瓶一同放回水深 $0 . 5 \\mathrm { m }$ 处，$2 4 \\mathrm { { h } }$ 后测定并记录水中氧含量，得到表中结果。下列相关分析，正确的是\n<table><tr><td rowspan=1 colspan=1>玻璃瓶</td><td rowspan=1 colspan=1>氧含量</td></tr><tr><td rowspan=1 colspan=1>甲</td><td rowspan=1 colspan=1>4mg</td></tr><tr><td rowspan=1 colspan=1>乙</td><td rowspan=1 colspan=1>5.2 mg</td></tr><tr><td rowspan=1 colspan=1>丙</td><td rowspan=1 colspan=1>3.3 mg</td></tr></table>",
+   "choices": [
+    "A. $2 4 \\mathrm { { h } }$ 后乙瓶中的二氧化碳含量高于开始时",
+    "B. 丙瓶浮游植物的线粒体中没有ATP 产生",
+    "C. 乙瓶浮游植物 24 h 光合作用产生的氧量为 $1 . 9 \\mathrm { m g }$",
+    "D. 乙瓶与甲瓶的氧含量差值为浮游植物呼吸消耗量"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "果蝇的眼色有一种隐性突变体一猩红眼（ $\\left. { \\Gamma } \\mathbf { r } _ { 1 } \\mathbf { r } _ { 1 } \\right.$ ）。研究者获得了两个新的朱砂眼隐性突变体一朱砂眼 a$\\left( \\Gamma _ { 2 } \\Gamma _ { 2 } \\right)$ ）和朱砂眼 b（ $\\left( \\Gamma _ { 3 } \\Gamma _ { 3 } \\right)$ ），做了如下杂交实验。据此分析错误的是（ ）\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>亲本组合</td><td rowspan=1 colspan=1>F1</td></tr><tr><td rowspan=1 colspan=1>I</td><td rowspan=1 colspan=1>朱砂眼a×猩红眼</td><td rowspan=1 colspan=1>野生型</td></tr><tr><td rowspan=1 colspan=1>Ⅱ:</td><td rowspan=1 colspan=1>朱砂眼a×朱砂眼b</td><td rowspan=1 colspan=1>朱砂眼</td></tr><tr><td rowspan=1 colspan=1>Ⅲ</td><td rowspan=1 colspan=1>朱砂眼b×猩红眼</td><td rowspan=1 colspan=1>野生型</td></tr></table>",
+   "choices": [
+    "A. $\\boldsymbol { \\mathrm { r } } _ { 1 }$ 和 $\\mathbf { r } _ { 2 }$ 不是等位基因",
+    "B. $\\mathbf { r } _ { 2 }$ 和 ${ \\bf r } _ { 3 }$ 是等位基因",
+    "C. $\\boldsymbol { \\mathrm { r } } _ { 1 }$ 和 ${ \\bf r } _ { 3 }$ 一定位于非同源染色体上",
+    "D. Ⅲ 组 $\\mathrm { F } _ { 1 }$ 的自交后代一定出现性状分离"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员测定某噬菌体单链 DNA 的序列，得到其编码蛋白质的一些信息，如下图所示。据此作出的分析，不正确的是\n![](images/78fa07889466199907363993ad4cc3824a426191be950febfd07c70b0af86947.jpg)",
+   "choices": [
+    "A. 谷氨酸（Glu）至少有两种密码子",
+    "B. 终止密码子分别为 TAA 或 TGA",
+    "C. 一个碱基对替换可能引起两种蛋白发生改变",
+    "D. 基因重叠能经济地利用 DNA 的遗传信息量"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图是植物激素生长素（IAA）和赤霉素（GA）对拟南芥根和茎生长的影响。据图作出的分析，正确的是（ ）\n![](images/efa7c4dbacc1a37af02656ecbfcaac38c197d5fd61607497c3ca862fd47fdaf5.jpg)",
+   "choices": [
+    "A. 相对根而言，茎对 IAA 和 GA 更敏感",
+    "B. IAA 浓度为 b 时，根不生长",
+    "C. IAA 浓度大于 c 时，茎的生长受抑制",
+    "D. 仅 IAA 表现出两重性，GA 无两重性"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关植物激素及其类似物在农业生产实践中的应用，不合理的是",
+   "choices": [
+    "A. 葡萄枝扦插前浸泡生长素类似物溶液有利生根",
+    "B. 玫瑰鲜切花施用细胞分裂素能保持花朵的新鲜",
+    "C. 番茄开花座果时喷洒脱落酸可有效防止落花落果",
+    "D. 香蕉成熟前喷施乙烯利溶液可以促进果实成熟"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "内环境稳态是维持机体正常生命活动的必要条件。下列相关叙述中，正确的是",
+   "choices": [
+    "A. 正常情况下抗体、氨基酸、糖原均会出现在内环境中",
+    "B. 细胞内高 $\\mathrm { N a ^ { + } }$ 、细胞外高 K+有利于神经细胞产生兴奋",
+    "C. 葡萄糖在内环境中彻底氧化分解为生命活动提供能量",
+    "D. 内环境稳态有利于机体新陈代谢中酶促反应的正常进行"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究突触间作用关系时，进行如图 1 实验，结果如图 2、3。下列分析正确的是（ ）\n![](images/d185c492e411c5d2c3b8371be5dcc8e229bb05d636f24378a88723a88d5a2a87.jpg)\n图\n![](images/b5586a435b0fa5896b9116bf908d3c3728ed12559fc6e909af615bfd45b0ce6f.jpg)\n图2\n![](images/44f959a335f3b92fbadcd0354b858a427f72758bac115c91ceae7b90d08239a3.jpg)\n图3",
+   "choices": [
+    "A. 轴突 1 释放的递质可引起 $\\mathrm { K } ^ { + }$ 快速流出神经元 M",
+    "B. 轴突 1、2 释放的递质均可改变突触后膜的离子通透性",
+    "C. 轴突 2 释放的递质直接抑制神经元 $\\mathbf { M }$ 产生兴奋",
+    "D. 轴突 1 释放的递质能与轴突 $2$ 和神经元 M 的受体结合"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下表为某人血液中甲状腺激素的检测结果。据此分析，其体内最不可能发生的是\n<table><tr><td rowspan=1 colspan=1>检测项目</td><td rowspan=1 colspan=1>测定值</td><td rowspan=1 colspan=1>参考范围</td><td rowspan=1 colspan=1>单位</td></tr><tr><td rowspan=1 colspan=1>甲状腺激素</td><td rowspan=1 colspan=1>10.0</td><td rowspan=1 colspan=1>3.1~6.8</td><td rowspan=1 colspan=1>pmol/L</td></tr></table>",
+   "choices": [
+    "A. 促甲状腺激素分泌增加",
+    "B. 体温可能比正常人高",
+    "C. 组织细胞代谢的速率提高",
+    "D. 神经系统的兴奋性高"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "质量分数为 $5 \\%$ 的葡萄糖溶液为血浆的等渗溶液。给健康人静脉滴注 $1 0 0 ~ \\mathrm { { m L } }$ 的 $1 0 \\%$ 葡萄糖溶液后，一段时间内会发生",
+   "choices": [
+    "A. 尿液中有大量糖原",
+    "B. 血浆中抗利尿激素的浓度降低",
+    "C. 胰岛 A 细胞的分泌增强",
+    "D. 组织细胞摄取并氧化葡萄糖增加"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某种致病性极强的细菌外毒素由 $\\alpha$ 和 $\\beta$ 两个亚单位组成，其中β 亚单位无毒性，但能促进 $\\alpha$ 亚单位进入宿主细胞发挥毒性作用。因此，研制疫苗时应选择该细菌的\n$\\textcircled{1}$ 外毒素 $\\textcircled{2}$ 减毒外毒素 $\\textcircled{3}$ 外毒素 $\\alpha$ 亚单位 $\\textcircled{4}$ 外毒素 $\\beta$ 亚单位",
+   "choices": [
+    "A. $\\textcircled{1}$ 或 $\\textcircled{2}$",
+    "B. ① 或③",
+    "C. $\\textcircled{2}$ 或 $\\textcircled{4}$",
+    "D. $\\textcircled{3}$ 或 $\\textcircled{4}$"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为某人工鱼塘食物网及其能量传递示意图（图中数字为能量数值，单位是 $\\mathrm { J } { \\cdot } \\mathrm { m } ^ { - 2 } { \\cdot } \\mathrm { a } ^ { - 1 }$ ）。下列叙述正确 是\n![](images/81adf2b1ea1af5764547f102744e6bfcd128596a7d8356f206a783b7bb14820a.jpg)",
+   "choices": [
+    "A. 该食物网中最高营养级为第四营养级",
+    "B. 该食物网中第一到第二营养级的能量传递效率为 $2 5 \\%$",
+    "C. 太阳鱼呼吸作用消耗的能量为 1357 J·m-2·a-1",
+    "D. 该食物网中的能量在不同营养级之间循环流动"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "以下关于试管动物和克隆动物的说法，正确的是",
+   "choices": [
+    "A. 都需要胚胎移植技术",
+    "B. 都是有性生殖的产物",
+    "C. 都遵循孟德尔的遗传定律",
+    "D. 都与母本的性状相同"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列高中生物学实验或实践活动中，无法达成目的的是",
+   "choices": [
+    "A. 新鲜的葡萄汁中接种一定量的干酵母菌，发酵制作果酒",
+    "B. 消毒后的转基因植物叶片接种到无菌培养基上，培养获得愈伤组织",
+    "C. 煮沸冷却的盐水与预处理的蔬菜混合后装坛，用水封住坛口进行发酵",
+    "D. 在含 DNA 的滤液中加入 $2 \\mathrm { m o l } / \\mathrm { L }$ 的 NaCl 溶液，去除杂质并析出 DNA"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "新疆野生油菜（ $\\left[ \\mathrm { P _ { 1 } } \\right]$ ）具有低芥酸、抗病虫等特性，为了改良甘蓝型油菜（ $\\mathrm { P } _ { 2 }$ ），研究人员将两种植物的体细胞进行融合获得了属间杂种 $\\mathrm { F } _ { 1 }$ ，然后加入 1 对引物进行 PCR 鉴定，结果如图所示。下列叙述不正确的是\n![](images/2439449dc70b663788d320741adb251c1d9da44ce4bd974aa56efdab725f27e6.jpg)\n注：M为标准DNA参照；F,-1和F-2为被检测植株",
+   "choices": [
+    "A. 用纤维素酶和果胶酶处理亲本的体细胞",
+    "B. 用电击可促进两个亲本的原生质体融合",
+    "C. 引物能与 DNA 上多个不同位点结合",
+    "D. 电泳结果表明 $\\mathrm { F } _ { 1 } { - } 1$ 具有 $\\mathrm { { \\cal P } } _ { 1 }$ 、 ${ \\bf P } _ { 2 }$ 的全部遗传信息"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）患乳腺癌的病人几乎都是女性，雌激素能刺激乳腺癌细胞生长和抑制凋亡。雌激素的化学本质是，主要是由女性的 分泌的。临床研究发现，雌激素受体正常的患者使用 Tam 治疗效果较好，受体异常患者疗效较差，这是由于Tam 在靶细胞内与雌激素 雌激素受体，降低了雌激素的作用。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "固醇（脂质）；卵巢；竞争结合",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员测定了初次使用 Tam 乳腺癌患者的癌细胞（细胞系 C）和长期使用 Tam 乳腺癌患者的癌细胞（细胞系 R）在不同 Tam 浓度下的死亡率，结果如图 1。该实验结果表明，长期使用 Tam 的患者癌细胞对 Tam 产生了 _性。\n![](images/2d8aa0c942823a86e918791744fc58451a832c7bf4b4f5b948fb44eb04d9aa3e.jpg)",
+   "choices": [],
+   "passage": "p1",
+   "answer": "耐药",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为研究上述现象出现的原因，科研人员进一步测定细胞系C 和 $\\mathrm { R }$ 的氧气消耗速率及葡萄糖摄取速率，结果如图 2。\n![](images/595be08dec6923e46de5a8b4df0cbb570786825b99af123ae9661dba47454197.jpg)\n氧气消耗速率相对值\n图2\n$\\textcircled{1}$ 由该实验结果推测，由于细胞系 R 的细胞呼吸发生了 的变化，从而使葡萄糖摄取速率明显提高。\n$\\textcircled{2}$ 一种验证上述推测的方法是检测并比较 _产生量。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\textcircled{1}$ 有氧呼吸减弱，无氧呼吸增强；$\\textcircled{2}$ 细胞系 C 和 $\\mathrm { R }$ 的乳酸",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）根据以上研究，长期服用Tam 的乳腺癌患者，可以同时服用 的药物，使Tam 的抗癌效果更好。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "抑制无氧呼吸",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）某 HD 家系图（图 1）及每个个体 CAG 重复序列扩增后，电泳结果如图 2。\n![](images/13ece4af328169de10cd897eb442bbf88ac8a6b95610d1f8224428aba4f508eb.jpg)\n图1\n注：I-1暂未发病，ⅡI代5个个体的年龄在15\\~20岁之间。\n![](images/1f0ff297f7dbdbf2e3836b8de9d72657ab39dd2b61605af8af1479f2d8c70efb.jpg)\n图2\n$\\textcircled{1}$ 据图 1 判断 HD 是一种 染色体遗传病。\n$\\textcircled{2}$ 据图推测，当个体的所有 $\\mathrm { H }$ 基因中CAG 重复次数 25 次时才可能不患病。与Ⅰ-1 比较，Ⅱ-1并未患病，推测该病会伴随 呈渐进性发病。\n$\\textcircled{3}$ 与Ⅰ-1 比较，Ⅱ-1、Ⅱ-3、Ⅱ-4、Ⅱ-5 的 $\\mathrm { H }$ 基因中 CAG 重复次数均有增加，这表明患者Ⅰ-1过程中异常 $\\mathrm { H }$ 基因的重复次数会增加。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 常（或“伴 X”）；$\\textcircled{2}$ 均不超过；年龄增长；$\\textcircled{3}$ 减数分裂形成配子",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）由于缺乏合适的动物模型用于药物筛选，HD 患者目前尚无有效的治疗方法。我国科学家利用基因编辑技术和体细胞核移植技术成功培育出世界首例含人类突变 $_ \\mathrm { H }$ 基因的模型猪，操作过程如图 3。\n![](images/54d4b92e1aec4267a1af034d2051f22dc9460641e1c3bb59fe6fe48398da2c0f.jpg)\n图3\n$\\textcircled{1}$ 从可遗传变异类型来看，模型猪发生的变异是 $\\textcircled{2}$ 筛选含有目的基因的体细胞，将细胞核移植到 中，构建重组细胞，再将重组细胞发育来的早期胚胎移植到代孕母猪体内，获得子代F0，此过程体现出动物细胞核具有\n$\\textcircled{3}$ 将 $\\mathrm { F } _ { 0 }$ 与野生型杂交得到 $\\mathrm { F } _ { 1 }$ ， $\\mathrm { F } _ { 1 }$ 再与野生型杂交得到 $\\mathrm { F } _ { 2 }$ 。在 $\\mathrm { F } _ { 0 }$ 、 $\\mathrm { F } _ { 1 }$ 、 $\\mathrm { F } _ { 2 }$ 中，更适合作为模型猪的是 $\\mathrm { F } _ { 2 }$ 个体，理由是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ 基因突变；$\\textcircled{2}$ 去核卵细胞；全能性；$\\textcircled{3}$ 随着繁殖代数增加， $\\mathrm { F } _ { 2 }$ 个体的 $_ \\mathrm { H }$ 基因中CAG 重复次数更高，发病更早或更严重",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）茉莉酸是在植物生命活动中传递 _，有显著调节作用的微量有机物。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "信息",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员设计了下图所示装置，将番茄叶片C1 和J1 置于封口的玻璃瓶中，其内分别放置含清水或含茉莉酸(具有挥发性)的海绵，叶片M 紧贴在玻璃瓶的封口外。4 小时后，测定各叶片中蛋白P 的mRNA量，结果如下表。\n<table><tr><td rowspan=1 colspan=1>叶片</td><td rowspan=1 colspan=1>蛋白P的mRNA量</td></tr><tr><td rowspan=1 colspan=1>C1</td><td rowspan=1 colspan=1>6±4</td></tr><tr><td rowspan=1 colspan=1>C2</td><td rowspan=1 colspan=1>7±3</td></tr><tr><td rowspan=1 colspan=1>M</td><td rowspan=1 colspan=1>7±3</td></tr><tr><td rowspan=1 colspan=1>J1</td><td rowspan=1 colspan=1>223±7</td></tr><tr><td rowspan=1 colspan=1>J2</td><td rowspan=1 colspan=1>172±4</td></tr></table>\n![](images/702f9efa7e4989ccea0b5fd15391c64db8ad59da026cb1f1e7da01634d21819e.jpg)\n$\\textcircled{1}$ 本实验中，C1 叶片的结果排除了 (写出两点)的影响。 $\\textcircled{2}$ 本实验中，M 叶片的结果说明，J2 叶片蛋白 P 的 mRNA 量变化不是由 引起的。 $\\textcircled{3}$ 本实验可以得出的两个结论有",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ . 玻璃瓶封口、海绵以及叶片自身因素对实验结果 $\\textcircled{2}$ . 茉莉酸直接扩散到玻璃瓶外 $\\textcircled{3}$ . 茉莉酸可促进蛋白P 基因转录增强；茉莉酸通过J1 叶片引起J2 叶片蛋白P 基因转录增强",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）依据上述实验结果，请提出一个清晰的、解释 J2 叶片数据的科学假设:",
+   "choices": [],
+   "passage": "p3",
+   "answer": "J1 叶片中转录的蛋白P 的mRNA 运输至J2 叶片(或茉莉酸通过 $\\mathrm { J } 1$ 叶片运输到J2 叶片，引起蛋白P 基因转录增强或 $\\mathrm { J } 1$ 叶片通过其他信号分子引起J2 叶片蛋白 $\\mathrm { P }$ 基因转录增强)",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）其他研究结果表明，模拟叶片机械损伤可以诱导蛋白P 的表达和脱落酸(ABA)含量增加。科研人员推测，叶片受到机械损伤后内源茉莉酸增加，诱导 ABA 合成增加，ABA 进而促进蛋白 P 的表达。为验证上述推测，需要在上述已知事实的基础上，进一步补充下列实验中的 (选填下列字母)，以完善证据链。\na.给叶片单独施加 ABA，检测蛋白 P 含量b.给叶片同时施加 ABA 和茉莉酸，检测蛋白 P 含量c.机械损伤叶片后，检测损伤叶片的茉莉酸含量d.给叶片单独施加茉莉酸，检测 ABA 含量",
+   "choices": [],
+   "passage": "p3",
+   "answer": "a、c、d",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）为调查土壤线虫数量以及种类，科研人员在梨园中 选择若干取样点，采用 _法进行调查。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "随机；取样器取样（或“样方”）",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）三个区线虫数量统计结果如图所示。该实验结果说明\n![](images/4d14e9ef46ed1f25c1c6daf75421fad1b43517585482a3c5f4aedfc8806c076f.jpg)",
+   "choices": [],
+   "passage": "p4",
+   "answer": "在 $0 { \\sim } 2 0 ~ \\mathrm { c m }$ 土壤中， 减施防治有利于线虫生存，植物源药剂防治效果优于农药防治； ${ > } 2 0 \\mathrm { c m }$ 土壤中，不同措施对土壤线虫无显著影响",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）科研人员又根据线虫的生活习性和取食特点，将土壤线虫划分为 4 个营养类群，再根据调查得到的线虫种类，计算得到各营养类群的相对丰度如下表。\n<table><tr><td colspan=\"1\" rowspan=\"2\">相对丰度营养类群</td><td colspan=\"3\" rowspan=\"1\">0~20 cm</td><td colspan=\"3\" rowspan=\"1\">&gt;20 cm</td></tr><tr><td colspan=\"1\" rowspan=\"1\">常规区</td><td colspan=\"1\" rowspan=\"1\">实验1区</td><td colspan=\"1\" rowspan=\"1\">实验2区</td><td colspan=\"1\" rowspan=\"1\">常规区</td><td colspan=\"1\" rowspan=\"1\">实验1区</td><td colspan=\"1\" rowspan=\"1\">实验2区</td></tr><tr><td colspan=\"1\" rowspan=\"1\">食细菌线虫</td><td colspan=\"1\" rowspan=\"1\">79.92</td><td colspan=\"1\" rowspan=\"1\">80.05</td><td colspan=\"1\" rowspan=\"1\">79.71</td><td colspan=\"1\" rowspan=\"1\">77.45</td><td colspan=\"1\" rowspan=\"1\">60.94</td><td colspan=\"1\" rowspan=\"1\">66.39</td></tr><tr><td colspan=\"1\" rowspan=\"1\">食真菌线虫</td><td colspan=\"1\" rowspan=\"1\">6.54</td><td colspan=\"1\" rowspan=\"1\">6.33</td><td colspan=\"1\" rowspan=\"1\">7.45</td><td colspan=\"1\" rowspan=\"1\">2.69</td><td colspan=\"1\" rowspan=\"1\">2.56</td><td colspan=\"1\" rowspan=\"1\">2.59</td></tr><tr><td colspan=\"1\" rowspan=\"1\">杂食-捕食线虫</td><td colspan=\"1\" rowspan=\"1\">5.77</td><td colspan=\"1\" rowspan=\"1\">5.68</td><td colspan=\"1\" rowspan=\"1\">5.52</td><td colspan=\"1\" rowspan=\"1\">4.45</td><td colspan=\"1\" rowspan=\"1\">4.42</td><td colspan=\"1\" rowspan=\"1\">4.20</td></tr><tr><td colspan=\"1\" rowspan=\"1\">植物寄生线虫</td><td colspan=\"1\" rowspan=\"1\">7.77</td><td colspan=\"1\" rowspan=\"1\">7.94</td><td colspan=\"1\" rowspan=\"1\">7.32</td><td colspan=\"1\" rowspan=\"1\">15.41</td><td colspan=\"1\" rowspan=\"1\">32.08</td><td colspan=\"1\" rowspan=\"1\">26.82</td></tr></table>\n$\\textcircled{1}$ 梨园中的细菌、真菌、线虫和植物等各种生物共同构成了 ，各种线虫在土壤中的分层现象，体现了群落的 _结构。\n$\\textcircled{2}$ 在 $0 \\sim 2 0 ~ \\mathrm { c m }$ 土层，各营养类群线虫相对丰度在3 个区之间均无显著性差异，而在 $> 2 0 \\mathrm { c m }$ 土层，实验区，其余均无显著性差异，群落结构发生了改变。\n$\\textcircled{3}$ 土壤线虫食性多样化，使土壤生态系统营养结构更加复杂，这对提高生态系统的 具有重要意义。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ 生物群落；垂直；$\\textcircled{2}$ 食细菌线虫相对丰度下降，植物寄生线虫相对丰度升高；$\\textcircled{3}$ 抵抗力稳定性（或“自我调节能力”）",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）综合上述实验结果，在农药胁迫较重的土壤浅层，土壤线虫各营养类群均受到影响，导致不同处理间差异主要体现在土壤线虫 上，而在农药胁迫相对较轻的土壤深层，由于 _线虫可能对农药更敏感，导致不同处理间差异主要体现线虫的相对丰度上。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "数量；植物寄生",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）在 TALEN 技术的设计中，选择使用 FokⅠ 单体而不直接使用 FokⅠ 二聚体，这样能减少对 DNA 的切割，保证了基因敲除的靶向性。为了让TALEN 技术能用于各种不同生物、不同基因的敲除没有与TALE 蛋白结合的FokⅠ 二聚体对DNA 的切割应 （选填“具有”或“不具有”）类似于限制酶的“限制性”。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "非靶向（或“随机”）；不具有",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）若TALE 蛋白左臂所识别的基因P 的序列为“-TGACC-” ，则TALE 蛋白左臂对应的二连氨基酸序列应为_ _。用这种方法，可以确定 TALE 蛋白的氨基酸序列，进而人工合成 TALE 蛋白基因。然后将 TALE 蛋白基因与 _基因进行融合，得到融合基因。\n![](images/c8bfa6c10b1571a34a1654ad4b44a5874fa1c785bffffa7a5439496c5e1d0eff.jpg)\n图2",
+   "choices": [],
+   "passage": "p5",
+   "answer": "GNIDD；FokⅠ 单体",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）科研人员用图2 所示的质粒为载体，其中的潮霉素抗性作为标记基因，作用是 _。应选用酶将该质粒与融合基因构建为重组质粒，并将融合基因设法导入到水稻愈伤组织中，再利用技术获得 T0代植株。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "筛选转化成功的受体细胞；BamH Ⅰ 及 DNA 连接；植物组织培养",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）由于基因靶向敲除成功的概率比较低，所以科研人员培育 $\\mathrm { T } _ { 0 }$ 代植株时应保证 日照条件，待其自花受粉得到 $\\mathrm { T } _ { 1 }$ 代，再将 $\\mathrm { T } _ { 1 }$ 代植株 ，并在开花期随机选择一部分植株的花粉进行鉴定，鉴定方法是 _。若观察到某植株的花粉全部未被染成蓝色，则该植株为所需的纯合光敏雄性不育新品种。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "短；在长日照下种植；将花粉用碘液染色后，在显微镜下观察",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）与传统的雄性不育水稻品种相比，光敏雄性不育新品种的优势在于它能实现自交繁殖并保留雄性不育特性，这是因为 _o",
+   "choices": [],
+   "passage": "p5",
+   "answer": "光敏雄性不育新品种在短日照条件下雄性可育，可实现自交繁殖；自交后代能保持基因 P 敲除的纯合性，使其在长日照条件下雄性不育",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）科研人员将抗原 $\\alpha$ 、 $\\beta$ 分别注射到小鼠体内，引起机体的 _免疫， _分泌相应抗体。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "体液；浆细胞",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）科研人员获得上述小鼠的脾脏细胞，制备两种杂交瘤细胞。每种杂交瘤细胞产生的抗体结构、与抗原结合的情况如图 1 所示。\n![](images/aba65e7807ab2d161e5f50f8cf3b4dc01bda00ad3625f269b3b41f08033f20cb.jpg)\n图1\n![](images/31da9e8441430297ddd5a4af3a9be8a21962d9140225dd92bc955bb5751d034f.jpg)\n图2\n$\\textcircled{1}$ 制备杂交瘤细胞时，需将上述小鼠的脾脏组织，用 _处理获得单细胞后，再与小鼠的骨髓瘤细胞融合，筛选得到两种杂交瘤细胞。将两种杂交瘤细胞用 试剂处理促进其融合，在培养基中加入 （天然成分）培养。如果两种细胞成功融合，则会同时表达出抗体的重链A、B 和轻链a、b，这种细胞称作双杂交瘤细胞。\n$\\textcircled{2}$ 抗体由两条重链和两条轻链组成，重链和轻链均分为恒定区和可变区，两条重链依赖于A1 或B1 进行组装（A1 与B1 相同），重链与轻链的组装依赖于恒定区A2、a 或B2、b（a 与b 相同）。因此，双杂交瘤细胞产生的抗体种类较多，其中有一种抗体能同时与抗原 $\\alpha$ 、 $\\beta$ 结合称为双特异性抗体，如图2。请将A1、A2、B1、B2、a、b、 $\\alpha$ 、β 等字符填入下面的表格中 _o\n<table><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td></tr></table>\n<table><tr><td rowspan=1 colspan=1>A2</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>α</td></tr></table>\n$\\textcircled{3}$ 为使双杂交瘤细胞只产生图2 所示双特异性抗体，降低纯化分离成本，科研人员对重链、轻链的结构进行改造。改造思路是在A、B、a、b 的恒定区通过改变 ，进而改变蛋白质的空间结构，实现“榫卯”式互补组装的唯一性，这种改造属于现代生物技术中的 _工程。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ 胰蛋白酶；PEG（或“聚乙二醇”）；动物血清\n<table><tr><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>id:</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>A2</td><td rowspan=1 colspan=1>B2</td><td rowspan=1 colspan=1>a</td><td rowspan=1 colspan=1>b</td><td rowspan=1 colspan=1>(αd</td><td rowspan=1 colspan=1>(αd</td></tr></table>\n$\\textcircled{3}$ 氨基酸种类（或“序列”）；蛋白质",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）结合双特异性抗体特点，请分析其在肿瘤治疗方面的应用前景：",
+   "choices": [],
+   "passage": "p6",
+   "answer": "研制与肿瘤细胞和抗肿瘤药物结合的双特异性抗体，特异性杀死肿瘤细胞",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "22.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）将乳糖酶基因转入大肠杆菌，获得营养菌（能利用乳糖）；将抗生素 CRO 降解酶基因转入大肠杆菌，获得抗性菌。将得到的两种菌分别接种于 培养基进行扩大培养。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "液体",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "22.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）将两种菌分别用 进行一系列梯度稀释，然后用 法单独接种于加入含 CRO 并以乳糖为唯一碳源的培养基中， 培养一段时间后，培养皿中均未出现菌落，推测两种菌 （填“发生”或“未发生”）可遗传变异。若将两种菌混合接种，则培养一段时间后，培养皿中有菌落长出，且同时含有两种菌，推测两种菌实现了“互利共生”。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "无菌水；涂布；未发生",
+   "score": null,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "22.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为进一步探究上述现象的原因，科研人员设计了图 $1$ 所示装置进行实验。\n培养基营养菌和抗性菌混合菌液\n![](images/fd4fef26de4600be5dae6b9f32ed1c451677466dd45b6789bdc3e29d6827fc63.jpg)\n注：图中箭头表示培养基渗透方向图1\n$\\textcircled{1}$ 在接种了营养菌和抗性菌混合菌液的培养板左侧，加入含 的培养基，培养基可从左侧逐渐扩散到混合菌液培养板上。定期检测混合菌液培养板上两种菌的数量，得到图2 所示结果。\n![](images/dbe255ee95c8721b21ac9ccd918bf20eec87e9de09a8a9cec8fff821e59139e1.jpg)\n图2\n营养菌 抗性菌\n注： 处代表混合菌液培养板上细菌的存活率相对值为1，即与0h数量相同。→以上数值越大，细菌数量越大，以下表示存活率降低。\n$\\textcircled{2} 0 \\sim 1 0 \\mathrm { h }$ ，营养菌的数量变化是\n$\\textcircled{3} 1 0 \\sim 4 5 \\mathrm { h }$ ，营养菌和抗性菌的变化趋势是二者均显著增加并逐渐 _，其原因是",
+   "choices": [],
+   "passage": "p7",
+   "answer": "$\\textcircled{1} \\mathrm { C R O }$ 并以乳糖为唯一碳源；$\\textcircled{2}$ 近培养基端（相对距离 $0 \\sim 5 0 0$ 之间）数量显著减少，远培养基端（相对距离 $5 0 0 { \\sim } 1 0 0 0$ 之间）略有增长；$\\textcircled{3}$ 向近培养基端（相对距离 0 的方向）增殖；抗性菌增殖，降解了 CRO，使营养菌能存活并增殖；营养菌增殖，分解乳糖，代谢产物为抗性菌生长提供碳源",
+   "score": null,
+   "q_points": null,
+   "figure": true
+  }
+ ]
+}
