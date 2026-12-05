@@ -1774,3 +1774,22 @@
 {"id": "physics.hd-qm.2016.q3", "source": "hd-qm-2016", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:23:38Z", "first_problems": ["题干原文为“中存在沿x轴正方向的匀强磁场”，记录为“中存在有沿x轴正方向的匀强磁场”，多了“有”字。"], "fixed_tried": true, "note": "false miss: pdftotext of the 解析版 reads '中存在有沿x轴'"}
 {"id": "physics.hd-qm.2016.q18.2", "source": "hd-qm-2016", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:23:36Z"}
 {"id": "physics.hd-qm.2016.q11.3", "source": "hd-qm-2016", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:23:36Z"}
+{"id": "physics.hd-ym.2018.q16", "source": "hd-ym-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:37Z"}
+{"id": "physics.hd-ym.2018.q23.1", "source": "hd-ym-2018", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:36Z"}
+{"id": "physics.hd-ym.2018.q19", "source": "hd-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:35Z"}
+{"id": "physics.hd-ym.2018.q23.3", "source": "hd-ym-2018", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:35Z"}
+{"id": "physics.hd-ym.2018.q22.3", "source": "hd-ym-2018", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:35Z"}
+{"id": "physics.hd-ym.2018.q13", "source": "hd-ym-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:36Z"}
+{"id": "physics.hd-ym.2018.q24.1", "source": "hd-ym-2018", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:36Z"}
+{"id": "physics.hd-ym.2018.q15", "source": "hd-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:35Z"}
+{"id": "physics.hd-ym.2018.q18", "source": "hd-ym-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:40Z", "first_problems": ["B项原文为“搬运Δq的电量”，记录多了“至”字。"], "fixed_tried": true}
+{"id": "physics.hd-ym.2018.q21.1", "source": "hd-ym-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:40Z"}
+{"id": "physics.hd-ym.2018.q24.2", "source": "hd-ym-2018", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:39Z"}
+{"id": "physics.hd-ym.2018.q24.3", "source": "hd-ym-2018", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:39Z"}
+{"id": "physics.hd-ym.2018.q23.2", "source": "hd-ym-2018", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:39Z"}
+{"id": "physics.hd-ym.2018.q21.2", "source": "hd-ym-2018", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:42Z", "first_problems": ["题干中“该同学从以上记载中选择合适的器材”与原图不符；原图为“该同学从上述器材中选择合适的器材”。"], "fixed_tried": true}
+{"id": "physics.hd-ym.2018.q20", "source": "hd-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:40Z"}
+{"id": "physics.hd-ym.2018.q22.1", "source": "hd-ym-2018", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:40Z"}
+{"id": "physics.hd-ym.2018.q17", "source": "hd-ym-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:43Z"}
+{"id": "physics.hd-ym.2018.q14", "source": "hd-ym-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:44Z"}
+{"id": "physics.hd-ym.2018.q22.2", "source": "hd-ym-2018", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T04:12:44Z", "first_problems": ["题干中“离地15 m高”与原图“离地面15 m高”不符，缺少“面”字。"], "fixed_tried": true}
