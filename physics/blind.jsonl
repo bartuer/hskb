@@ -1899,3 +1899,18 @@
 {"id": "physics.hd-qm.2018.q15.3", "source": "hd-qm-2018", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T13:22:17Z", "note": "reviewer false negative: q15.3 shares the q15 stem figure (图17), same as q15.2"}
 {"id": "physics.hd-qm.2018.q17.2", "source": "hd-qm-2018", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T13:22:17Z"}
 {"id": "physics.hd-qm.2018.q13.2", "source": "hd-qm-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T13:22:17Z"}
+{"id": "physics.hd-ym.2016.q24.1", "source": "hd-ym-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:05Z"}
+{"id": "physics.hd-ym.2016.q23.2", "source": "hd-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:05Z"}
+{"id": "physics.hd-ym.2016.q24.2", "source": "hd-ym-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:08Z"}
+{"id": "physics.hd-ym.2016.q22.1", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:05Z"}
+{"id": "physics.hd-ym.2016.q23.1", "source": "hd-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:05Z"}
+{"id": "physics.hd-ym.2016.q22.2", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T17:59:49Z"}
+{"id": "physics.hd-ym.2016.q13", "source": "hd-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:05Z"}
+{"id": "physics.hd-ym.2016.q20", "source": "hd-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:05Z"}
+{"id": "physics.hd-ym.2016.q17", "source": "hd-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T17:59:53Z"}
+{"id": "physics.hd-ym.2016.q18", "source": "hd-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T17:59:59Z"}
+{"id": "physics.hd-ym.2016.q14", "source": "hd-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:03Z"}
+{"id": "physics.hd-ym.2016.q21.2", "source": "hd-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:08Z"}
+{"id": "physics.hd-ym.2016.q15", "source": "hd-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:08Z"}
+{"id": "physics.hd-ym.2016.q19", "source": "hd-ym-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:10Z"}
+{"id": "physics.hd-ym.2016.q22.3", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:00:11Z", "first_problems": ["原图中功率符号为 P₀，记录写为 P，遗漏下标 0。"], "fixed_tried": true}
