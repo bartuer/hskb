@@ -1823,3 +1823,18 @@
 {"id": "physics.hd-qm.2023.q14.1", "source": "hd-qm-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T08:50:52Z"}
 {"id": "physics.hd-qm.2023.q15.2", "source": "hd-qm-2023", "page": 7, "exact": false, "first_exact": false, "problems": ["题干中“所加电压以为”与原图不符；原图为“所加电压改为”。"], "model": "gpt-6-sol", "ts": "2026-12-05T08:51:36Z"}
 {"id": "physics.hd-qm.2023.q15.1", "source": "hd-qm-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T08:51:35Z"}
+{"id": "physics.hd-ym.2017.q24.2", "source": "hd-ym-2017", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:59Z"}
+{"id": "physics.hd-ym.2017.q15", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:57Z"}
+{"id": "physics.hd-ym.2017.q22.2", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:56Z"}
+{"id": "physics.hd-ym.2017.q20", "source": "hd-ym-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:57Z"}
+{"id": "physics.hd-ym.2017.q18", "source": "hd-ym-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:58Z"}
+{"id": "physics.hd-ym.2017.q16", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:55Z"}
+{"id": "physics.hd-ym.2017.q23.2", "source": "hd-ym-2017", "page": 6, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但所提供的两张页面图片中均未出现对应的图10乙（E-x图象）。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:42Z", "first_problems": ["记录的 figures 非空，但所提供的页面中未见对应的图10乙（E-x图象）。"], "fixed_tried": true}
+{"id": "physics.hd-ym.2017.q21.2", "source": "hd-ym-2017", "page": 3, "exact": false, "first_exact": false, "problems": ["⑤中记录为“完成了上述的实验后”，原文为“完成了上述实验后”，多了一个“的”字。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:38:05Z", "first_problems": ["①连线要求中，记录多出了“画线连接，”。原文为在图6乙中用笔画线代替导线完成实验电路。"], "fixed_tried": true}
+{"id": "physics.hd-ym.2017.q13", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:45Z"}
+{"id": "physics.hd-ym.2017.q23.1", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:48Z"}
+{"id": "physics.hd-ym.2017.q22.1", "source": "hd-ym-2017", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:53Z", "first_problems": ["速度符号不一致：原图为 v₁，记录为 v，缺少下标 1。"], "fixed_tried": true}
+{"id": "physics.hd-ym.2017.q21.1", "source": "hd-ym-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:58Z"}
+{"id": "physics.hd-ym.2017.q19", "source": "hd-ym-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:59Z"}
+{"id": "physics.hd-ym.2017.q24.1", "source": "hd-ym-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:37:59Z"}
+{"id": "physics.hd-ym.2017.q14", "source": "hd-ym-2017", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T12:38:00Z"}
