@@ -1724,3 +1724,19 @@
 {"id": "physics.xc-qm.2016.q19.3", "source": "xc-qm-2016", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:42Z"}
 {"id": "physics.xc-qm.2016.q7", "source": "xc-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:41Z"}
 {"id": "physics.xc-qm.2016.q11", "source": "xc-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:43Z"}
+{"id": "physics.xc-ym.2016.q24.1", "source": "xc-ym-2016", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:19Z"}
+{"id": "physics.xc-ym.2016.q14", "source": "xc-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:18Z"}
+{"id": "physics.xc-ym.2016.q20", "source": "xc-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:18Z"}
+{"id": "physics.xc-ym.2016.q18", "source": "xc-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:18Z"}
+{"id": "physics.xc-ym.2016.q19", "source": "xc-ym-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:20Z"}
+{"id": "physics.xc-ym.2016.q13", "source": "xc-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:18Z"}
+{"id": "physics.xc-ym.2016.q24.2", "source": "xc-ym-2016", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:19Z"}
+{"id": "physics.xc-ym.2016.q16", "source": "xc-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:28Z"}
+{"id": "physics.xc-ym.2016.q15", "source": "xc-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:21Z"}
+{"id": "physics.xc-ym.2016.q21.1", "source": "xc-ym-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:21Z"}
+{"id": "physics.xc-ym.2016.q17", "source": "xc-ym-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:21Z"}
+{"id": "physics.xc-ym.2016.q21.2", "source": "xc-ym-2016", "page": 7, "exact": true, "first_exact": false, "problems": ["记录多出了第⑤问（在家用小铁锁验证机械能守恒的实验）的整段题干，所提供的两页原图中没有这段文字。", "记录包含图5和图6，但所提供的原图中仅有图1至图4；虽然第④问文字提及图5，页面上并未展示图5，也未展示图6。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:24Z", "note": "checker saw only pp.7-8; part 5 (stem, figure 6) and figure 5 are on p.9 of the source pdf (pdftotext p9 line 3: \"⑤ 某同学在家里做...\"), record matches source"}
+{"id": "physics.xc-ym.2016.q23.2", "source": "xc-ym-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:23Z"}
+{"id": "physics.xc-ym.2016.q22.1", "source": "xc-ym-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:23Z"}
+{"id": "physics.xc-ym.2016.q23.1", "source": "xc-ym-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:22Z"}
+{"id": "physics.xc-ym.2016.q22.2", "source": "xc-ym-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T04:12:24Z"}
