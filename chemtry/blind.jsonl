@@ -1649,3 +1649,18 @@
 {"id": "chemtry.hd-qm.2016.q3", "source": "hd-qm-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:26Z"}
 {"id": "chemtry.hd-qm.2016.q19.4", "source": "hd-qm-2016", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:27Z"}
 {"id": "chemtry.hd-qm.2016.q13", "source": "hd-qm-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:08:29Z"}
+{"id": "chemtry.hd-ym.2016.q27.3", "source": "hd-ym-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:03Z"}
+{"id": "chemtry.hd-ym.2016.q26.3", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:01Z"}
+{"id": "chemtry.hd-ym.2016.q28.2", "source": "hd-ym-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:18:31Z"}
+{"id": "chemtry.hd-ym.2016.q26.1", "source": "hd-ym-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:00Z"}
+{"id": "chemtry.hd-ym.2016.q28.3", "source": "hd-ym-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:18:31Z"}
+{"id": "chemtry.hd-ym.2016.q6", "source": "hd-ym-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:15:45Z"}
+{"id": "chemtry.hd-ym.2016.q26.2", "source": "hd-ym-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:18:33Z"}
+{"id": "chemtry.hd-ym.2016.q25.3", "source": "hd-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:00Z"}
+{"id": "chemtry.hd-ym.2016.q25.5", "source": "hd-ym-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:15:48Z"}
+{"id": "chemtry.hd-ym.2016.q9", "source": "hd-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:15:53Z"}
+{"id": "chemtry.hd-ym.2016.q27.1", "source": "hd-ym-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:15:57Z"}
+{"id": "chemtry.hd-ym.2016.q11", "source": "hd-ym-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:02Z"}
+{"id": "chemtry.hd-ym.2016.q25.2", "source": "hd-ym-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:04Z"}
+{"id": "chemtry.hd-ym.2016.q28.5", "source": "hd-ym-2016", "page": 10, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:07Z", "first_problems": ["记录开头的“（5）该同学进一步查阅资料发现，用铁粉、碳粉的混合物脱除硝酸盐，效果更佳。他用上述KNO₃溶液继续设计如下实验，探究碳粉的作用。”在所提供的两张页面图片中均未出现，无法与原页核实。"], "fixed_tried": true}
+{"id": "chemtry.hd-ym.2016.q8", "source": "hd-ym-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T18:16:05Z"}
