@@ -1709,3 +1709,18 @@
 {"id": "physics.hd-ym.2019.q24.2", "source": "hd-ym-2019", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:43:27Z"}
 {"id": "physics.hd-ym.2019.q23.2", "source": "hd-ym-2019", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:43:27Z"}
 {"id": "physics.hd-ym.2019.q18", "source": "hd-ym-2019", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:43:26Z"}
+{"id": "physics.xc-qm.2016.q21.3", "source": "xc-qm-2016", "page": 25, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:39Z"}
+{"id": "physics.xc-qm.2016.q20.1", "source": "xc-qm-2016", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:38Z"}
+{"id": "physics.xc-qm.2016.q12", "source": "xc-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:39Z"}
+{"id": "physics.xc-qm.2016.q1", "source": "xc-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:38Z"}
+{"id": "physics.xc-qm.2016.q17.1", "source": "xc-qm-2016", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:39Z"}
+{"id": "physics.xc-qm.2016.q19.1", "source": "xc-qm-2016", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:39Z"}
+{"id": "physics.xc-qm.2016.q17.3", "source": "xc-qm-2016", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:39Z"}
+{"id": "physics.xc-qm.2016.q10", "source": "xc-qm-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:22Z"}
+{"id": "physics.xc-qm.2016.q21.2", "source": "xc-qm-2016", "page": 25, "exact": false, "first_exact": false, "problems": ["记录包含图2、图3的配图，但所给页面仅有图4，未见本题（2）对应的图2和图3。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:28Z", "first_problems": ["记录附有图2、图3，但所提供的两页图片中未见这两幅图，仅有图4。"], "fixed_tried": true}
+{"id": "physics.xc-qm.2016.q9", "source": "xc-qm-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:32Z"}
+{"id": "physics.xc-qm.2016.q8", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:36Z"}
+{"id": "physics.xc-qm.2016.q18.3", "source": "xc-qm-2016", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:40Z"}
+{"id": "physics.xc-qm.2016.q19.3", "source": "xc-qm-2016", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:42Z"}
+{"id": "physics.xc-qm.2016.q7", "source": "xc-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:41Z"}
+{"id": "physics.xc-qm.2016.q11", "source": "xc-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:51:43Z"}
