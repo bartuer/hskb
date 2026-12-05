@@ -1,0 +1,2647 @@
+[
+    {
+        "type": "text",
+        "text": "海淀区 2022—2023 学年第一学期期末练习",
+        "text_level": 1,
+        "bbox": [
+            242,
+            86,
+            757,
+            110
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "高三物理",
+        "text_level": 1,
+        "bbox": [
+            445,
+            134,
+            552,
+            156
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分",
+        "text_level": 1,
+        "bbox": [
+            458,
+            206,
+            537,
+            224
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本部分共 10 题，每题 3 分，共 30 分。在每题给出的四个选项中，有的题只有一个选项是正确 的，有的题有多个选项是正确的。全部选对的得 3 分，选不全的得 2 分，有选错或不答的得 0 分。 把正确的答案填涂在答题纸上。",
+        "bbox": [
+            136,
+            242,
+            858,
+            312
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1.图 1 中实线表示某静电场的电场线，虚线表示该电场的等势面。1、2 和 3 点处电场强度大小 分别为 $E _ { 1 }$ 、 $E _ { 2 }$ 和 $E _ { 3 }$ ，电势分别为 $\\varphi _ { 1 }$ 、 $\\varphi _ { 2 }$ 和 $\\varphi _ { 3 }$ 。下列说法正确的是",
+        "bbox": [
+            137,
+            330,
+            857,
+            379
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. $E _ { 1 > } E _ { 2 > } E _ { 3 }$   \nB. $E _ { 1 < } E _ { 2 < } E _ { 3 }$   \nC. $\\mathcal { S } _ { 1 } > \\mathcal { S } _ { 2 } > \\mathcal { S } _ { 3 }$   \nD. $\\mathcal { S } _ { 1 } < \\mathcal { S } _ { 2 } < \\mathcal { S } _ { 3 }$ ",
+        "bbox": [
+            136,
+            393,
+            273,
+            535
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/df0a3f755b9b2e47381547d44caf5ada3bf64ebb76e699ae4bb1f8c358f88628.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            645,
+            376,
+            788,
+            479
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2.图2为1831年8月29日法拉第发现感应电流时所用装置的示意图：竖直放置的软铁环上绕有 A、B 两个线圈。实验后，他在日记中写到“把线圈 A 的两端接到电池上，立刻对小磁针产生了明显的扰动，之后小磁针又回到原来的位置上。在断开线圈 A 与电池的连接时，小磁针又受到了扰动。”根据上述信息，下列说法正确的是",
+        "bbox": [
+            136,
+            551,
+            857,
+            648
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.线圈 A 所在回路的电流产生的磁场扰动了小磁针B.线圈 B 所在回路的电流产生的磁场扰动了小磁针C.断开和闭合开关的瞬间，小磁针的偏转方向相同D.断开和闭合开关的瞬间，小磁针的偏转方向相反",
+        "bbox": [
+            136,
+            664,
+            556,
+            795
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/5d23d8f7349f5d00342e7b4ea177266ad1b0a8510420f1ebe425a06cb4630b0c.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            594,
+            639,
+            816,
+            719
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "3.导体棒原来不带电，现将一个电荷量为 $+ q$ 的点电荷放在棒的中心轴线上，它距离导体棒的中心 $O$ 为 $L$ ，如图 3 所示。静电力常量为 $k$ ，当导体棒达到静电平衡后，下列说法正确的是",
+        "bbox": [
+            136,
+            812,
+            858,
+            883
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A.棒上感应电荷只分布在其表面",
+        "bbox": [
+            139,
+            900,
+            403,
+            920
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "image",
+        "img_path": "images/e9896c8090888141f495d78f65ea18fa5513179f0c183ddab4500628a9b8143a.jpg",
+        "image_caption": [
+            "图3 "
+        ],
+        "image_footnote": [],
+        "bbox": [
+            566,
+            866,
+            821,
+            923
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "2023.01 ",
+        "bbox": [
+            779,
+            172,
+            858,
+            190
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "B.棒左、右两端的电势相等  \nC.点电荷在。点产生的电场强度为 0kq  \nD.棒上感应电荷在。点产生的电场强度大小为",
+        "bbox": [
+            136,
+            83,
+            542,
+            197
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4.如图4甲所示，匀强磁场中有一面积为S、电阻为 $R$ 的单匝金属圆环，磁场方向垂直于圆环平面竖直向上。图4乙为该磁场的磁感应强度B随时间t变化的图像，曲线上 $P$ 点坐标为（ $\\left( t _ { 0 } , \\ B _ { 0 } \\right)$ ）， $P$ 点的切线在 B 轴的截距为 $B _ { 1 }$ ，由以上信息可知",
+        "bbox": [
+            136,
+            214,
+            862,
+            284
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. $t { = } t _ { 0 }$ 时，圆环中感应电动势的大小B. $t { = } t _ { 0 }$ 时，圆环中感应电流的方向C. $0 \\sim t _ { 0 }$ 内，通过圆环某截面的电量D. $0 \\sim t _ { 0 }$ 内，圆环所产生的焦耳热",
+        "bbox": [
+            136,
+            302,
+            442,
+            432
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/d0f8d88f8bab671aac791e624faa7b72d7d8a847637a1911da5c99afe25636d6.jpg",
+        "image_caption": [
+            "图4"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            534,
+            280,
+            818,
+            374
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "5.某理想变压器的原线圈接在如图 5 所示的正弦交流电源上，当副线圈中仅接一个 $5 0 \\Omega$ 的电阻时，副线圈中的电流力 $i _ { _ 2 } = 2 \\sqrt { 2 } \\sin { 1 0 0 } \\pi t$ （A），下列说法正确的是",
+        "bbox": [
+            136,
+            450,
+            852,
+            500
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.原线圈中交流电压的周期为 0.2s  \nB.原线圈中电流的有效值为20A  \nC.原、副线圈的匝数比为 1： 10  \nD.该变压器输入功率与输出功率之比为 10 ： 1",
+        "bbox": [
+            136,
+            517,
+            517,
+            649
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/496ff8b522ab2dfdbb6d44e357a5f58df76e7a7df0dea07330ea763df3829905.jpg",
+        "image_caption": [
+            "图5"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            610,
+            495,
+            821,
+            574
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "6.如图 6 所示，一质量为 $m$ 的带电粒子从 $P$ 点以垂直于磁场边界方向的速度 $v$ 射入磁场，穿出 磁场时，速度方向与入射方向夹角为 $\\theta$ ，设磁感应强度为 B、磁场宽度为 $d$ ，粒子速度始终与磁场垂直，不计粒子所受重力和空气阻力。下列说法正确的是",
+        "bbox": [
+            134,
+            665,
+            862,
+            736
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/db0889864f28ccc8570b954f249efb95a33758482c0792c64485e2c64d065aa3.jpg",
+        "image_caption": [
+            "图6"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            640,
+            722,
+            838,
+            821
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A.在粒子穿越磁场的过程中，洛伦兹力对该粒子做的功为 0  \nB.在粒子穿越磁场的过程中，洛伦兹力对该粒子的冲量为 0d  \nC.该粒子在磁场中运动的时间为vsin θ  \nD.该粒子的比荷为  \n7.将一个表头 G 改装成多量程的电流表，通常有  \n两种连接方式。图 7 甲所示的连接方式称作开路  \n转换式（其中电阻 $R _ { 1 } { < } R _ { 2 }$ ）。图 7 乙所示的连接  \n方式称作闭路抽头式。两种连接方式在实际中均有使用， 下列说法正确的是  \nA.开路转换式中，开关 S 接 1 时的量程大于开关 S 接 2 时的量程  \nB.开路转换式中，若电阻 $R _ { 1 }$ 发生变化，则开关 S 接 1、 2 对应的两个量程都会发生变化  \nC.闭路抽头式中，抽头 3 对应的量程大于抽头 4 对应的量程  \nD.闭路抽头式中，若电阻 $R _ { 3 }$ 发生变化，则抽头 3、4 对应的两个量程都会发生变化",
+        "bbox": [
+            137,
+            753,
+            623,
+            922
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "image",
+        "img_path": "images/02041a2eca47948ce70e44d05488a0cc1fd8d1317f9fe00884e3aa807dea4f7d.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            542,
+            898,
+            852,
+            1000
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            137,
+            83,
+            761,
+            216
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            136,
+            233,
+            852,
+            363
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "8.为演示断电自感现象，用小灯泡、带铁芯的电感线圈 $L$ 和定值电阻 $R$ 等元件组成如图8甲所示的电路。闭合开关待电路稳定后，电路中两支路的 电流分别为 $I _ { 1 }$ 和 $I _ { 2 }$ 。图 8 乙反映断开开关前后的一小段 时间内电路中的电流随时间变化的关系。断开开关后",
+        "bbox": [
+            136,
+            380,
+            860,
+            451
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/1a4de82fef17109fd8927d85eae796702cf0773da366f335d9311d9b55935e96.jpg",
+        "image_caption": [
+            "甲"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            537,
+            451,
+            682,
+            527
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/71445b1b421308ca47830aa360a5581777421e00448a39d1c6718859be3c29eb.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            689,
+            450,
+            842,
+            541
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.自感线圈所在支路的电流如曲线 $a$ 所示B.自感线圈所在支路的电流如曲线 $b$ 所示C.小灯泡先突然变亮再逐渐熄灭D.小灯泡逐渐变暗直至熄灭",
+        "bbox": [
+            136,
+            468,
+            477,
+            599
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "9.真空中存在沿 y 轴正方向的匀强电场，带电粒子 $a$ 和 $b$ 先后从坐标原点。沿 $x$ 轴正方向射入 该电场，其轨迹如图 9 所示。忽略粒子所受重力，下列条件中可以判定粒子 $a$ 比荷较大的是",
+        "bbox": [
+            136,
+            615,
+            857,
+            686
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/b836e9fb83851eb06ecd724104df4930deaef172270c93ad1d2a30ae4beeb0c7.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            630,
+            671,
+            793,
+            759
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A.粒子 $a$ 和 $^ { b }$ 在电场中的加速度相等B.粒子 $a$ 和 $^ { b }$ 射入电场时的速度相等C.粒子 $a$ 和 $^ { b }$ 射入电场时的动能相等D.粒子 $a$ 和 $^ { b }$ 射入电场时的动量相等",
+        "bbox": [
+            136,
+            703,
+            440,
+            834
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "10. 1911年，科学家们发现一些金属在温度低于某一临界温度 $T _ { \\mathrm { c } }$ 时，其直流电阻率会降到 $1 0 ^ { - 2 8 } \\Omega { \\cdot } \\mathrm { m }$ 以下，远低于正常金属的 $1 0 ^ { - 7 } \\Omega { \\cdot } \\mathrm { m }$ 。称为超导现象。1934 年，科学家提出超导体的二流体模型初步解释了低温超导现象。",
+        "bbox": [
+            136,
+            851,
+            862,
+            921
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "该模型认为，当金属在温度低于北成为超导体后，金属中的自由电子会有一部分凝聚成超 导电子（“凝聚”是指电子动量分布趋于相同、有序）。随着温度进一步降低，越来越多的自由 电子凝聚为超导电子。这些超导电子与金属离子不发生“碰撞”，因而超导电子的定向运动不 受阻碍，具有理想的导电性。一圆柱形金属导体，沿其轴线方向通有均匀分布的恒定电流，将中间一段金属降温转变为超导体后，超导体内的电流只分布",
+        "bbox": [
+            136,
+            84,
+            857,
+            205
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "在表面厚为 $1 0 ^ { - 8 } \\mathrm { m }$ 量级的薄层内，其截面示意图如图 10 所示。在正常金属和超导体之间还存在尺度为 $1 0 ^ { - 8 } \\mathrm { m }$ 量级的交界区。",
+        "bbox": [
+            137,
+            210,
+            484,
+            304
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/e9a9635c9fb61b25b1a9d9b42dbc5fbba912fd4b3c4954c55608eedf87c53b11.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            494,
+            204,
+            889,
+            291
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "根据上述信息可知",
+        "bbox": [
+            137,
+            322,
+            292,
+            340
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.交界区两侧单位时间内通过的电荷量相等B.超导体中需要恒定电场以维持其中的超导电流C.图 10 中超导体内部可能存在定向移动的自由电子D.图 10 中超导体内部轴线处的磁场一定为零",
+        "bbox": [
+            137,
+            359,
+            564,
+            488
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/d98f451ca9c429d827c18aebd4f587f171c0260d17e3abc3fe7e07e903fbd82c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            650,
+            921,
+            796,
+            1000
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "第二部分",
+        "text_level": 1,
+        "bbox": [
+            458,
+            506,
+            539,
+            525
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "本部分共 8 题，共 70 分。",
+        "text_level": 1,
+        "bbox": [
+            139,
+            543,
+            349,
+            562
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "11.（3 分）用图 11 所示的多用电表正确测量了一个 13Ω 的电阻后，需要再测量一个阻值约为 2kΩ 的电阻。在用红、黑表笔接触该待测电阻两端之前，必要的操作及其顺序应当是 （填写选项前的字母）。",
+        "bbox": [
+            137,
+            581,
+            633,
+            712
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/ec0d2b38d7ae923b15474a6faceedc64522716bf90b2011e6ea83e865a917a5e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            652,
+            580,
+            857,
+            778
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.将红表笔和黑表笔接触B.把选择开关旋转到 $\" \\mathrm { ~ x ~ } 1 \\mathrm { k } ^ { \\prime \\prime }$ 位置C.把选择开关旋转到 $\\mathrm { \\Omega ^ { \\prime \\prime } X 1 0 0 ^ { \\prime \\prime } }$ 位置D.调节欧姆调零旋钮使表针指向欧姆零点",
+        "bbox": [
+            137,
+            730,
+            480,
+            859
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "12. （12 分）利用如图 12 所示电路，测量一节干电池的电动势和内阻。要 求尽量减小实验误差，调节方便。除干电池、电流表（ $0 { \\sim } 0 . 6 \\mathrm { A }$ ，内阻约 0.125Ω），开关、导线",
+        "bbox": [
+            137,
+            877,
+            853,
+            921
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "外，可选用的实验器材还有：",
+        "bbox": [
+            137,
+            85,
+            373,
+            103
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "A.电压表（ $[ 0 - 3 V$ ，内阻约 3kΩ）B.电压表（ $\\mathrm { 0 } { \\sim } 1 5 \\mathrm { V }$ ，内阻约 $1 5 \\mathrm { k } \\Omega \\mathrm { \\cdot }$ ）C.滑动变阻器（ $( 0 - 2 0 \\Omega )$ ）D.滑动变阻器（ $( 0 \\sim 5 0 0 \\Omega )$ ）",
+        "bbox": [
+            136,
+            121,
+            440,
+            252
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（1）实验中，电压表应选用 ，滑动变阻器应选用 （选填相应器材前的字母）",
+        "bbox": [
+            137,
+            269,
+            569,
+            326
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（2）某同学将实验记录的6组数据标在图13的坐标纸上。请你先根据实验数据，作出本实验的U-I 图，再由该图线计算出该干电 池电动势的测量值 $E = \\_ V$ ，内电阻的测量值 $r = \\_ { \\Omega _ { \\circ } }$ 。",
+        "bbox": [
+            137,
+            343,
+            536,
+            474
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（结果均保留小数点后两位）",
+        "bbox": [
+            147,
+            492,
+            373,
+            511
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/3301dca9fab79311d32f04192231178ca747d6b1cf0a2fb348ebb9992641d036.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            549,
+            231,
+            904,
+            468
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（3 ）在图12中，当滑动变阻器接入电路的阻值 发生变化时，电压表示数电源总功率 $P$ 亦随之改变，图14中能正确反映 $P$ 与 $U$ 的 关系的是",
+        "bbox": [
+            137,
+            529,
+            858,
+            574
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/e90c5998ca69c150d8c2e764247b9ef3df2a809ec698b01b66d652792827d99c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            141,
+            594,
+            776,
+            693
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "（4）只考虑电表内阻所引起的误差，另一同学提出一种可以准确测量干电池内阻的想法:",
+        "bbox": [
+            132,
+            712,
+            848,
+            757
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 按如图 15 甲连接电路。闭合开关 $S _ { 1 }$ ，将开关 $S _ { 2 }$ 接在 $a$ 、 b 中的某一端，调节滑动变 阻器$R$ 的阻值。根据多组电压表和电流表 的示数，作出U-I图线，得到图15乙中的 图线1;",
+        "bbox": [
+            136,
+            774,
+            510,
+            904
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/aa8d2510e0f6e8ff21542f567617a46abcc13e0c4491c57341cd051290a6fc83.jpg",
+        "image_caption": [
+            "甲"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            522,
+            737,
+            684,
+            832
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/aece983794d3b32cf1763def0ade9dd284a0748c37f479114cc37005a6368ed3.jpg",
+        "image_caption": [
+            "乙"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            694,
+            743,
+            858,
+            837
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 保持开关 $S _ { 1 }$ 闭合，再将开关 $S _ { 2 }$ 接在另一端，重复 $\\textcircled{1}$ 中操作，得到图 15 乙中的图线2。可知图线 2 对应于 $S _ { 2 }$ 接在（选填 $\" a \"$ 或 $\" b \"$ ）端;",
+        "bbox": [
+            136,
+            84,
+            830,
+            128
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3}$ 已知图线 1 在 $U$ 轴和 $I$ 轴的截距分别为 $U _ { 1 }$ 和 $I _ { 1 }$ ，图线 2 在 $U$ 轴和 $I$ 轴的截距分别为$U _ { 2 }$ 和 $I _ { 2 }$ ，由此可知干电池内阻的准确值为",
+        "bbox": [
+            137,
+            146,
+            828,
+            203
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "\\$U_2r}\\$ U U _ - U 2\\$ U, +U 2 A. $I _ { \\imath }$ B. \\$\\rac }\\$ C. I2 - 11 D. ",
+        "bbox": [
+            137,
+            216,
+            584,
+            261
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "13.（8 分）如图 16 所示为某质谱仪的构造原理图。现让质量为 $m$ 、电荷量为 $q$ 、初速度为零的粒子，经加速电压为 $U$ 的加速电场加速后，进入速度选择器。速度选择器的平行金属板之间有 相互正交的匀强电场和磁感应强度为 B1 的匀强磁场（图中均未画出）。该粒子恰能沿直线通 过，并从平板S上的狭缝 $P$ 进入磁感应强度为B2、方向垂直纸面向外的有界匀强磁场中，在 磁场中运动一段时间后，最终打在照相底片上的A点。底片厚度可忽略不计，且与平板 S 重合。空气阻力、粒子所受的重力均忽略不计。求:",
+        "bbox": [
+            136,
+            306,
+            860,
+            451
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）带电粒子进入速度选择器时的速率 $\\scriptstyle v _ { 0 }$ ;  \n（2）速度选择器中匀强电场的电场强度的大小 $E$ ；  \n（3 ）照相底片上 A 点与狭缝 $P$ 之间的距离 $L _ { \\circ }$ 。",
+        "bbox": [
+            147,
+            470,
+            547,
+            564
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/785b19e8199e7e3b247b8b987a47d73d2624cd7f3dd641b61c03a46c652e79f4.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            559,
+            448,
+            784,
+            567
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "14.（8 分）如图 17 所示，在水平向右的匀强电场中，长为 $L$ 的绝缘细线一端悬于 O 点，另一端系一质量为 $m$ 、电荷量为 $q$ 的小球（可视为点电荷）。将小球拉至与 O 点等高的 A点，保持细线绷紧并静止释放，小球运动到与竖直方向夹角 的 P 点时速度变为零。已知 $3 7 ^ { 0 } = 0 . 8$ ， $\\sin 3 7 ^ { 0 } = 0 . 6$ ，空气阻力可忽略，重力加速度为 g。求：",
+        "bbox": [
+            136,
+            669,
+            860,
+            765
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/9ab601854453b26040888c9730516edbbdb7b1adbe2f4af14f312a4a52389004.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            616,
+            751,
+            855,
+            807
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "（1）电场强度的大小 $E$ ；  \n（2）小球从 $A$ 运动到 $B$ 的过程中，电场力做的功 W;  \n（3 ）小球通过最低点 $B$ 时，细线对小球的拉力大小 $F$ 。",
+        "bbox": [
+            146,
+            784,
+            589,
+            878
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "15.（8 分）回旋加速器是加速带电粒子的装置，如图 18 甲所示。两 D 形盒分别在 $M$ 端和 $P$ 端跟高频交流电源（图中未画出）相连，便在两 D 形盒之间的狭缝中形成加速电场，使粒子每次 穿过狭缝时都被加速。两D形盒放置在磁感应强度为 $B$ 的匀强磁场中，磁场方向垂直于 D 形 盒底面，粒子源置于圆心 $O$ 处，粒子源射出的带电粒子质量为 $m$ 、电荷量为 $q$ ，最大回旋半径为 $R$ ， 不计粒子在两D形盒间加速电场内运动的时间，不计粒子离开粒子源时的初速度，忽略粒子所受重力以及粒子间相互作用。",
+        "bbox": [
+            136,
+            112,
+            858,
+            259
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/b55357913928bc293b0f3812020c033787e7ba1186ea3cd21114fbc459370918.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            332,
+            273,
+            663,
+            387
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1）若 M、 $P$ 之间所加电压 $U _ { M P }$ 随时间 $t$ 的变化如 图 18 乙所示，每个周期内 $U _ { 0 }$ 和- $U _ { 0 }$ 持续时间 0 相同，求：",
+        "bbox": [
+            137,
+            406,
+            847,
+            450
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "a.粒子离开加速器时的最大动能 $U _ { \\mathbf { k } }$ ； b.粒子在加速器中的加速次数 $N _ { \\bullet }$ （2）若 $M , \\ P$ 之间所加电压以为 $L C$ 振荡器产生的高频正弦型交变电压，其中线圈的电感为 $L$ ， 求 $L C$ 振荡器中电容器的最大电容 $C _ { \\mathrm { m } }$ （提示： $L C$ 振荡电路的振荡周期$T = 2 \\pi { \\sqrt { L C } } _ { ) }$ ）",
+        "bbox": [
+            137,
+            468,
+            710,
+            488
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            137,
+            505,
+            848,
+            577
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "16.（9分）如图19甲所示，间距为 $A$ 的平行光滑金属导轨固定在绝缘水平面上，导轨的左端连接一阻值为 $R$ 的定值电阻。导轨所在空间存在竖直向下的匀强磁场，磁感应强度为风一根 质量为 $m$ 、长度为 $L$ ，电阻为 $r$ 的导体棒cd放在导轨上。导体棒运动过程中始终保持与导轨 垂直且接触良好，导轨的电阻可忽略不计。",
+        "bbox": [
+            136,
+            624,
+            852,
+            721
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（1）若对导体棒 $c d$ 施加一水平向右的恒力，使其以速度 $v$ 向右做匀速直线运动，求此力的大小 $F _ { 1 \\mathrm { { c } } }$ 。",
+        "bbox": [
+            137,
+            738,
+            860,
+            783
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（2）若对导体棒 $c d$ 施加一水平向右的拉力 $F _ { 2 }$ ，使其沿导轨做初速为零的匀加速直线运动。 $F _ { 2 }$ 的大小随时间 t 变化的图像为一条斜率为 $k$ （ $\\langle k > 0 \\rangle$ ）的直线。求导体棒 cd 加速度的大小 $a$ ",
+        "bbox": [
+            137,
+            800,
+            862,
+            870
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "（3）若对导体棒 cd 施加一水平向右的瞬时冲量，使其以速度 $v _ { 0 }$ 开始运动，并最终停在",
+        "bbox": [
+            146,
+            888,
+            852,
+            908
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "导轨上。",
+        "bbox": [
+            139,
+            85,
+            205,
+            102
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "a.求整个过程中，电路中产生的总热量 $Q$ ;",
+        "bbox": [
+            137,
+            121,
+            478,
+            140
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "b.在图 19 乙中定性画出导体棒 cd 两端的电势差 $U _ { c d }$ 随位移 $x$ 变化的图像。",
+        "bbox": [
+            136,
+            159,
+            729,
+            178
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/da1a3b69ae267a84d2ae43e56d3aea5a94b1a2cbcd64fbc77559bc560265972d.jpg",
+        "image_caption": [
+            "甲"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            309,
+            200,
+            489,
+            281
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/d588862ba6447a733176972dd4944ef136cc04480df4c0ab143e13fa35c2071a.jpg",
+        "image_caption": [
+            "乙"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            529,
+            200,
+            675,
+            281
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "17.（10分）在经典物理理论中，氢原子的核外电子绕原子核做匀速圆周运动。设电子运动方向如图 20 甲所示。已知电子质量为 $m$ 、环绕半径为 $r$ 、静电力常量为 $k$ ，元电荷为e。",
+        "bbox": [
+            136,
+            348,
+            863,
+            418
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（1 ）求电子绕核运动的角速度大小 $\\omega$ 和电子绕核运动形成的等效电流 I;",
+        "bbox": [
+            146,
+            435,
+            732,
+            455
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/ab250a1b952ecaea0d2b8e6473ab9b1ef231d818b80cb80b69435d3b1cff2018.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            235,
+            470,
+            759,
+            611
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "（2）在图 20 甲的情况下，分别施加磁感应强度大小相等、方向相反、垂直于电子轨道平面的 匀强磁场 $B _ { Z }$ 和 $B _ { \\Re }$ ，如图 20 乙、丙所示。施加磁场后，电子仍沿原方向做半径为 $r$ 的匀 速圆周运动，但角速度的大小分别变为 $\\omega _ { 1 }$ 和 $\\omega _ { 2 } ,$ 。",
+        "bbox": [
+            137,
+            630,
+            853,
+            701
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "a.根据牛顿运动定律、洛伦兹力相关知识，分析并判断 $\\omega _ { 1 }$ 与 $\\omega$ ， $\\omega _ { 2 }$ 与 $\\omega$ 的大小关系；",
+        "bbox": [
+            132,
+            718,
+            826,
+            738
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "b. $\\textcircled{1}$ 图 20 乙和丙中，设电子绕核运动所形成的等效电流分别为 $I _ { 1 }$ 和 $I _ { 2 }$ ，请填写表 1（选填“增大”“减小”或“不变”）。",
+        "bbox": [
+            137,
+            753,
+            853,
+            800
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "table",
+        "img_path": "images/75cc33468580e3425d48a4717328a2937a085a46c1713eeb7d31d201428fd34c.jpg",
+        "table_caption": [
+            "表 1"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>I1相比于(1)中的I</td><td>I₂相比于（1)中的I</td></tr><tr><td></td><td></td></tr></table>",
+        "bbox": [
+            258,
+            850,
+            737,
+            890
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 等效电流亦会在轨道内激发磁场。图 20 乙、丙中，由于等效电流的变化，其在轨 道内激发的磁场的磁感应强度相对于图 20 甲分别变化了 $\\Delta B _ { 1 }$ 和 $\\Delta B _ { 2 }$ ，请填写表 2 （选填“相同”“相反”或“无法确定”）。",
+        "bbox": [
+            137,
+            84,
+            845,
+            158
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "table",
+        "img_path": "images/c3d08758b2a69e116512590bfdd40952b910a68745a5e26dcd286ff2ba5d9e99.jpg",
+        "table_caption": [
+            "表 2"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>ΔB₁与Bz的方向</td><td>ΔB2与B的方向</td></tr></table>",
+        "bbox": [
+            305,
+            208,
+            727,
+            237
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "18.（12分）金属导体中自由电子在电磁场的作用下发生定向移动，在定向移动过程中所受金属 离子（即金属原子失去自由电子后的剩余部分）的阻力，其方向与自由电子定向移动的速度 方向相反，大小正比于自由电子定向移动的速率，比例系数为 $k _ { \\circ }$ 。已知某种金属材料单位体 积内的自由电子数为 $n$ ，元电荷为e，忽略电子所受重力及其之间的相互作用，不计电子热运 动的影响，自由电子的定向移动可视为匀速直线运动。",
+        "bbox": [
+            136,
+            268,
+            860,
+            388
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（1）如图 21 所示，一段长为 L、横截面积为 S 的该金属导体，当其两端电压为 $U$ 时，求：",
+        "bbox": [
+            139,
+            406,
+            836,
+            450
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "a.该金属导体内，电子定向移动的速率 v",
+        "bbox": [
+            137,
+            469,
+            468,
+            487
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "b.该金属导体的电阻率 $\\rho$ （提示：电流 $I$ 与电子定向移动速率 $k$ 的关系为 $I { = }$ neSv）。",
+        "bbox": [
+            129,
+            505,
+            811,
+            525
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "image",
+        "img_path": "images/ef39b7f54ff1fe1a736a5676fb28df1ad7dc70d0efc690db0863cc1832984032.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            393,
+            538,
+            600,
+            626
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "（2）图22甲为用上述金属材料制成的内半径为 $r$ ，高为 $H$ 的固定薄壁圆筒，筒壁厚度为 $d$ （ $d$ 远小于 $r$ ）。图 22 乙为圆筒的俯视图。图 22 丙为一小段筒壁的放大图。圆筒所在空间中有磁感应强度为 B、方向平行于圆筒轴线且范围足够大的匀强磁场。在筒的内、外壁之间加 上电压，使得整个内壁电势均为 内，整个外壁电势均为 $\\varphi _ { _ { \\mathfrak { H } } }$ ，且 $\\varphi _ { _ { \\mathsf { P } } } > \\varphi _ { _ { \\mathsf { P } } }$ （内、 外均未 知），从而在内、外壁之间形成电场（电场强度的大小处处相同，方向沿半径方向），使得 金属中的自由电子以恒定速率 $v _ { 0 }$ 沿图 22 丙中的虚线定向移动。",
+        "bbox": [
+            136,
+            671,
+            860,
+            819
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "a.在图 22 丙中画出电子受力的示意图，并标出磁场的方向；",
+        "bbox": [
+            136,
+            835,
+            623,
+            856
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "b.求内、外壁之间的电势差 $\\varphi _ { _ { \\Rightarrow } - } \\varphi _ { _ { \\sharp } }$ ；",
+        "bbox": [
+            137,
+            872,
+            448,
+            892
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "c.求薄壁圆筒的热功率 $P$ . ",
+        "bbox": [
+            139,
+            85,
+            344,
+            103
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/2d2aeac9217b34bba3c04d65c05fab698b86a07da25764ef3b841513a1bcaba2.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            242,
+            118,
+            764,
+            288
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "免费增值服务介绍",
+        "text_level": 1,
+        "bbox": [
+            245,
+            134,
+            710,
+            167
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/0d216114973f0bc7ba265d6e1ba04dadec59688b2dc7296bad22e1cdb0f0d826.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            235,
+            210,
+            401,
+            254
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "学科网(https://www.zxxk.com/)致力于提供K12教育资源方服务。",
+        "bbox": [
+            193,
+            278,
+            453,
+            312
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "网校通合作校还提供学科网高端社群出品的《老师请开讲》私享直播课等增值服务。",
+        "bbox": [
+            191,
+            322,
+            445,
+            374
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/b7b4800d07a66353e5d8e8d176c0f36b10fefb17de22887f6d6bad1f009becac.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            549,
+            209,
+            727,
+            256
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "组卷网（https://zujuan.xkw.com）是学科旗下智能题库，拥有小初全学科超千万精品试题，提供智能组卷、拍照选题、作业、考试测评等服务。",
+        "bbox": [
+            515,
+            290,
+            781,
+            362
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/5ceabbf92acb10e8469d0f443dacc45e0073f26d3ebd3cbb19cf46d7521adabe.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            221,
+            388,
+            411,
+            525
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "扫码关注学科网   \n每日领取免费资源   \n回复“ppt”免费领180套PPT模板   \n回复“天天领券”来抢免费下载券 ",
+        "bbox": [
+            191,
+            537,
+            443,
+            619
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "image",
+        "img_path": "images/2ae004036bd6b846bca84b834fa4dbc35ec99e3431807bb4c9a4905af62e1711.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            546,
+            391,
+            736,
+            525
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "扫码关注组卷网解锁更多功能",
+        "bbox": [
+            574,
+            562,
+            707,
+            602
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "海淀区2022—2023学年第一学期期末练习参考答案及评分标准",
+        "text_level": 1,
+        "bbox": [
+            176,
+            93,
+            818,
+            114
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "高三物理",
+        "text_level": 1,
+        "bbox": [
+            443,
+            128,
+            568,
+            153
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "第一部分共10题，每题 3分，共30分。在每题给出的四个选项中，有的题只有一个选项是符合题意的，有的题有多个选项是符合题意的。全部选对的得 3 分，选不全的得 2分，有选错或不答的得 0 分。",
+        "text_level": 1,
+        "bbox": [
+            147,
+            160,
+            852,
+            212
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "table",
+        "img_path": "images/44ce65b8d2fa10182b596c38046965486e0a24c5f3823d04e9be0295a9de4e0a.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>题号</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td><td rowspan=1 colspan=1>3</td><td rowspan=1 colspan=1>4</td><td rowspan=1 colspan=1>5</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>8</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>10</td></tr><tr><td rowspan=1 colspan=1>答案</td><td rowspan=1 colspan=1>AC</td><td rowspan=1 colspan=1>BD</td><td rowspan=1 colspan=1>ABD</td><td rowspan=1 colspan=1>ABC</td><td rowspan=1 colspan=1>BC</td><td rowspan=1 colspan=1>AD</td><td rowspan=1 colspan=1>ACD</td><td rowspan=1 colspan=1>AC</td><td rowspan=1 colspan=1>B</td><td rowspan=1 colspan=1>AD</td></tr></table>",
+        "bbox": [
+            152,
+            214,
+            850,
+            254
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "第二部分共8 题，共70 分。",
+        "text_level": 1,
+        "bbox": [
+            149,
+            280,
+            363,
+            296
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "11．CAD ",
+        "bbox": [
+            149,
+            304,
+            226,
+            318
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "12．（1）A； C；（2）作图如答图 1 所示；1.50（ $1 . 4 9 { \\sim } 1 . 5 1$ ）；0.83（ $0 . 8 1 { \\sim } 0 . 8 5 )$ ）；（3）B（4） $\\textcircled{2} b$ ； $\\textcircled{3} \\textcircled { B }$ ；",
+        "bbox": [
+            149,
+            326,
+            521,
+            436
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "13．（1）根据动能定理，有",
+        "bbox": [
+            151,
+            442,
+            364,
+            458
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/a8547e814d746df723c18e7964111f69e4bb0c803c5f55bf8c4b4088caaf738c.jpg",
+        "image_caption": [
+            "答图 1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            576,
+            261,
+            850,
+            439
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/2ae1c6edf229e9228fe7a22a9bce1a838d7fa1bd66395809ae07dcb69980bed3.jpg",
+        "text": "$$\nq U = { \\frac { 1 } { 2 } } m v _ { 0 } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            450,
+            463,
+            547,
+            493
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可解得",
+        "bbox": [
+            184,
+            502,
+            240,
+            518
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/e25c386584cc727cbde9d619b50a4690779cf469eede6ddfa8a3cc6753b366cd.jpg",
+        "text": "$$\nv _ { 0 } = { \\sqrt { \\frac { 2 q U } { m } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            523,
+            542,
+            558
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（2）带电粒子在速度选择其中，水平方向受力平衡，因此有",
+        "bbox": [
+            181,
+            562,
+            647,
+            580
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/190164d0b0232daef196a6f1dc8375973a54624bf6094c860c719331dbce7af1.jpg",
+        "text": "$$\nq E = q v _ { \\mathrm { 0 } } B _ { \\mathrm { 1 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            457,
+            593,
+            541,
+            609
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "可解得",
+        "bbox": [
+            184,
+            623,
+            242,
+            639
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b26050ed032aa798ea2fe5203cca8eaf81ffff04a55430cb38339a08b96a18bc.jpg",
+        "text": "$$\nE = B _ { 1 } v _ { 0 } = B _ { 1 } \\sqrt { \\frac { 2 q U } { m } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            643,
+            574,
+            678
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "（3）带电粒子在偏转磁场中做半径为 $R$ 的匀速圆周运动，根据牛顿运动定律，有",
+        "bbox": [
+            183,
+            683,
+            806,
+            700
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "再代入（1）中的 $v _ { 0 }$ ，可得",
+        "bbox": [
+            184,
+            744,
+            393,
+            759
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/76298aec48f3e870e49c1d16eda68128bc67a81535bcd63288fcf66e10292797.jpg",
+        "text": "$$\nq v _ { 0 } B _ { 2 } = m \\frac { v _ { 0 } ^ { 2 } } { R }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            706,
+            549,
+            738
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "根据几何关系，可得",
+        "bbox": [
+            184,
+            804,
+            347,
+            820
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d9a73a57f230c6cd6957a9c880fc8846a90ede490b3819ff733756d74e5e2e8f.jpg",
+        "text": "$$\nR = \\frac { m v _ { 0 } } { q B _ { 2 } } = \\frac { 1 } { B _ { 2 } } \\sqrt { \\frac { 2 m U } { q } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            420,
+            763,
+            579,
+            800
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "equation",
+        "img_path": "images/04106d47199aa9d2e40f8b54d1eda1e3408704a8540d58245a5cefd0bd4b30b3.jpg",
+        "text": "$$\nL = 2 R = \\frac { 2 } { B _ { 2 } } \\sqrt { \\frac { 2 m U } { q } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            425,
+            824,
+            574,
+            860
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（物理评分标准） 第 1 页（共5 页）",
+        "bbox": [
+            341,
+            928,
+            652,
+            942
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "2023.01 ",
+        "bbox": [
+            741,
+            136,
+            801,
+            151
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "14．（1）由小球运动情况可知，小球所带电荷为正电，因此其所受电场力方向沿电场线方向。小球从 $A$ 点运动到 $P$ 点的过程中，根据动能定理，有",
+        "bbox": [
+            147,
+            87,
+            842,
+            128
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/908d3a481f7e6727f08e71c2fcfc33bf08b7bf718b71cbc65639b8b0a112549c.jpg",
+        "text": "$$\nm g L \\cos \\theta - q E L \\big ( 1 + \\sin \\theta \\big ) = 0 - 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            379,
+            139,
+            620,
+            160
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "可得",
+        "bbox": [
+            184,
+            172,
+            223,
+            187
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4b157c5548d79d324b2309749c74c5cdf5608c30a164ad918a897b5d4d515076.jpg",
+        "text": "$$\nE = { \\frac { m g \\cos \\theta } { q { \\big ( } 1 + \\sin \\theta { \\big ) } } } = { \\frac { m g } { 2 q } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            418,
+            192,
+            583,
+            228
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（2）小球从 $A$ 点运动到 $B$ 点的过程中，根据电场力做功的特点，有",
+        "bbox": [
+            183,
+            231,
+            704,
+            248
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bfd363e5b09af9768da598b14d6dbb5729f958fc205701de2def3a8efa0064d8.jpg",
+        "text": "$$\nW = - q E L = - \\frac { 1 } { 2 } m g L\n$$",
+        "text_format": "latex",
+        "bbox": [
+            430,
+            253,
+            591,
+            284
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（3）设小球通过最低点 $B$ 时的速度大小为 $v _ { B }$ 。在小球从 $A$ 点运动到最低点 $B$ 的过程中，根据动能定理，有",
+        "bbox": [
+            144,
+            292,
+            842,
+            331
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/877010e3b6a4d23ccdf853ac672f1a3c4eea33733d218ecf65bff20e1cc84d61.jpg",
+        "text": "$$\nm g L - q E L = \\frac { 1 } { 2 } m v _ { { \\scriptscriptstyle B } } ^ { 2 } - 0\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            337,
+            601,
+            367
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "在最低点 $B$ ，沿竖直方向，小球受竖直向下的重力 $m g$ ，竖直向上的拉力 $F$ ，根据牛顿运动定律和圆周运动的规律，有",
+        "bbox": [
+            147,
+            375,
+            852,
+            414
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3fe93b328ab2b8806940255dfbfc2f099cf3ae6e8d19794576fdc2cd97de2d5a.jpg",
+        "text": "$$\nF - m g = { \\frac { m v _ { B } ^ { 2 } } { L } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            440,
+            422,
+            557,
+            453
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "联立以上两式，可得",
+        "bbox": [
+            183,
+            460,
+            347,
+            475
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d7728bdbe686f13db3d2a600604e57c1ceb33597dd2737a29412ad7a78885412.jpg",
+        "text": "$$\nF = 2 m g\n$$",
+        "text_format": "latex",
+        "bbox": [
+            467,
+            482,
+            531,
+            497
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "15．（1）a．当粒子做匀速圆周运动的半径为最大回旋半径 $R$ 时，其速度取得最大值 $v _ { \\mathrm { m } }$ ，因此其动能也最大。根据洛伦兹力、牛顿运动定律和圆周运动等规律，有",
+        "bbox": [
+            149,
+            505,
+            850,
+            545
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5896f865e8d27ce178d7550b591fef0a8e7af7be6e77c11c3e61b029141d8a3e.jpg",
+        "text": "$$\nq v _ { \\mathrm { m } } B = { \\frac { m v _ { \\mathrm { m } } ^ { 2 } } { R } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            447,
+            551,
+            552,
+            583
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "可得最大动能",
+        "bbox": [
+            184,
+            589,
+            294,
+            605
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/008132bf9662d93ef7f6054c7df64457f752a95f775959bcee4114efba3fa036.jpg",
+        "text": "$$\nE _ { \\mathrm { k } } = { \\frac { 1 } { 2 } } m v _ { \\mathrm { m } } ^ { 2 } = { \\frac { q ^ { 2 } R ^ { 2 } B ^ { 2 } } { 2 m } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            411,
+            609,
+            588,
+            642
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "b．粒子在磁场中运动时，其动能保持不变。当粒子在加速电场中运动时，粒子每通过1 次加速电场，就会被加速1 次，从而获得能量 $q U _ { 0 }$ ，根据能量守恒，有",
+        "bbox": [
+            147,
+            649,
+            852,
+            689
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cb47622512e825166967df6810f35cfb00b72a490c367a0beae56daeefeea047.jpg",
+        "text": "$$\nN \\cdot q U _ { \\mathrm { 0 } } = E _ { \\mathrm { k } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            696,
+            544,
+            711
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "可得",
+        "bbox": [
+            184,
+            719,
+            223,
+            734
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f0e440e0066576fb89dd340d2d19140bd210b41ce640010ef6812f17d8615feb.jpg",
+        "text": "$$\nN = \\frac { E _ { \\mathrm { k } } } { q U _ { \\mathrm { o } } } = \\frac { q R ^ { 2 } B ^ { 2 } } { 2 m U _ { \\mathrm { o } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            420,
+            739,
+            578,
+            775
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "（2）设带电粒子在磁场中做匀速圆周运动的运动周期为 $T _ { 1 }$ 。当粒子的速率为 $v$ 、回旋半径为 $r$ 时，根据洛伦兹力、牛顿运动定律、圆周运动等规律，有",
+        "bbox": [
+            147,
+            778,
+            848,
+            819
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f2930fd38434274abf1882c641b0c020247e06ae156b6482b8f945732d04caa9.jpg",
+        "text": "$$\nq v B = { \\frac { m v ^ { 2 } } { r } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            453,
+            825,
+            546,
+            857
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "可解得",
+        "bbox": [
+            184,
+            863,
+            240,
+            878
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（物理评分标准） 第 2 页（共5 页）",
+        "bbox": [
+            341,
+            928,
+            652,
+            942
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bc68886699c0ee9322f8d3df67d9263c57ebefdf126b0ff4d82d3253c0d14595.jpg",
+        "text": "$$\nT _ { 1 } = \\frac { 2 \\pi r } { v } = \\frac { 2 \\pi m } { q B }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            86,
+            563,
+            120
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "若用 $L C$ 振荡器实现同步加速， $T _ { 1 }$ 可以是 $L C$ 振荡电路的周期的 $n$ 倍， $n$ 为大于 0 的正整数，因此当 $n { = } 1$ 、即 $L C$ 振荡电路的振荡周期取得最大值 $T$ 时，有 $T = T _ { 1 }$ ，此时 $L C$ 振荡器中电容器的电容最大，即",
+        "bbox": [
+            147,
+            124,
+            852,
+            187
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/bdb464981ba052318cf5bb8a4af0fe95d2c5d3f3d814734e9ea4e4dc53c6424e.jpg",
+        "text": "$$\n\\frac { 2 \\pi m } { q B } = 2 \\pi \\sqrt { L C _ { \\mathrm { m } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            431,
+            193,
+            564,
+            225
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            183,
+            231,
+            223,
+            247
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/cee5eca86bf27795bd6f3d63a71402b35eb47a25e60654bcf2c6743cb460530a.jpg",
+        "text": "$$\nC _ { _ { \\mathrm { m } } } = { \\frac { m ^ { 2 } } { q ^ { 2 } B ^ { 2 } L } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            253,
+            549,
+            287
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "16．（1）当导体棒 cd 速度为 $v$ 时，它切割磁感线产生的感应电动势 $E = B L v$ 根据闭合电路欧姆定律，可求得回路中的感应电流 $I = { \\frac { E } { R + r } } = { \\frac { B L v } { R + r } }$ 根据安培力公式，可得",
+        "bbox": [
+            147,
+            292,
+            736,
+            368
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ea85b32ef99888a45606b9c29570fe00cd87d5f969ffe1c383705f82c1a8c466.jpg",
+        "text": "$$\nF _ { \\mathrm { A } } = B I L = { \\frac { B ^ { 2 } L ^ { 2 } v } { R + r } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            375,
+            564,
+            407
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "又因为导体棒 $c d$ 处于平衡态，所以导体棒所受拉力",
+        "bbox": [
+            218,
+            412,
+            621,
+            429
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/725448c8221688f7a01cfa9ab09c0d60d87b74a8cceecba83ebe7fa8e343c0dc.jpg",
+        "text": "$$\nF _ { _ { 1 } } = F _ { _ { \\mathrm { A } } } = { \\frac { B ^ { 2 } L ^ { 2 } v } { R + r } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            440,
+            435,
+            559,
+            468
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（2）导体棒 $c d$ 做加速度为 $a$ 的匀加速直线运动，根据运动学公式",
+        "bbox": [
+            181,
+            473,
+            692,
+            489
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ec8a5d7d6e1365ffa5cafc0d92275d1fb368ed5b8b4ed18416089e77a27c24ce.jpg",
+        "text": "$$\nv = a t\n$$",
+        "text_format": "latex",
+        "bbox": [
+            475,
+            499,
+            521,
+            510
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "再利用（1）中安培力的表达式 $F _ { _ \\mathrm { A } } = { \\frac { B ^ { 2 } L ^ { 2 } v } { R + r } }$ ，根据牛顿运动定律，有",
+        "bbox": [
+            218,
+            520,
+            744,
+            551
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/79c2b25792f853f1986c11744708cdebf98c423450674cfdd8e7454f9ca36596.jpg",
+        "text": "$$\nF _ { 2 } - { \\frac { B ^ { 2 } L ^ { 2 } a } { R + r } } t = m a\n$$",
+        "text_format": "latex",
+        "bbox": [
+            448,
+            556,
+            574,
+            588
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "即 ",
+        "bbox": [
+            226,
+            594,
+            250,
+            608
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/68e90ac77c4d85994452c43022f82a967cf7021e60d79b2eb35edc6d9ecfa680.jpg",
+        "text": "$$\nF _ { 2 } = { \\frac { B ^ { 2 } L ^ { 2 } a } { R + r } } t + m a\n$$",
+        "text_format": "latex",
+        "bbox": [
+            435,
+            617,
+            563,
+            648
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "即 $F _ { 2 }$ 是 $t$ 的一次函数。由题中信息可知， $k = \\frac { B ^ { 2 } L ^ { 2 } a } { R + r }$ ，可以解得",
+        "bbox": [
+            220,
+            655,
+            709,
+            684
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/62ccff4e9ac7cadba771bf20a64ab82a08d105f08a1badcb2558ac9371b2ab8b.jpg",
+        "text": "$$\na = { \\frac { k \\left( R + r \\right) } { B ^ { 2 } L ^ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            452,
+            689,
+            546,
+            722
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（3）a．根据能量守恒定律，导体棒 $c d$ 从开始运动到最终停下来的过程中，其动能全部转化为内能，即",
+        "bbox": [
+            174,
+            727,
+            850,
+            766
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "equation",
+        "img_path": "images/042afff7b5f08366e3a00b53c8821edffe0498432ad174f5e26e21b990189428.jpg",
+        "text": "$$\nQ = { \\frac { 1 } { 2 } } m v _ { 0 } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            457,
+            774,
+            541,
+            802
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "b．导体棒 $c d$ 两端的电势差 $U _ { c d }$ 与位移 $x$ 是线性关系，其图像如答图 2 所示。",
+        "bbox": [
+            147,
+            810,
+            680,
+            851
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "image",
+        "img_path": "images/9c187e04e23f1cb05e6faa9c74553b0901d0df1ab7cbe9884594d215555a5e6f.jpg",
+        "image_caption": [
+            "答图 2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            700,
+            814,
+            838,
+            894
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（物理评分标准） 第 3 页（共5 页）",
+        "bbox": [
+            341,
+            928,
+            653,
+            942
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "17．（1）电子所受原子核的库仑力提供其做圆周运动的向心力",
+        "bbox": [
+            147,
+            87,
+            630,
+            104
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ce145218780823ab6da4be14320014e3b6e19fce31b5250530ba58c35c55d6f9.jpg",
+        "text": "$$\nk \\frac { e ^ { 2 } } { r ^ { 2 } } = m \\omega ^ { 2 } r\n$$",
+        "text_format": "latex",
+        "bbox": [
+            450,
+            110,
+            549,
+            142
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            218,
+            148,
+            258,
+            164
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/72ba48788acfbcbc777116783fcc47b31f5967bedf1787a5c051e4b70c0e865c.jpg",
+        "text": "$$\n\\omega = { \\sqrt { \\frac { k e ^ { 2 } } { m r ^ { 3 } } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            455,
+            174,
+            544,
+            216
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "根据圆周运动中周期 $T$ 与角速度 $\\omega$ 的关系",
+        "bbox": [
+            220,
+            227,
+            536,
+            243
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/4c3d5b6b02ba626173677b6f70dd89a14c7349674b70d5ac41f4812492b0e7c7.jpg",
+        "text": "$$\nT = \\frac { 2 \\pi } { \\omega }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            249,
+            531,
+            281
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "再由电流的定义，可得",
+        "bbox": [
+            228,
+            287,
+            408,
+            303
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3ce1b30a2f7bfb93844a3a3d71fcf99095653be24c66470a6a43684d31f17c18.jpg",
+        "text": "$$\nI = \\frac { \\Delta q } { \\Delta t } = \\frac { e } { T } = \\frac { e } { 2 \\pi / \\omega } = \\frac { e ^ { 2 } } { 2 \\pi r } \\sqrt { \\frac { k } { m r } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            359,
+            315,
+            640,
+            354
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（2）a．施加磁场前，库仑力 $F _ { \\parallel _ { \\parallel } ^ { + } }$ 提供电子做匀速圆周运动的向心力，即 $F _ { _ { \\mathrm { p \\vec { \\mp } } } } = m \\omega ^ { 2 } r$ ",
+        "bbox": [
+            218,
+            365,
+            842,
+            381
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "施加磁场 $B _ { \\mathrm { ~ Z ~ } }$ 后，洛伦兹力 $F$ 与库仑力 $F _ { \\parallel _ { 4 } ^ { + } }$ 方向相同，它们的合力提供电子做匀速圆周运动所需向心力： $F _ { _ { \\ast } } { + } F = m \\omega _ { _ 1 } ^ { 2 } r$ ，即 $m \\omega _ { 1 } ^ { 2 } r > m \\omega ^ { 2 } r$ ，因此 $\\omega _ { 1 } > \\omega$ 。",
+        "bbox": [
+            220,
+            385,
+            850,
+            422
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "施加磁场 $B$ 丙后，洛伦兹力 $F$ 与库仑力 $F _ { \\parallel _ { 4 } ^ { + } }$ 方向相反，它们的合力提供电子做匀速圆周运动所需向心力： $F _ { _ { \\ast } } { - } F = m \\omega _ { _ 2 } ^ { 2 } r$ ，即 $m \\omega _ { 2 } ^ { 2 } r < m \\omega ^ { 2 } r$ ，因此 $\\omega _ { 2 } < \\omega _ { \\mathrm { { c } } }$ 。",
+        "bbox": [
+            218,
+            425,
+            850,
+            462
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "b．由（1）可知 $\\displaystyle I = { \\frac { e } { 2 \\pi } } \\omega$ ，即等效电流 $I$ 与角速度 $\\omega _ { \\ast }$ 成正比。设加磁场前，电子绕核运动的等效电流 $I$ 在轨道内所激发的磁场的磁感应强度为 $B$ ，方向垂直轨道平面向外。",
+        "bbox": [
+            220,
+            469,
+            852,
+            543
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "图 20 乙所示情境中，由于角速度 $\\omega _ { 1 } > \\omega$ ，因此其等效电流 $I _ { 1 } > I$ ，等效电流 $I _ { 1 }$ 在轨道内所激发的磁场方向不变，磁感应强度变为 $B _ { 1 }$ ，因此 $\\Delta B _ { 1 } { = } B _ { 1 } { - } B \\left( B _ { 1 } { > } B \\right)$ ，其方向与 $B _ { 1 }$ 方向相同，故与磁场 $B _ { \\mathrm { ~ Z ~ } }$ 方向相反。",
+        "bbox": [
+            220,
+            549,
+            850,
+            606
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "图 20 丙所示情境中，由于角速度 $\\omega { } _ { 2 } < { } \\omega$ ，因此其等效电流 $I _ { 2 } { < } I$ ，等效电流 $I _ { 2 }$ 在轨道内所激发的磁场方向不变，磁感应强度变为 $B _ { 2 }$ ，因此 ${ \\Delta B _ { 2 } } { = } B _ { 2 } { - } B \\left( B _ { 2 } { < } B \\right)$ ，其方向与 $B _ { 2 }$ 方向相反，故与磁场 $B$ 丙方向相反。",
+        "bbox": [
+            220,
+            609,
+            850,
+            667
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 表 1",
+        "bbox": [
+            218,
+            670,
+            332,
+            686
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "images/36596b31d87fe49daab2d1f61899357f0caf58abeb32e1b7ef699151688d14a8.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>I1相比于（1）中的I</td><td>I₂相比于（1）中的I</td></tr><tr><td>增大</td><td>减小</td></tr></table>",
+        "bbox": [
+            299,
+            688,
+            697,
+            747
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ ",
+        "bbox": [
+            218,
+            766,
+            240,
+            782
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "images/026675dbe8ad9aa5fb47778a8925d0879b4dc882e24d01afeca3d936385fb42a.jpg",
+        "table_caption": [
+            "表 2"
+        ],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>∆B1与 B Z</td><td>∆B2与B丙</td></tr><tr><td>相反</td><td>相反</td></tr></table>",
+        "bbox": [
+            300,
+            783,
+            697,
+            841
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（物理评分标准） 第 4 页（共5 页）",
+        "bbox": [
+            341,
+            928,
+            652,
+            942
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "18．（1）a．因为电子的定向移动为匀速直线运动，根据牛顿运动定律，可知其所受电场力$F _ { \\oplus } = e E = { \\frac { e U } { L } }$ 与晶格阻力 $f { = } k v$ 二力平衡，即",
+        "bbox": [
+            147,
+            87,
+            852,
+            141
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/55347a9638392da03f9f1533da04dcb4367261c1893940b43b1d8884c8fb7f03.jpg",
+        "text": "$$\ne { \\frac { U } { L } } = k v\n$$",
+        "text_format": "latex",
+        "bbox": [
+            462,
+            147,
+            537,
+            178
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "解得",
+        "bbox": [
+            210,
+            185,
+            250,
+            200
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/b49b2f9b5a80c8ff1db11c4e5002bda2b0f56a06d9334da6ceb8ef1eae79b2d4.jpg",
+        "text": "$$\nv = { \\frac { e U } { k L } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            465,
+            208,
+            534,
+            239
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "b．根据部分电路欧姆定律 $I = \\frac { U } { R }$ 、电阻定律 $R = \\rho \\frac { L } { S }$ 以及 $I = n e S v$ ，可得",
+        "bbox": [
+            216,
+            247,
+            801,
+            275
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/70fe957c28ff4c9970216d7ef118e09514514bbe6caa0067d931a1a117c9f393.jpg",
+        "text": "$$\n\\rho = \\frac { k } { n e ^ { 2 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            463,
+            281,
+            534,
+            311
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（2）a．如答图 3 所示，电子在电场力 $F _ { \\oplus }$ 、洛伦兹力 $F$ 和晶格阻力 $f$ 的作用下保持平衡，洛伦兹力只能垂直电子定向运动的方向（虚线）朝左，再根据左手定则可以判断磁场方向为垂直纸面向里。",
+        "bbox": [
+            183,
+            319,
+            715,
+            406
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "image",
+        "img_path": "images/62ef2f1333ede59de161b7497cf795bd95c7854f90af70a9eca4b6870e110ac8.jpg",
+        "image_caption": [
+            "答图 3"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            734,
+            325,
+            842,
+            417
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "b．根据答图 3，设电场的电场强度大小为 $E$ ，根据几何关系，有",
+        "bbox": [
+            216,
+            412,
+            712,
+            430
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/6ec4a4e786085a521f5e947a9960729892969a4618c55885cd296698784f07f1.jpg",
+        "text": "$$\n\\left( e E \\right) ^ { 2 } = F ^ { 2 } + f ^ { 2 } = \\left( e v _ { 0 } B \\right) ^ { 2 } + \\left( k v _ { 0 } \\right) ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            305,
+            441,
+            552,
+            461
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            253,
+            472,
+            292,
+            486
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/0c52b3b3d178357a22ea47b243fa4ac079caed05ed08d001575147a29036c094.jpg",
+        "text": "$$\n\\varphi _ { _ { \\vert \\ast \\vert } } - \\varphi _ { _ { \\vert \\ast } } = E d = v _ { _ { 0 } } d \\sqrt { B ^ { 2 } + \\frac { k ^ { 2 } } { e ^ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            391,
+            495,
+            608,
+            535
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "c．解法 1：",
+        "bbox": [
+            218,
+            548,
+            302,
+            562
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "每个自由电子定向运动时克服晶格阻力做功的功率 $P _ { 0 } = f v _ { 0 } = k v _ { 0 } ^ { 2 }$ 薄壁圆筒中包含自由电子个数 $N = 2 \\pi r H d n$ ",
+        "bbox": [
+            243,
+            569,
+            744,
+            605
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "所以",
+        "bbox": [
+            245,
+            611,
+            284,
+            626
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/960c929d25ee333ab073b77851aecad4c89036773cf71cbc90069502329bce8e.jpg",
+        "text": "$$\nP = N P _ { 0 } = 2 \\pi r H n d k v _ { 0 } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            423,
+            639,
+            576,
+            657
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "解法 2：",
+        "bbox": [
+            245,
+            671,
+            304,
+            687
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "设答图 3中，电子定向移动的方向与导体内壁所夹锐角为 $\\theta$ ，根据（1）b 提示中所给电流 $I$ 与定向移动速率 $v _ { 0 }$ 的关系，有",
+        "bbox": [
+            215,
+            692,
+            850,
+            727
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/8f796eb0292b1808a1eacaba321531c21f7f1a98c19d09b1ec0799ba49d7d796.jpg",
+        "text": "$$\nI = n e \\cdot 2 \\pi r H \\cdot v _ { 0 } \\sin \\theta = \\frac { 2 \\pi n e r H k v _ { 0 } } { \\sqrt { e ^ { 2 } B ^ { 2 } + k ^ { 2 } } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            374,
+            730,
+            623,
+            763
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "因此可得",
+        "bbox": [
+            245,
+            766,
+            319,
+            782
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d4993d0acdd4feb511a659c2eef37c1d715cf7d33e4e1c7acdda1618a592870b.jpg",
+        "text": "$$\nP = \\left( \\varphi _ { \\rlap / \\ p _ { \\rlap / } } - \\varphi _ { \\rlap / _ { / } \\mathrm { H } } \\right) I = 2 \\pi r H n d k v _ { 0 } ^ { 2 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            396,
+            791,
+            601,
+            812
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "高三年级（物理评分标准） 第 5 页（共5 页）",
+        "bbox": [
+            341,
+            928,
+            652,
+            942
+        ],
+        "page_idx": 15
+    }
+]
