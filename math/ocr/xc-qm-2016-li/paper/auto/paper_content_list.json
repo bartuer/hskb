@@ -1,0 +1,4605 @@
+[
+    {
+        "type": "text",
+        "text": "2015-2016学年北京市西城区高三（上）期末 ",
+        "text_level": 1,
+        "bbox": [
+            240,
+            86,
+            757,
+            108
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "数学试卷（理科) ",
+        "text_level": 1,
+        "bbox": [
+            396,
+            124,
+            591,
+            146
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "一、选择题：本大题共 8 小题，每小题 5 分，共40 分．在每小题列出的四个选项中，选出符合题目要求",
+        "text_level": 1,
+        "bbox": [
+            85,
+            209,
+            905,
+            228
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "的一项.",
+        "text_level": 1,
+        "bbox": [
+            87,
+            267,
+            151,
+            284
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "1．设集合 $A = \\{ x | x > 1 \\}$ ，集合 $B = \\{ \\alpha + 2 \\}$ ，若 $\\mathsf { A n B } { = } \\emptyset$ ，则实数a的取值范围是() ",
+        "bbox": [
+            84,
+            313,
+            784,
+            332
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. (-∞，-1]B.( - ∞，1] C. [-1, +∞) D.[1，+∞) ",
+        "bbox": [
+            87,
+            362,
+            620,
+            380
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            412,
+            174,
+            428
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            460,
+            154,
+            476
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "试题分析： $\\because A = \\{ x | x > 1 \\}$ ，集合 $\\cdot$ ，若 $\\mathsf { A n B } { = } \\emptyset$ ",
+        "bbox": [
+            84,
+            507,
+            552,
+            525
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": ". $\\cdot a + 2 \\leq 1$ ，即 $\\cdot$ , 则实数a的范围为（－ ∞，- 1] ",
+        "bbox": [
+            87,
+            557,
+            265,
+            573
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            605,
+            344,
+            621
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "故选：A.",
+        "bbox": [
+            87,
+            653,
+            163,
+            669
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "考点：交集及其运算. ",
+        "bbox": [
+            87,
+            701,
+            257,
+            718
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2．下列函数中，值域为R的偶函数是()",
+        "bbox": [
+            85,
+            749,
+            448,
+            766
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "$y = x ^ { 2 } + 1$ B. $\\mathsf { y } { = } { \\mathsf { e } } ^ { \\mathsf { x } }$ exC. $y =$ $y = \\sqrt { x ^ { 2 } }$ ",
+        "bbox": [
+            85,
+            790,
+            546,
+            814
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            846,
+            174,
+            862
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            379,
+            73
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "1 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            312,
+            895,
+            727,
+            923
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            452,
+            27,
+            957,
+            54
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            96,
+            154,
+            112
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "试题分析： $y = x ^ { 2 } + 1$ 是偶函数，值域为：[1，+∞)y=e×- e×是奇函数. 学科网$y =$ Ig|×|是偶函数，值域为：R.  \n\\$y =√x^2r}\\$ 的值域：[0，+∞）  \n学盈精品  \n故选：C 网",
+        "bbox": [
+            84,
+            141,
+            500,
+            354
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "考点：函数奇偶性的判断.",
+        "bbox": [
+            87,
+            385,
+            292,
+            403
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3．设命题p：“若 $\\sin \\alpha = \\frac { 1 } { 2 }$ ，则α= cd $\\alpha = \\frac { \\pi } { 6 } \\mathrm { ~ , ~ }$ ，命题q：“若 $\\mathtt { a } > \\mathtt { b }$ ，则 $\\frac { 1 } { a } < \\frac { 1 } { b } \\prime \\prime$ ，则（ ",
+        "bbox": [
+            87,
+            423,
+            788,
+            457
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A．“pΛq\"为真命题B. \"pvq\"为假命题名校试",
+        "bbox": [
+            85,
+            480,
+            433,
+            548
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            577,
+            174,
+            594
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            626,
+            154,
+            643
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "试题分析：命题p： \"若sin $\\alpha = \\frac { 1 } { 2 }$ 则 $\\alpha = \\frac { \\pi } { 6 } \\mathrm { ~ , ~ }$ 是假命题, 名校试题解命题q：“若 $a > b$ ，则 $\\frac { 1 } { a } < \\frac { 1 } { b }$ ，如： $\\mathsf { a } = 1 , \\mathsf { b } = - 1$ ，故命题α是假命题，故pvq是假命题,  \n故选：B.",
+        "bbox": [
+            85,
+            663,
+            675,
+            838
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "考点：复合命题的真假. ",
+        "bbox": [
+            87,
+            866,
+            273,
+            884
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            381,
+            74
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "2 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            729,
+            925
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "4. \" ∀n∈N\\*,an+1 =anQn+2 ”是“数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 为等比数列”的（）",
+        "bbox": [
+            85,
+            86,
+            631,
+            112
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A．充分不必要条件B．必要不充分条件校试巍解  \nC．充要条件 D．既不充分也不必要条件",
+        "bbox": [
+            85,
+            142,
+            423,
+            210
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            240,
+            174,
+            256
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            288,
+            154,
+            305
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "试题分析：若数列 $\\cdot$ 是等比数列，根据等比数列的性质得:学利  \n$\\forall n \\in N ^ { * } , a _ { n + 1 } ^ { 2 } = a _ { n } { a _ { n + 2 } } ^ { \\prime }$   \n反之，若 \"∀n∈N\\*,an+1 =anQn+2 当 $\\cdot$ ，此式也成立，但数列{an}不是等比数列，$\\forall n \\in N ^ { * }$ $a _ { n + 1 } ^ { 2 } = a _ { n } a _ { n + 2 }$ 是“数列 $\\{ \\mathsf { a } _ { \\mathsf { n } } \\}$ 为等比数列”的必要不充分条件，  \n故选B. 学科网 西学科网 富学",
+        "bbox": [
+            84,
+            335,
+            791,
+            549
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "考点：必要条件、充分条件与充要条件的判断. ",
+        "bbox": [
+            87,
+            577,
+            453,
+            595
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5．一个几何体的三视图如图所示，那么这个几何体的表面积是（）",
+        "bbox": [
+            84,
+            625,
+            640,
+            644
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "image",
+        "img_path": "images/e5f8cc8c11c7cc6787dd7f042fd6feafd12adb6a52d1b2d20c0bc707c23b1497.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            659,
+            356,
+            883
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "3 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            305,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "(A) 16 +2√\\ (B) 16+2√5 (C) 20+2√\\} (D)20 +2√\\\\$ ",
+        "bbox": [
+            95,
+            82,
+            645,
+            109
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            143,
+            174,
+            160
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            192,
+            154,
+            209
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "试题分析：由已知中的三视图可得：该几何体是一个以主视图为底面的四棱柱，",
+        "bbox": [
+            87,
+            239,
+            699,
+            258
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "其底面面积为: $\\frac { 1 } { 2 }$ 底面周长为： $2 + 2 + 1 + { \\sqrt { 2 ^ { 2 } + ( 2 - 1 ) ^ { 2 } } } = 5 + { \\sqrt { 5 } }$ ",
+        "bbox": [
+            87,
+            279,
+            374,
+            311
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            328,
+            467,
+            354
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "高为：2，",
+        "bbox": [
+            87,
+            385,
+            163,
+            401
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "故四棱柱的表面积 $\\begin{array} { c c c c c c c c c c c c c c c c } { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { { } } & { } & { { } } & { { } } & \\end{array}$ ",
+        "bbox": [
+            85,
+            424,
+            532,
+            449
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "故选：B",
+        "bbox": [
+            87,
+            481,
+            156,
+            498
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "考点：由三视图求面积、体积.",
+        "bbox": [
+            87,
+            529,
+            329,
+            546
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6.设×，y满足约束条件 $\\left\\{ \\begin{array} { l l } { y - x \\leq 1 } \\\\ { x + y \\leq 3 } \\\\ { y \\geq m } \\end{array} \\right.$ ，若 ${ z } = \\times + 3 \\ y$ 的最大值与最小值的差为 7，则实数 $\\mathsf { m } =$ ( )",
+        "bbox": [
+            85,
+            570,
+            867,
+            634
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A.\\$\\ra}\\$ B \\$\\crac}\\$ \\$\\frac}\\$ D \\$\\frac{}\\$ ",
+        "bbox": [
+            85,
+            653,
+            374,
+            688
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            712,
+            174,
+            728
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            760,
+            154,
+            777
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "试题分析：由约束条件 $\\left\\{ \\begin{array} { l l } { y - x \\leq 1 } \\\\ { x + y \\leq 3 } \\\\ { y \\geq m } \\end{array} \\right.$ 作出可行域如图， ",
+        "bbox": [
+            85,
+            802,
+            485,
+            865
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "4 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "〖汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            319,
+            896,
+            727,
+            923
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            452,
+            27,
+            956,
+            54
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            331,
+            925
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "联立 $\\left\\{ { \\begin{array} { l } { y - x = 1 } \\\\ { x + y = 3 } \\end{array} } \\right. ,$ 解得A（1，2），  \n联立 $\\left\\{ { y = m \\atop y - \\ x } \\right. = 1$ 解得B (m - 1，m)  \n学 学科网学福  \n化 ${ z } = \\times + 3 \\ y$ ，得 $y = - \\frac { x } { 3 } + \\frac { z } { 3 }$ (id:  \n由图可知，当直线 $y = - \\frac { x } { 3 } + \\frac { z } { 3 }$ 过A时，z有最大值为7，精品  \n当直线 $y = - \\frac { x } { 3 } + \\frac { z } { 3 }$ 过B时，z有最大值为 学利网  \n由题意，7- $\\_$ ，解得： $\\mathsf { m } { = } \\frac { 1 } { 4 }$ ",
+        "bbox": [
+            84,
+            90,
+            526,
+            399
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "故选：C. ",
+        "bbox": [
+            87,
+            423,
+            163,
+            439
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/a5827505931badcd72ddd1675b85f17977c1b119f3bb66d281e202e3cadae96e.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            85,
+            455,
+            339,
+            606
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "考点：简单线性规划. ",
+        "bbox": [
+            87,
+            629,
+            258,
+            646
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "7．某市乘坐出租车的收费办法如下：",
+        "bbox": [
+            89,
+            677,
+            374,
+            695
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "不超过 4 千米的里程收费 12 元；超过 4 千米的里程按每千米 2 元收费（对于其中不足千米的部分，若其小于 0.5 千米则不收费，若其大于或等于 0.5 千米则按 1 千米收费）；当车程超过4 千米时，另收燃油附",
+        "bbox": [
+            87,
+            725,
+            905,
+            744
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            782,
+            907,
+            800
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "加费1元.",
+        "bbox": [
+            87,
+            839,
+            168,
+            856
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "5 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "相应系统收费的程序框图如图所示，其中×（单位：干米）为行驶里程，y（单位：元）为所收费用，用[x]表示不大于×的最大整数，则图中 $\\textcircled{1}$ 处应填()",
+        "bbox": [
+            87,
+            95,
+            894,
+            114
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            151,
+            514,
+            170
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "image",
+        "img_path": "images/5f1450950a7fa14f7bf83e628e6b64aec99dc10cd674406fdaee86d91c46164c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            185,
+            398,
+            414
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A.y=2[x-]+4B.y=2[x-\\$]+5C. y=2[x+]+4D.y=2[x+]+5 ",
+        "bbox": [
+            89,
+            425,
+            729,
+            457
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            482,
+            176,
+            499
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            531,
+            154,
+            548
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "试题分析：由已知中，超过4 千米的里程按每千米 2 元收费（对于其中不足千米的部分，若其小于 0.5 干米则不收费，若其大于或等于0.5 干米则按1干米收费）；",
+        "bbox": [
+            89,
+            579,
+            907,
+            596
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            634,
+            541,
+            652
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "当车程超过4干米时，另收燃油附加费1元.",
+        "bbox": [
+            87,
+            683,
+            433,
+            701
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "可得：当 $\\cdot$ 时，所收费用 $y = 1 2 + [ x - 4 + \\frac { 1 } { 2 } ] \\times 2 + 1 = 2 [ x + \\frac { 1 } { 2 } ] + 5$ ",
+        "bbox": [
+            85,
+            722,
+            638,
+            756
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "故选：D ",
+        "bbox": [
+            87,
+            781,
+            157,
+            797
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "考点：程序框图；分段函数的应用；函数模型的选择与应用. ",
+        "bbox": [
+            85,
+            828,
+            557,
+            846
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "6 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            302,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            331,
+            925
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            450,
+            27,
+            956,
+            54
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "8．如图，正方形ABCD的边长为6，点E，F分别在边AD，BC上，且 ${ \\mathsf { D } } { \\mathsf { E } } { = } 2 { \\mathsf { A } } { \\mathsf { E } }$ , $C F { = } 2 \\mathsf { B F }$ .如果对于常数λ，在正方形 ABCD 的四条边上，有且只有6 个不同的点Ρ使得PE·PF $= \\lambda ,$ 成立，那么 $\\lambda$ 的取值范围学利四 学科网 学科网",
+        "bbox": [
+            82,
+            93,
+            910,
+            229
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "image",
+        "img_path": "images/844138df52b31339714a783b1075da3c3047a610fcde3f82652648203b3d9780.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            87,
+            242,
+            295,
+            382
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A. (0，7)B. (14, 7) C. (0，4) D. ( -5， 16) ",
+        "bbox": [
+            85,
+            414,
+            571,
+            434
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            463,
+            174,
+            480
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            512,
+            154,
+            529
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "试题分析：以DC为×轴，以DA为y轴建立平面直角坐标系，如图，则E（0，4），F（6，4)",
+        "bbox": [
+            87,
+            560,
+            843,
+            577
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "LUU UUU(1)若P在CD上，设P(x，0）， $0 { \\le } \\mathsf { X } { \\le } 6$ . ∴PE = （- x, 4) ，  PF = (6 - x, 4) .UUU UUU ${ \\boldsymbol { \\mathbf { \\mathit { \\sigma } } } } = \\mathbf { \\boldsymbol { \\mathbf { \\mathit { X } } } } ^ { 2 }$ - 6x+16， ∵x∈[0，6]，∴.7≤yz E ≤16.PE ·PF PE ·PF∴当 $\\lambda { = } 7$ 科网 时有一解，当 $\\cdot$ 时有两解. 学科圆 学",
+        "bbox": [
+            87,
+            601,
+            801,
+            725
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "UUU UUL(2)若P在AD上，设P（O，y）， $\\scriptstyle - 0 \\leq y \\leq 6$ . ∴.PE = (0, 4 - y) ， PF = (6, 4 - y) .• DE DE $=$ (4 - y) $\\cdot$ - 8y+16， ∵0≤y≤6， ∴.0≤pF .pE ≤16.'PE ·PF PE .PF·当 $\\lambda = 0$ 或 $\\cdot$ ，有一解，当 $0 < \\lambda \\leq 4$ 时有两解.",
+        "bbox": [
+            85,
+            749,
+            806,
+            870
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            292,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "7 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            452,
+            27,
+            956,
+            54
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "UUU UUU(3)若P在AB上，设P（×，6）， $\\cdot$ . PE= (- x， - 2)，PF = (6 - ×， - 2) .${ \\boldsymbol { \\mathbf { \\mathit { \\sigma } } } } = \\mathbf { \\boldsymbol { \\mathbf { \\mathit { X } } } } ^ { 2 }$ - 6x+4，∵0≤x≤6.∴. UULUUU ≤4.PE ·PF PE ·PF科网学品精品·当 $\\lambda = - 7$ 时有一解，当- $\\cdot$ 时有两解. 学科网(4)若P在BC上，设P（6，y）， $\\cdot$ , ∴.PE= （ - 6, 4 - y) ， UUU $^ { \\sqcup \\sqcup } _ { P F }$ i $=$ PE ·PF学易精品$\\lambda = 0$ 或 $4 1 - 2 = 1 2$ $\\cdot$ 时有两解. 学科网综上， $\\cdot$ .",
+        "bbox": [
+            82,
+            87,
+            820,
+            406
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "故选：C. ",
+        "bbox": [
+            87,
+            434,
+            163,
+            450
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "image",
+        "img_path": "images/25811b962a0e75fc66868d9fc03c0db3fba0f37e0db7646560591db4165b9013.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            84,
+            467,
+            374,
+            675
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "考点：平面向量数量积的运算. ",
+        "bbox": [
+            87,
+            697,
+            329,
+            714
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "二、填空题：本大题共6小题，每小题5分，共30分.",
+        "text_level": 1,
+        "bbox": [
+            87,
+            736,
+            524,
+            755
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "9.已知复数z满足z $: ( 1 + 1 ) = 2 - 4 1$ ，那么 $z = -$ ",
+        "bbox": [
+            85,
+            793,
+            522,
+            810
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【答案】-1-3i",
+        "bbox": [
+            94,
+            841,
+            216,
+            858
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "8 ",
+        "bbox": [
+            899,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            310,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            453,
+            27,
+            957,
+            54
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            96,
+            154,
+            112
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "试题分析：由z $( 1 + 1 ) = 2 \\cdot 4 1$ ，得$z = { \\frac { 2 - 4 i } { 1 + i } } = { \\frac { ( 2 - 4 i ) ( 1 - i ) } { ( 1 + i ) ( 1 - i ) } } = { \\frac { - 2 - 6 i } { 2 } } = - 1 - 3 i$ ",
+        "bbox": [
+            85,
+            142,
+            452,
+            228
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "故答案为： - 1 - 3i.",
+        "bbox": [
+            85,
+            259,
+            250,
+            275
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "考点：复数代数形式的乘除运算. ",
+        "bbox": [
+            87,
+            306,
+            346,
+            324
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "10．在△ABC中，角A，B，C所对的边分别为a，b，C．若 $\\mathsf { A } { = } \\mathsf { B }$ , $\\mathtt { a } = 3$ , $\\mathtt { C } = 2$ ，则 $\\mathsf { c o s C = }$ ",
+        "bbox": [
+            85,
+            354,
+            850,
+            373
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【答案】 \\$\\frac}\\$【解析】",
+        "bbox": [
+            95,
+            393,
+            184,
+            428
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            451,
+            154,
+            468
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "试题分析： $\\cdot$ $\\mathtt { a } = 3$ , $\\mathtt { C } = 2$ ，可得： $\\mathrm { b } = 3$ ,学科  \n(id: $\\frac { a ^ { 2 } + b ^ { 2 } - c ^ { 2 } } { 2 a b } = \\frac { 9 + 9 - 4 } { 2 \\times 3 \\times 3 } \\frac { 7 } { 9 }$   \n故答案为: $\\frac { 7 } { 9 }$ ",
+        "bbox": [
+            85,
+            498,
+            455,
+            642
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "考点：余弦定理. ",
+        "bbox": [
+            87,
+            663,
+            221,
+            681
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "11.双曲线C: ${ \\frac { x ^ { 2 } } { 1 6 } } - { \\frac { y ^ { 2 } } { 4 } } = 1 ^ { | }$ 的渐近线方程为_；设 $\\mathsf { F } _ { 1 }$ , $\\mathsf { F } _ { 2 }$ 为双曲线C的左、右焦点，Ρ为C上一点，",
+        "bbox": [
+            87,
+            709,
+            892,
+            747
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "且 $| \\mathsf { P F } _ { 1 } | { = } 4$ ，则 $\\left| \\mathsf { P F } _ { 2 } \\right| = \\_$ 【答案】 (d $y = \\pm { \\frac { 1 } { 2 } } x$ ,12 ",
+        "bbox": [
+            87,
+            787,
+            322,
+            806
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            826,
+            268,
+            859
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            381,
+            74
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "9 ",
+        "bbox": [
+            897,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "0-0 汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            305,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            96,
+            154,
+            112
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "试题分析：双曲线C： ${ \\frac { x ^ { 2 } } { 1 6 } } - { \\frac { y ^ { 2 } } { 4 } } = 1$ 中 $\\cdot$ , $\\scriptstyle \\mathtt { b } = 2$ ，则渐近线方程为 $y = \\pm { \\frac { 1 } { 2 } } x \\ ^ { \\prime }$ 名校试处  \n学科网 学科网  \n由题意Ρ 在双曲线的左支上，则 $| \\mathsf { P F } _ { 2 } | \\cdot | \\mathsf { P F } _ { 1 } | = 2 \\mathsf { a } = 8$   \n. $\\cdot | \\mathsf { P F } _ { 2 } | = 1 2$   \n故答案为： $y = \\pm { \\frac { 1 } { 2 } } x$ , 12.",
+        "bbox": [
+            84,
+            140,
+            704,
+            311
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "考点：双曲线的简单性质. ",
+        "bbox": [
+            87,
+            332,
+            292,
+            350
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "12．如图，在△ABC中， $\\angle A B C = 9 0 ^ { \\circ }$ , $A B = 3$ , $\\mathsf { B C } { = } 4$ ，点O为BC的中点，以BC为直径的半圆与AC,AO 分别相交于点M，N，则 $\\mathsf { A N } =$ $\\cdot \\frac { A M } { M C } = \\_$ ",
+        "bbox": [
+            85,
+            380,
+            902,
+            464
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/1dd41f51c9208b91f314cdc6f25e7b414325572fbd9c325590d52e6b70a1da78.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            89,
+            473,
+            240,
+            568
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【答案】 ${ \\sqrt { 1 3 } } - 2 , { \\frac { 9 } { 1 6 } }$ ",
+        "bbox": [
+            95,
+            579,
+            273,
+            613
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            637,
+            154,
+            653
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "试题分析：由题意， ${ \\mathsf { A O } } { = } { \\sqrt { 9 + 4 } } { = } { \\sqrt { 1 3 } } ,$ 由切割线定理可得 $9 { = } \\mathsf { A N }$ • $( \\sqrt { 1 3 } + 2 )$ ,∴AN=√13 -2  \n$\\sqrt [ ] { 9 + 1 6 }$ ",
+        "bbox": [
+            85,
+            681,
+            403,
+            846
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            381,
+            74
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "10 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            729,
+            925
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            70
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "由切割线定理可得 $\\cdot$ ,. $\\therefore A M = \\frac { 9 } { 5 }$ ",
+        "bbox": [
+            85,
+            85,
+            408,
+            118
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5ad326bc3480fd8eb7d21895c19c33bce3dcf9ca5d6fb5e9fcc3e11aa51fc645.jpg",
+        "text": "$$\n\\frac { 1 6 } { 5 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            90,
+            131,
+            178,
+            168
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "equation",
+        "img_path": "images/1bf911463c10ab2198449597480041c8504ce3af908bc2b262293e75fa79ef01.jpg",
+        "text": "$$\n\\frac { A M } { M C } = \\frac { 9 } { 1 6 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            90,
+            178,
+            193,
+            219
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "故答案为： ${ \\sqrt { 1 3 } } - 2 , { \\frac { 9 } { 1 6 } }$ 考点：与圆有关的比例线段. ",
+        "bbox": [
+            85,
+            230,
+            297,
+            265
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            288,
+            310,
+            305
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "13．现有5 名教师要带 3个兴趣小组外出学习考察，要求每个兴趣小组的带队教师至多2人，但其中甲教师和乙教师均不能单独带队，则不同的带队方案有__种．(用数字作答)",
+        "bbox": [
+            84,
+            335,
+            912,
+            412
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【答案】54【解析】",
+        "bbox": [
+            95,
+            441,
+            184,
+            457
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            489,
+            154,
+            506
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "试题分析：第一类，把甲乙看做一个复合元素，和另外的 3人分配到 3 个小组中（2，1，1）$\\cdot$ 种，  \n第二类，先把另外的 3人分配到 3 个小组，再把甲乙分配到其中2个小组， $\\cdot$ 种，根据分类计数原理可得，共有 $^ -$ 学科网 学科故答案为：54.",
+        "bbox": [
+            84,
+            535,
+            820,
+            760
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "考点：排列、组合的实际应用. ",
+        "bbox": [
+            87,
+            788,
+            327,
+            804
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            379,
+            73
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "11 ",
+        "bbox": [
+            894,
+            895,
+            909,
+            907
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            292,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            453,
+            27,
+            957,
+            54
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "14．某食品的保鲜时间t（单位：小时）与储藏温度×（单位: $^ { \\circ } C$ ）满足函数关系 $t = \\left\\{ { 6 4 , x \\le 0 } \\right.$ 且该食",
+        "bbox": [
+            85,
+            90,
+            904,
+            133
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "品在 $4 \\%$ 的保鲜时间是16小时.",
+        "bbox": [
+            87,
+            171,
+            339,
+            187
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "已知甲在某日上午10 时购买了该食品，并将其遗放在室外，且此日的室外温度随时间变化如图所示．给",
+        "bbox": [
+            84,
+            218,
+            900,
+            237
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "出以下四个结论:",
+        "bbox": [
+            87,
+            275,
+            221,
+            292
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{1}$ 该食品在 $6 \\%$ 的保鲜时间是8小时；",
+        "bbox": [
+            87,
+            315,
+            383,
+            332
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 当×∈[- 6，6]时，该食品的保鲜时间t随着 $\\times$ 增大而逐渐减少;",
+        "bbox": [
+            87,
+            372,
+            603,
+            390
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{3}$ 到了此日13时，甲所购买的食品还在保鲜时间内；",
+        "bbox": [
+            85,
+            419,
+            500,
+            438
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{4}$ 到了此日 14时，甲所购买的食品已然过了保鲜时间.",
+        "bbox": [
+            85,
+            468,
+            517,
+            486
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "其中，所有正确结论的序号是",
+        "bbox": [
+            87,
+            517,
+            379,
+            535
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "image",
+        "img_path": "images/abbf16cdb0b985a01a85a4ca4fc3324850548e19b0538ebd1aa15ee5ce3d9ccf.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            94,
+            564,
+            394,
+            726
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1} \\textcircled{4}$ 【解析】",
+        "bbox": [
+            95,
+            762,
+            198,
+            778
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            810,
+            154,
+            826
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "12 ",
+        "bbox": [
+            894,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            452,
+            27,
+            956,
+            54
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "试题分析：∵食品的保鲜时间t（单位：小时）与储藏温度×（单位： $\\cdot$ 满足函数关系 $t = \\left\\{ { 6 4 , x \\le 0 } \\right.$ 且",
+        "bbox": [
+            84,
+            89,
+            912,
+            134
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "该食品在 $4 ^ { \\circ } C$ 的保鲜时间是16小时. 学利四学器机所 学科网|学盈》, $\\cdot 2 ^ { 4 \\mathrm { k } + 6 } { = } 1 6$ ，即 $4 k + 6 = 4$ ，解得： $\\frac { 1 } { 2 }$   \n$t = \\left\\{ { \\begin{array} { l } { 6 4 , x \\leq 0 } \\\\ { 2 ^ { - { \\frac { 1 } { 2 } } x + 6 } , x > 0 } \\end{array} } \\right.$   \n学易精品 学易精品  \n当 $\\cdot$ 时 $, t = 8 ,$ 故 $\\cdot$ 该食品在 $\\cdot$ 的保鲜时间是：小时，正确; 学科网学盈精$\\cdot$ 当 $x \\in [ \\ - \\ 6$ ，0]时，保鲜时间恒为64小时，当x∈（0，6]时，该食品的保鲜时间t随看ⅹ增大而逐渐减少，故错误;  \n$\\textcircled{3}$ 到了此日 10 时，温度超过8 度，此时保鲜时间不超过 4 小时，故到 13 时，甲所购买的食品不在保鲜时学科网 学科面 学利团间内，故错误;  \n$\\textcircled{4}$ 到了此日14时，甲所购买的食品已然过了保鲜时间，故正确，  \n故正确的结论的序号为： $\\angle B A C = 9 0 ^ { \\circ }$ ,  \n故答案为： $\\textcircled{1} \\textcircled{4}$ 学科网学盈品 学科网|学易",
+        "bbox": [
+            80,
+            156,
+            917,
+            741
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "考点：命题的真假判断与应用. ",
+        "bbox": [
+            87,
+            737,
+            327,
+            755
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "三、解答题：本大题共6 小题，共80 分．解答应写出必要的文字说明、证明过程或演算步骤.",
+        "text_level": 1,
+        "bbox": [
+            89,
+            784,
+            825,
+            803
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "15.已知函数 $f ( x ) = \\cos x ( \\sin x + { \\sqrt { 3 } } \\cos x ) - { \\frac { \\sqrt { 3 } } { 2 } } , \\ x \\in \\mathbb { R } .$ ",
+        "bbox": [
+            87,
+            828,
+            549,
+            870
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "13 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            907
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "💤汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            321,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            331,
+            925
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            452,
+            27,
+            957,
+            54
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "(I）求f(x）的最小正周期和单调递增区间；",
+        "bbox": [
+            95,
+            95,
+            455,
+            114
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）设 ${ \\mathfrak { a } } > 0$ ，若函数 ${ \\texttt { y } } ( \\times ) \\ = { \\mathfrak { f } } \\ ( \\times + \\alpha )$ 为奇函数，求 $\\alpha$ 的最小值.",
+        "bbox": [
+            94,
+            142,
+            633,
+            161
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【答案】 （I）周期是 $\\pi$ ，单调递增区间为 $[ k \\pi - \\frac { 5 \\pi } { 1 2 } , k \\pi + \\frac { \\pi } { 1 2 } ]$ kEZ.",
+        "bbox": [
+            95,
+            183,
+            645,
+            216
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            240,
+            154,
+            258
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "试题分析：（Ⅰ）由条件利用三角恒等变换化简函数的解析式，再利用正弦函数的单调性求得函数f（x)",
+        "bbox": [
+            85,
+            287,
+            897,
+            306
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "的单调递增区间.",
+        "bbox": [
+            87,
+            344,
+            221,
+            361
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "(Ⅱ）由题意可得g（0) ${ } = 0$ ，即 $\\sin ( 2 \\alpha + \\frac { \\pi } { 3 } ) = 0$ ，由此求得 $\\alpha$ 的最小正值.",
+        "bbox": [
+            95,
+            386,
+            719,
+            417
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "试题解析：（I）解: $f ( x ) = \\cos x ( \\sin x + { \\sqrt { 3 } } \\cos x ) - { \\frac { \\sqrt { 3 } } { 2 } } = \\sin x \\cos x + { \\frac { \\sqrt { 3 } } { 2 } } ( 2 \\cos ^ { 2 } x - 1 )$   \nsi科网 2 Cos2x sin(2x +π) 3d 学科网学盈精品 学  \n所以函数f（x）的最小正周期 $T = { \\frac { 2 \\pi } { 2 } } = \\pi$   \n由 $2 k \\pi - { \\frac { \\pi } { 2 } } \\leq 2 x + { \\frac { \\pi } { 3 } } \\leq 2 k \\pi + { \\frac { \\pi } { 2 } } $   \n得 $k \\pi - { \\frac { 5 \\pi } { 1 2 } } \\leq x \\leq k \\pi + { \\frac { \\pi } { 1 2 } }$ 学利四学國 学  \n所以函数f（x）的单调递增区间为 $[ k \\pi - \\frac { 5 \\pi } { 1 2 } , k \\pi + \\frac { \\pi } { 1 2 } ] , { \\sf k } \\in Z .$   \n(Ⅱ）解：由题意，得 $g ( x ) = f ( x + \\alpha ) = \\sin ( 2 x + 2 \\alpha + \\frac { \\pi } { 3 } )$   \n因为函数g $\\cdot$ 为奇函数，且 $\\cdot$ ，所以g(0) ${ } = 0$ ，即 $\\sin ( 2 \\alpha + \\frac { \\pi } { 3 } ) = 0$ ,",
+        "bbox": [
+            84,
+            436,
+            800,
+            858
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "14 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            907
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            729,
+            925
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析， 足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            452,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "所以 $2 \\alpha + \\frac { \\pi } { 3 } = k \\pi$ , $\\cdot$ ，解得 $\\alpha = \\frac { k \\pi } { 2 } - \\frac { \\pi } { 6 }$ $k \\in \\mathrm { { Z } }$ ，验证知其符合题意.",
+        "bbox": [
+            84,
+            85,
+            665,
+            120
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "又因为 $\\cdot$ ，所以 $\\alpha$ 的最小值为 $\\frac { \\pi } { 3 }$ 考点：三角函数的周期性及其求法；正弦函数的单调性.",
+        "bbox": [
+            87,
+            136,
+            374,
+            167
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            192,
+            522,
+            209
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "16．甲、乙两人进行射击比赛，各射击 4 局，每局射击 10 次，射击命中目标得 1 分，未命中目标得0 分.",
+        "bbox": [
+            85,
+            239,
+            910,
+            258
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "两人4 局的得分情况如下:",
+        "bbox": [
+            87,
+            297,
+            294,
+            313
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "table",
+        "img_path": "images/001e32ef86d34ce736cb395a98024327b8e738e217a220def091964fcf627847.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>甲学利</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>6</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>9学</td></tr><tr><td rowspan=1 colspan=1>乙</td><td rowspan=1 colspan=1>7</td><td rowspan=1 colspan=1>9</td><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>y</td></tr></table>",
+        "bbox": [
+            87,
+            331,
+            457,
+            424
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（I）若从甲的4 局比赛中，随机选取 2 局，求这2 局的得分恰好相等的概率；",
+        "bbox": [
+            94,
+            435,
+            700,
+            453
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）如果 $\\mathsf { x } { = } \\mathsf { y } { = } 7$ ，从甲、乙两人的4 局比赛中随机各选取1局，记这2 局的得分和为×，求Χ的分布",
+        "bbox": [
+            90,
+            483,
+            905,
+            502
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "列和数学期望；",
+        "bbox": [
+            85,
+            541,
+            205,
+            557
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "(Ⅲ）在4 局比赛中，若甲、乙两人的平均得分相同，且乙的发挥更稳定，写出 $\\times$ 的所有可能取值．(结",
+        "bbox": [
+            89,
+            588,
+            909,
+            607
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "论不要求证明)",
+        "bbox": [
+            87,
+            645,
+            205,
+            663
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【答案】 （Ⅱ）分布列见解析，期望为15；(Ⅲ）6，7，8.3",
+        "bbox": [
+            94,
+            684,
+            653,
+            718
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            73
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "15 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            292,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            452,
+            27,
+            956,
+            54
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【解析】学科网",
+        "bbox": [
+            94,
+            82,
+            216,
+            98
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "试题分析：（1）从甲的4局比赛中，随机选取2局，基本事件总数 $\\phantom { 0 } { \\vec { C } } _ { 4 } ^ { 2 }$ ，这2局的得分恰好相等基本数件个数 $\\scriptstyle { \\mathtt { m } } = 2$ ，由此能求出从甲的4 局比赛中，随机选取2局，且这2局得分恰好相等的概率.",
+        "bbox": [
+            87,
+            114,
+            917,
+            166
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）Ⅹ的所有可能取值为13，15，16，18，分别求出相应的概率，由此能求出x的分布列和数学期望.",
+        "bbox": [
+            92,
+            175,
+            900,
+            195
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（II）由已知条件能写出 $\\mathbf { x }$ 的可能取值为6，7，8.试题解析：",
+        "bbox": [
+            89,
+            205,
+            485,
+            249
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（1）解：记“从甲的4局比赛中，随机选取2局，且这2局的得分恰好相等”为事件A，由题意，得 $\\mathcal { P } ( A ) = \\frac { 2 } { C _ { 4 } ^ { 2 } } = \\frac { 1 } { 3 }$ 所以从甲的 4 局比赛中，随机选取 2 局，且这 2 局得分恰好相等的概率为 $\\frac 1 3$ ",
+        "bbox": [
+            87,
+            260,
+            823,
+            379
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）解：由题意，X的所有可能取值为13，15，16，18,",
+        "bbox": [
+            94,
+            417,
+            586,
+            435
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ce8c928c29ff438ea703252f87e32e2c35c30b7ed1b3bb0026aa85a152c60002.jpg",
+        "text": "$$\nP ( X = 1 3 ) = { \\frac { 3 } { 8 } } \\quad P ( X = 1 5 ) = { \\frac { 1 } { 8 } } \\quad P ( X = 1 6 ) = { \\frac { 3 } { 8 } } \\quad P ( X = 1 8 ) = { \\frac { 1 } { 8 } }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            94,
+            454,
+            680,
+            489
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "所以Χ的分布列为:",
+        "bbox": [
+            87,
+            513,
+            242,
+            530
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "table",
+        "img_path": "images/069329c92fed21b6097ced3c7b5e6eb1e87607ebfb3534747f6c6f8f95c5c57b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td>X</td><td>13</td><td>15</td><td>16</td><td>18</td></tr><tr><td rowspan=\"2\">P</td><td>3$</td><td>$\\frac}$</td><td>$$</td><td>$\\fac{}$</td></tr><tr><td></td><td></td><td></td><td></td></tr></table>",
+        "bbox": [
+            87,
+            548,
+            445,
+            621
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "所以 $E ( X ) = 1 3 \\times { \\frac { 3 } { 8 } } + 1 5 \\times { \\frac { 1 } { 8 } } + 1 6 \\times { \\frac { 3 } { 8 } } + 1 8 \\times { \\frac { 1 } { 8 } } = 1 5 .$ ",
+        "bbox": [
+            85,
+            624,
+            477,
+            658
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）解：×的可能取值为6，7，8考点：离散型随机变量及其分布列；离散型随机变量的期望与方差.",
+        "bbox": [
+            95,
+            681,
+            373,
+            699
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            730,
+            610,
+            747
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "17．如图，在四棱锥P－ABCD 中，底面ABCD 是平行四边形， $\\angle B C D = 1 3 5 ^ { \\circ }$ ，侧面PAB⊥底面ABCD，∠BAP=90°, $\\mathsf { A B } { = } \\mathsf { A C } { = } \\mathsf { P A } { = } 2$ ，E，F分别为BC，AD的中点，点M在线段PD上.",
+        "bbox": [
+            85,
+            777,
+            902,
+            852
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            73
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "16 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            292,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "（I）求证：EF⊥平面PAC;  \n(Ⅱ）若M为PD的中点，求证：MEI平面PAB;学易精品  \n（Ⅲ）如果直线ME 与平面 PBC 所成的角和直线 ME 与平面ABCD 所成的角相等，求的值.",
+        "bbox": [
+            92,
+            95,
+            820,
+            206
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "image",
+        "img_path": "images/f44658979ef72e3aacaa5753fdbe9e061791b274083e6625b78eb177816a0450.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            89,
+            225,
+            354,
+            359
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【答案】（I）见解析；（Ⅱ）见解析；（Ⅲ）3-√3  \n2",
+        "bbox": [
+            92,
+            378,
+            522,
+            414
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            447,
+            154,
+            463
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "试题分析：（I）证明AB⊥AC．EF⊥AC．推出 PA⊥底面ABCD，即可说明 PA⊥EF，然后证明EF⊥平面学科购 学M 学利阳PAC.",
+        "bbox": [
+            85,
+            494,
+            910,
+            570
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）证明 MF‖PA，然后证明 MF∥平面PAB，EF∥平面PAB．即可证明平面MEFI平面PAB，从而证明",
+        "bbox": [
+            90,
+            599,
+            894,
+            617
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "MEI平面 PAB.",
+        "bbox": [
+            87,
+            657,
+            203,
+            674
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "(Ⅲ）以AB，AC，AP 分别为×轴、y 轴和z轴，如上图建立空间直角坐标系，求出相关点的坐标，平面",
+        "bbox": [
+            99,
+            705,
+            907,
+            722
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "ABCD 的法向量，平面 PBC 的法向量，利用直线 ME 与平面 PBC 所成的角和此直线与平面ABCD 所成的",
+        "bbox": [
+            89,
+            760,
+            907,
+            778
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "角相等，列出方程求解即可",
+        "bbox": [
+            87,
+            819,
+            304,
+            835
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "试题解析: ",
+        "text_level": 1,
+        "bbox": [
+            87,
+            868,
+            168,
+            883
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "17 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "0-0 汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            305,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "$=$ 135°，∠ABC $\\cdot$ . ",
+        "bbox": [
+            94,
+            96,
+            741,
+            112
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "（I）证明：在平行四边形 ABCD 中，因为 $\\mathsf { A B } { = } \\mathsf { A C }$ ，∠BCD所以AB⊥AC.  \n学易精品  \n由E，F分别为BC，AD的中点，得EF∥AB， AB科网学所以EF⊥AC．.  \n因为侧面PAB⊥底面ABCD，且∠BAP $\\cdot$ ,  \n所以 PA⊥底面ABCD. 学科网学又因为EFC底面ABCD，  \n所以 PA⊥EF．.  \n又因为PAnAC $= \\mathsf { A }$ ，PAc平面 PAC，ACc平面 PAC，  \n所以 EF⊥平面 PAC． 学科网（Ⅱ）证明：因为M为PD的中点，F分别为AD的中点，所以MF|PA,  \n又因为MF¢平面PAB，PAc平面 PAB， 学科网所以 MF∥平面 PAB.  \n同理，得EF∥平面PAB.  \n又因为MFnEF $\\cdot$ ，MFC平面MEF，EFC平面MEF，  \n所以平面MEF∥I平面PAB．…",
+        "bbox": [
+            80,
+            92,
+            541,
+            894
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "18 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            907
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "又因为 MEC平面MEF,所以MEI平面PAB.",
+        "bbox": [
+            87,
+            96,
+            272,
+            112
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            143,
+            277,
+            160
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（Ⅲ）解：因为PA⊥底面ABCD，AB⊥AC，所以AP，AB，AC 两两垂直，故以AB，AC，AP分别为×轴、y轴和z轴，如上图建立空间直角坐标系，",
+        "bbox": [
+            92,
+            191,
+            826,
+            209
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            240,
+            517,
+            258
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            287,
+            877,
+            306
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "则A(0，O，0)，B(2，0，0)，C(0，2，0)，P(0，0，2)，D（- 2，2，0)，E(1，1，  \n学科网学 学科网学  \n所以B UUU UUU(cid:) $\\stackrel { \\mathrm { u u u } } { P B } = ( 2 , 0 , - 2 ) \\stackrel { \\mathrm { u u n } } { P D } = ( - 2 , 2 , - 2 ) \\stackrel { \\mathrm { u u n } } { B C } = ( - 2 , 2 , 0 )$ $\\frac { P M } { P D } = \\lambda ( \\lambda \\in [ 0 , 1 ] )$ UUUU  \n设 ，则 $\\bar { P M } = ( - 2 \\lambda , 2 \\lambda , - 2 \\lambda )$ ,  \n所以M（- 2λ，2λ，2 - 2λ) UUU$\\bar { M } E = ( 1 + 2 \\lambda , 1 - 2 \\lambda , 2 \\lambda - 2 ) ^ { \\prime }$ 学科网 □  \n易得平面ABCD 的法向量 $\\stackrel { \\cup } { m } = \\ ( 0 , \\ 0 , \\ 1 )$   \n设平面PBC 的法向量为 $n = \\ ( { \\sf x } , \\ { \\sf y } , \\ z )$ ,  \n由n $\\cdot B C = 0$ n .PB=0, 得 $\\scriptstyle { \\left\\{ \\begin{array} { l l } { - 2 x + 2 y = 0 } \\\\ { 2 x - 2 z = 0 } \\end{array} \\right. }$ 利网 学科网|学盈精品  \n令 $\\cdot$ 得 $n$   \n因为直线ME 与平面PBC所成的角和此直线与平面ABCD 所成的角相UUU LUU ME M4E n|  \n所以 $\\left| \\cos < { \\bar { M } } E \\right.$ , m >=cos < ME,n>, 即 ME m ME n",
+        "bbox": [
+            82,
+            278,
+            631,
+            846
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            381,
+            74
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "19 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            907
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            729,
+            925
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "equation",
+        "img_path": "images/3fb210254b84c0c21383eede0328f084e26013d8c46ed0cc0a760f87e16871a4.jpg",
+        "text": "$$\n6 5 \\div 2 = \\frac { 2 \\lambda } { \\sqrt { 3 } } \\vert 2 \\lambda - 2 \\vert = \\vert \\frac { 2 \\lambda } { \\sqrt { 3 } } \\vert\n$$",
+        "text_format": "latex",
+        "bbox": [
+            84,
+            90,
+            250,
+            131
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "解得 $\\lambda = \\frac { 3 - \\sqrt { 3 } } { 2 }$ 或 $\\lambda = \\frac { 3 + \\sqrt { 3 } } { 2 }$ (舍)",
+        "bbox": [
+            85,
+            158,
+            406,
+            198
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/685eac7b72368e690d8bec07dbea741c2ec15bebf3e15870d950cdebaaa7b520.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            72,
+            216,
+            398,
+            392
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "考点：直线与平面.所成的角；直线与平面平行的判定；直线与平面垂直的判定. ",
+        "bbox": [
+            85,
+            425,
+            700,
+            443
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "18.已知函数f $( { \\bf { x } } ) \\ = { \\bf { x } } ^ { 2 } \\cdot { \\bf { 1 } } ,$ ，函数g(x) $=$ 2tlnx，其中 $\\mathbf { t } { \\le } 1$ （I）如果函数f(x)与g(x）在 $\\mathbf { \\boldsymbol { x } } \\mathbf { = } \\mathbf { \\boldsymbol { 1 } }$ 处的切线均为I，求切线I的方程及t 的值;",
+        "bbox": [
+            87,
+            473,
+            588,
+            492
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            90,
+            521,
+            734,
+            539
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）如果曲线 $\\mathsf { y } { = } \\mathsf { f }$ (x)与 ${ \\tt y } = { \\tt g }$ (x）有且仅有一个公共点，求t的取值范围.",
+        "bbox": [
+            94,
+            569,
+            704,
+            588
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【答案】【解析】",
+        "bbox": [
+            95,
+            619,
+            154,
+            636
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            667,
+            154,
+            683
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "试题分析：学科网（I）分别求得f（x），g（x）的导数，求得切线的斜率，解方程可得 $\\cdot$ ，即可得到",
+        "bbox": [
+            85,
+            714,
+            910,
+            733
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "切线的斜率和切点坐标，可得切线的方程;",
+        "bbox": [
+            87,
+            771,
+            416,
+            789
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            381,
+            73
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "20 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "(Ⅱ）设函数h(x) =f(x）- g(x)，“曲线 $\\mathsf { y } { = } \\mathsf { f }$ (x）与 ${ \\tt y } = { \\tt g }$ （×）有且仅有一个公共点”等价于“函数 $y = \\mathsf { h }$ （×）有且仅有一个零点”．对h（x）求导，讨论 $\\textcircled{1}$ 当 $\\mathtt { t } { \\le } 0$ 时， $\\textcircled{2}$ 当 $\\cdot$ 时， $\\cdot$ 当 $\\angle A = 9 0 ^ { \\circ }$ ",
+        "bbox": [
+            95,
+            95,
+            884,
+            114
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            94,
+            151,
+            902,
+            170
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "时，求出单调区间，即可得到零点和所求范围.",
+        "bbox": [
+            85,
+            209,
+            452,
+            225
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "试题解析：（I）求导，得f（x) $\\cdot$ , $g ^ { \\prime } ( x ) = { \\frac { 2 t } { x } }$ / (x>0) ",
+        "bbox": [
+            84,
+            247,
+            605,
+            281
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "由题意，得切线I的斜率 $\\cdot$ (1) $=$ g(1)",
+        "bbox": [
+            87,
+            305,
+            447,
+            323
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "即 $k = 2 t = 2$ ,解得 $\\mathrm { { t = 1 } }$ . ",
+        "bbox": [
+            85,
+            354,
+            277,
+            370
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "又切点坐标为（1，0）",
+        "bbox": [
+            87,
+            401,
+            277,
+            419
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "所以切线|的方程为 $2 x - y - 2 = 0$ ;",
+        "bbox": [
+            87,
+            450,
+            359,
+            467
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "(Ⅱ）设函数h (x) $\\because$ (x) - g (x) $\\cdot$ - 1 - 2tln×,x∈ (0,+∞) ",
+        "bbox": [
+            94,
+            498,
+            663,
+            516
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "“曲线 $\\mathsf { y } { = } \\mathsf { f }$ (×）与 ${ \\tt y } = { \\tt g }$ （×）有且仅有一个公共点”等价于“函数 $\\cdot$ （×）有且仅有一个零点”",
+        "bbox": [
+            97,
+            546,
+            559,
+            563
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            594,
+            394,
+            612
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "求导，得 $h ^ { \\prime } ( x ) = 2 x - { \\frac { 2 t } { x } } = { \\frac { 2 x ^ { 2 } - 2 t } { x } }$ $\\textcircled{1}$ 当 $^ { * }$ 时，由 $\\mathsf { x } \\in \\mathsf { \\Gamma } ( 0 , \\mathsf { \\Gamma } + \\infty )$ ，得 $\\cdot$ 所以h $( \\times )$ 在 $\\cdot$ 单调递增.",
+        "bbox": [
+            87,
+            639,
+            379,
+            678
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            709,
+            480,
+            727
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            758,
+            374,
+            775
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "又因为h(1) $\\cdot$ ，所以 $y = \\mathsf { h }$ （×）有且仅有一个零点1，符合题意.",
+        "bbox": [
+            87,
+            806,
+            621,
+            824
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "$\\textcircled{2}$ 当 $\\mathrm { { t = 1 } }$ 时，当×变化时，h'（x）与h（x）的变化情况如下表所示：",
+        "bbox": [
+            85,
+            854,
+            631,
+            872
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            381,
+            74
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "21 ",
+        "bbox": [
+            892,
+            895,
+            909,
+            907
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "table",
+        "img_path": "images/2643b0395ec7e6c03199f8f4cc4edec7ac53d0f284abbc23a235d3a389f0ea4b.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>(0，1)</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>(1，+8)</td></tr><tr><td rowspan=1 colspan=1>h&#x27;(x)</td><td rowspan=1 colspan=1>科裤老品精品</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>+</td></tr><tr><td rowspan=1 colspan=1>科网h (×)</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>科网</td><td rowspan=1 colspan=1>科网</td></tr></table>",
+        "bbox": [
+            87,
+            82,
+            532,
+            219
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "所以h $\\cdot$ 在（0，1）上单调递减，在（1， $\\cdot$ ）上单调递增，  \n所以当 $\\cdot$ 时，h(x) $\\_$ 精品  \n故 $y = \\mathsf { h }$ （x）有且仅有一个零点1，符合题意. 学科网  \n$\\cdot$ 当 $^ { 1 }$ 时，令h'(x) $\\cdot$ ，解得 \\$x =√t\\$",
+        "bbox": [
+            84,
+            230,
+            594,
+            425
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "当×变化时，h'（x）与h（x）的变化情况如下表所示:",
+        "bbox": [
+            85,
+            424,
+            522,
+            442
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "table",
+        "img_path": "images/6a65bc6b1dfd466733c92f24b0e14ed409ed65dbf8e64f92335bdf36f6a4c01c.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>(0,√)N</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>(√+, +∞)</td></tr><tr><td rowspan=1 colspan=1>h&#x27;(x)</td><td rowspan=1 colspan=1>学易件名校试题</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>+科网</td></tr><tr><td rowspan=1 colspan=1>h (×)</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>λ</td></tr></table>",
+        "bbox": [
+            87,
+            458,
+            532,
+            577
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "所以h $( \\times )$ 在 $( 0 , { \\sqrt { t } } )$ 上单调递减，在(√t,+∞) 上单调递增，  \n所以当 $\\scriptstyle x = { \\sqrt { t } }$ 时, $h ( x ) _ { \\mathrm { m i n } } = h ( { \\sqrt { t } } ) ^ { . }$ 学易糖  \n因为 $\\because x \\div \\frac { 1 } { 2 } = \\sqrt { 5 } < 1$ 且h (x)在(√t,+∞o) 上单调递增,  \n所以h(√t)<h(1) =0  \n又因为存在 $e ^ { - \\frac { 1 } { 2 t } } \\in ( 0 , 1 ) h ( e ^ { - \\frac { 1 } { 2 t } } ) = e ^ { - \\frac { 1 } { t } } - 1 - 2 t \\ln e ^ { - \\frac { 1 } { 2 t } } = e ^ { - \\frac { 1 } { t } } > 0$   \n所以存在 $\\mathsf { x } _ { 0 } \\in \\mathsf { \\Gamma } ( 0 , \\mathsf { \\Omega } ^ { 1 } )$ 使得h $\\cdot$ ",
+        "bbox": [
+            84,
+            581,
+            586,
+            852
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            73
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "22 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育!",
+        "bbox": [
+            294,
+            895,
+            729,
+            925
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "所以函数 $\\cdot$ （x）存在两个零点 $\\mathsf { X } _ { 0 }$ ，1，与题意不符.",
+        "bbox": [
+            85,
+            95,
+            517,
+            112
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "综上，曲线y=f(x）与 ${ \\tt y } = { \\tt g }$ （×）有且仅有一个公共点时，t的范围是{tt $\\cdot$ ，或 $^  \\ t = 1 \\}$ .",
+        "bbox": [
+            84,
+            142,
+            784,
+            161
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "考点：利用导数研究曲线上某点切线方程..",
+        "bbox": [
+            89,
+            191,
+            418,
+            209
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "【点评】本题考查导数的运用：求切线的方程和单调区间、极值和最值，考查函数的零点问题的解法，注意运用构造法，通过导数求得单调性，同时考查分类讨论的思想方法，属于中档题.",
+        "bbox": [
+            87,
+            239,
+            907,
+            315
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "19.已知椭圆C：^2}\\$ ${ \\frac { x ^ { 2 } } { a ^ { 2 } } } + { \\frac { y ^ { 2 } } { b ^ { 2 } } } = 1 ( a > b > 0 )$ 的离心率为 $\\sqrt { 3 }$ 2 点 $A ( 1 , \\frac { \\sqrt { 3 } } { 2 } )$ 在椭圆C上. ",
+        "bbox": [
+            85,
+            341,
+            744,
+            381
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "（I）求椭圆C的方程；",
+        "bbox": [
+            97,
+            412,
+            277,
+            429
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "(Ⅱ）设动直线I与椭圆C 有且仅有一个公共点，判断是否存在以原点Ο 为圆心的圆，满足此圆与I相交",
+        "bbox": [
+            92,
+            458,
+            904,
+            478
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "两点 $\\mathsf { P } _ { 1 }$ ${ \\sf P } _ { 2 }$ （两点均不在坐标轴上），且使得直线 ${ \\mathsf { O P } } _ { 1 }$ ${ \\mathsf { O P } } _ { 2 }$ 的斜率之积为定值？若存在 $'$ 求此圆的方程;  \n若不存在，说明理由.",
+        "bbox": [
+            84,
+            514,
+            910,
+            592
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "【答案】 (I) ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$ （Ⅱ）当圆的方程为 $\\mathsf { x } ^ { 2 } + \\mathsf { y } ^ { 2 } = 5$ 时，圆与Ⅰ的交点 $\\mathsf { P } _ { 1 }$ $\\cdot$ 满足斜率之积 $k _ { 1 } \\mathsf { k } _ { 2 }$ 为定值 学科网学盈品 学科网学",
+        "bbox": [
+            87,
+            620,
+            904,
+            722
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            746,
+            154,
+            763
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "试题分析：学科网（I）利用离心率列出方程，通过点在椭圆上列出方程，求出a，b 然后求出椭圆的方程.",
+        "bbox": [
+            84,
+            793,
+            902,
+            869
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "23 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            907
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "0-0 汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            304,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）当直线I的斜率不存在时，验证直线 $\\cdot$ cid:) ${ \\mathsf { O P } } _ { 2 }$ 的斜率之积.",
+        "bbox": [
+            95,
+            95,
+            601,
+            112
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "当直线Ⅰ的斜率存在时，设Ⅰ的方程为 $y = k x + m$ 与椭圆联立，利用直线Ⅰ与椭圆C有且只有一个公共点，推出 $m ^ { 2 } { = } 4  k ^ { 2 } { + } 1$ ，通过直线与圆的方程的方程组，设 $\\mathsf { P } _ { 1 }$ (×1，y1)， ${ \\sf P } _ { 2 }$ （X2，y2），结合.韦达定理，求",
+        "bbox": [
+            85,
+            142,
+            895,
+            161
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            199,
+            902,
+            218
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "解直线的斜率乘积，推出 $\\mathsf { k } _ { 1 } \\bullet \\mathsf { k } _ { 2 }$ 为定值即可.",
+        "bbox": [
+            85,
+            256,
+            430,
+            274
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "试题解析: ",
+        "text_level": 1,
+        "bbox": [
+            87,
+            305,
+            169,
+            322
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（I）解：由题意，得 ${ \\frac { c } { a } } = { \\frac { \\sqrt { 3 } } { 2 } }$ $\\mathsf { a } ^ { 2 } { = } \\mathsf { b } ^ { 2 } { + } \\mathsf { c } ^ { 2 }$   \n又因为点 $A ( 1 , \\frac { \\sqrt { 3 } } { 2 } )$ 在椭圆C上,  \n所以 ${ \\frac { 1 } { { a } ^ { 2 } } } + { \\frac { 3 } { 4 { b } ^ { 2 } } } = 1$   \n解得 $\\mathtt { a } = 2$ , $\\cdot$ $c = { \\sqrt { 3 } }$ 学  \n所以椭圆C的方程为 ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$ ",
+        "bbox": [
+            84,
+            349,
+            465,
+            619
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）结论：存在符合条件的圆，且此圆的方程为 $\\cdot$ .",
+        "bbox": [
+            95,
+            650,
+            589,
+            669
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "证明如下:",
+        "text_level": 1,
+        "bbox": [
+            87,
+            700,
+            168,
+            717
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "假设存在符合条件的圆，并设此圆的方程为 $\\mathsf { x } ^ { 2 } + \\mathsf { y } ^ { 2 } = \\mathsf { r } ^ { 2 }$ (cd:) $\\lceil \\mathsf { r } > 0 \\rceil$ 当直线Ⅰ的斜率存在时，设Ⅰ的方程为 $\\cdot$ .",
+        "bbox": [
+            85,
+            747,
+            584,
+            765
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            795,
+            494,
+            813
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "24 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！",
+        "bbox": [
+            452,
+            27,
+            957,
+            54
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "学科网精品频道全力推荐！",
+        "bbox": [
+            653,
+            54,
+            889,
+            68
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "(cy =x + m由方程组 + + y2=1 得 $\\cdot$ )x²+8kmx+4m²- 4=0, 4  \n因为直线I与椭圆C 有且仅有- 个公共点, 学科网学器精品  \n所以 $\\Delta _ { 1 } = ( 8 k m ) ^ { 2 } - 4 ( 4 k ^ { 2 } + 1 ) ( 4 m ^ { 2 } - 4 ) = 0$ 即 $m ^ { 2 } { = } 4  k ^ { 2 } { + } 1$   \n由方程组 $\\scriptstyle { \\left\\{ \\begin{array} { l l } { y = k x + m } \\\\ { x ^ { 2 } + y ^ { 2 } = r ^ { 2 } } \\end{array} \\right. }$ 得（k²+1）x²+2kmx+m²- r²=0,则 $\\Delta _ { 2 } = ( 2 k m ) ^ { 2 } \\cdot 4 ( k ^ { 2 } + 1 ) ( m ^ { 2 } \\cdot r ^ { 2 } ) > 0 \\cdot$ 学科网学盈品  \n设 $\\cdot$ $( \\mathsf { x } _ { 1 } , \\mathsf { y } _ { 1 } )$ $\\cdot$ (X2， y2)，则 ${ \\ v { x } } _ { 1 } + { \\ v { x } } _ { 2 } = { \\frac { - 2 k m } { k ^ { 2 } + 1 } } \\ , { \\ v { x } } _ { 1 } { \\ v { x } } _ { 2 } = { \\frac { m ^ { 2 } - r ^ { 2 } } { k ^ { 2 } + 1 } } \\ , \\ { \\ v { x } } \\cdot { \\ v { x } } \\cdot { \\ v { x } }$   \n设直线 ${ \\mathsf { O P } } _ { 1 }$ ,id:) ${ \\mathsf { O P } } _ { 2 }$ 的斜率分別为 $\\cdot$ $\\cdot$ ,易精品  \n所以kk2 $\\cdot k _ { 1 } k _ { 2 } = { \\frac { y _ { 1 } y _ { 2 } } { x _ { 1 } x _ { 2 } } } = { \\frac { ( k x _ { 1 } + m ) ( k x _ { 2 } + m ) } { x _ { 1 } x _ { 2 } } } = { \\frac { k ^ { 2 } x _ { 1 } x _ { 2 } + k m ( x _ { 1 } + x _ { 2 } ) + M ^ { 2 } } { x _ { 1 } x _ { 2 } } }$ $= { \\cfrac { k ^ { 2 } \\cdot { \\cfrac { m ^ { 2 } - r ^ { 2 } } { k ^ { 2 } + 1 } } + k m \\cdot { \\cfrac { - 2 k m } { k ^ { 2 } + 1 } } + m ^ { 2 } } { \\cfrac { m ^ { 2 } - r ^ { 2 } } { k ^ { 2 } + 1 } } } = { \\cfrac { m ^ { 2 } - r ^ { 2 } k ^ { 2 } } { m ^ { 2 } - r ^ { 2 } } }$   \n将m²=4k²+1代入上式，得k,k₂= $k _ { 1 } k _ { 2 } = \\frac { ( 4 - r ^ { 2 } ) k ^ { 2 } + 1 } { 4 k ^ { 2 } + ( 1 - r ^ { 2 } ) }$ 学科网学盈精量学科  \n要使得 $\\boldsymbol { \\mathrm { k } } _ { 1 } \\boldsymbol { \\mathrm { k } } _ { 2 }$ 为定值，则 ${ \\frac { 4 - r ^ { 2 } } { 4 } } = { \\frac { 1 } { 1 - r ^ { 2 } } }$ ，即 $\\cdot$ ，验证符合题意.所以当圆的方程为 $\\cdot$ 时，圆与Ⅰ的交点 $\\mathsf { P } _ { 1 }$ , $\\mathsf { P } _ { 2 }$ 满足 $k _ { 1 } \\mathsf { k } _ { 2 }$ 为定值 $\\frac 1 4$ 当直线Ⅰ的斜率不存在时，由题意知Ⅰ的方程为 $\\cdot$ ,",
+        "bbox": [
+            80,
+            70,
+            700,
+            881
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "25 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            907
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            729,
+            925
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "此时，圆 $\\mathsf { x } ^ { 2 } + \\mathsf { y } ^ { 2 } = 5$ 与I的交点 $\\cdot$ , $\\mathsf { P } _ { 2 }$ 也满足 $k _ { 1 } k _ { 2 } = - \\frac { 1 } { 4 }$ 综上，当圆的方程为 $\\angle B A D = 9 0 ^ { \\circ }$ 时，圆与Ⅰ的交点 $\\cdot$ ,cd:) $\\mathsf { P } _ { 2 }$ 满足斜率之积k₁1k₂为定值 \\$\\frac{}\\$考点：圆锥曲线的定值问题；椭圆的标准方程.",
+        "bbox": [
+            85,
+            86,
+            527,
+            118
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            136,
+            764,
+            167
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            191,
+            452,
+            209
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "20．在数字1，2，…，n( $\\scriptstyle \\mathtt { n } \\geq 2$ ）的任意一个排列A： $\\mathtt { a } _ { 1 }$ , a2，… $\\mathsf { a } _ { \\mathsf { n } }$ 中，如果对于i， $\\mathsf { j } \\in \\mathsf { N } ^ { * }$ ，i<j，有 $\\mathtt { a } _ { \\mathrm { i } }$ $> \\mathsf { a } _ { \\mathrm { j } }$ ，那么就称（ai，aj）为一个逆序对．记排列A中逆序对的个数为S（A）. 如 $\\mathsf { n } { = } 4$ 时，在排列B：3，2，4，1中，逆序对有(3，2)，(3，1），(2，1），(4，1），则S",
+        "bbox": [
+            85,
+            239,
+            907,
+            316
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            80,
+            343,
+            892,
+            363
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "(B) ${ = } 4$ ",
+        "bbox": [
+            97,
+            401,
+            171,
+            418
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（I）设排列C：3，5，6，4，1，2，写出S(C）的值；易精品 易精品  \n（Ⅱ）对于数字1，2，…，n的一切排列A，求所有S（A）的算术平均值； 学科 学科 学科网  \n(Ⅲ)如果把排列A： $\\mathtt { a } _ { 1 }$ $\\mathtt { a } _ { 2 }$ … $\\mathtt { a } _ { \\mathfrak { n } }$ 中两个数字 $\\mathtt { a } _ { \\mathrm { i } }$ $\\mathsf { a } _ { \\mathrm { j } }$ （i<j）交换位置，而其余数字的位置保持不变,  \n那么就得到一个新的排列A'： $\\mathsf { b } _ { 1 }$ , ${ \\sf b } _ { 2 }$ ,… $\\mathsf { b } _ { \\mathsf { n } }$ ，求证：S(A) $+ 5$ (A')为奇数.",
+        "bbox": [
+            85,
+            448,
+            899,
+            623
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【答案】（I）10；（Ⅱ) $\\frac { n ( n - 1 ) } { 4 }$ （Ⅲ）证明见解析.",
+        "bbox": [
+            94,
+            640,
+            542,
+            675
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "26 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            729,
+            925
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【解析】学科网",
+        "bbox": [
+            95,
+            84,
+            218,
+            101
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "试题分析：（Ⅰ）由逆序对的定义，列举即可得到所求值为10；",
+        "bbox": [
+            87,
+            111,
+            574,
+            129
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "（Ⅱ）考察排列 D：d₁，d，…，d，d，运用组合数可得排列D 中数对（d，d）共有 $\\tilde { C } _ { \\mathrm { { z } } } ^ { 2 } = \\frac { \\varkappa ( n - 1 ) } { 2 }$ 个，即可得到所有s（A）的算术平均值；",
+        "bbox": [
+            87,
+            142,
+            909,
+            196
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "（II）讨论（1）当 $\\mathrm { j } = \\mathrm { i } + 1$ ，即 $\\cdot$ a相邻时，（2）当 $\\cdot$ 即 $\\mathtt { a } _ { \\mathrm { e } }$ , $\\cdot$ 不相邻时，由新定义，运用调可得s（A） $\\cdot$ （A）为奇数.试题解析：（Ⅰ）逆序对有（3，1），（3，2)，（5，4)，（5，1），（5，2)，（4，1），（4，2)，(6，4)，(6，1)，（6，2)则s（c) $\\cdot$ ; 金学科网（ⅡI）考察排列D：d，d，…，d，d与排列 $\\cdot$ : d,d,.-, …,d₂,d:,因为数对（d， $\\texttt { d } _ { \\mathrm { i } }$ ）与（d，d）中必有一个为逆序对（其中 $1 6 6 \\div 1 < j = \\leq n$ ,且排列D中数对（d，d）共有C₂=(n−1) 个，",
+        "bbox": [
+            85,
+            206,
+            868,
+            409
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "所以 $S ( D ) + S ( D _ { 1 } ) = \\frac { n ( n - 1 ) } { 2 }$ 学易精品$\\frac { n ( n - 1 ) } { 4 }$ ·名校试照解析  \n所以排列D与 $\\mathsf { D } _ { 1 }$ 的逆序对的个数的算术平均值为  \n而对于数字1，2，…，n 的任意一个排列A：a₁，a2，… $\\mathsf { a } _ { \\mathsf { n } } ,$   \n都可以构造排列 $\\mathsf { A } _ { 1 }$ : $\\mathtt { a } _ { \\mathfrak { n } }$ , an-1， …， a2，a1,  \n且这两个排列的逆序对的个数的算术平均值为 $\\frac { n ( n - 1 ) } { 4 }$   \n所以所有S（A）的算术平均值为 $\\frac { \\texttt { n } ( \\mathtt { n } - 1 ) } { 4 }$ 学科网送盈糖品  \n(Ⅲ)证明：（1）当 $\\mathrm { j } { = } \\mathrm { i } { + } 1$ ，即 $\\cdot$ aj相邻时,  \n不妨设 $\\cdot$ ，则排列A'为 $\\mathsf { a } _ { 1 }$ a2， …, ai-1, $\\cdot$ ai, $a _ { \\mathrm { i } + 2 }$ , …  an,  \n此时排列A'与排列A： $\\mathtt { a } _ { 1 }$ ，a2，…，an相比，仅多了一个逆序对（ $\\cdot$ ，ai），",
+        "bbox": [
+            84,
+            437,
+            692,
+            866
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "27 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            294,
+            895,
+            727,
+            925
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "所以S (A') =S (A) $\\cdot$ ,所以S（A) $\\cdot$ (A) $\\because$ （A) $+ 1$ 为奇数.",
+        "bbox": [
+            87,
+            96,
+            300,
+            112
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            142,
+            440,
+            161
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "名校切(2)当 $5 = 1 1$ ，即 $\\cdot$ ，aj不相邻时, 学科网 学科网假设 ai，aj之间有m 个数字，记排列A： $\\mathtt { a } _ { 1 }$ ，a2，…，ai，k₁，K2， …km，aj,， …，an,先将 ai向右移动一个位置，得到排列 $\\mathsf { A } _ { 1 }$ : $\\cdot$ ， a2， …,ai-1，K1，ai，k2，…，km，aj,…， an,由（1）知S $\\left[ \\mathsf { A } _ { 1 } \\right]$ 与S（A）的奇偶性不同， 学科网学盈 学科网学再将 ai向右移动一个位置，得到排列 $\\cdot$ : $\\mathtt { a } _ { 1 } ,$ a2， …,ai-1，k1，k2，ai,，k3， …,km，aj， …，an,由（1）知S（A2）与S $\\cdot$ ）的奇偶性不同，以此类推，ai共向右移动m 次，得到排列 $\\mathsf { A } _ { \\mathsf { m } }$ :al，a2, k1, K21 km，ai，aj, an,网 科网 学科网再将 a向左移动一个位置，得到排列 $\\cdot$ : al， a2， ai-1，k1， …,km，aj，ai, ani以此类推，aj共向左移动 $\\mathsf { m } { + } 1$ 次，得到排列 $\\mathsf { A } _ { 2 \\mathsf { m } + 1 }$ : a1，a2， …，aj，K1，…，km，ai， …, an,即为排列A',",
+        "bbox": [
+            80,
+            177,
+            858,
+            652
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "由（1）可知仅有相邻两数的位置发生变化时，排列的逆序对个数的奇偶性发生变化，而排列A经过 $\\cdot$ 次的前后两数交换位置，可以得到排列A'，  \n所以排列A与排列A'的逆序数的奇偶性不同，  \n所以S（A) $\\cdot$ （A'）为奇数.  \n综上，得S(A) $\\cdot$ （A'）为奇数.",
+        "bbox": [
+            85,
+            673,
+            746,
+            884
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "28 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            907
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            302,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            331,
+            925
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "考点：数列与函数的综合.",
+        "bbox": [
+            87,
+            96,
+            292,
+            112
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            26,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "29 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            315,
+            895,
+            727,
+            923
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "学科网高考一轮复习微课视频手机观看地址:",
+        "text_level": 1,
+        "bbox": [
+            87,
+            95,
+            435,
+            112
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "http://xkw.so/wksp ",
+        "bbox": [
+            87,
+            133,
+            257,
+            149
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            73
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "30 ",
+        "bbox": [
+            892,
+            895,
+            910,
+            906
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            314,
+            895,
+            727,
+            922
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            925
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "反盗版维权声明",
+        "text_level": 1,
+        "bbox": [
+            403,
+            173,
+            621,
+            199
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "北京凤凰学易科技有限公司（学科网：www.zxxk.com）郑重发表如下声明：",
+        "bbox": [
+            208,
+            237,
+            815,
+            284
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "一、本网站原创内容，由本网站依照运营规划，安排专项经费，组织名校名师创作完成，本公司拥有著作权。",
+        "bbox": [
+            211,
+            296,
+            816,
+            343
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "二、本网站刊登的试卷、教案、课件、学案等内容，经著作权人授权，本公司享有独家信息网络传播权。",
+        "bbox": [
+            211,
+            354,
+            805,
+            400
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "三、任何个人、企事业单位（含教育网站）或者其他组织，未经本公司许可，不得以复制、发行、表演、广播、信息网络传播、改编、汇编、翻译等任何方式使用本网站任何作品及作品的组成部分。",
+        "bbox": [
+            208,
+            411,
+            813,
+            488
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "四、一旦发现侵犯本网站作品著作权的行为，欢迎予以举报。",
+        "bbox": [
+            233,
+            499,
+            749,
+            517
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "举报电话：010-58425260。",
+        "bbox": [
+            236,
+            527,
+            463,
+            544
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "举报内容对查实侵权行为确有帮助的，一经确认，将给予所获得奖励。",
+        "bbox": [
+            235,
+            556,
+            811,
+            574
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "五、我们将联合全国各地文化执法机关和相关司法机构，并结合广大用户和网友的举报，严肃清理侵权盗版行为，依法追究侵权者的民事、行政和刑事责任！",
+        "bbox": [
+            208,
+            586,
+            813,
+            661
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "特此声明！",
+        "bbox": [
+            236,
+            673,
+            329,
+            690
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 名校试题解析团队专用",
+        "bbox": [
+            28,
+            26,
+            379,
+            74
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "31 ",
+        "bbox": [
+            892,
+            895,
+            909,
+            906
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "汇聚名校名师，奉献精品资源，打造不一样的教育！",
+        "bbox": [
+            307,
+            895,
+            729,
+            923
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "北京凤凰学易科技有限公司",
+        "bbox": [
+            544,
+            730,
+            781,
+            747
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "",
+        "bbox": [
+            294,
+            895,
+            329,
+            923
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "学科网名校试题解析，足不出户，上名校，做名题！学科网精品频道全力推荐！",
+        "bbox": [
+            450,
+            26,
+            957,
+            70
+        ],
+        "page_idx": 30
+    }
+]
