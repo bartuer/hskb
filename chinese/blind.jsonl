@@ -1466,3 +1466,23 @@
 {"id": "chinese.hd-qm.2022.w1", "source": "hd-qm-2022", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:31:47Z"}
 {"id": "chinese.hd-qm.2022.q16", "source": "hd-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:31:48Z"}
 {"id": "chinese.hd-qm.2022.q18", "source": "hd-qm-2022", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T02:31:48Z"}
+{"id": "chinese.xc-qm.2020.q3", "source": "xc-qm-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:49Z"}
+{"id": "chinese.xc-qm.2020.q12", "source": "xc-qm-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:49Z"}
+{"id": "chinese.xc-qm.2020.q6", "source": "xc-qm-2020", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:50Z"}
+{"id": "chinese.xc-qm.2020.q14.2", "source": "xc-qm-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:49Z"}
+{"id": "chinese.xc-qm.2020.q10", "source": "xc-qm-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:51Z"}
+{"id": "chinese.xc-qm.2020.q9.4", "source": "xc-qm-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:51Z"}
+{"id": "chinese.xc-qm.2020.q9.3", "source": "xc-qm-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:49Z"}
+{"id": "chinese.xc-qm.2020.q9.1", "source": "xc-qm-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:52Z"}
+{"id": "chinese.xc-qm.2020.q13", "source": "xc-qm-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:51Z"}
+{"id": "chinese.xc-qm.2020.q1", "source": "xc-qm-2020", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:53Z"}
+{"id": "chinese.xc-qm.2020.q9.2", "source": "xc-qm-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:49:52Z"}
+{"id": "chinese.xc-qm.2020.w1", "source": "xc-qm-2020", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:12Z"}
+{"id": "chinese.xc-qm.2020.q9.5", "source": "xc-qm-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:13Z"}
+{"id": "chinese.xc-qm.2020.q5", "source": "xc-qm-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:14Z"}
+{"id": "chinese.xc-qm.2020.q4", "source": "xc-qm-2020", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:12Z"}
+{"id": "chinese.xc-qm.2020.q8", "source": "xc-qm-2020", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:12Z"}
+{"id": "chinese.xc-qm.2020.q14.1", "source": "xc-qm-2020", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:13Z"}
+{"id": "chinese.xc-qm.2020.q11", "source": "xc-qm-2020", "page": 8, "exact": true, "first_exact": false, "problems": ["题干引文“平江路己经是”中的“己经”应为“已经”。"], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:13Z", "note": "source typo kept verbatim: the doc/text layer prints '平江路己经是' (己 for 已)"}
+{"id": "chinese.xc-qm.2020.q2", "source": "xc-qm-2020", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:12Z"}
+{"id": "chinese.xc-qm.2020.q7", "source": "xc-qm-2020", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-05T03:50:15Z"}
