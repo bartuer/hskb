@@ -1581,3 +1581,23 @@
 {"id": "physics.hd-qm.2022.q14.2", "source": "hd-qm-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:14:24Z"}
 {"id": "physics.hd-qm.2022.q18.1", "source": "hd-qm-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:14:23Z"}
 {"id": "physics.hd-qm.2022.q8", "source": "hd-qm-2022", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:14:24Z"}
+{"id": "physics.xc-ym.2018.q24.1", "source": "xc-ym-2018", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:41Z", "first_problems": ["b问中原图所求的最终速度记为 v_{B0}，记录写成了 v_B。"], "fixed_tried": true}
+{"id": "physics.xc-ym.2018.q23.2", "source": "xc-ym-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:41Z"}
+{"id": "physics.xc-ym.2018.q24.2", "source": "xc-ym-2018", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:40Z"}
+{"id": "physics.xc-ym.2018.q21.2", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:40Z"}
+{"id": "physics.xc-ym.2018.q22.1", "source": "xc-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:39Z"}
+{"id": "physics.xc-ym.2018.q20", "source": "xc-ym-2018", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:41Z"}
+{"id": "physics.xc-ym.2018.q21.3", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:41Z"}
+{"id": "physics.xc-ym.2018.q22.3", "source": "xc-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:40Z"}
+{"id": "physics.xc-ym.2018.q15", "source": "xc-ym-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:42Z"}
+{"id": "physics.xc-ym.2018.q16", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:42Z"}
+{"id": "physics.xc-ym.2018.q14", "source": "xc-ym-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:43Z"}
+{"id": "physics.xc-ym.2018.q21.5", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:43Z"}
+{"id": "physics.xc-ym.2018.q13", "source": "xc-ym-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:43Z"}
+{"id": "physics.xc-ym.2018.q19", "source": "xc-ym-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:43Z"}
+{"id": "physics.xc-ym.2018.q17", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:44Z"}
+{"id": "physics.xc-ym.2018.q21.1", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:45Z"}
+{"id": "physics.xc-ym.2018.q18", "source": "xc-ym-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:45Z"}
+{"id": "physics.xc-ym.2018.q21.4", "source": "xc-ym-2018", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:46Z"}
+{"id": "physics.xc-ym.2018.q22.2", "source": "xc-ym-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-05T02:28:45Z"}
+{"id": "physics.xc-ym.2018.q23.1", "source": "xc-ym-2018", "page": 8, "exact": false, "first_exact": false, "problems": ["b问末尾原文为“电容C₀”，记录误写为“电容C”。", "所提供的页面未显示本题引用的图2、图3；第二张图片中的图2、图3属于下一题。"], "model": "gpt-6-sol", "ts": "2026-12-05T02:31:33Z"}
