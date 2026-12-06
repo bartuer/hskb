@@ -1,0 +1,620 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "21",
+   "text": "番茄喜温不耐热，适宜的生长温度为 $1 5 { \\sim } 3 3 ^ { \\circ } \\mathsf C$ 。研究人员在实验室控制的条件下，研究夜间低温条件对番茄光合作用的影响。实验中白天保持 $2 5 \\mathrm { { ^ \\circ C } }$ ，从每日16:00时至次日6:00时，对番茄幼苗进行 $1 5 \\mathrm { { ^ \\circ C } }$ （对照组）和 $6 ^ { \\circ } \\mathsf { C }$ 的降温处理，在实验的第0、3、6、9天的9:00进行相关指标的测定。"
+  },
+  {
+   "pid": "p2",
+   "title": "22",
+   "text": "哺乳动物的脂肪细胞来源于前脂肪细胞。请分析回答下列问题："
+  },
+  {
+   "pid": "p3",
+   "title": "23",
+   "text": "家兔的毛色有灰色、黑色、白色三种，受两对等位基因的控制，其中基因A控制黑色素的形成，基因B决定黑色素在毛皮内的分布。科研人员在做杂交实验时发现：灰色雄兔与白色雌兔杂交，子一代全是灰兔（反交的结果相同）；子一代灰兔雌雄交配后产生的子二代家兔中，灰兔:黑兔:白兔 ${ \\tt _ { = 9 : 3 : 4 _ { \\circ } } }$ 。"
+  },
+  {
+   "pid": "p4",
+   "title": "24",
+   "text": "在栽培某种农作物（ $2 \\mathrm { n } { = } 4 2$ ）的过程中，有时会发现单体植株（2n-1），例如有一种单体植株就比正常植株缺少一条 6 号染色体，称为 6 号单体植株。"
+  },
+  {
+   "pid": "p5",
+   "title": "25",
+   "text": "过敏反应与免疫系统功能的异常有关，地塞米松是用来治疗此病的一种免疫抑制剂。寻找更加高效且低毒的新型免疫抑制剂已成为当前的一个研究热点。"
+  },
+  {
+   "pid": "p6",
+   "title": "26",
+   "text": "紫茎泽兰是一种恶性入侵杂草，该植物耐贫瘠，入侵后可迅速侵占撂荒地、稀疏林草地，排挤当地植物，给许多地区造成了严重的经济和生态损失。为研究其入侵机制，对某入侵地区进行了调查，结果如下表：\n<table><tr><td rowspan=1 colspan=2>调查项目学科网</td><td rowspan=1 colspan=1>重入侵区</td><td rowspan=1 colspan=1>轻入侵区</td><td rowspan=1 colspan=1>未入侵区</td></tr><tr><td rowspan=2 colspan=1>植物覆盖度</td><td rowspan=1 colspan=1>紫茎泽兰覆盖度 (%)</td><td rowspan=1 colspan=1>67.2</td><td rowspan=1 colspan=1>20.3</td><td rowspan=1 colspan=1>0</td></tr><tr><td rowspan=1 colspan=1>当地植物覆盖度（%)</td><td rowspan=1 colspan=1>3.1</td><td rowspan=1 colspan=1>45.8</td><td rowspan=1 colspan=1>52.5</td></tr><tr><td rowspan=3 colspan=1>土壤微生物</td><td rowspan=1 colspan=1>总真菌数 (×10⁴个)</td><td rowspan=1 colspan=1>17.9学易精品</td><td rowspan=1 colspan=1>5.8</td><td rowspan=1 colspan=1>8.3</td></tr><tr><td rowspan=1 colspan=1>固氮菌 (×105个)学科</td><td rowspan=1 colspan=1>4.4</td><td rowspan=1 colspan=1>2.9</td><td rowspan=1 colspan=1>2.2学科</td></tr><tr><td rowspan=1 colspan=1>硝化细菌 (×10⁴个)</td><td rowspan=1 colspan=1>8.7</td><td rowspan=1 colspan=1>7.8</td><td rowspan=1 colspan=1>7.2</td></tr><tr><td rowspan=4 colspan=1>植物可吸收的学易无机盐</td><td rowspan=1 colspan=1>NO3(mg/kg)</td><td rowspan=1 colspan=1>92.0</td><td rowspan=1 colspan=1>27.9</td><td rowspan=1 colspan=1>15.7</td></tr><tr><td rowspan=1 colspan=1>NH4+ (mg/kg)</td><td rowspan=1 colspan=1>53.0</td><td rowspan=1 colspan=1>15.3</td><td rowspan=1 colspan=1>5.3</td></tr><tr><td rowspan=1 colspan=1>植物可吸收磷 (mg/kg)租</td><td rowspan=1 colspan=1>8.70y</td><td rowspan=1 colspan=1>3.4</td><td rowspan=1 colspan=1>2.6学科</td></tr><tr><td rowspan=1 colspan=1>植物可吸收钾(mg/kg)</td><td rowspan=1 colspan=1>351.0</td><td rowspan=1 colspan=1>241.5</td><td rowspan=1 colspan=1>302.8  </td></tr></table>\n注：植物覆盖度是指某一地区植物茎叶垂直投影面积与该地区面积之比。"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关黑藻与蓝藻共同点的叙述，不正确的是",
+   "choices": [
+    "A．能进行有氧呼吸 呼吃易精品",
+    "B．遗传物质是 DNA",
+    "C．能进行有丝分裂",
+    "D．翻译在核糖体进行"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "经诱变、筛选得到几种基因 A 与基因 B 突变的酵母菌突变体，它们的蛋白质分泌过程异常，如下图所示。\n下列叙述不正确的是学科网精品频道全力推荐！\n![](images/5ee921cb291bef878fa98fe1fc579e4797698790b2839d81296518ffb2bfa22f.jpg)",
+   "choices": [
+    "A．出现不同突变体说明基因突变具有随机性",
+    "B．可用同位素标记法研究蛋白质的分泌过程",
+    "C．A、B基因双突变体蛋白质沉积在高尔基体",
+    "D．A、B 基因的突变会影响细胞膜蛋白的更新"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为细胞膜部分结构与功能的示意图。依据此图做出的判断错误的是\n![](images/7322d45e59f28731fcae68efbc8edaaaed91f5909a532f261b416ffb30ebeeca.jpg)",
+   "choices": [
+    "A．细胞内高 $\\mathrm { K } ^ { + }$ 、低Na+环境依靠钠-钾泵和脂双层共同维持",
+    "B．钠-钾泵的存在说明载体蛋白对离子运输不具有选择性",
+    "C．细胞膜上的钠-钾泵同时具有运输和催化 的功能",
+    "D．细胞内 $\\mathrm { K } ^ { + }$ 外流和细胞外 $\\mathrm { N a ^ { + } }$ 内流均不消耗ATP"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "c-myc 蛋白调控细胞的增殖和分化。c-myc 蛋白在正常细胞中很不稳定，合成后很快就被降解，而在癌细胞中稳定性显著提高。研究者用分化诱导剂（PA）处理某种癌细胞，并检测 c-myc 基因的表达情况，结果如右图。以下相关叙述不正确的是\n![](images/0cb4b87ecf2512444541aa936df3f69dc24603b007075f4e487e898c7072a89f.jpg)",
+   "choices": [
+    "A．c-myc 蛋白能抑制细胞的分化",
+    "B．c-myc基因表达增强抑制细胞癌变",
+    "C．PA诱导剂可以抑制癌细胞的增殖",
+    "D．可用单抗检测 c-myc 基因的表达"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将源自同品系小鼠的癌细胞和正常成纤维细胞融合，所获杂种细胞的后代只要保留成纤维细胞的某些染色体就可表现为正常表型，但若这些染色体丢失则会重新恶变为癌细胞。下列叙述不正确的是",
+   "choices": [
+    "A．杂种细胞的后代保留的成纤维细胞的某些染色体上有抑制细胞恶性增殖的基因",
+    "B．利用灭活病毒可以诱导动物细胞融合",
+    "C．杂种细胞重新恶变后将失去接触抑制现象",
+    "D．染色体数目的变异会抑制细胞的癌变"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "我国科学家以兴国红鲤（ $2 \\Nu { = } 1 0 0$ ）为母本、草鱼（ $2 \\mathbf { N } { = } 4 8$ ）为父本进行杂交，杂种子一代染色体自动加倍发育为异源四倍体鱼。杂种子一代与草鱼进行正反交，子代均为三倍体。据此分析细胞内的染色体数目及组成，下列说法不正确的是",
+   "choices": [
+    "A．兴国红鲤的初级卵母细胞可有200条姐妹染色单体",
+    "B．杂种子一代产生的卵细胞、精子均含有74 条染色体",
+    "C．三倍体鱼的三个染色体组两个来自草鱼、一个来自鲤鱼",
+    "D．三倍体鱼产生的精子或卵细胞均含有49条染色体"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "DNA分子中的碱基C被氧化后会转变为碱基U，细胞中的一种糖苷酶能够识别出碱基U，将其切除，之后核酸内切酶能识别和切除残留下的脱氧核糖和磷酸基团，最后由其他酶将缺口修复。下列相关叙述错误的是",
+   "choices": [
+    "A．核酸内切酶丧失功能的人的癌症发病率高于普通人",
+    "B．糖苷酶能识别和切割DNA分子中的磷酸二酯键",
+    "C．DNA 缺口修复需 DNA 聚合酶和 DNA 连接酶发挥作用",
+    "D．若基因损伤未被及时修复可导致其 $5 0 \\%$ 的子代 DNA 具有突变基因"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将杂合的二倍体植株的花粉培育成幼苗，然后用秋水仙素处理，该幼苗发育成的植株",
+   "choices": [
+    "A．能稳定遗传",
+    "B．高度不育",
+    "C．有杂种优势",
+    "D．为四倍体"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "Tay-Sachs 病是一种单基因隐性遗传病，患者的一种溶酶体酶完全没有活性，导致神经系统损坏，患者通常在 4 岁前死亡。在中欧某地区的人群中，该病发病率高达 1/3600。下列相关叙述不正确的是",
+   "choices": [
+    "A．Tay-Sachs 病的致病基因通过杂合子在亲子代间传递",
+    "B．禁止近亲结婚能显著降低Tay-Sachs病的发病率",
+    "C．该病杂合子不发病是因为显性基因抑制了隐性基因的表达",
+    "D．在中欧该地区约30人中就有一个该病致病基因的携带者"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某科研小组用面粉甲虫研究人工选择的功效，他们称量甲虫蛹的体重，并选择部分个体作为下一代的亲本，实验结果如下图所示。下列相关叙述不正确的是\n![](images/976ba56fb8d3c03d9c36d17bf32441b5c1c2172677b9e9139bfbac8be34b6475.jpg)",
+   "choices": [
+    "A．实验者在每个世代中选择了体重最大的部分蛹作为亲本",
+    "B．体重越大的个体在自然环境中的生存和繁殖能力越强",
+    "C．该实验中人工选择的方向与自然选择的方向是相反的",
+    "D．该实验中每一代甲虫的基因库与上一代都有所差异"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在水稻花期，分别喷洒一定浓度的生长素、赤霉素和乙烯利（释放乙烯）。成熟期测定水稻产量和成熟度，结果如下表。下列分析不正确的是\n<table><tr><td rowspan=1 colspan=1>处理浓度</td><td rowspan=1 colspan=1>每穗粒数(个)</td><td rowspan=1 colspan=1>干粒重(g)</td><td rowspan=1 colspan=1>产量 (kg /km2)</td><td rowspan=1 colspan=1>成熟粒率(%)</td></tr><tr><td rowspan=1 colspan=1>对照</td><td rowspan=1 colspan=1>115.7</td><td rowspan=1 colspan=1>25.6</td><td rowspan=1 colspan=1>7661</td><td rowspan=1 colspan=1>80.6</td></tr><tr><td rowspan=1 colspan=1>生长素5ppm</td><td rowspan=1 colspan=1>146.9</td><td rowspan=1 colspan=1>27.2</td><td rowspan=1 colspan=1>8415</td><td rowspan=1 colspan=1>89.5</td></tr><tr><td rowspan=1 colspan=1>赤霉素30ppm</td><td rowspan=1 colspan=1>132.2</td><td rowspan=1 colspan=1>28.1网</td><td rowspan=1 colspan=1>8 215</td><td rowspan=1 colspan=1>85.2</td></tr><tr><td rowspan=1 colspan=1>乙烯利20ppm</td><td rowspan=1 colspan=1>110.2</td><td rowspan=1 colspan=1>26.1 a4.co</td><td rowspan=1 colspan=1>7499</td><td rowspan=1 colspan=1>87.4学</td></tr></table>",
+   "choices": [
+    "A．5ppm 生长素促进水稻增产的综合效果最好",
+    "B． $2 0 \\mathrm { p p m }$ 乙烯利可以促进水稻籽粒的成熟",
+    "C．30ppm 赤霉素可促进水稻籽粒淀粉的累积",
+    "D．生长素与乙烯调节籽粒成熟的作用是相互拮抗的"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "有关运动员剧烈运动时体内的生理变化，下列说法正确的是",
+   "choices": [
+    "A．抗利尿激素分泌增加，促进肾小管和集合管对水分的重吸收",
+    "B．大脑皮层体温调节中枢使皮肤血管舒张，散热加快",
+    "C．肌细胞无氧呼吸产生乳酸，使血浆的PH显著降低",
+    "D．胰高血糖素分泌增加，促进肌糖原分解以升高血糖浓度"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "有一类性别发育异常的男性（性染色体正常），性腺为睾丸而其他性征出现不同程度的女性化。在临床发现的此类病例中，甲患者促性腺激素水平偏高，但雄激素水平相对偏低；乙患者促性腺激素和雄激素水平均偏高。下列分析不合理的是",
+   "choices": [
+    "A．甲患者的女性化可能是雄激素合成不足造成的",
+    "B．甲患者雄激素水平偏高可能与促性腺激素受体缺乏有关",
+    "C．乙患者的女性化可能是由于缺乏雄激素受体所致",
+    "D．乙患者体内促性腺激素的偏高与雄激素受体缺乏无关"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为人体膝跳反射示意图，下列相关叙述错误的是\n![](images/370da8809c2cc83b9b243b4dc7de40a962a749826cad505af79ed9d43f991372.jpg)\n膝跳反射的反射弧\n抑制",
+   "choices": [
+    "A．敲击髌骨下韧带，在a、b、c处均能检测到神经递质",
+    "B．敲击髌骨下韧带，在1、2、3处均能检测到动作电位",
+    "C．伸肌和屈肌在反射中作用相反，有利于维持动作协调",
+    "D．膝跳反射过程中，兴奋在神经纤维上的传导是单向的"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "头细蛾帮助小叶黑面神传粉，并将卵产于雌花中。每颗小叶黑面神果实中有 6 粒种子，而每条头细蛾幼虫发育需消耗 2-4 粒种子。含头细蛾幼虫的果实中多只有一条幼虫。调查小叶黑面神的两种果实中头细蛾幼虫的存活情况，结果如下表。下列分析错误的是\n<table><tr><td rowspan=1 colspan=1>果实类型</td><td rowspan=1 colspan=1>果实总数</td><td rowspan=1 colspan=1>卵数</td><td rowspan=1 colspan=1>成活幼虫数</td><td rowspan=1 colspan=1>幼虫成活率</td></tr></table>\n<table><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>(颗)</td><td rowspan=1 colspan=1>(个)</td><td rowspan=1 colspan=1>(条)</td><td rowspan=1 colspan=1>(%)</td></tr><tr><td rowspan=1 colspan=1>无梗果实</td><td rowspan=1 colspan=1>228</td><td rowspan=1 colspan=1>267学易</td><td rowspan=1 colspan=1>169武题解板</td><td rowspan=1 colspan=1>63.3</td></tr><tr><td rowspan=1 colspan=1>有梗果实</td><td rowspan=1 colspan=1>495</td><td rowspan=1 colspan=1>520</td><td rowspan=1 colspan=1>142</td><td rowspan=1 colspan=1>27.3</td></tr></table>",
+   "choices": [
+    "A．种子适度保留利于小叶黑面神与头细蛾互利关系的维持",
+    "B．有梗果实比例上升会造成第二年头细蛾的种群密度降低",
+    "C．头细蛾幼虫成活率越低，小叶黑面神种群数量将会越高",
+    "D．两种生物彼此互利又相互制约的关系是协同进化的结果"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "由于人为或自然因素使动物种群的自然栖息地被分割成很多片段，导致种群密度下降甚至走向灭绝。下列有关栖息地片段化对动物种群不利影响的叙述不正确的是",
+   "choices": [
+    "A．栖息地片段化会使动物种群活动空间变小，种内斗争加剧",
+    "B．栖息地片段化会阻碍动物个体的迁入和迁出",
+    "C．与大种群相比，小种群的基因频率不易发生变化",
+    "D．小种群内部近亲繁殖会使种群的遗传多样性下降"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "17",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图示某农业生态系统部分物质循环过程。该系统获得了鱼、猪、蚕和粮食的全面丰收。下列相关叙述错误的是\n![](images/8b9d1ce6665296a1b8e73bfadca91d6ff3112c106451d3a85cff9bb1f82bfaea.jpg)",
+   "choices": [
+    "A．丰收的主要原因是各营养级间的能量传递效率高",
+    "B．蚕粪便喂鱼、鱼粉喂猪均实现了能量的多级利用",
+    "C．粪便、塘泥做肥料又归田，实现了物质循环再生",
+    "D．与自然生态系统相比该生态系统自动调节能力弱"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "18",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图是科学家利用供体生物 DNA 中的无限增殖调控基因，制备单克隆抗体的过程。下列相关叙述错误的是\n![](images/e0997a9231db510a4d3f190c77aeda84608570ac9cb318f301197d70d4c2f585.jpg)",
+   "choices": [
+    "A．经限制酶处理后的目的基因与载体的黏性末端相同",
+    "B．Ⅰ是经特定抗原免疫过的B淋巴细胞",
+    "C．此种制备单克隆抗体的方法涉及转基因及动物细胞融合技术",
+    "D．经检测和筛选后的Ⅱ，既能无限增殖又可分泌单克隆抗体"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "19",
+   "section": "choice",
+   "type": "choice",
+   "stem": "大肠杆菌PUC19质粒如下图所示。LacZ基因是PUC19质粒上重要的标记基因，其表达产物能水解X-gal，进而使大肠杆菌菌落呈蓝色。用 EcoRI 构建重组质粒，导入受体菌（不含 LacZ 基因和氨苄青霉素抗性基因）并进行检测。下列叙述错误的是\n![](images/1d9ff56c7bbae95b8e5ec49ba94571d9ac792bc1ef359424102a66b8e3d2d8d1.jpg)",
+   "choices": [
+    "A．应用涂布法将受体菌群接种在培养基表面",
+    "B．培养基中应含有氨苄青霉素和 X-gal",
+    "C．挑取菌落的接种环在操作前后都应该灼烧灭菌",
+    "D．应挑取培养基表面的蓝色菌落进行扩大培养"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "20",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为某同学设计的酿制苹果醋的基本流程图和发酵装置示意图。下列相关分析正确的是\n苹果 ① 苹果块 榨汁 苹果泥②苹果醋 ④ 苹果酒 ③ 苹果汁\n![](images/66dd471ac82f8b93dc6310915421dbd980dcf27ce870b233b5e9fcd1a20b04ee.jpg)",
+   "choices": [
+    "A． $\\textcircled{1}$ 过程要先切块后清洗以减少杂菌的污染",
+    "B． $\\textcircled{2}$ 过程加入果胶酶可以提高苹果的出汁率",
+    "C． $\\textcircled{3}$ 过程发酵所用酵母菌无具膜结构的细胞器",
+    "D． $\\textcircled{4}$ 过程需要将发酵装置中的充气口开关关闭"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图 1 结果显示，夜间 $6 ^ { \\circ } \\mathsf { C }$ 处理后，番茄植株干重 对照组。这表明低温处理对光合作用的抑制对呼吸作用的抑制。\n![](images/335b8f8a0b938e5d37ca0cf36d52960005bfe35b713b02aca4f578c3aaacb209.jpg)\n图 1",
+   "choices": [],
+   "passage": "p1",
+   "answer": "低于 强于",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）研究人员在实验中还测定了番茄的净光合速率、气孔开放度和胞间 $\\mathrm { C O } _ { 2 }$ 浓度，结果如图 2 所示。图中结果表明：夜间 $6 ^ { \\circ } \\mathsf { C }$ 低温处理，导致 ，使 供应不足，直接影响了光合作用过程中的暗反应，最终使净光合速率降低。\n![](images/f16a81b7b6b9e074a1f950351288fa439e6436cf36e16072027a269ac5896ebb.jpg)\n图 2（ d ）",
+   "choices": [],
+   "passage": "p1",
+   "answer": "气孔开放度下降 $\\cdot$",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）光合作用过程中，Rubisco 是一种极为关键的酶。\n$\\textcircled{1}$ 研究人员在低夜温处理的第 0、9 天的 9:00 时取样，提取并检测 Rubisco 的量。结果发现番茄叶片Rubisco 含量下降。提取 Rubisco 的过程在 $0 \\sim 4 ^ { \\circ } \\mathsf C$ 下进行，是为了避免\n$\\textcircled{2}$ 为研究Rubisco含量下降的原因，研究人员提取番茄叶片细胞的总RNA， 经 过程获得总 cDNA。根据番茄 Rubisco 合成基因的 设计引物，再利用 技术扩增 Rubisco 合成基因。最后根据目的基因的产量，得出样品中 Rubisco 合成基因的 mRNA 的量。\n$\\textcircled{3}$ 结果发现，低夜温处理组mRNA的量，第0天与对照组无差异，第9天则显著低于对照组。这说明低夜温抑制了Rubisco合成基因 过程，使 Rubisco 含量下降。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "$\\cdot$ 高温使酶失活 $\\cdot$ 逆转录 （特定）碱基序列 PCR $\\cdot$ 转录",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）低夜温处理还改变了光合产物向不同器官的分配，使实验组番茄叶、茎、根的光合产物分配比率高于对照组，果实的光合产物分配比率明显低于对照组，这一变化的意义是",
+   "choices": [],
+   "passage": "p1",
+   "answer": "适应低温环境的自我保护",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "22.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）脂肪组织体积增加是前脂肪细胞 和脂肪细胞 的结果。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "分裂和分化 生长（体积增长）",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "22.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）在体外培养前脂肪细胞，需过滤脂肪组织血管基质，并经 酶消化而得到单个前脂肪细胞，进行原代培养。体外培养细胞的操作及培养过程均需要在 条件下进行。成熟脂肪组织细胞间质少、细胞松散，所以随着前脂肪细胞的分化，细胞贴壁生长性能",
+   "choices": [],
+   "passage": "p2",
+   "answer": "蛋白酶 无菌 下降",
+   "score": null,
+   "q_points": 10,
+   "figure": false
+  },
+  {
+   "q": "22.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）体外培养前脂肪细胞，检测细胞中脂肪的含量，以判断前脂肪细胞的分化程度，实验结果如下图所示\n![](images/36eaa3be51ef5f6e79d40daf269273b13352d3c47a5cf14b450f670d1b4e8b6f.jpg)\n$\\textcircled{1}$ 该实验的目的是\n$\\textcircled{2}$ 实验结果显示：实验组与对照组脂肪量的最显著差异出现在第 天，前脂肪细胞培养至第 16 天时，不同浓度TSH处理的细胞的分化程度 上述结果说明",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\cdot$ 研究 TSH 浓度对前脂肪细胞分化的影响\n$\\textcircled{2}$ 12 相同TSH 浓度越高延缓（推迟）细胞分化效果越好（2 分）若答“TSH 能延缓（推迟）前脂肪细胞的分化”（1 分）",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "23.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）控制家兔毛色的两对基因位于 对同源染色体上。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "2",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "23.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）子二代的灰兔中能够稳定遗传的个体所占的比例为 ，从基因控制性状的角度分析，白兔占 4/16的原因是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "1/9 没有 A 基因时，就没有黑色素，有无 B 基因都不影响色素的表现或：基因型通式为 aa_ _的个体都表现为白色",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "23.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）现将绿色荧光蛋白基因（G）转入基因型为 AABb 雄兔的某条染色体上使之能够在紫外线下发绿色荧光。\n$\\textcircled{1}$ 在培育荧光兔的过程中，可用 法将含目的基因的重组 DNA 分子导入兔子的 （细胞）中。\n$\\textcircled{2}$ 为了确定基因 G 所在的染色体，用多只纯种白色雌兔（aabb）与该雄兔测交，产生足够多后代（不考虑交叉互换）。若产生的后代中仅雌性兔能够发荧光，则基因 G 最可能位于 染色体上。若基因G与基因 B 位于同一条染色体上，则后代的表现型及比例是 。若后代黑毛兔中能发荧光的个体所占比例为1/2，则 G 基因位于 染色体上。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "$\\textcircled{1}$ 显微注射 受精卵\n$\\cdot$ X 灰色荧光：黑色无荧光 $= 1 { : } 1$ 在除 B、b 所在染色体以外的任何染色体上",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "24.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）6 号单体植株的变异类型为 ，该植株的形成是因为亲代中的一方在减数分裂过程中 未分离。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "染色体变异（染色体数目变异） 6 号染色体的同源染色体或姐妹染色单体（2 分）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "24.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）6号单体植株在减数第一次分裂时能形成 个四分体。如果该植株能够产生数目相等的 n 型和n-1 型配子，则自交后代（受精卵）的染色体组成类型及比例为",
+   "choices": [],
+   "passage": "p4",
+   "answer": "20正常二倍体（2n）:单体（2n-1）: 缺体（2n-2） $\\cdot$ （2 分）",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "24.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）科研人员利用 6 号单体植株进行杂交实验，结果如下表所示。\n<table><tr><td>杂交亲本</td><td>实验结果</td></tr></table>\n<table><tr><td>6号单体（）×正常二倍体（)</td><td>子代中单体占75%，正常二倍体占25%</td></tr><tr><td>6号单体（）×正常二倍体（）</td><td>子代中单体占4%，正常二倍体占96%</td></tr></table>\n$\\textcircled{1}$ 单体♀在减数分裂时，形成的 $\\mathtt { n - 1 }$ 型配子 （多于、等于、少于） $\\mathbf { n }$ 型配子，这是因为 6 号染色体往往在减数第一次分裂过程中因无法 而丢失。\n② n-1 型配子对外界环境敏感，尤其是其中的 （雌、雄）配子育性很低。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\cdot$ 多于 联会（无法形成四分体） $\\cdot$ 雄配子",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "24.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）现有该作物的两个品种，甲品种抗病但其他性状较差（抗病基因R位于6号染色体上），乙品种不抗病但其他性状优良，为获得抗病且其他性状优良的品种，理想的育种方案是：以乙品种6号单体植株为（父本、母本）与甲品种杂交，在其后代中选出单体，再连续多代与 杂交，每次均选择抗病且其他性状优良的单体植株，最后使该单体 ，在后代中即可挑选出RR型且其他性状优良的新品种。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "母本 乙品种 6 号单体 自交",
+   "score": null,
+   "q_points": 12,
+   "figure": false
+  },
+  {
+   "q": "25.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）研究人员以 DNFB 刺激健康小鼠，建立过敏反应的小鼠模型。将这批小鼠分成五组，再用 DNFB 刺激模型小鼠，诱发其过敏反应。诱发前的 0.5h 和诱发后 6h，在 B、C、D、E 组小鼠外耳分别涂浓度为 0、2%、4%、8%的青蒿素乳膏，F组小鼠外耳涂地塞米松，同时另设健康小鼠为对照组。诱发48h后取小鼠胸腺并称重，计算胸腺指数，结果如图 1。\n![](images/4b1bf3f9a822cf4ae4175fcdeba6bc5e11f849ea96d5e0ec3f1cfca9a6672572.jpg)\n图 1\n0.0\n$\\textcircled{1}$ 胸腺是 细胞分化成熟的场所，其重量变化能反映机体免疫功能的状态。与 A 组相比，B 组小鼠的胸腺指数 原因是 c\n$\\textcircled{2}$ C、D、E 组结果与 组比较，说明青蒿素具有 作用。当青蒿素的浓度达到 时作用效果超过了地塞米松。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled { < }$ T 淋巴 明显升高 发生了免疫应答（反应）\n$\\cdot$ - 抑制免疫 $\\cdot$",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "25.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）在对不同浓度的青蒿素和地塞米松进行细胞毒性的比较研究过程中，研究人员从健康的实验小鼠体内分离淋巴结，研磨过滤，收集细胞悬液；体外诱导细胞分裂并培养 24h后，统计细胞数量，计算细胞相对生存活力，结果如图 2。\n![](images/9ec9dca6866fb752f189ab3a2fb89dade9d6b9a527f27e30c9e2aef2673524a7.jpg)\n$\\textcircled{1}$ 本实验中空白对照组是用 培养液培养细胞，空白对照组细胞相对存活力是 o\n$\\textcircled{2}$ 图 2 所示实验结果说明",
+   "choices": [],
+   "passage": "p5",
+   "answer": "$\\textcircled{1}$ 不含地塞米松和青蒿素 $100 \\%$\n$\\textcircled{2}$ 青蒿素和地塞米松对细胞均有毒性；在各浓度下，青蒿素对细胞的毒性均小于地塞米松（2 分）若答“随浓度增加，青蒿素和地塞米松对细胞的毒性越强”（给 1 分）",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "26.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）某种植物的覆盖度可间接反映该种植物的种群 ，紫茎泽兰的覆盖度越大，在与当地草本植物对的竞争中所占优势越大。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "密度 光",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "26.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）对土壤微生物的调查中，可将土壤浸出液接种在 （液体、固体）培养基，通过观察菌落进行初步的 和 _o",
+   "choices": [],
+   "passage": "p6",
+   "answer": "固体 鉴别 计数",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "26.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）科研人员研究了紫茎泽兰与入侵地土壤状况变化之间的关系，由上表结果分析：\n$\\textcircled{1}$ 真菌在生态系统中的主要作用是\n$\\textcircled{2}$ 用紫 茎泽兰根系浸出液处理未入侵区土壤，土壤微生物的变化与重入侵区一致，说明紫茎泽兰根系的分泌物可 土壤微生物的繁殖。\n$\\textcircled{3}$ 紫茎泽兰在入侵过程中改变了土壤微生物数量，进而提高了土壤 ，而这又有利于紫茎泽兰的生长与竞争。这是一种 调节。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ 将有机物分解成无机物（作为分解者）\n$\\ll$ 促进\n$\\angle B O C = 9 0 ^ { \\circ }$ 植物可吸收的无机盐量 正反馈",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "26.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）紫茎泽兰的入侵作为一种干扰，使入侵地生态系统的 发生改变，破坏了原有的稳态。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "结构和功能",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  }
+ ]
+}
