@@ -1721,3 +1721,45 @@
 {"id": "chemtry.xc-ym.2017.q28.3", "source": "xc-ym-2017", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-06T01:45:59Z"}
 {"id": "chemtry.xc-ym.2017.q25.1", "source": "xc-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-06T01:46:00Z"}
 {"id": "chemtry.xc-ym.2017.q25.3", "source": "xc-ym-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-06T01:46:15Z"}
+{"id": "chemtry.xc-qm.2016.q19.1", "source": "xc-qm-2016", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:38Z"}
+{"id": "chemtry.xc-qm.2016.q21.4", "source": "xc-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:37Z"}
+{"id": "chemtry.xc-qm.2016.q22.3", "source": "xc-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:37Z"}
+{"id": "chemtry.xc-qm.2016.q17.4", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:39Z"}
+{"id": "chemtry.xc-qm.2016.q21.5", "source": "xc-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:39Z"}
+{"id": "chemtry.xc-qm.2016.q17.2", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:41Z"}
+{"id": "chemtry.xc-qm.2016.q16", "source": "xc-qm-2016", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:43Z"}
+{"id": "chemtry.xc-qm.2016.q22.6", "source": "xc-qm-2016", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:45Z", "first_problems": ["figures 字段非空，但原页中该小题只有文字和填空线，没有对应的图。"], "fixed_tried": true, "note": "false miss: figures are the shared synthesis route of passage p6"}
+{"id": "chemtry.xc-qm.2016.q22.4", "source": "xc-qm-2016", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:45Z", "first_problems": ["记录的 figures 非空，但页面中未见与该题对应的图。"], "fixed_tried": true, "note": "false miss: figures are the shared synthesis route of passage p6"}
+{"id": "chemtry.xc-qm.2016.q14", "source": "xc-qm-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:46Z"}
+{"id": "chemtry.xc-qm.2016.q11", "source": "xc-qm-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:47Z"}
+{"id": "chemtry.xc-qm.2016.q3", "source": "xc-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:47Z"}
+{"id": "chemtry.xc-qm.2016.q22.8", "source": "xc-qm-2016", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:49Z", "first_problems": ["记录的figures非空，但原页该题仅有文字和填空横线，没有对应的图。"], "fixed_tried": true, "note": "false miss: figures are the shared synthesis route of passage p6"}
+{"id": "chemtry.xc-qm.2016.q8", "source": "xc-qm-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:49Z"}
+{"id": "chemtry.xc-qm.2016.q21.2", "source": "xc-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:49Z"}
+{"id": "chemtry.xc-qm.2016.q20.3", "source": "xc-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:52Z"}
+{"id": "chemtry.xc-qm.2016.q19.3", "source": "xc-qm-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:52Z"}
+{"id": "chemtry.xc-qm.2016.q17.3", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:53Z"}
+{"id": "chemtry.xc-qm.2016.q4", "source": "xc-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:52Z"}
+{"id": "chemtry.xc-qm.2016.q21.3", "source": "xc-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:56Z"}
+{"id": "chemtry.xc-qm.2016.q7", "source": "xc-qm-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:56Z"}
+{"id": "chemtry.xc-qm.2016.q22.1", "source": "xc-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:01Z"}
+{"id": "chemtry.xc-qm.2016.q9", "source": "xc-qm-2016", "page": 1, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:58Z", "first_problems": ["选项与原图不符。原图第4题选项为：A. 麦芽糖水解的产物只有葡萄糖；B. 苯酚可用于合成高分子化合物；C. 油脂水解可以制取高级脂肪酸；D. 鸡蛋清遇醋酸铅后产生的沉淀能重新溶于水。记录中的四个选项均未出现在图中。"], "fixed_tried": true, "note": "false miss: options match the doc text layer (q9 酚/醛/多肽/烯烃); reviewer compared against q4 on the same page"}
+{"id": "chemtry.xc-qm.2016.q1", "source": "xc-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:59Z"}
+{"id": "chemtry.xc-qm.2016.q5", "source": "xc-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:51:59Z"}
+{"id": "chemtry.xc-qm.2016.q20.2", "source": "xc-qm-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:01Z"}
+{"id": "chemtry.xc-qm.2016.q22.5", "source": "xc-qm-2016", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:04Z", "first_problems": ["记录的figures非空，但原页该小题只有文字和填空横线，没有图示。"], "fixed_tried": true, "note": "false miss: figures are the shared synthesis route of passage p6"}
+{"id": "chemtry.xc-qm.2016.q21.1", "source": "xc-qm-2016", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:03Z"}
+{"id": "chemtry.xc-qm.2016.q17.1", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:05Z"}
+{"id": "chemtry.xc-qm.2016.q22.7", "source": "xc-qm-2016", "page": 12, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:06Z", "first_problems": ["记录的figures非空，但原页该题只有文字和填空横线，没有对应图示。"], "fixed_tried": true, "note": "false miss: figures are the shared synthesis route of passage p6"}
+{"id": "chemtry.xc-qm.2016.q10", "source": "xc-qm-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:07Z"}
+{"id": "chemtry.xc-qm.2016.q15", "source": "xc-qm-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:07Z"}
+{"id": "chemtry.xc-qm.2016.q19.2", "source": "xc-qm-2016", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:08Z"}
+{"id": "chemtry.xc-qm.2016.q20.1", "source": "xc-qm-2016", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:09Z"}
+{"id": "chemtry.xc-qm.2016.q13", "source": "xc-qm-2016", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:10Z"}
+{"id": "chemtry.xc-qm.2016.q12", "source": "xc-qm-2016", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:10Z"}
+{"id": "chemtry.xc-qm.2016.q6", "source": "xc-qm-2016", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:11Z"}
+{"id": "chemtry.xc-qm.2016.q18.3", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:12Z"}
+{"id": "chemtry.xc-qm.2016.q18.2", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:12Z"}
+{"id": "chemtry.xc-qm.2016.q22.2", "source": "xc-qm-2016", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:13Z"}
+{"id": "chemtry.xc-qm.2016.q18.1", "source": "xc-qm-2016", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:52:14Z"}
+{"id": "chemtry.xc-qm.2016.q2", "source": "xc-qm-2016", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-06T04:59:05Z"}
