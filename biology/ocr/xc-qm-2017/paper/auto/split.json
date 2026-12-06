@@ -1,0 +1,680 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "21",
+   "text": "细胞自噬是指细胞通过降解自身结构或物质使细胞存活的自我保护机制。细胞面临代谢压力时，细胞可降解自身大分子或细胞器为生存提供能量。下图 1、图 2 为酵母细胞自噬的信号调控过程，AKT 和 mTor 是抑制酵母菌凋亡和自噬的两种关键蛋白激酶。\n\n![](images/1adc1c45b244a71dd009627d4c711f4016e2726bb36d512dd38422f1b6abd8e8.jpg)\n图 1\n\n![](images/9c65301b20fb3124703db5a07d95f4f1d4d7d06877fb637f79eaa0d0a12fae91.jpg)\n图 2"
+  },
+  {
+   "pid": "p2",
+   "title": "22",
+   "text": "在农业生产中，高温胁迫会对黄瓜栽培造成一定的危害。以下是关于不同高温胁迫程度对黄瓜幼苗光合速率的影响及相关机制的研究。\n\n![](images/680eb1e799358c39a6f8b76035221f6c365b82ff34176b71da4315b3fe828e79.jpg)\n图 1 高温对黄瓜净光合速率的影响"
+  },
+  {
+   "pid": "p3",
+   "title": "23",
+   "text": "水稻的弯曲穗和直立穗是一对相对性状，野生型水稻为弯曲穗。与直立穗相关的基因有多个，目前在生产上广泛应用的直立穗品系是水稻9号染色体上DEP1基因的突变体——突变体1。"
+  },
+  {
+   "pid": "p4",
+   "title": "24",
+   "text": "哺乳动物血液中 $\\mathrm { C O } _ { 2 }$ 含量变化能够作用于神经系统，调节呼吸运动的频率和强度，为了研究该反射过程中感受器的存在部位，科研人员进行了一系列实验研究。"
+  },
+  {
+   "pid": "p5",
+   "title": "25",
+   "text": "千岛湖是 1960 年为建设水电站而筑坝蓄水形成的大型人工湖，人工湖构建以来气候变化相对稳定，1998、1999 年发生大面积藻类水华。为探究这次水华爆发的原因，研究者分析并调查了影响藻类数量变动的主要环境因子，结果如下图。\n\n![](images/8034225327b2bfeaf481642d6c45c9133a0908a516beab0c834e41b614c5f9ee.jpg)\n图 1 影响藻类数量变动的主要环境因素（TP ）注 : $\" + \"$ 表示促进 , “ - ”表示抑制"
+  },
+  {
+   "pid": "p6",
+   "title": "26",
+   "text": "拟南芥AtNX1基因编码一个位于液泡膜上的Na+转运蛋白，可将Na+逆浓度梯度转运至液泡内，以降低 Na+毒害和提高植物的耐盐性。研究人员利用根瘤农杆菌侵染法将 AtNX1 基因转化到烟草等植物中，能显著提高其耐盐特性。"
+  },
+  {
+   "pid": "p7",
+   "title": "27",
+   "text": "羧甲基纤维素钠（CMC）是常用的食品添加剂，不能被人体消化吸收，因此通常被认为是安全的食品添加剂。研究者用含 $1 . 0 \\% \\mathrm { C M C }$ 无菌水作为饮用水，连续饲喂实验小鼠 12 周，测定小鼠体重，结果如图 1、图 2 所示。\n\n![](images/463a2072901617f29b311ddc2c9defc68d961c920a003d0e6a540438a864cff6.jpg)\n图1 普通环境饲养小鼠的实验数据\n\n![](images/e3011d8b39fd44021e916937d3bde5308cad66486c94a606190f93f522b463bf.jpg)\n图2 无菌环境饲养小鼠的实验数据"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列与细胞有关的叙述，正确的是",
+   "choices": [
+    "A．不同生物膜功能的差异主要取决于蛋白质种类与数量的差异",
+    "B．酶的作用具有专一性，胰蛋白酶只能水解一种蛋白质",
+    "C．需氧型生物细胞产生 ATP 的场所为细胞质基质与线粒体",
+    "D．肌肉组织吸收的 $\\mathrm { O } _ { 2 }$ 与放出的 $\\mathrm { C O } _ { 2 }$ 量相等时只进行有氧呼吸"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列生理活动不依赖生物膜完成的是",
+   "choices": [
+    "A．光合作用合成的葡萄糖运出叶绿体",
+    "B．合成有一定氨基酸顺序的多肽链",
+    "C．胰岛素合成后分泌到胰岛 B 细胞外",
+    "D．突触小泡中神经递质释放到突触间隙"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "细胞受到冰冻时，蛋白质分子相互靠近，当接近到一定程度时，蛋白质分子中相邻近的巯基（－SH）氧化形成二硫键（－S－S－）。解冻时，蛋白质氢键断裂，二硫键仍保留（如下图所示）。下列说\n\n![](images/e235f5ab47c9fb18b14d262c4aa102379be28facd4d2a2707c5343c84205e4b7.jpg)",
+   "choices": [
+    "A．巯基位于氨基酸的 R 基上",
+    "B．解冻后蛋白质功能可能异常",
+    "C．结冰和解冻过程涉及到肽键的变化",
+    "D．抗冻植物有较强的抗巯基氧化能力"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "激活的细胞周期蛋白依赖性激酶（CDKs）抑制因子会造成细胞周期停滞，引发细胞衰老。下图反映的是一种癌基因诱导激活 CDKs 的抑制因子而引起的细胞衰老的过程。下列叙述不正确的是\n\n![](images/1322fb5547b9b8203af5d3b603f95d22359af9d4e693282fb48af41cef1df298.jpg)",
+   "choices": [
+    "A．原癌基因突变不一定会导致细胞癌变",
+    "B．衰老细胞中多种酶的活性降低",
+    "C．CDKs抑制因子基因属于抑癌基因",
+    "D．CDKs有活性就会导致细胞衰老的发生"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "雄性东亚飞蝗体细胞中有23条染色体，均为端着丝粒，其性染色体组成为XO型。雌性蝗虫的性染色体组成为 XX 型。下图显示的是精巢不同区域细胞分裂中期图像，据图分析以下叙述正确的是\n\n![](images/6ca38031cfac0794b55cbc2d08be05e76520622c5c60df562057e6dbafe897a0.jpg)\n图 1 有丝分裂\n\n![](images/5d621d994335be30a2de32f90e2db6b88d0cb6e9d5e7825533d0d116eb831287.jpg)\n图 2 减数分裂",
+   "choices": [
+    "A．图 1 细胞继续分裂产生的两个子细胞核中的遗传物质相同",
+    "B．图 1 细胞发生同源染色体非姐妹染色体单体间的交叉互换",
+    "C．来源于图 2 细胞的精子与卵细胞结合后发育的子代均为雌性",
+    "D．图 1 细胞中染色体数和核 DNA 数与图 2 细胞中不相同"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "流感病毒是一种负链 RNA 病毒，它侵染宿主细胞后的增殖过程如下图所示。下列相关叙述正确的是\n\n![](images/eea148e26b80bb96e07bb550cd9d615775dd48ac6eac83b630c63d27ca1b8485.jpg)",
+   "choices": [
+    "A．流感病毒增殖过程中会发生A-T、G-C间的碱基互补配对",
+    "B．流感病毒的基因是有遗传效应的 RNA 片段",
+    "C．翻译过程的直接模板是－RNA",
+    "D．该流感病毒属于逆转录病毒"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "转座子是一段可移动的 DNA 序列，这段 DNA 序列可以从原位上单独复制或断裂下来，插入另一位点。转座子可在真核细胞染色体内部和染色体间转移，在细菌的拟核 DNA、质粒或噬菌体之间自行移动，有的转座子中含有抗生素抗性基因，可以很快地传播到其他细菌细胞。下列推测错误的是",
+   "choices": [
+    "A．转座子可以独立进行DNA复制",
+    "B．转座子可造成染色体变异或基因重组",
+    "C．转座子可用于基因工程的研究",
+    "D．细菌的抗药性均来自于自身的基因突变"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在全部遗传密码被破译之后，分子生物学家克里克提出一个假说，认为有的tRNA的反密码子第3位碱基与密码子第 3 位碱基之间的互补配对是不严格的。下列事实不能支持上述假说的是",
+   "choices": [
+    "A．细胞中的 tRNA 种类远少于 61 种",
+    "B．某 tRNA 的反密码子第三位碱基是 U，密码子与之配对的碱基是 A 或 G",
+    "C．UAA、UAG 和 UGA 是终止密码，细胞中没有能识别它们的 tRNA",
+    "D．某 tRNA 的反密码子第三位碱基是次黄嘌呤，与 C、U 和 A 均可配对"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "先天性肌强直由编码骨骼肌氯离子通道蛋白的 CLCN1 基因突变引起，依据遗传方式不同分为Becker 病（常染色体显性）和 Thomsen 病（常染色体隐性），但前者通常发病更早且累及其他器官。Ⅰ下图是某一先天性肌强直家系的系谱图，据此分析下列说法不正确的是Ⅲ\n\n![](images/a1622113863e4b01c711ed9ef18b02e6df34bb0e94eb64b86677cce873b91793.jpg)\n\n![](images/ee2ce051d6fc06fc0ceec6d33b8e7563e81cd96d2c8b0de2d2baf0318587b167.jpg)",
+   "choices": [
+    "A．Becker 病和 Thomsen 病的致病基因互为等位基因",
+    "B．据图判断，该家族所患遗传病最可能是 Becker 病",
+    "C．Ⅲ-5 与一父母表现均正常的患者婚配，后代可能不患病",
+    "D．突触后膜氯离子内流受阻不会影响抑制性电位的产生"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在美洲热带地区纯蛱蝶幼虫主要取食西番莲叶片，西番莲受到纯蛱蝶的伤害之后，会释放出一种化学物质使纯蛱蝶幼虫死亡。但仍有少数纯蛱蝶会变异出抵抗该化学物质的能力。观察发现，西番莲用改变叶片形状、“造出”一种黄色假卵──叶片上蜜腺稍微隆起形成卵状结构等办法来迷惑纯蛱蝶，以减少纯蛱蝶在此产卵；还通过分泌出一种“花外蜜露”，引诱蚂蚁和蝇类前来捕食纯蛱蝶幼虫。在此过程中，纯蛱蝶增强了寻找、发现西番莲的能力。根据以上现象，下列分析不正确的是",
+   "choices": [
+    "A．西番莲叶形的变化和纯蛱蝶觅食行为的变化是两者相互选择的结果",
+    "B．西番莲叶形的变化和纯蛱蝶觅食行为的变化说明选择决定进化的方向",
+    "C．在纯蛱蝶觅食的刺激下西番莲发生了叶形和叶片蜜腺的突变",
+    "D．西番莲释放化学物质抗虫和纯蛱蝶能抵抗这种物质是长期协同进化的结果"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "研究人员为研究哺乳动物垂体对糖代谢的影响，首先切除动物的胰腺，使动物患糖尿病，之后摘除动物垂体，结果发现动物的糖尿病得到缓解，但再注射垂体提取液则又会引发糖尿病症状。下列相关叙述正确的是",
+   "choices": [
+    "A．胰腺切除动物血浆中胰高血糖素含量较高",
+    "B．垂体中可能有与胰岛素相拮抗的调节糖代谢的激素",
+    "C．胰腺切除动物会出现多尿、多饮和体重增加的现象",
+    "D．保留胰腺但摘除垂体的动物会发生血糖水平过高的现象"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图为体液免疫过程示意图。下列对 B 细胞上的抗原受体与相应的效应 B 细胞（浆细胞）分泌的\n\n![](images/ac492d2264a42da8bd236b9ccb3763a9069e4fda30bc6383b48a30c288826b0f.jpg)",
+   "choices": [
+    "A. 均需通过内质网和高尔基体进行运输",
+    "B. 两种物质的氨基酸序列不完全相同",
+    "C. 两种物质能特异性识别同一种抗原",
+    "D. 浆细胞同时合成、分泌这两种物质"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下图是一种“生物导弹”的作用原理示意图，没有与肿瘤细胞结合的“生物导弹”一段时间后被机体清除。阿霉素是一种抗肿瘤药，可抑制DNA和RNA的合成，对正常细胞也有一定毒性。\n\n# 下列说法不正确的是\n\n![](images/96a8f863cb6fdbb6ce35055326046500e344e1f30cc200f0a1f4038c7f3146f6.jpg)",
+   "choices": [
+    "A．单克隆抗体是由杂交瘤细胞合成和分泌的",
+    "B．活化阿霉素能抑制细胞中的DNA复制和转录过程",
+    "C．在治疗中，应先注射非活化磷酸阿霉素再注射生物导弹",
+    "D．单克隆抗体特异性强，能减轻阿霉素对正常细胞的伤害"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列关于植物激素的描述，不正确的是",
+   "choices": [
+    "A．植物激素是对植物的生长发育有促进作用的有机物",
+    "B．生长素和赤霉素均能促进细胞的伸长",
+    "C．植物的不同器官对生长素的敏感程度是不相同的",
+    "D．激素传递信息，但不直接参与细胞内的代谢活动"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在由裸岩向森林的原生演替过程中，地衣和苔藓植物群落延续的时间最长，草本植物群落演替速度最快，木本植物群落演替的速度又逐渐减慢。下列相关叙述不正确的是",
+   "choices": [
+    "A．地衣和苔藓植物群落演替速度最慢是因为土壤的形成和积累需要漫长的时间[",
+    "B．在草本植物群落演替过程中，多年生植物逐渐取代了一年生或二年生植物",
+    "C．木本植物群落演替速度较慢是因为木本植物生长周期较长",
+    "D．不同地区的群落演替到达顶极群落时均是森林群落"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "科研人员对一个6公顷海岛上的歌带鹀的种群数量与繁殖情况进行了研究，结果如下图所示。下列相关叙述不正确的是\n\n![](images/e61b695db813914a44824126878f4876bcc5f438da4bbfe0111042477905dcb2.jpg)\n繁育期有领域雄鸟数（只）\n\n![](images/61f914e1d92502f4c2105576fe9b41090994ad21212d4ec15f2d8373aa70a76b.jpg)\n繁育期繁殖雌鸟只数（只）",
+   "choices": [
+    "A．随成年雄鸟总数量增加，有领域与无领域的雄鸟数量均会增加",
+    "B．繁育期繁殖雌鸟的数量增加，雏鸟出生后的成活率降低",
+    "C．歌带鹀的领域行为和环境资源共同限制了种群数量的增长",
+    "D．该岛上的歌带鹀种群数量会不断波动，种群K值约为80只"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列生物学研究中，应用同位素标记法能实现研究目的的是",
+   "choices": [
+    "A． $^ { 1 5 } \\mathrm { N }$ 标记脱氧核苷酸，证明DNA的分子结构为规则的双螺旋",
+    "B． $^ { 3 5 } S$ 标记蛋白质，证明DNA是一切生物的主要遗传物质",
+    "C． $^ { 1 8 } \\mathrm { O }$ 标记 $\\mathrm { C O } _ { 2 }$ ，观察光合作用吸收的 $\\mathrm { C O } _ { 2 }$ 中O元素的去向",
+    "D． $^ 3 \\mathrm { H }$ 标记胸腺嘧啶，证明通过转录过程合成 RNA"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "18",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关实验的叙述，正确的是",
+   "choices": [
+    "A．将花生子叶细胞直接放在显微镜下观察，能见到多个橘黄色的脂肪颗粒",
+    "B．纸层析法分离叶绿体色素，在滤纸条上扩散速度最慢的是叶绿素 b",
+    "C．探索淀粉酶对淀粉和蔗糖的专一性作用时，可用碘-碘化钾溶液作鉴定试剂",
+    "D．观察植物细胞的质壁分离与复原，洋葱根尖分生区的细胞是实验的最佳材料"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "19",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列有关实验的叙述，正确的是",
+   "choices": [
+    "A．制作果酒时，先用稀释的洗涤液多次清洗葡萄以防止发酵液被污染",
+    "B．用划线法接种时，将培养皿盖全部打开后，用沾有菌液的接种环划线接种",
+    "C．在以尿素为唯一氮源的培养基中加入酚红，可用于筛选和鉴定尿素分解菌",
+    "D．刚果红能与纤维素形成红色复合物，可用刚果红分离分解纤维素的细菌"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 2,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "20",
+   "section": "choice",
+   "type": "choice",
+   "stem": "将与生物学有关的内容依次填入下图各框中，其中包含关系错误的选项是\n\n![](images/b79e6881b0686d9a253744f4a3b3bba21e6a35eeb0ab3fdaa129e62ced33e7a0.jpg)\n\n<table><tr><td colspan=\"1\" rowspan=\"1\">框号选项</td><td colspan=\"1\" rowspan=\"1\">1</td><td colspan=\"1\" rowspan=\"1\">2</td><td colspan=\"1\" rowspan=\"1\">3</td><td colspan=\"1\" rowspan=\"1\">4</td><td colspan=\"1\" rowspan=\"1\">5</td><td colspan=\"1\" rowspan=\"1\">6</td></tr><tr><td colspan=\"1\" rowspan=\"1\">A</td><td colspan=\"1\" rowspan=\"1\">减数分裂</td><td colspan=\"1\" rowspan=\"1\">减Ⅱ</td><td colspan=\"1\" rowspan=\"1\">减I</td><td colspan=\"1\" rowspan=\"1\">同源染色体分离</td><td colspan=\"1\" rowspan=\"1\">非同源染色体自由组合</td><td colspan=\"1\" rowspan=\"1\">同源染色体非姐妹染色单体交叉互换</td></tr><tr><td colspan=\"1\" rowspan=\"1\">B</td><td colspan=\"1\" rowspan=\"1\">染色体变异</td><td colspan=\"1\" rowspan=\"1\">结构变异</td><td colspan=\"1\" rowspan=\"1\">数目变异</td><td colspan=\"1\" rowspan=\"1\">易位</td><td colspan=\"1\" rowspan=\"1\">重复</td><td colspan=\"1\" rowspan=\"1\">倒位</td></tr><tr><td colspan=\"1\" rowspan=\"1\">C</td><td colspan=\"1\" rowspan=\"1\">单细胞生物</td><td colspan=\"1\" rowspan=\"1\">原核生物</td><td colspan=\"1\" rowspan=\"1\">真核生物</td><td colspan=\"1\" rowspan=\"1\">单细胞真菌</td><td colspan=\"1\" rowspan=\"1\">单细胞藻类</td><td colspan=\"1\" rowspan=\"1\">单细胞动物</td></tr><tr><td colspan=\"1\" rowspan=\"1\">D</td><td colspan=\"1\" rowspan=\"1\">生态系统</td><td colspan=\"1\" rowspan=\"1\">无机环境</td><td colspan=\"1\" rowspan=\"1\">群落</td><td colspan=\"1\" rowspan=\"1\">生产者</td><td colspan=\"1\" rowspan=\"1\">消费者</td><td colspan=\"1\" rowspan=\"1\">分解者</td></tr></table>",
+   "choices": [],
+   "passage": null,
+   "answer": "B",
+   "score": 2,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）酵母菌的同化作用类型是 C",
+   "choices": [],
+   "passage": "p1",
+   "answer": "异养型",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）据图 1 所示，营养物质充足时，胰岛素与受体结合，激活 来抑制凋亡，激活的该酶一方面可促进葡萄糖进入细胞，另一方面可以促进葡萄糖分解为 （中间产物）进入线粒体产生大量ATP。在ATP充足时激活的mTor抑制自噬的发生。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "AKT 丙酮酸和[H]（写全给分）",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "21.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）据图 2 所示，当环境中营养物质或胰岛素缺乏时，mTor 失活，酵母细胞通过启动过程为细胞提供 ATP；如果上述过程无法满足代谢需要，酵母细胞则启动程序。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "自噬 凋亡",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "21.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）酵母菌在饥饿状态下，内质网或高尔基体会产生膜泡包围细胞内容物形成自噬体。酵母菌液泡内富含水解酶，科学家\n\n![](images/9e3caa2ca614871e27601b502e710826171bcfa4789024ff4877f7d1ee82590d.jpg)\n\n在研究液泡与自噬的关系时，以野生型酵母菌为对照组，液泡水解酶缺陷型酵母菌突变体为实验组，在饥饿状态下，得到图 3 所示结果。此结果证明 。自噬发生过程中，液泡在酵母细胞中的地位和人体细胞中 的地位类似。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "酵母菌自噬与液泡中水解酶有关 溶酶体",
+   "score": null,
+   "q_points": 7,
+   "figure": true
+  },
+  {
+   "q": "22.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）光合作用包括 阶段。由图 1 可知，随着温度升高和高温持续时间延长，黄瓜叶片 ，由此推测可能的原因是",
+   "choices": [],
+   "passage": "p2",
+   "answer": "光反应和碳反应（暗反应） （写全给分） 净光合速率下降高温影响酶的活性，高温破坏酶结构，气孔关闭影响 $\\mathrm { C O } _ { 2 }$ 吸收（写出其中一项即得分）",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "22.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）高温胁迫会导致植物细胞内氧自由基（具有强氧化性）积累使膜脂过氧化。SOD（超氧化物歧化酶），能够清除氧自由基产生 $\\mathrm { H } _ { 2 } \\mathrm { O } _ { 2 }$ ；POD（过氧化物酶）和CAT（过氧化氢酶）具有分解 ${ \\sf H } _ { 2 } { \\sf O } _ { 2 }$ 的作用。\n\n$\\textcircled{1}$ 加入一定量 ${ \\sf H } _ { 2 } { \\sf O } _ { 2 }$ ，通过检测单位时间内 可测定 POD 和 CAT 活性。\n\n$\\textcircled{2}$ SOD、POD、CAT 协同作用可以减轻高温胁迫对细胞中 系统的危害。\n\n$\\textcircled{3}$ 高温处理某品系的黄瓜苗，测定叶片内 SOD、POD、CAT 的活性，结果如图 2 所示。图中的活性变化有利于黄瓜抵抗高温胁迫。\n\n![](images/7a78eab29d497a1f95ce3d3b190f1314b93e5c94fb9d5f1cf16056e631101512.jpg)\n图 2 SOD 、POD 、CAT 酶活性",
+   "choices": [],
+   "passage": "p2",
+   "answer": "$\\textcircled{1}$ $\\mathrm { O } _ { 2 }$ 生成量 $\\textcircled{2}$ 生物膜 $\\textcircled{3}$ POD",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "22.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）热激蛋白（HSP）是机体受到高温胁迫时，合成量迅速增加的一类应激蛋白。研究发现，一方面HSP 可以帮助变性的蛋白质恢复 进而恢复功能，或者促进变性的蛋白质降解；另一方面，一些HSP与膜脂结合，限制了膜脂分子的运动，降低膜的 性，以稳固膜的结构。由此可见，HSP 可以缓解高温胁迫对植物造成的伤害。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "空间结构 流动",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "23.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）用化学诱变剂EMS处理野生型水稻，并采用多代 （填“杂交”、“测交”或 “自交”），获得一个新型直立穗稳定遗传品系—突变体2。为研究突变体2的遗传特性，将其与纯种野生型水稻进行杂交，得到F1后进行自交，结果见表1。由此结果分析，其遗传符合 规律。半直立穗性状出现说明直立穗基因对弯曲穗基因 _o\n\n表1 突变体2直立穗特性的遗传分析\n\n<table><tr><td rowspan=2 colspan=1>组合</td><td rowspan=2 colspan=1>F1表现型</td><td rowspan=1 colspan=3>F₂表现型及个体数</td></tr><tr><td rowspan=1 colspan=1>弯曲穗</td><td rowspan=1 colspan=1>半直立穗</td><td rowspan=1 colspan=1>直立穗</td></tr><tr><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>野生型×突变体2</td><td rowspan=1 colspan=1>半直立穗</td><td rowspan=1 colspan=1>185</td><td rowspan=1 colspan=1>365</td><td rowspan=1 colspan=1>170</td></tr></table>",
+   "choices": [],
+   "passage": "p3",
+   "answer": "自交 基因分离 不完全显性",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "23.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）检测发现，突变体2直立穗基因（DEP2）位于7号染色体上。该基因突变使突变体2中相应蛋白质的第928位的精氨酸（AGG）置换成了甘氨酸（GGG）。利用 技术分析，发现该基因发生1个碱基对的改变。由此推测DEP2基因内部的变化可能是",
+   "choices": [],
+   "passage": "p3",
+   "answer": "DNA 测序 碱基替换（A-T 变成 G-C）",
+   "score": null,
+   "q_points": 9,
+   "figure": false
+  },
+  {
+   "q": "23.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）已知突变体1直立穗的遗传特性与突变体2相同。将突变体1纯合子与突变体2纯合子杂交，然后将$\\mathrm { F } _ { 1 }$ 与野生型进行杂交，若F2表现型及比例为 （细胞含2个或以上直立穗基因则表现为直立穗），则证明DEP1基因与DEP2基因互为",
+   "choices": [],
+   "passage": "p3",
+   "answer": "弯曲穗︰半弯曲穗︰直立穗 $\\fallingdotseq 1 : 2 : 1$ （2 分。只写表现型或只写比例的 1 分）\n非同源染色体上的非等位基因（写全给分）",
+   "score": null,
+   "q_points": 9,
+   "figure": false
+  },
+  {
+   "q": "23.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）研究还发现另一种直立穗水稻突变体，表现出产量明显下降的特征。其突变发生于基因DEP3内部，突变基因编码的mRNA中部被插入3个相邻的碱基GGC，推测翻译后蛋白质分子量发生的变化为 （从以下选项中选择）。\n\na. 变大 b. 变小 c. 不变",
+   "choices": [],
+   "passage": "p3",
+   "answer": "a、b",
+   "score": null,
+   "q_points": 9,
+   "figure": false
+  },
+  {
+   "q": "24.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）哺乳动物因剧烈运动产生的 等酸性物质能与血浆中 $\\mathrm { H C O } _ { 3 } ^ { \\cdot }$ -反应，使血液中 $\\mathrm { C O } _ { 2 }$ 含量升高。 $\\mathrm { C O } _ { 2 }$ 浓度变化可以使一些特定的感受器兴奋，兴奋以 的形式沿传入神经传导至呼吸中枢，使呼吸运动加深加快。这种维持内环境pH稳态的过程是在 调节的作用下，通过各系统的协调活动实现的。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "乳酸 神经冲动（动作电位） 神经—体液",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "24.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）20 世纪初，科学界认为 $\\mathrm { C O } _ { 2 }$ 感受器可能位于脑部，也可能位于躯体的动脉管壁上。为探究这一问的颈动脉和颈静脉分别与 B 狗相应血管相连，A 狗躯干的呼吸运动靠人工呼吸机维持。\n\n![](images/14abd26fb37ad8a830a6c143cec27c4ba461191f08a269658d1496ff94a87462.jpg)\n\n$\\textcircled{2}$ 科研人员将呼吸机暂停一小段时间，A 狗血液中的 $\\mathrm { C O } _ { 2 }$ 含量 ，发现 A 狗鼻部呼吸运动加深加快，该实验结果说明 。该结果 （能、不能）说明脑部不存在 $\\mathrm { C O } _ { 2 }$ 感受器。",
+   "choices": [],
+   "passage": "p4",
+   "answer": "$\\textcircled{1}$ 血液中 $\\mathrm { C O } _ { 2 }$ 含量保持稳定\n$\\textcircled{2}$ 升高 狗躯干部血管壁上有 $\\mathrm { C O } _ { 2 }$ 感受器 不能",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "24.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）基于上述研究，请你为 CO（煤气）中毒的紧急治疗提供一种思路\n\n![](images/d72bfa4f701d205e6f9851579f35d885a7630fa341e019604925dd970d99ac92.jpg)",
+   "choices": [],
+   "passage": "p4",
+   "answer": "用含一定浓度 $\\mathrm { C O } _ { 2 }$ 的氧气混合气体给病人吸氧治疗；用药物刺激动脉中的化学感受器，使之产生兴奋（写出其中一项即得分）",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "25.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图 1 所示箭头所指方向 （能、不能）表示能量流动的方向，鲢鱼、鳙鱼与浮游动物的关系是o",
+   "choices": [],
+   "passage": "p5",
+   "answer": "不能 捕食、竞争（写全给分）",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "25.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）藻类水华的发生通常被认为是 N、P 污染导致水体富营养化的结果。水体富营养化后，水中含氧量降低，原因一是藻类大量增生，由于藻类的 ，导致夜间水体中含氧量明显下降；另一原因是，藻类大量死亡，导致 （填“需氧型”、“厌氧型”）微生物的大量繁殖，使水体含氧量进一步减少。水中含氧量降低和藻类分泌的毒素都会引起水生动物死亡，加剧水体的污染，形成（正反馈、负反馈） ，最终导致生态系统崩溃。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "呼吸作用（细胞呼吸） 需氧型 正反馈",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "25.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）分析图 2 发现，“水体富营养化”学说不能很好解释 1998、1999 年千岛湖水华发生的原因，依据是 _。\n\n![](images/66066693dcf9a8af69a6e55a5313c4c02ef72a9a188f44b3b82181a61e8e0718.jpg)\n图 2 千岛湖 1989-1999 年 TN和 TP 含量\n\n表 1 不同年份鲢鱼、鳙鱼数量相对值\n\n<table><tr><td rowspan=1 colspan=1>年份</td><td rowspan=1 colspan=1>鲢鱼、</td><td rowspan=1 colspan=1>鳙鱼</td><td rowspan=1 colspan=1>银鱼</td></tr><tr><td rowspan=1 colspan=1>1993-om1997</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>6.66</td><td rowspan=1 colspan=1>5.43</td></tr><tr><td rowspan=1 colspan=1>1998-1999</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>2.16</td><td rowspan=1 colspan=1>7.72</td></tr></table>",
+   "choices": [],
+   "passage": "p5",
+   "answer": "总 N 和总 P 量不是最高值（总 N 和总 P 量低于之前若干年）",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "25.4",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（4）由表1、图1、2综合分析，湖中鲢、鳙主要捕食 ，由于渔业的过度捕捞以及银鱼数量的增加可能会导致 ，使藻类数量增加，最终导致了水华的发生。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "藻类 鲢鱼、鳙鱼数量及浮游动物数量下降",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "25.5",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（5）由于千岛湖是人工湖泊，发育时间较短，因此生态系统的 简单，稳定性较差。千岛湖水华现象警示我们，要降低人工湖泊水华发生的频率，可以采用 措施。",
+   "choices": [],
+   "passage": "p5",
+   "answer": "（营养）结构\n控制捕捞量、增加鲢鱼、鳙鱼的投放量、减少污染物的排放（答出其中一项即得分）",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "26.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）AtNX1 基因提高耐盐的机理为，Na+转运至液泡内使 升高，利于吸水。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "细胞液浓度（渗透压）",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "26.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）AtNX1 基因可从构建的拟南芥 cDNA 文库中获取。\n\n$\\textcircled{1}$ 构建 cDNA 文库需要的工具酶有 。\n\na．限制酶 b．DNA 连接酶 c．RNA 聚合酶 d．逆转录酶\n\n$\\textcircled{2}$ 利用 PCR 技术从 cDNA 文库中获取 AtNX1 基因（基因序列未知），需根据 AtNX1 蛋白氨基酸序列设计引物，引物的序列可以有多种，原因是 。在 PCR 体系中需加入其中的引物（填“全部”或“任意 1 种”或 “其中 2 种”）。",
+   "choices": [],
+   "passage": "p6",
+   "answer": "① a、b、d\n$\\textcircled{2}$ 一个氨基酸有多个密码子，对应生物 DNA 碱基序列就会有多种 全部",
+   "score": null,
+   "q_points": 8,
+   "figure": false
+  },
+  {
+   "q": "26.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "![](images/5f3b3ad11a02fe962f70adaff9f0ef8493039cf4751d41d7407c122cb159a645.jpg)\n\n$\\textcircled{1}$ 步骤Ⅲ的目的是 C\n\n$\\textcircled{2}$ 步骤Ⅳ的目的是获得耐盐的 ，其培养基中除营养物质和植物激素外还应有\n\n$\\textcircled{3}$ 步骤Ⅳ和Ⅴ过程要注意控制培养基中 的浓度比例，以便获得幼苗。\n\n![](images/da14b90886a5c2af5d26eee3128746191fff0558c41a6ae09c944ae8de0587dd.jpg)",
+   "choices": [],
+   "passage": "p6",
+   "answer": "$\\textcircled{1}$ 将目的基因（重组 DNA 分子）转入受体细胞\n$\\textcircled{2}$ 愈伤组织 盐（NaCl）\n$\\textcircled{3}$ 生长素与细胞分裂素（不同植物激素）",
+   "score": null,
+   "q_points": 8,
+   "figure": true
+  },
+  {
+   "q": "27.1",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（1）图 1 所示实验中的对照处理是 。图 1 结果显示，食用 CMC 能够 _。综合图 1、图 2 结果，通过比较 ，说明 CMC 的这种作用依赖于小鼠消化道内的各种微生物。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "饲喂不含 CMC 的无菌水 使小鼠体重增加\nA、B 组体重差值与 C、D 组体重差值",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "27.2",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（2）有人提出：小鼠摄入的 CMC 改变了其肠道内各种微生物的比例。为检验上述推测，研究者设计了如下实验：\n\n$\\textcircled{1}$ 搜集 （填图中分组编号）小鼠粪便制成悬浮液涂布于 上（填下列选项前的序号）。\n\na. 以CMC为碳源的液体培养基 b. 全营养液体培养基c. 以 CMC 为碳源的固体培养基 d. 全营养固体培养基\n\n$\\textcircled{2}$ 接种后置于 （填“无氧”或“有氧”）条件下培养，通过观察 以初步鉴定小鼠消化道中的微生物类群。\n\n$\\textcircled{3}$ 统计比较 ，以确定推测是否成立。",
+   "choices": [],
+   "passage": "p7",
+   "answer": "$\\textcircled{1}$ A、B d\n$\\textcircled{2}$ 无氧 菌落\n$\\textcircled{3}$ 不同类群微生物的数量及比例",
+   "score": null,
+   "q_points": 10,
+   "figure": true
+  },
+  {
+   "q": "27.3",
+   "section": "non-choice",
+   "type": "blank",
+   "stem": "（3）为进一步研究“小鼠体重变化是否由 CMC引起的小鼠消化道内各种微生物比例改变所致”，研究者设计了粪便移植实验，并检测了被移植小鼠体重的变化。请将下列选项填入下表中（选填选项前的符号），完成实验方案。\n\n<table><tr><td rowspan=1 colspan=1>组别</td><td rowspan=1 colspan=1>被移植小鼠</td><td rowspan=1 colspan=1>提供粪便小鼠</td><td rowspan=1 colspan=1>饮用水</td></tr><tr><td rowspan=1 colspan=1>实验组</td><td rowspan=1 colspan=1>彩提</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1></td></tr><tr><td rowspan=1 colspan=1>对照组</td><td rowspan=1 colspan=1>无菌小鼠</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>同上</td></tr></table>\n\na. 普通小鼠 b. 无菌小鼠\n\nc. 饲喂含 CMC 无菌水 12 周的普通小鼠 d. 饲喂无菌水 12 周的普通小鼠\n\ne. 含 $1 . 0 \\% \\mathrm { C M C }$ 的无菌水 f. 无菌水（不含 CMC）",
+   "choices": [],
+   "passage": "p7",
+   "answer": "（2 分。4 个空全部正确 2 分，错任何一个 0 分）\n\n<table><tr><td rowspan=1 colspan=2>组别</td><td rowspan=1 colspan=1>被移植小鼠</td><td rowspan=1 colspan=1>提供粪便小鼠</td><td rowspan=1 colspan=1>饮用水</td></tr><tr><td rowspan=1 colspan=1>实验组</td><td rowspan=1 colspan=1>实验组</td><td rowspan=1 colspan=1>b</td><td rowspan=1 colspan=1>c</td><td rowspan=1 colspan=1>f</td></tr><tr><td rowspan=1 colspan=1>对照组</td><td rowspan=1 colspan=1>组</td><td rowspan=1 colspan=1></td><td rowspan=1 colspan=1>d</td><td rowspan=1 colspan=1>好R</td></tr></table>",
+   "score": 2,
+   "q_points": 10,
+   "figure": true
+  }
+ ]
+}
