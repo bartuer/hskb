@@ -1,0 +1,463 @@
+{
+ "paper": {
+  "minutes": 90,
+  "points": 100
+ },
+ "passages": [
+  {
+   "pid": "p1",
+   "title": "17",
+   "text": "如图所示，冰车静止在冰面上，小孩与冰车的总质量 $m = 2 0 \\mathrm { k g } ,$ 。大人用 $F = 2 0 \\mathrm { N }$ 的恒定拉力，使冰车开始沿水平冰面移动，拉力方向与水平面的夹角为 $\\theta = 3 7 ^ { \\circ }$ 。已知冰车与冰面间的动摩擦因数 $\\mu = 0 . 0 5$ ，重力加速度 $g = 1 0 \\mathrm { m } / \\mathrm { s } ^ { 2 }$ ， $\\sin 3 7 ^ { \\circ } = 0 . 6$ ， ${ \\cos } 3 7 ^ { \\circ } = 0 . 8 .$ 。求：\n\n![](images/11a7b621bf3afd25da2f66c19c35336d986358a06e6ae4cb7ffe5a24cbe89b2a.jpg)"
+  },
+  {
+   "pid": "p2",
+   "title": "18",
+   "text": "天宫二号在距地面 $h$ 高度处绕地球做匀速圆周运动。2016 年 10 月 19 日，神舟十一号飞船发射成功，与天宫二号空间站圆满完成自动交会对接。已知地球质量为 M，半径为 $R$ ，引力常量为 $G _ { \\epsilon }$ 。"
+  },
+  {
+   "pid": "p3",
+   "title": "19",
+   "text": "利用电场和磁场来控制带电粒子的运动，在现代科学实验和技术设备中有广泛的应用。如图 1 所示为电子枪的结构示意图，电子从炽热的金属丝发射出来，在金属丝和金属板之间加以电压$U _ { 0 }$ ，发射出的电子在真空中加速后，沿电场方向从金属板的小孔穿出做直线运动。已知电子的质量为$m$ ，电荷量为 $e$ ，不计电子重力及电子间的相互作用力。设电子刚刚离开金属丝时的速度为零。\n\n![](images/c181243392bae537af43e4ef1db478e9c5b517bbfd86f28fb2a59de8b1eda173.jpg)\n图 1\n\n![](images/369ca3d7a82dba797cb5351aac845e9c9a4c9f078598afe82d88e89bdfab7112.jpg)\n图 2\n\n![](images/f34ea1e0b9e1bce6ae37e5ace6af368807fa1856c0639327f11cb49a91091cec.jpg)\n图 3 屏"
+  },
+  {
+   "pid": "p4",
+   "title": "20",
+   "text": "如图1所示，水平面上有两根足够长的光滑平行金属导轨 $M N$ 和 $P Q$ ，两导轨间距为l，电阻均可忽略不计。在 $M$ 和 $P$ 之间接有阻值为 $R$ 的定值电阻，导体杆 $a b$ 质量为 $m$ 、电阻为 $r$ ，并与导轨接触良好。整个装置处于方向竖直向上磁感应强度为 $B$ 的匀强磁场中。现给 ab 杆一个初速度 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ ，使杆向右运动。\n\n![](images/13b614eb559f3579aa55e75c78b75884b8b75568eaec5bb35aaf077ec75d08e9.jpg)\n图 2\n\n![](images/2918ebd3ae7892c6debc66db3712ffd0f769feb0d4f7e1ec1f3f098de2f379a7.jpg)\n图 1\n\n![](images/e499143ea2c468d4acb3fc1bdc9d09480ebbe87506b4c24bf1bbb022c4d2ffab.jpg)\n图 3"
+  },
+  {
+   "pid": "p5",
+   "title": "21",
+   "text": "某同学设计了一个测量物体质量的电子装置，其结构如图甲、乙所示。E形磁铁的两侧为S极，中心为N极，可认为只有磁极间存在着磁感应强度大小均为 $B$ 的匀强磁场。一边长为 $L$ 横截面为正方形的线圈套于中心磁极，线圈、骨架与托盘连为一体，总质量为 $m _ { 0 }$ ，托盘下方连接一个轻弹簧，弹簧下端固定在磁极上，支撑起上面的整个装置，线圈、骨架与磁极不接触。线圈的两个头与外电路连接（图上未标出）。当被测量的重物放在托盘上时，弹簧继续被压缩，托盘和线圈一起向下运动，之后接通外电路对线圈供电，托盘和线圈恢复到未放重物时的位置并静止，此时由对应的供电电流可确定重物的质量。已知弹簧劲度系数为 $k$ ，线圈匝数为 $n$ ，重力加速度为 $g .$ 。\n\n![](images/ed8bb01970940cc93887694a8d3071b19525e4b1e7fc9a4d6ec71720d94cb0ac.jpg)\n图甲：截面\n\n![](images/b4ac8da164ee9b897f7881bebe1d14db4f94e7a3e4236e385544e1f2d993b2b7.jpg)\n图乙：俯视"
+  }
+ ],
+ "items": [
+  {
+   "q": "1",
+   "section": "choice",
+   "type": "choice",
+   "stem": "功的单位是焦耳（J），焦耳与基本单位米（m）、千克（kg）、秒（s）之间的关系正确的是",
+   "choices": [
+    "A．1J=1kg•m/s",
+    "B．1J=1kg•m/s2",
+    "C． $1 \\mathrm { J } { = } 1 \\mathrm { k g } { \\bullet } \\mathrm { m } ^ { 2 } / \\mathrm { s }$",
+    "D． $1 \\mathrm { J } { = } 1 \\mathrm { k g } { \\bullet } \\mathrm { m } ^ { 2 } / \\mathrm { s } ^ { 2 }$"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": false
+  },
+  {
+   "q": "2",
+   "section": "choice",
+   "type": "choice",
+   "stem": "下列情景中，物体 $M$ 所受摩擦力 $f$ 的示意图正确的是\n\n![](images/b369b5dfe8912984cc5e39eb31bf6a853bc0e6a1700f003a686f4643e73d7f5e.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "B",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "3",
+   "section": "choice",
+   "type": "choice",
+   "stem": "用一个水平拉力 $F$ 拉着一物体在水平面上绕着 O 点做匀速圆周运动。关于物体受到的拉力 $F$ 和摩擦力 $f$ 的受力示意图，下列四个图中可能正确的是\n\n![](images/dfccdc33558fe7147aa34b44eb81ad36fca077d92b870a0630ed8cc139b017d9.jpg)",
+   "choices": [],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "4",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一个带电导体周围的电场线和等势面的分布情况如图所示，关于图中各点的场强和电势的关系，下列描述正确的是\n\n![](images/748f71d27d3f0945b37f14b234210981d54d65b989592e421f5a146fb8724a1a.jpg)",
+   "choices": [
+    "A．1、2两点的场强相等",
+    "B．2、3 两点的场强相等",
+    "C．1、2两点的电势相等",
+    "D．2、3两点的电势相等"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "5",
+   "section": "choice",
+   "type": "choice",
+   "stem": "一列横波某时刻的波形图如图甲所示，图乙表示介质中某质点此后一段时间内的振动图象。下列说法正确的是\n\n![](images/688fecd35e53c3ff999a2f6c90a26b5e2fd3fa63f82b4adb09927f2dde38e29d.jpg)\n图甲\n\n![](images/88f5280dd38864f4c4b0a1c9dddaa503eaaa97c8587b9b22c490c4d21c78bfd5.jpg)\n图乙",
+   "choices": [
+    "A．若波沿 $x$ 轴正方向传播，则图乙表示的是质点 $N$ 的振动图象",
+    "B．若波沿 $x$ 轴负方向传播，则图乙表示的是质点 $K$ 的振动图象",
+    "C．若图乙表示的是质点 $L$ 的振动图象，则波沿 $x$ 轴正方向传播",
+    "D．若图乙表示的是质点 $M$ 的振动图象，则波沿 $x$ 轴负方向传播"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "6",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，地球绕着太阳公转，而月球又绕着地球转动，他们的运动均可近似看成匀速圆周运动。如果要通过观测求得地球的质量，需要测量下列哪些量\n\n![](images/dbaca7c49738b5cf5f0e0d987b1a390a1a29554d74a4e02948b9ea668afff68e.jpg)",
+   "choices": [
+    "A．地球绕太阳公转的半径和周期",
+    "B．月球绕地球转动的半径和周期",
+    "C．地球的半径和地球绕太阳公转的周期",
+    "D．地球的半径和月球绕地球转动的周期"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "7",
+   "section": "choice",
+   "type": "choice",
+   "stem": "有质量相同的三个小物体 $a$ 、b、 $c _ { \\mathfrak { c } }$ 。现将小物体 $a$ 从高为 $h$ 的光滑斜面的顶端由静止释放，同时小物体 $^ { b }$ 、 $c$ 分别从与 $a$ 等高的位置开始做自由落体运动和平抛运动，如图所示。有关三个物体的运动情况，下列判断正确的是\n\n![](images/1cc830558077ec759b51d4be98fd83f30e029550517a64292076671da979e709.jpg)",
+   "choices": [
+    "A．三个物体同时落地",
+    "B．三个物体落地前瞬间的动能相同",
+    "C．重力对三个物体做功相同",
+    "D．重力对三个物体的冲量相同"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "8",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，用绝缘柱支持的导体 A 和 $B$ 彼此接触，起初它们不带电，贴在两端下部的金属箔是闭合的。把带正电的物体 $C$ 移近 $A$ 端，然后把 A 和 $B$ 分开较远的距离，再移去$C$ ，则\n\n![](images/14bed60f2442659c99f5b0438745cb1cf8d57874f835341e0960cf2504f67630.jpg)",
+   "choices": [
+    "A． $C$ 移近 $A$ 端时， $A$ 端的金属箔张开， $B$ 端的金属箔闭合",
+    "B． $C$ 移近 A 端时， $A$ 端的金属箔闭合， $B$ 端的金属箔张开",
+    "C. A 和 $B$ 分开，移去 $C$ 后， $B$ 端的金属箔会立即闭合",
+    "D． $A$ 和 $B$ 分开，移去 $C$ 后， $A$ 端的金属箔仍会张开"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "9",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图甲所示，20匝的线圈两端M、 $N$ 与一个电压表相连，线圈内有指向纸内方向的磁场，线圈中的磁通量在按图乙所示规律变化。下列说法正确的是\n\n![](images/240b2ac91d59c3ebbceda755633a12741c998779c7e4a1300df8472b37cf42fa.jpg)\n图甲\n\n![](images/ca8a3482187d5bbf24ba3cdfd8b3bce05d5de240ee37ba87c00e865027a5bfab.jpg)\n图乙",
+   "choices": [
+    "A．线圈中产生的感生电场沿顺时针方向",
+    "B．电压表的正接线柱接线圈的 $N$ 端",
+    "C．线圈中磁通量的变化率为 1.5Wb/s",
+    "D．电压表的读数为10V"
+   ],
+   "passage": null,
+   "answer": "D",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "10",
+   "section": "choice",
+   "type": "choice",
+   "stem": "某同学把电流表、干电池和一个定值电阻串联后，两端连接两支测量表笔，做成了一个测量电阻的装置，如图所示。两支表笔直接接触时，电流表的读数为 $5 . 0 \\mathrm { m A }$ ；两支表笔与300 的电阻相连时，电流表的读数为 $2 . 0 \\mathrm { m A }$ 。由此可知，这个测量电阻装置的内阻是\n\n![](images/53496281b8fb3567d847b56a5c52f16869fb80a79d470ad5577a85dc5a0c87c8.jpg)",
+   "choices": [
+    "A．200",
+    "B．300",
+    "C．500",
+    "D．800"
+   ],
+   "passage": null,
+   "answer": "A",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "11",
+   "section": "choice",
+   "type": "choice",
+   "stem": "在如图所示的电路中， $L _ { 1 }$ 、 $L _ { 2 }$ 、 $L _ { 3 }$ 是三盏相同的灯泡。当 $a$ 、 $^ { b }$ 两端接交流 6V 时，三盏灯的发光情况相同。若将 $a$ 、 $^ { b }$ 两端接直流6V时，稳定后观察到的现象是\n\n![](images/a66027c69932eb3a6dbc0030bd4389e2bb456f6a974883178ec4e188631b9b0d.jpg)",
+   "choices": [
+    "A．三盏灯的亮度相同",
+    "B． $L _ { 1 }$ 不亮， $L _ { 2 }$ 、 $L _ { 3 }$ 的亮度相同",
+    "C． $L _ { 1 }$ 不亮， $L _ { 2 }$ 比 $L _ { 3 }$ 亮",
+    "D． $L _ { 1 }$ 不亮， $L _ { 3 }$ 比 $L _ { 2 }$ 亮"
+   ],
+   "passage": null,
+   "answer": "C",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "12",
+   "section": "choice",
+   "type": "choice",
+   "stem": "质谱仪是测量带电粒子的比荷和分析同位素的重要工具。如图所示，带电粒子从容器A下方的小孔 $S _ { 1 }$ 飘入电势差为 $U$ 的加速电场，其初速度几乎为零，然后经过 $S _ { 3 }$ 沿着与磁场垂直的方向进入磁感应强度为 $B$ 的匀强磁场中，最后打到照相底片 $D$ 上。现有某种元素的三种同位素的原子核由容器 A 进入质谱仪，最后分别打在底片 $P _ { 1 } .$ 、$P _ { 2 }$ 、 $P _ { 3 }$ 三个位置。不计粒子重力。则打在 $P _ { 1 }$ 处的粒子\n\n![](images/cc3f8b9b594538a78b3e77914aef7de98cfce6713e8c8eac01e1fbd1ff99e476.jpg)",
+   "choices": [
+    "A．质量最小",
+    "B．比荷最小",
+    "C．动能最小",
+    "D．动量最小"
+   ],
+   "passage": null,
+   "answer": "B",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "13",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示，甲、乙两人静止在光滑的冰面上，甲沿水平方向推了乙一下，结果两人向相反方向滑去。已知甲的质量为 $4 5 \\mathrm { k g }$ ，乙的质量为 $5 0 \\mathrm { k g } .$ 。则下列判断正确的是\n\n![](images/05f0290d8ad97e0ea424e93bb13c8b181cb8ad552bcd31c3fa20fb82dac52d7c.jpg)",
+   "choices": [
+    "A．甲的速率与乙的速率之比为 10:9",
+    "B．甲的加速度大小与乙的加速度大小之比为 9:10",
+    "C．甲对乙的冲量大小与乙对甲的冲量大小之比为 1:1",
+    "D．甲的动能与乙的动能之比为 1: 1"
+   ],
+   "passage": null,
+   "answer": "AC",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "14",
+   "section": "choice",
+   "type": "choice",
+   "stem": "电饭锅工作时有两种状态：一种是锅内的水烧干以前的加热状态，另一种是水烧干以后的保温状态。如图所示是电饭锅的电路图， $R _ { 1 }$ 是电阻， $R _ { 2 }$ 是加热用的电热丝，S 是自动开关。下列说法正确的是\n\n![](images/9624a0bbb9a832bebff8110f2df340b2c859c73a92b607779cb3820cbc862a15.jpg)",
+   "choices": [
+    "A．开关 S 接通时，电饭锅处于保温状态",
+    "B．开关 S 接通时，电饭锅处于加热状态",
+    "C．当 $R _ { 1 } \\colon R _ { 2 } { = } 1 { : } 1$ 时， $R _ { 2 }$ 在保温状态下的功率是加热状态下功率的一半",
+    "D．当 $R _ { 1 } \\colon R _ { 2 } { = } 1 { : } 1$ 时， $R _ { 2 }$ 在保温状态下的功率是加热状态下功率的四分之一"
+   ],
+   "passage": null,
+   "answer": "BD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "15",
+   "section": "choice",
+   "type": "choice",
+   "stem": "如图所示为密立根油滴实验示意图。实验中要设法使带负电的油滴悬浮在电场之中。若在实验中观察到某一个带负电的油滴向下加速运动。在该油滴向下运动的过程中，下列说法正确的是\n\n![](images/a40397b3bf09cd5f6aa7f10a0c5b479b79555bec972e065cde13641341675db8.jpg)",
+   "choices": [
+    "A．电场力做正功",
+    "B．重力和电场力的合力做正功",
+    "C．电势能逐渐增大",
+    "D．重力势能的减少量小于动能的增加量"
+   ],
+   "passage": null,
+   "answer": "BC",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "16",
+   "section": "choice",
+   "type": "choice",
+   "stem": "把 $a$ 、 $^ { b }$ 两个完全相同的导体小球分别用长为 l 的绝缘细线栓接，小球质量均为 $m$ 。先让 $a$ 球带上 $_ { + q }$ 的电量并悬挂于 O 点，如图所示。现将不带电的小球 $^ { b }$ 也悬挂于 $O$ 点（图中未画出），两球接触后由于静电斥力分开，平衡时两球相距 $l _ { \\Theta }$ 已知重力加速度为 $g$ ，静电力常量为 $k$ ，带电小球可视为点电荷。关于 $a$ 球所受的静电力大小 $F$ 及 $O$ 点处的场强大小 $E$ ，下列判断正确的是\n\n![](images/4870bf03f9011fb868bfed963277c8ae42decf5f3e66ee6526645701ba6ec14d.jpg)",
+   "choices": [
+    "A． $F = \\frac { \\sqrt { 3 } } { 3 } m g \\qquad \\mathrm { ~ B . ~ }  { \\cal F } = \\sqrt { 3 } m g$",
+    "C． $E = \\frac { \\sqrt { 3 } k q } { l ^ { 2 } } \\mathrm { ~  ~ { ~ \\mathbb ~ ~ { ~ D ~ . ~ } ~ } ~ } _ { E } = \\frac { \\sqrt { 3 } k q } { 2 l ^ { 2 } }$"
+   ],
+   "passage": null,
+   "answer": "AD",
+   "score": 3,
+   "q_points": null,
+   "figure": true
+  },
+  {
+   "q": "17.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）小孩与冰车受到的支持力 $F _ { \\mathrm { N } }$ 的大小；",
+   "choices": [],
+   "passage": "p1",
+   "answer": "冰车和小孩受力如图所示竖直方向合力为零 $F _ { \\mathrm { N } } { + } F { \\sin } \\theta { = } m g$ （2 分）解得支持力 $F _ { \\mathrm { N } } { = } 1 8 8 \\mathrm { N }$ （1 分）\n\n![](images/920d0540548e2d321cc850b00c15e852d6675cf45bc1f5162cbd428f9d7aab05.jpg)",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "17.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）小孩与冰车的加速度 $a$ 的大小；",
+   "choices": [],
+   "passage": "p1",
+   "answer": "水平方向根据牛顿第二定律 $F \\mathrm { c o s } \\theta \\mathrm { - } f \\mathrm { = } m a$ （2 分）摩擦力 f=μFN解得加速度 $a = 0 . 3 3 \\mathrm { m } / \\mathrm { s } ^ { 2 }$ （1 分）",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "17.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）拉力作用 $t = 8 s$ 时间，冰车位移 $x$ 的大小。",
+   "choices": [],
+   "passage": "p1",
+   "answer": "根据匀变速直线运动规律 $x = \\frac { 1 } { 2 } a t ^ { 2 }$ （2 分）\n\n解得 $x = 1 0 . 6 \\mathrm { m }$ 或 $1 0 . 5 6 \\mathrm { m }$ （1 分）",
+   "score": null,
+   "q_points": 9,
+   "figure": true
+  },
+  {
+   "q": "18.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求天宫二号在轨运行线速度 $\\nu$ 的大小；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "设天宫二号质量为 $m$ ，根据万有引力定律和牛顿第二定律万有引力提供向心力 ${ \\frac { G M m } { \\left( R + h \\right) ^ { 2 } } } = m { \\frac { v ^ { 2 } } { R + h } }$ （2 分）解得线速度 $\\ v = { \\sqrt { \\frac { G M } { R + h } } } $ （1 分）",
+   "score": null,
+   "q_points": 9,
+   "figure": false
+  },
+  {
+   "q": "18.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）求天宫二号在轨运行周期 $T$ ；",
+   "choices": [],
+   "passage": "p2",
+   "answer": "根据周期公式 $T = \\frac { 2 \\pi ( R + h ) } { v } \\sp \\frac { \\overrightarrow { \\sf z } \\dot { \\chi } } { ( R + h ) \\sp 2 } = m \\frac { 4 \\pi \\sp 2 } { T \\sp 2 } ( R + h )$ （2 分）解得周期 $T = 2 \\pi ( R + h ) \\sqrt { \\frac { R + h } { G M } }$ （1 分）",
+   "score": null,
+   "q_points": 9,
+   "figure": false
+  },
+  {
+   "q": "18.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）若天宫二号在轨运行周期 $T = 9 0$ 分钟，在赤道上空由西向东运动。请结合计算，分析说明天宫二号中的航天员在 24 小时之内大约能看到几次日出。",
+   "choices": [],
+   "passage": "p2",
+   "answer": "一天之内，可认为地球相对于太阳的位置近似不变，所以天宫二号绕行地球一周，可看到 1 次日出。因为在 24 小时之内天宫二号绕地球的圈数 $n = \\frac { t } { T } = \\frac { 2 4 } { 1 . 5 } = 1 6$ 圈，所以一天之内大约能看到 16 次日出。 （3 分）",
+   "score": null,
+   "q_points": 9,
+   "figure": false
+  },
+  {
+   "q": "19.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）求电子从金属板小孔穿出时的速度 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ 的大小；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "电子在电场中运动，根据动能定理\n\n$$\ne U _ { \\mathrm { 0 } } = \\frac { 1 } { 2 } { m v _ { \\mathrm { 0 } } } ^ { 2 }\n$$\n\n（2 分）\n\n解得电子穿出小孔时的速度 $\\nu _ { \\mathrm { 0 } } = \\sqrt { \\frac { 2 e U _ { \\mathrm { 0 } } } { m } }$ （1 分）",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "19.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）示波器中的示波管是利用电场来控制带电粒子的运动。如图 2 所示，Y 和 $Y ^ { \\prime }$ 为间距为 $d$ 的两个偏转电极，两板长度均为 $L$ ，极板右侧边缘与屏相距 $x$ ， $O O ^ { \\prime }$ 为两极板间的中线并与屏垂直，O 点为电场区域的中心点。接（1），从金属板小孔穿出的电子束沿 $O O ^ { \\prime }$ 射入电场中，若两板间不加电场，电子打在屏上的 $O ^ { \\prime }$ 点。为了使电子打在屏上的 $P$ 点， $P$ 与 $O ^ { \\prime }$ 相距 $h$ ，已知电子离开电场时速度方向的反向延长线过 $O$ 点。则需要在两极板间加多大的电压 $U$ ；",
+   "choices": [],
+   "passage": "p3",
+   "answer": "电子进入偏转电场做类平抛运动，在垂直于极板方向做匀加速直线运动。设电+Y + + + + +刚离开电场时垂直于极板方向偏移的距离为 y d v0 \\\\r\\$Y ′根据匀变速直线运动规律 $y = \\frac { 1 } { 2 } a t ^ { 2 }$ - x根据牛顿第二定律 $a = { \\frac { E e } { m } } = { \\frac { U e } { d m } }$ 电子在水平方向做匀速直线运动 $L = v _ { 0 } t$ 联立解得 $y = \\frac { U L ^ { 2 } } { 4 U _ { 0 } d }$ （2 分）\n\n由图可知 （1 分）$\\frac { y } { h } = \\frac { L / 2 } { L / 2 + x }$\n\n解得 $U = \\frac { 4 U _ { \\mathrm { 0 } } d h } { L ( L + 2 x ) }$ （1 分）",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "19.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）电视机中显像管的电子束偏转是用磁场来控制的。如图 3 所示，有一半径为 $r$ 的圆形区域，圆心 $a$ 与屏相距 l， $^ { b }$ 是屏上的一点，ab 与屏垂直。接（1），从金属板小孔穿出的电子束沿 ab 方向进入圆形区域，若圆形区域内不加磁场时，电子打在屏上的 $^ { b }$ 点。为了使电子打在屏上的 $c$ 点， $c$ 与 $^ { b }$ 相距$\\sqrt { 3 } l$ ，则需要在圆形区域内加垂直于纸面的匀强磁场。求这个磁场的磁感应强度 B 的大小。",
+   "choices": [],
+   "passage": "p3",
+   "answer": "电子以速度 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ 在磁场中沿圆弧 $A B$ 运动，圆心为 $D$ ，半径为 $R$ ，如右图所示。\n\n洛仑兹力提供向心力有 $e v _ { 0 } B = m \\frac { { v _ { 0 } } ^ { 2 } } { R }$ （1分）\n\n电子离开磁场时偏转角度为 $\\theta$ ，由图可知$t g \\theta = \\frac { \\sqrt { 3 } l } { l } = \\sqrt { 3 }$ （1 分）\n\n$t g { \\frac { \\theta } { 2 } } = { \\frac { r } { R } } = { \\frac { \\sqrt { 3 } } { 3 } }$ （1 分）\n\n![](images/76d5bd1c00665844513d91e29e0242b839e7ae640c5b4e8488d2043b036bcdb6.jpg)\n\n联立解得 $B = \\frac { 1 } { 3 r } \\sqrt { \\frac { 6 U _ { \\circ } m } { e } }$ （1 分）",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "20.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）当 $a b$ 杆刚好具有初速度 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ 时，求此时 ab 杆两端的电压 $U$ ，a、 $^ { b }$ 两端哪端电势高；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "ab 杆切割磁感线产生感应电动势 $E = B l v _ { 0 }$ （1 分）根据全电路欧姆定律 $I = \\frac { E } { R + r }$ ab杆两端电压即路端电压 $U = I R$ （1 分）联立解得 $U = \\frac { B l \\nu _ { 0 } R } { R + r }$ $a$ 端电势高 （2 分）",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "20.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）请在图 2 中定性画出通过电阻 $R$ 的电流 $i$ 随时间变化规律的图象；",
+   "choices": [],
+   "passage": "p4",
+   "answer": "![](images/d44bde1f7b7e74550d0364c5216e49a7faddf3f536c287778399e180c760ac02.jpg)",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "20.3",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（3）若将 $M$ 和 $P$ 之间的电阻 $R$ 改为接一电容为 $C$ 的电容器，如图 3 所示。同样给 $a b$ 杆一个初速度 $\\scriptstyle \\boldsymbol { v _ { 0 } }$ ，使杆向右运动。请分析说明 $a b$ 杆的运动情况，并推导证明杆稳定后的速度为 $v = \\frac { m v _ { 0 } } { m + B ^ { 2 } l ^ { 2 } C }$",
+   "choices": [],
+   "passage": "p4",
+   "answer": "分析：当 $a b$ 杆以初速度 $\\nu _ { \\mathrm { ~ } _ { 0 } }$ 开始切割磁感线时，产生感应电动势，电路开始给电容器充电，有电流通过ab杆，杆在安培力的作用下做减速运动，随着速度减小，安培力减小，加速度也减小，杆做加速度减小的减速运动。当电容器两端电压与感应电动势相等时，充电结束，杆以恒定的速度做匀速直线运动。\n\n推导证明：当电容器两端电压与感应电动势相等时有 $U { = } B l v$\n\n根据电容器电容\n\n$$\nC = { \\frac { Q } { U } }\n$$\n\n以 ab 杆为研究对象，在很短的一段时间 $\\triangle t$ 内，杆受到的冲量大小为 $B I l \\triangle t$ 从 ab 杆开始运动至速度达到稳定的过程，根据动量定理\n\n$$\n\\Sigma ^ { - B I I \\triangle t } = - B I Q = m v - m v _ { 0 }\n$$\n\n由 $\\textcircled{1} \\textcircled{2} \\textcircled{3}$ 联立可得 $v = \\frac { m v _ { \\mathrm { 0 } } } { m + B ^ { 2 } l ^ { 2 } C }$ （4 分）",
+   "score": null,
+   "q_points": 11,
+   "figure": true
+  },
+  {
+   "q": "21.1",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（1）当线圈与外电路断开时\n\na. 以不放重物时托盘的位置为位移起点，竖直向下为位移的正方向。试在图丙中画出，托盘轻轻放上质量为 $m$ 的重物后，托盘向下运动过程中弹簧弹力 $F$ 的大小与托盘位移 $x$ 的关系图象；\n\n![](images/26d62505423562a392966e880744b7dd6046270dd7f48b1b0335bb52be71ad81.jpg)\n图丙\n\nb．根据上面得到的 $F – x$ 图象，求从托盘放上质量为 $m$ 的重物开始到托盘达到最大速度的过程中，弹簧弹力所做的功 W；",
+   "choices": [],
+   "passage": "p5",
+   "answer": "a. 未放重物时，弹簧已经被压缩，弹力大小为 $m _ { 0 } g _ { \\circ }$ 。弹簧弹力 $F$ 的大小与托盘位移 $x$ 的关系图象如图所示。 （3 分）\n\n![](images/f7320e61c939e95134e5a8b7a68149f8a621157965ce9b64bf5fabd894868841.jpg)\n\n当托盘速度达到最大时\n\n$$\nk \\left( \\begin{array} { c } { { x _ { 0 } + x } } \\end{array} \\right) = \\left( \\begin{array} { c } { { m _ { 0 } + m } } \\end{array} \\right) g\n$$\n\n解得 $x = \\frac { m g } { k }$\n\n图中阴影部分面积即为从托盘放上质量为 $m$ 的重物开始到托盘达到最大速度的过程中，弹力所做的功的大小，弹力做负功有$W = - { \\frac { ( m _ { 0 } + m + m _ { 0 } ) g } { 2 } } \\times { \\frac { m g } { k } } = - { \\frac { ( 2 m _ { 0 } + m ) m g ^ { 2 } } { 2 k } }$ （3 分）\n\n![](images/0535307ca4992a23cdf5a905a7c4ff8337dbfc7381cb8a4a9dae73e9c35f3554.jpg)",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  },
+  {
+   "q": "21.2",
+   "section": "non-choice",
+   "type": "open",
+   "stem": "（2）当线圈与外电路接通时\n\na．通过外电路给线圈供电，托盘和线圈恢复到未放重物时的位置并静止。若线圈能够承受的最大电流为 I，求该装置能够测量的最大质量 $M$ ；\n\nb．在线圈能承受的最大电流一定的情况下，要增大质量的测量范围，可以采取哪些措施？（至少答出2种）",
+   "choices": [],
+   "passage": "p5",
+   "answer": "a．给线圈供电后，托盘回到原来的位置，线圈、骨架、托盘与重物处于平衡状态有 $2 n B I L + k x _ { 0 } = \\left( m _ { 0 } + M \\right) \\mathbf { g }$ （2 分）解得 （1 分）$M = \\frac { 2 n B I L } { g }$\n\nb．要增大此电子装置的量程，可以增加线圈的匝数、增大线圈的边长、增大磁感应强度。 （3 分）",
+   "score": null,
+   "q_points": 12,
+   "figure": true
+  }
+ ]
+}
