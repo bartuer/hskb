@@ -5,10 +5,10 @@
  "setter": "claude-opus-5-5",
  "batch": 10,
  "seed": 13,
- "accuracy": 0.675,
+ "accuracy": 0.55,
  "scored": 40,
  "unanswered": [],
- "pass": false,
+ "pass": true,
  "rule": "PASS when judge accuracy <= 60 % (chance + 10 points)",
  "type_quota": {
   "choice": 9,
@@ -17,97 +17,205 @@
  },
  "accuracy_by_type": {
   "choice": 0.556,
-  "blank": 0.8,
-  "open": 0.75
+  "blank": 0.7,
+  "open": 0.417
  },
  "confusion": {
-  "generated->generated": 13,
-  "generated->real": 7,
-  "real->generated": 6,
-  "real->real": 14
+  "generated->generated": 10,
+  "generated->real": 10,
+  "real->generated": 8,
+  "real->real": 12
  },
- "wall_s": 63.3,
+ "wall_s": 78.4,
  "sample": [
   {
    "truth": "real",
    "key": [
-    "math.bp.bjgk-2018-li.q12"
+    "math.bp.bjgk-2022.q13"
    ],
-   "id": "math.bp.bjgk-2018-li.q12",
+   "id": "math.bp.bjgk-2022.q13",
    "type": "blank",
-   "text": "若 $x$，$y$ 满足 $x+1\\le y\\le 2x$，则 $2y-x$ 的最小值是____.",
+   "text": "若函数 $f(x)=A\\sin x-\\sqrt{3}\\cos x$ 的一个零点为 $\\frac{\\pi}{3}$，则 $A=$____；$f\\left(\\frac{\\pi}{12}\\right)=$____.",
    "n": 1,
    "guess": "real",
-   "confidence": 0.94,
-   "reason": "The compact linear-programming formulation and clean extremal value match older Beijing fill-in questions."
+   "confidence": 0.83,
+   "reason": "The two blanks form a compact progression with deliberately chosen angles giving clean exact values."
   },
   {
-   "truth": "real",
+   "truth": "generated",
    "key": [
-    "math.bp.bjgk-2016-wen.q4"
+    "math.bp.bjgk-2016-wen.q10",
+    5
    ],
-   "id": "math.bp.bjgk-2016-wen.q4",
-   "type": "choice",
-   "text": "下列函数中，在区间 $(-1,1)$ 上为减函数的是（　）\nA. $y=\\frac{1}{1-x}$\nB. $y=\\cos x$\nC. $y=\\ln(x+1)$\nD. $y=2^{-x}$",
+   "id": "math.gen.bjgk-2016-wen.q10-g5",
+   "type": "blank",
+   "text": "已知函数 $f(x)=ax^2+bx$ 满足 $1\\leqslant f(-1)\\leqslant 2$，$2\\leqslant f(1)\\leqslant 4$，则 $f(-2)$ 的最大值为____．",
    "n": 2,
-   "guess": "generated",
-   "confidence": 0.77,
-   "reason": "The options form a generic textbook monotonicity check rather than a distinctive Beijing examination item."
+   "guess": "real",
+   "confidence": 0.9,
+   "reason": "The bounded function values conceal a particularly economical linear-combination argument characteristic of Beijing fill-in questions."
   },
   {
    "truth": "generated",
    "key": [
-    "math.bp.bjgk-2024.q7",
-    1
+    "math.bp.bjgk-2017-wen.q6",
+    4
    ],
-   "id": "math.gen.bjgk-2024.q7-g1",
+   "id": "math.gen.bjgk-2017-wen.q6-g4",
    "type": "choice",
-   "text": "为评估某湿地生态修复效果，研究人员引入植被综合指数 $P=\\frac{\\lg A}{k+1}$，其中 $A$ 表示湿地植被总面积（单位：平方米），$k$ 表示植被群落的层级数. 修复前后，植被群落的层级数 $k$ 由 $1$ 变为 $3$，植被总面积由 $A_1$ 变为 $A_2$，植被综合指数 $P$ 由 $1.8$ 变为 $1.35$，则（ ）\nA. $A_2=\\frac{3}{2}A_1$\nB. $A_2=A_1^{\\frac{2}{3}}$\nC. $A_2^2=A_1^3$\nD. $A_2=A_1+10^{1.8}$",
+   "text": "某三棱锥的三视图如图所示，则该三棱锥的四个面中，面积的最大值为（ ）\nA. $2$\nB. $\\sqrt{5}$\nC. $2\\sqrt{2}$\nD. $3$",
    "n": 3,
-   "guess": "generated",
-   "confidence": 0.94,
-   "reason": "The ecological index appears contrived to manufacture a logarithmic power relation."
+   "guess": "real",
+   "confidence": 0.73,
+   "reason": "The three-view geometry format and tightly grouped area options fit the older Beijing papers."
   },
   {
    "truth": "generated",
    "key": [
-    "math.bp.bjgk-2023.q9",
-    2
+    "math.bp.bjgk-2020.q10",
+    6
    ],
-   "id": "math.gen.bjgk-2023.q9-g2",
+   "id": "math.gen.bjgk-2020.q10-g6",
    "type": "choice",
-   "text": "某景区的仿古凉亭屋顶可视为一个五面体 $ABCDEF$：底面 $ABCD$ 是矩形，屋脊 $EF\\parallel AB$，且点 $E,F$ 在平面 $ABCD$ 同侧；四个屋面中，$ABFE$ 与 $DCFE$ 是全等的等腰梯形，$ADE$ 与 $BCF$ 是全等的等腰三角形（$E$ 靠近 $AD$，$F$ 靠近 $BC$）。已知 $AB=16\\text{ m}$，$BC=8\\text{ m}$，四个屋面所在平面与平面 $ABCD$ 所成的二面角均相等，且四条斜脊 $AE,DE,BF,CF$ 的长均为 $2\\sqrt{17}\\text{ m}$。则该屋顶四个屋面的面积之和为（ ）\nA. $48\\sqrt{13}\\text{ m}^2$\nB. $64\\sqrt{13}\\text{ m}^2$\nC. $80\\sqrt{13}\\text{ m}^2$\nD. $96\\sqrt{13}\\text{ m}^2$",
+   "text": "古希腊天文学家托勒密编制过一张“弦表”：在半径为 $60$ 的圆中，把圆心角 $\\theta$（$0^\\circ<\\theta<180^\\circ$）所对的弦长记为 $\\mathrm{crd}\\,\\theta$，由此可以求出锐角的三角函数值．按照这一方法，当 $0^\\circ<\\alpha<90^\\circ$ 时，$\\cos\\alpha$ 的表达式是（ ）\nA. $\\frac{\\mathrm{crd}(90^\\circ-\\alpha)}{60}$\nB. $\\frac{\\mathrm{crd}(180^\\circ-2\\alpha)}{60}$\nC. $\\frac{\\mathrm{crd}(180^\\circ-2\\alpha)}{120}$\nD. $\\frac{\\mathrm{crd}(90^\\circ-\\alpha)}{120}$",
    "n": 4,
-   "guess": "generated",
-   "confidence": 0.95,
-   "reason": "The unusually elaborate verbal reconstruction and redundant geometric conditions suggest a model-written problem."
+   "guess": "real",
+   "confidence": 0.82,
+   "reason": "The historically appropriate radius and systematic half-angle distractors make the cultural context mathematically purposeful."
   },
   {
    "truth": "generated",
    "key": [
-    "math.bp.bjgk-2016-wen.q16",
-    2
+    "math.bp.bjgk-2026.q5",
+    4
    ],
-   "id": "math.gen.bjgk-2016-wen.q16-g2",
-   "type": "open",
-   "text": "已知函数 $f(x)=\\sin\\left(\\omega x-\\dfrac{\\pi}{6}\\right)+\\cos\\omega x$（$\\omega>0$），且直线 $y=1$ 与函数 $y=f(x)$ 的图象相邻两个交点之间的距离为 $\\pi$.\n(1) 求 $\\omega$ 的值及 $f(x)$ 的解析式；\n(2) 设 $g(x)=f(x)+f\\left(x-\\dfrac{\\pi}{4}\\right)$，求 $g(x)$ 的单调递减区间.",
+   "id": "math.gen.bjgk-2026.q5-g4",
+   "type": "choice",
+   "text": "下列函数中，是奇函数且在区间 $(0,1)$ 上单调递减的为（ ）\nA. $y=\\sin^2x-\\cos^2x$\nB. $y=x\\cos x$\nC. $y=\\ln\\frac{1-x}{1+x}$\nD. $y=\\frac{x}{x^2+1}$",
    "n": 5,
    "guess": "generated",
-   "confidence": 0.78,
-   "reason": "The added shifted function produces awkward interval endpoints and feels grafted onto a standard trigonometric setup."
+   "confidence": 0.62,
+   "reason": "The stock oddness-and-monotonicity template and slightly awkward concluding wording suggest an imitation."
   },
   {
    "truth": "real",
    "key": [
-    "math.bp.bjgk-2016-li.q10"
+    "math.bp.bjgk-2020.q17"
    ],
-   "id": "math.bp.bjgk-2016-li.q10",
-   "type": "blank",
-   "text": "在 $(1-2x)^6$ 的展开式中，$x^2$ 的系数为____.（用数字作答）",
+   "id": "math.bp.bjgk-2020.q17",
+   "type": "open",
+   "text": "在 $\\triangle ABC$ 中，$a+b=11$，再从条件$①$、条件$②$这两个条件中选择一个作为已知，求：\n① $c=7$，$\\cos A=-\\dfrac17$；\n② $\\cos A=\\dfrac18$，$\\cos B=\\dfrac{9}{16}$.\n(1) $a$ 的值；\n(2) $\\sin C$ 和 $\\triangle ABC$ 的面积.",
    "n": 6,
+   "guess": "generated",
+   "confidence": 0.88,
+   "reason": "The awkward placement of the selectable conditions and uneven alternative routes depart from the usual polished optional-condition format."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2026.q1"
+   ],
+   "id": "math.bp.bjgk-2026.q1",
+   "type": "choice",
+   "text": "已知集合 $M=\\left\\{x\\mid -1<x<3\\right\\}$，$N=\\left\\{x\\mid x\\ge 2\\right\\}$，则 $M\\cup N=$（ ）\nA. $\\left\\{x\\mid x>-1\\right\\}$\nB. $\\left\\{x\\mid x<3\\right\\}$\nC. $\\left\\{x\\mid x\\ge 2\\right\\}$\nD. $\\left\\{x\\mid 2\\le x<3\\right\\}$",
+   "n": 7,
+   "guess": "generated",
+   "confidence": 0.62,
+   "reason": "The generic intervals and mechanically assembled union-versus-intersection distractors resemble a model-written introductory exercise."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2021.q20"
+   ],
+   "id": "math.bp.bjgk-2021.q20",
+   "type": "open",
+   "text": "已知椭圆 $E:\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的一个顶点为 $A(0,-2)$，以椭圆 $E$ 的四个顶点为顶点的四边形面积为 $4\\sqrt{5}$．\n(1) 求椭圆 $E$ 的方程；\n(2) 过点 $P(0,-3)$ 作斜率为 $k$ 的直线与椭圆 $E$ 交于不同的两点 $B$，$C$，直线 $AB$，$AC$ 分别与直线 $y=-3$ 交于点 $M$，$N$，当 $|PM|+|PN|\\le15$ 时，求 $k$ 的取值范围。",
+   "n": 8,
    "guess": "real",
-   "confidence": 0.76,
-   "reason": "The terse coefficient question and numerical-answer instruction fit established Beijing fill-in conventions."
+   "confidence": 0.94,
+   "reason": "The ellipse parameters and projection construction produce unusually clean, coordinated algebra and endpoint restrictions."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2025.q8",
+    4
+   ],
+   "id": "math.gen.bjgk-2025.q8-g4",
+   "type": "choice",
+   "text": "设函数 $f(x)=\\sin\\omega x-\\cos(\\omega x+\\frac{\\pi}{6})$（$\\omega>0$），若 $f(x+\\frac{2\\pi}{3})=f(x)$ 恒成立，且 $f(x)$ 在 $[0,\\frac{\\pi}{10}]$ 上单调递增，则 $\\omega$ 的最大值为（ ）\nA. $3$\nB. $6$\nC. $\\frac{20}{3}$\nD. $9$",
+   "n": 9,
+   "guess": "generated",
+   "confidence": 0.64,
+   "reason": "The layered phase shift, period condition, and monotonicity cutoff feel assembled to manufacture the four numerical options."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2016-li.q13"
+   ],
+   "id": "math.bp.bjgk-2016-li.q13",
+   "type": "blank",
+   "text": "双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$（$a>0$，$b>0$）的渐近线为正方形 $OABC$ 的边 $OA$，$OC$ 所在的直线，点 $B$ 为该双曲线的焦点，若正方形 $OABC$ 的边长为 $2$，则 $a=\\underline{\\qquad}$.",
+   "n": 10,
+   "guess": "real",
+   "confidence": 0.95,
+   "reason": "The economical square–asymptote configuration and clean focal-distance calculation strongly match an authentic Beijing fill-in item."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2017-li.q10"
+   ],
+   "id": "math.bp.bjgk-2017-li.q10",
+   "type": "blank",
+   "text": "若等差数列 $\\{a_n\\}$ 和等比数列 $\\{b_n\\}$ 满足 $a_1=b_1=-1$，$a_4=b_4=8$，则 $\\frac{a_2}{b_2}=\\underline{\\qquad}$.",
+   "n": 11,
+   "guess": "real",
+   "confidence": 0.92,
+   "reason": "The compact wording and neatly coordinated arithmetic and geometric sequences are characteristic of Beijing fill-in questions."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2017-li.q1",
+    6
+   ],
+   "id": "math.gen.bjgk-2017-li.q1-g6",
+   "type": "choice",
+   "text": "已知集合 $A=\\{x\\mid -2<x<1\\}$，$B=\\{x\\mid 2x\\ge m\\}$．若 $A\\cap B$ 中恰有一个整数，则实数 $m$ 的取值范围是（ ）\nA. $\\{m\\mid -2<m\\le 0\\}$\nB. $\\{m\\mid -2\\le m<0\\}$\nC. $\\{m\\mid -1<m\\le 0\\}$\nD. $\\{m\\mid -2<m<2\\}$",
+   "n": 12,
+   "guess": "generated",
+   "confidence": 0.7,
+   "reason": "The routine integer-counting setup and mechanically varied endpoint distractors feel more like an imitation exercise."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2017-li.q17",
+    6
+   ],
+   "id": "math.gen.bjgk-2017-li.q17-g6",
+   "type": "open",
+   "text": "如图，在平面直角坐标系中有 $10$ 个点，各点的横、纵坐标都是整数．\n(1) 从这 $10$ 个点中随机选取一个点，求该点的横坐标大于纵坐标的概率；\n(2) 从这 $10$ 个点中随机选取 $3$ 个点，记 $X$ 为选出的点中到直线 $x-y=0$ 的距离大于 $\\sqrt2$ 的点的个数，求 $X$ 的分布列和数学期望 $E(X)$；\n(3) 记这 $10$ 个点横坐标数据的方差为 $s_1^2$，纵坐标数据的方差为 $s_2^2$，试比较 $s_1^2$ 与 $s_2^2$ 的大小．（只需写出结论）",
+   "n": 13,
+   "guess": "real",
+   "confidence": 0.96,
+   "reason": "The integration of lattice geometry, hypergeometric probability, and a conclusion-only variance comparison is distinctly Beijing-style."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2018-wen.q16"
+   ],
+   "id": "math.bp.bjgk-2018-wen.q16",
+   "type": "open",
+   "text": "已知函数 $f(x)=\\sin^2x+\\sqrt{3}\\sin x\\cos x$。\n(1) 求 $f(x)$ 的最小正周期；\n(2) 若 $f(x)$ 在区间 $\\left[-\\frac{\\pi}{3},m\\right]$ 上的最大值为 $\\frac{3}{2}$，求 $m$ 的最小值。",
+   "n": 14,
+   "guess": "generated",
+   "confidence": 0.73,
+   "reason": "The two parts form an unusually thin trigonometric exercise, with the parameter condition merely locating the first maximum."
   },
   {
    "truth": "real",
@@ -117,10 +225,132 @@
    "id": "math.bp.bjgk-2025.q21",
    "type": "open",
    "text": "已知集合 $A=\\{1,2,3,4,5,6,7,8\\}$，$M=\\{(x,y)\\mid x\\in A,\\ y\\in A\\}$．从 $M$ 中选取 $n$ 个不同的元素组成一个序列：$(x_1,y_1)$，$(x_2,y_2)$，$\\cdots$，$(x_n,y_n)$，其中 $(x_i,y_i)$ 称为该序列的第 $i$ 项（$i=1,2,\\cdots,n$），若该序列的相邻项 $(x_i,y_i)$，$(x_{i+1},y_{i+1})$ 满足 $\\begin{cases}|x_{i+1}-x_i|=3,\\\\|y_{i+1}-y_i|=4\\end{cases}$ 或 $\\begin{cases}|x_{i+1}-x_i|=4,\\\\|y_{i+1}-y_i|=3\\end{cases}$（$i=1,2,\\cdots,n-1$），则称该序列为 $K$ 列.\n(1) 对于第 $1$ 项为 $(3,3)$ 的 $K$ 列，写出它的第 $2$ 项；\n(2) 设 $T$ 为 $K$ 列，且 $T$ 中的项 $(x_i,y_i)$（$i=1,2,\\cdots,n$）满足：当 $i$ 为奇数时，$x_i\\in\\{1,2,7,8\\}$；当 $i$ 为偶数时，$x_i\\in\\{3,4,5,6\\}$，判断 $(3,2)$，$(4,4)$ 能否同时为 $T$ 中的项，并说明理由；\n(3) 证明：由 $M$ 的全部元素组成的序列都不是 $K$ 列．",
-   "n": 7,
+   "n": 15,
    "guess": "real",
-   "confidence": 0.98,
-   "reason": "The carefully defined sequence and progressively structured combinatorial tasks strongly match Beijing's final-question style."
+   "confidence": 0.97,
+   "reason": "The carefully structured new definition and escalating combinatorial proof tasks strongly match Beijing's final-question tradition."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2016-wen.q15"
+   ],
+   "id": "math.bp.bjgk-2016-wen.q15",
+   "type": "open",
+   "text": "已知 $\\{a_n\\}$ 是等差数列，$\\{b_n\\}$ 是等比数列，且 $b_2=3$，$b_3=9$，$a_1=b_1$，$a_{14}=b_4$.\n(1) 求 $\\{a_n\\}$ 的通项公式；\n(2) 设 $c_n=a_n+b_n$，求数列 $\\{c_n\\}$ 的前 $n$ 项和。",
+   "n": 16,
+   "guess": "generated",
+   "confidence": 0.75,
+   "reason": "The conspicuously chosen fourteenth term produces a straightforward textbook calculation rather than a developed Beijing examination problem."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2022.q2"
+   ],
+   "id": "math.bp.bjgk-2022.q2",
+   "type": "choice",
+   "text": "若复数 $z$ 满足 $\\mathrm{i}\\cdot z=3-4\\mathrm{i}$，则 $|z|=$（ ）\nA. 1\nB. 5\nC. 7\nD. 25",
+   "n": 17,
+   "guess": "generated",
+   "confidence": 0.64,
+   "reason": "The decorative multiplication by i and generic modulus distractors suggest a model-written elementary complex-number question."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2019-wen.q17",
+    4
+   ],
+   "id": "math.gen.bjgk-2019-wen.q17-g4",
+   "type": "open",
+   "text": "为了解某校学生上学的通勤情况，从全校 $1200$ 名走读学生中随机抽取 $100$ 人进行调查．调查发现，样本中地铁、公交两种方式都不乘坐的有 $15$ 人．样本中仅乘坐地铁和仅乘坐公交的学生的单程通勤时间分布情况如下：\n<table><tr><td>通勤时间<br>通勤方式</td><td>不超过 $30$ 分钟</td><td>超过 $30$ 分钟</td></tr><tr><td>仅乘坐地铁</td><td>$27$ 人</td><td>$3$ 人</td></tr><tr><td>仅乘坐公交</td><td>$24$ 人</td><td>$1$ 人</td></tr></table>\n（1）估计该校走读学生中地铁、公交两种方式都乘坐的人数，并估计从该校走读学生中随机抽取 $1$ 人，该学生乘坐地铁的概率；\n（2）从样本中仅乘坐一种交通工具且通勤时间超过 $30$ 分钟的学生中随机抽取 $2$ 人，求这 $2$ 人都仅乘坐地铁的概率；\n（3）本学期该校附近的公交线路进行了调整，样本学生的通勤方式没有变化．现从样本仅乘坐公交的学生中随机抽查 $1$ 人，发现他的单程通勤时间超过 $30$ 分钟．能否认为样本仅乘坐公交的学生中通勤时间超过 $30$ 分钟的人数有变化？说明理由．",
+   "n": 18,
+   "guess": "real",
+   "confidence": 0.85,
+   "reason": "The overlapping transport categories and final small-probability inference create a coherent applied-statistics progression typical of Beijing papers."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2019-li.q10"
+   ],
+   "id": "math.bp.bjgk-2019-li.q10",
+   "type": "blank",
+   "text": "设等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $a_2=-3$，$S_5=-10$，则 $a_5=\\underline{\\qquad}$，$S_n$ 的最小值为____.",
+   "n": 19,
+   "guess": "real",
+   "confidence": 0.88,
+   "reason": "The data deliberately place a zero term at the minimum of the partial sums, supporting an economical two-blank examination question."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2025.q18",
+    5
+   ],
+   "id": "math.gen.bjgk-2025.q18-g5",
+   "type": "open",
+   "text": "为了解甲、乙两厂生产的同一种零件的质量，随机抽查了甲厂零件 $100$ 件、乙厂零件 $150$ 件．按质量分为一等品、二等品、不合格品．甲厂零件中一等品 $60$ 件、二等品 $30$ 件、不合格品 $10$ 件；乙厂零件中一等品 $60$ 件、二等品 $60$ 件、不合格品 $30$ 件．某商店销售这种零件，每售出 $1$ 件一等品获利 $20$ 元，每售出 $1$ 件二等品获利 $10$ 元，每售出 $1$ 件不合格品亏损 $10$ 元．假设各件零件的质量相互独立，用频率估计概率．\n(1) 估计甲厂零件为一等品的概率，以及乙厂零件为合格品（一等品或二等品）的概率；\n(2) 该商店从甲、乙两厂的零件中各随机售出 $1$ 件，设 $X$ 为这 $2$ 件零件获得的利润之和（单位：元），估计 $X\\geqslant 20$ 的概率及 $X$ 的数学期望；\n(3) 该商店仅从甲、乙两厂进货，其中甲厂零件所占比例为 $a$（$0<a<1$）．从该店随机购买 $1$ 件零件，若已知它是不合格品，则它来自甲厂的概率大于来自乙厂的概率，求 $a$ 的取值范围．",
+   "n": 20,
+   "guess": "generated",
+   "confidence": 0.85,
+   "reason": "The lengthy factory-and-retailer narrative bundles standard probability techniques into a less natural and less tightly focused problem."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2026.q20",
+    5
+   ],
+   "id": "math.gen.bjgk-2026.q20-g5",
+   "type": "open",
+   "text": "已知函数 $f(x)=\\mathrm{e}^{nx}-m\\mathrm{e}^x+x$（$n$ 为整数），曲线 $y=f(x)$ 在 $x=\\ln 2$ 处的切线方程为 $y=3x-2-2\\ln 2$．\n（1）求 $m,n$ 的值；\n（2）求 $f(x)$ 的极值；\n（3）求直线 $y=kx$ 与曲线 $y=f(x)$ 的公共点个数．",
+   "n": 21,
+   "guess": "real",
+   "confidence": 0.92,
+   "reason": "The tangent conditions neatly determine the integer parameter and support a coherent, progressively structured calculus problem."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2024.q3",
+    5
+   ],
+   "id": "math.gen.bjgk-2024.q3-g5",
+   "type": "choice",
+   "text": "以直线 $x-y+2=0$ 与 $2x+y-5=0$ 的交点为圆心，$8^{\\frac13}$ 为半径的圆的方程为（ ）\nA. $x^2+y^2+2x+6y+6=0$\nB. $x^2+y^2-2x-6y+6=0$\nC. $x^2+y^2-2x-6y+8=0$\nD. $x^2+y^2-2x-6y-6=0$",
+   "n": 22,
+   "guess": "generated",
+   "confidence": 0.85,
+   "reason": "Writing the radius as an unrelated cube root of 8 feels artificially embellished for this routine coordinate-geometry question."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2025.q4"
+   ],
+   "id": "math.bp.bjgk-2025.q4",
+   "type": "choice",
+   "text": "为得到函数 $y=9^x$ 的图象，只需把函数 $y=3^x$ 的图象上所有点的（ ）\nA. 横坐标变为原来的 $\\frac{1}{2}$ 倍（纵坐标不变）\nB. 横坐标变为原来的 $2$ 倍（纵坐标不变）\nC. 纵坐标变为原来的 $\\frac{1}{3}$ 倍（横坐标不变）\nD. 纵坐标变为原来的 $3$ 倍（横坐标不变）",
+   "n": 23,
+   "guess": "real",
+   "confidence": 0.78,
+   "reason": "The concise wording and standard coordinate-transformation distractors fit an elementary Beijing multiple-choice question."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2018-li.q17",
+    4
+   ],
+   "id": "math.gen.bjgk-2018-li.q17-g4",
+   "type": "open",
+   "text": "某校高一年级开设了四门选修课程，每名学生只选修其中一门．期末对选修学生的成绩进行统计，得到下表：\n<table><tr><td>课程</td><td>$A$</td><td>$B$</td><td>$C$</td><td>$D$</td></tr><tr><td>选修人数</td><td>60</td><td>40</td><td>80</td><td>20</td></tr><tr><td>优秀率</td><td>0.5</td><td>0.25</td><td>0.1</td><td>0.6</td></tr></table>\n优秀率是指：选修某门课程的学生中成绩优秀的人数与该课程选修人数的比值．用频率估计概率，且各学生成绩是否优秀相互独立．\n(1) 从这四门课程成绩优秀的学生中随机选取 $1$ 人，求该生选修课程 $A$ 的概率；\n(2) 从选修课程 $B$ 和课程 $D$ 的学生中各随机选取 $1$ 人，估计这 $2$ 人成绩同为优秀或同为不优秀的概率；\n(3) 从选修课程 $k$ 的学生中随机选取 $1$ 人，用“$\\xi_k=1$”表示该生成绩优秀，“$\\xi_k=0$”表示该生成绩不优秀（$k=A,B,C,D$）．记 $X=\\xi_A+\\xi_D$，求 $X$ 的分布列和数学期望，并写出 $D(X)$ 与 $D(\\xi_A)+D(\\xi_D)$ 的大小关系．",
+   "n": 24,
+   "guess": "generated",
+   "confidence": 0.97,
+   "reason": "The repetitive probability tasks and appended variance comparison feel assembled rather than naturally motivated."
   },
   {
    "truth": "real",
@@ -130,321 +360,51 @@
    "id": "math.bp.bjgk-2016-wen.q2",
    "type": "choice",
    "text": "复数 $\\frac{1+2\\mathrm{i}}{2-\\mathrm{i}}=$（　）\nA. $\\mathrm{i}$\nB. $1+\\mathrm{i}$\nC. $-\\mathrm{i}$\nD. $1-\\mathrm{i}$",
-   "n": 8,
-   "guess": "generated",
-   "confidence": 0.69,
-   "reason": "The elementary quotient and mechanically assembled distractors resemble a generic imitation of an opening complex-number question."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2016-li.q17"
-   ],
-   "id": "math.bp.bjgk-2016-li.q17",
-   "type": "open",
-   "text": "如图，在四棱锥 $P-ABCD$ 中，平面 $PAD\\perp$ 平面 $ABCD$，$PA\\perp PD$，$PA=PD$，$AB\\perp AD$，$AB=1$，$AD=2$，$AC=CD=\\sqrt5$.\n(1) 求证：$PD\\perp$ 平面 $PAB$；\n(2) 求直线 $PB$ 与平面 $PCD$ 所成角的正弦值；\n(3) 在棱 $PA$ 上是否存在点 $M$，使得 $BM\\parallel$ 平面 $PCD$？若存在，求 $\\frac{AM}{AP}$ 的值；若不存在，说明理由.",
-   "n": 9,
-   "guess": "real",
-   "confidence": 0.92,
-   "reason": "The coordinated geometric conditions and proof–angle–existence progression are characteristic of authentic Beijing solid-geometry questions."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2022.q7"
-   ],
-   "id": "math.bp.bjgk-2022.q7",
-   "type": "choice",
-   "text": "在北京冬奥会上，国家速滑馆“冰丝带”使用高效环保的二氧化碳跨临界直冷制冰技术，为实现绿色冬奥作出了贡献．如图描述了一定条件下二氧化碳所处的状态与 $T$ 和 $\\lg P$ 的关系，其中 $T$ 表示温度，单位是 $\\mathrm{K}$；$P$ 表示压强，单位是 $\\mathrm{bar}$．下列结论中正确的是（ ）\nA. 当 $T=220$，$P=1026$ 时，二氧化碳处于液态\nB. 当 $T=270$，$P=128$ 时，二氧化碳处于气态\nC. 当 $T=300$，$P=9987$ 时，二氧化碳处于超临界状态\nD. 当 $T=360$，$P=729$ 时，二氧化碳处于超临界状态",
-   "n": 10,
-   "guess": "real",
-   "confidence": 0.99,
-   "reason": "The Ice Ribbon context and carbon-dioxide phase diagram identify a recognizable Beijing Winter Olympics examination question."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2021.q18",
-    2
-   ],
-   "id": "math.gen.bjgk-2021.q18-g2",
-   "type": "open",
-   "text": "某养殖场对一批动物的血液样本进行疫病检测。现有 $9$ 份血液样本，已知其中恰有 $1$ 份为阳性，且阳性样本等可能地为这 $9$ 份中的任何一份，假设每次检测结果准确。混合检测是指：将若干份样本混合在一起检测 $1$ 次，若其中没有阳性样本，则结果为阴性，否则结果为阳性。\n现采用方案甲：将 $9$ 份样本随机分成第一、二、三组，每组 $3$ 份，并将每组内 $3$ 份样本随机排好检测顺序。\n第一步：先对第一组做混合检测；若结果为阳性，则停止混合检测；若结果为阴性，再对第二组做混合检测。若第一、二组都为阴性，则判定阳性样本在第三组，不再对第三组做混合检测。\n第二步：对阳性样本所在的组按顺序逐份检测，一旦检出阳性即停止；若该组前 $2$ 份均为阴性，则判定第 $3$ 份为阳性，不再检测。\n检测的总次数是两步检测次数之和。\n(1) ① 若阳性样本在第三组，且排在该组检测顺序的第 $3$ 位，求检测的总次数；② 设 $X$ 是方案甲检测的总次数，求 $X$ 的分布列与数学期望 $EX$．\n(2) 现采用方案乙：将这 $9$ 份样本随机分成两组，第一组 $4$ 份，第二组 $5$ 份，每组内随机排好检测顺序。先对第一组做混合检测：若为阳性，则对第一组按顺序逐份检测，一旦检出阳性即停止，若前 $3$ 份均为阴性，则判定第 $4$ 份为阳性；若为阴性，则判定阳性样本在第二组，对第二组按顺序逐份检测，一旦检出阳性即停止，若前 $4$ 份均为阴性，则判定第 $5$ 份为阳性。设 $Y$ 是方案乙检测的总次数，试判断数学期望 $EY$ 与（1）中的 $EX$ 的大小．（结论不要求证明）",
-   "n": 11,
-   "guess": "generated",
-   "confidence": 0.86,
-   "reason": "The unusually lengthy procedural specifications and lightly motivated comparison resemble an expanded imitation rather than a tightly edited Beijing question."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2017-li.q15",
-    3
-   ],
-   "id": "math.gen.bjgk-2017-li.q15-g3",
-   "type": "open",
-   "text": "在 $\\triangle ABC$ 中，角 $A,B,C$ 的对边分别为 $a,b,c$，且 $\\sin^2A-\\sin^2B-\\sin^2C=\\sin B\\sin C$.\n(1) 求 $\\angle A$；\n(2) 若 $\\cos B=\\dfrac{23}{26}$，且 $BC$ 边上的中线 $AD$ 的长为 $\\dfrac{\\sqrt{57}}{2}$，求 $\\triangle ABC$ 的面积.",
-   "n": 12,
-   "guess": "generated",
-   "confidence": 0.7,
-   "reason": "The conspicuous fractions and median length appear reverse-engineered from a convenient triangle, with an atypically cumbersome combination of conditions."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2026.q13",
-    1
-   ],
-   "id": "math.gen.bjgk-2026.q13-g1",
-   "type": "blank",
-   "text": "已知函数 $f(x)=\\log_2(x+1)-\\log_2(x-1)$，集合 $A=\\{x\\mid 1\\le f(x)\\le 2\\}$，则 $A=$____．（用区间表示）",
-   "n": 13,
-   "guess": "generated",
-   "confidence": 0.61,
-   "reason": "The logarithmic difference wrapped in a double inequality feels more like a generic practice exercise than a characteristic Beijing set question."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2019-li.q4"
-   ],
-   "id": "math.bp.bjgk-2019-li.q4",
-   "type": "choice",
-   "text": "已知椭圆 $\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1$（$a>b>0$）的离心率为 $\\frac12$，则（　）\nA. $a^2=2b^2$\nB. $3a^2=4b^2$\nC. $a=2b$\nD. $3a=4b$",
-   "n": 14,
-   "guess": "real",
-   "confidence": 0.73,
-   "reason": "The concise eccentricity calculation and distractors confusing squared and unsquared axis relations fit an early Beijing multiple-choice question."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2024.q6",
-    1
-   ],
-   "id": "math.gen.bjgk-2024.q6-g1",
-   "type": "choice",
-   "text": "设函数 $f(x)=\\sin\\left(\\omega x-\\frac{\\pi}{6}\\right)$（$\\omega>0$）. 若存在实数 $x_1,x_2$，使得对任意 $x\\in\\mathbf{R}$，都有 $f(x_1)\\leqslant f(x)\\leqslant f(x_2)$ 成立，且 $|x_1-x_2|$ 的最小值为 $\\frac{\\pi}{3}$，则 $\\omega=$（ ）\nA. $\\frac{3}{2}$\nB. $3$\nC. $6$\nD. $\\frac{1}{3}$",
-   "n": 15,
-   "guess": "real",
-   "confidence": 0.88,
-   "reason": "The quantified characterization of maximum and minimum points is a distinctive, economical way Beijing questions test trigonometric period."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2016-wen.q10",
-    2
-   ],
-   "id": "math.gen.bjgk-2016-wen.q10-g2",
-   "type": "blank",
-   "text": "已知 $x\\geqslant 3$，若不等式 $\\dfrac{2x-1}{x-2}\\leqslant m$ 恒成立，则实数 $m$ 的最小值为____。",
-   "n": 16,
-   "guess": "generated",
-   "confidence": 0.65,
-   "reason": "The loose opening condition and routine endpoint-bound calculation suggest a generic imitation of a parameter-range fill-in question."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2020.q21"
-   ],
-   "id": "math.bp.bjgk-2020.q21",
-   "type": "open",
-   "text": "已知 $\\{a_n\\}$ 是无穷数列．给出两个性质：\n① 对于 $\\{a_n\\}$ 中任意两项 $a_i，a_j$（$i>j$），在 $\\{a_n\\}$ 中都存在一项 $a_m$，使 $\\frac{a_i^2}{a_j}=a_m$；\n② 对于 $\\{a_n\\}$ 中任意项 $a_n$（$n\\geqslant 3$），在 $\\{a_n\\}$ 中都存在两项 $a_k，a_l$（$k>l$），使得 $a_n=\\frac{a_k^2}{a_l}$．\n(1) 若 $a_n=n$（$n=1$，$2$，$\\cdots$），判断数列 $\\{a_n\\}$ 是否满足性质①，说明理由；\n(2) 若 $a_n=2^{n-1}$（$n=1，2，\\cdots$），判断数列 $\\{a_n\\}$ 是否同时满足性质①和性质②，说明理由；\n(3) 若 $\\{a_n\\}$ 是递增数列，且同时满足性质①和性质②，证明：$\\{a_n\\}$ 为等比数列．",
-   "n": 17,
-   "guess": "real",
-   "confidence": 0.93,
-   "reason": "The carefully asymmetric closure properties and progression from examples to a structural proof strongly match Beijing's innovative sequence problems."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2023.q8"
-   ],
-   "id": "math.bp.bjgk-2023.q8",
-   "type": "choice",
-   "text": "若 $xy\\ne 0$，则“$x+y=0$”是“$\\frac{y}{x}+\\frac{x}{y}=-2$”的（ ）\nA. 充分不必要条件\nB. 必要不充分条件\nC. 充要条件\nD. 既不充分也不必要条件",
-   "n": 18,
-   "guess": "real",
-   "confidence": 0.81,
-   "reason": "The necessary nonzero restriction and clean equivalence provide a conventional Beijing sufficient-and-necessary-condition item."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2017-li.q5",
-    3
-   ],
-   "id": "math.gen.bjgk-2017-li.q5-g3",
-   "type": "choice",
-   "text": "已知函数 $f(x)=\\dfrac{x\\left(4^x-1\\right)}{2^x}$，则 $f(x)$（ ）\nA. 是奇函数，且在 $(0,+\\infty)$ 上是增函数\nB. 是偶函数，且在 $(0,+\\infty)$ 上是减函数\nC. 是偶函数，且在 $(0,+\\infty)$ 上是增函数\nD. 是奇函数，且在 $(0,+\\infty)$ 上是减函数",
-   "n": 19,
-   "guess": "real",
-   "confidence": 0.79,
-   "reason": "The exponential quotient conceals a simple even-function structure, giving a compact and well-calibrated parity-and-monotonicity question."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2021.q19"
-   ],
-   "id": "math.bp.bjgk-2021.q19",
-   "type": "open",
-   "text": "已知函数 $f(x)=\\frac{3-2x}{x^2+a}$．\n(1) 若 $a=0$，求曲线 $y=f(x)$ 在点 $(1,f(1))$ 处的切线方程；\n(2) 若 $f(x)$ 在 $x=-1$ 处取得极值，求 $f(x)$ 的单调区间，并求其最大值与最小值。",
-   "n": 20,
-   "guess": "generated",
-   "confidence": 0.83,
-   "reason": "The conveniently forced parameter and routine rational-function analysis lack the deeper progression typical of Beijing calculus problems."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2021.q14"
-   ],
-   "id": "math.bp.bjgk-2021.q14",
-   "type": "blank",
-   "text": "若点 $A(\\cos\\theta,\\sin\\theta)$ 关于 $y$ 轴的对称点为 $B\\left(\\cos\\left(\\theta+\\frac{\\pi}{6}\\right),\\sin\\left(\\theta+\\frac{\\pi}{6}\\right)\\right)$，则 $\\theta$ 的一个取值为____．",
-   "n": 21,
-   "guess": "real",
-   "confidence": 0.93,
-   "reason": "The concise symmetry setup and open-ended request for one angle closely match Beijing fill-in conventions."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2018-wen.q3",
-    2
-   ],
-   "id": "math.gen.bjgk-2018-wen.q3-g2",
-   "type": "choice",
-   "text": "执行如下程序：输入 $S=0$，$k=1$；循环体为：若 $k$ 为奇数，则 $S=S+k$，若 $k$ 为偶数，则 $S=2S$；然后 $k=k+1$；接着判断 $S>20$ 是否成立，若成立则输出 $k$ 并结束，若不成立则返回执行循环体。则输出的 $k$ 值为（ ）\nA. $5$\nB. $6$\nC. $7$\nD. $8$",
-   "n": 22,
-   "guess": "generated",
-   "confidence": 0.97,
-   "reason": "The lengthy prose simulation of a loop departs from Beijing’s usual diagram-based program-flow questions."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2019-li.q10",
-    1
-   ],
-   "id": "math.gen.bjgk-2019-li.q10-g1",
-   "type": "blank",
-   "text": "设等差数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，若 $a_3=5$，$S_7=14$，则公差 $d=\\underline{\\qquad}$，$S_n$ 的最大值为$\\underline{\\qquad}$.",
-   "n": 23,
-   "guess": "real",
-   "confidence": 0.85,
-   "reason": "The paired blanks and neatly coordinated arithmetic-sequence conditions are characteristic of authentic Beijing questions."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2019-wen.q20"
-   ],
-   "id": "math.bp.bjgk-2019-wen.q20",
-   "type": "open",
-   "text": "已知函数 $f(x)=\\frac14x^3-x^2+x$.\n(1) 求曲线 $y=f(x)$ 的斜率为 $1$ 的切线方程；\n(2) 当 $x\\in[-2,4]$ 时，求证：$x-6\\le f(x)\\le x$；\n(3) 设 $F(x)=|f(x)-(x+a)|$（$a\\in\\mathbf{R}$），记 $F(x)$ 在区间 $[-2,4]$ 上的最大值为 $M(a)$．当 $M(a)$ 最小时，求 $a$ 的值.",
-   "n": 24,
-   "guess": "generated",
-   "confidence": 0.66,
-   "reason": "The three-part progression feels assembled around a routine polynomial minimax template rather than a tightly integrated examination problem."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2017-li.q17"
-   ],
-   "id": "math.bp.bjgk-2017-li.q17",
-   "type": "open",
-   "text": "为了研究一种新药的疗效，选 $100$ 名患者随机分成两组，每组各 $50$ 名，一组服药，另一组不服药.一段时间后，记录了两组患者的生理指标 $x$ 和 $y$ 的数据，并制成如图，其中“$*$”表示服药者，“$+$”表示未服药者.\n(1) 从服药的 $50$ 名患者中随机选出一人，求此人指标 $y$ 的值小于 $60$ 的概率；\n(2) 从图中 $A$，$B$，$C$，$D$ 四人中随机选出两人，记 $\\xi$ 为选出的两人中指标 $x$ 的值大于 $1.7$ 的人数，求 $\\xi$ 的分布列和数学期望 $E(\\xi)$；\n(3) 试判断这 $100$ 名患者中服药者指标 $y$ 数据的方差与未服药者指标 $y$ 数据的方差的大小.（只需写出结论）",
    "n": 25,
    "guess": "real",
-   "confidence": 0.98,
-   "reason": "The scatterplot-based progression from empirical probability to a distribution and qualitative variance comparison is distinctly authentic."
+   "confidence": 0.76,
+   "reason": "The clean arithmetic and compact distractor set are characteristic of Beijing's introductory complex-number questions."
   },
   {
    "truth": "generated",
    "key": [
-    "math.bp.bjgk-2018-wen.q17",
-    2
+    "math.bp.bjgk-2019-li.q2",
+    4
    ],
-   "id": "math.gen.bjgk-2018-wen.q17-g2",
-   "type": "open",
-   "text": "某物流公司在某城市开设了六条配送线路，每条线路由一支固定的车队承运。公司随机收集了一段时间内各线路的包裹配送数据，整理得到下表：<table><tr><td>配送线路</td><td>甲</td><td>乙</td><td>丙</td><td>丁</td><td>戊</td><td>己</td></tr><tr><td>包裹件数</td><td>150</td><td>50</td><td>300</td><td>100</td><td>250</td><td>150</td></tr><tr><td>准时率</td><td>0.9</td><td>0.8</td><td>0.7</td><td>0.95</td><td>0.8</td><td>0.7</td></tr></table>准时率是指：一条线路中准时送达的包裹件数与该线路包裹件数的比值．假设各线路的准时率只由承运车队决定，各线路的包裹件数只由线路本身决定．\n(1) 从公司收集的包裹中随机选取 $1$ 件，求这件包裹是丙线路准时送达的包裹的概率；\n(2) 随机选取该公司的 $1$ 件包裹，估计这件包裹没有准时送达的概率；\n(3) 公司计划将其中两条线路的承运车队互换（其余线路不变）．互换后，这两条线路的包裹件数不变，准时率互换．问：应互换哪两条线路的车队，才能使准时送达的包裹总件数与样本中包裹总件数的比值达到最大？并求出这个最大比值．",
-   "n": 26,
-   "guess": "generated",
-   "confidence": 0.87,
-   "reason": "The logistics adaptation uses unusually elaborate assumptions and redundant explanations to support a straightforward weighted-sum optimization."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2016-wen.q6",
-    1
-   ],
-   "id": "math.gen.bjgk-2016-wen.q6-g1",
+   "id": "math.gen.bjgk-2019-li.q2-g4",
    "type": "choice",
-   "text": "某社区志愿服务队有 $4$ 名男队员和 $2$ 名女队员，现从中随机选出 $2$ 人参加周末的敬老院服务活动，则选出的 $2$ 人中恰有 $1$ 名女队员的概率为（　）\nA. $\\frac{1}{15}$\nB. $\\frac{2}{5}$\nC. $\\frac{8}{15}$\nD. $\\frac{3}{5}$",
+   "text": "执行如图所示的程序框图，若输出的 $y$ 值为 $4$，则输入的 $x$ 值为（ ）\nA. $-2$\nB. $16$\nC. $-2$ 或 $16$\nD. $2$ 或 $16$",
+   "n": 26,
+   "guess": "real",
+   "confidence": 0.83,
+   "reason": "The reverse-input flowchart question and paired-answer distractors closely match the older Beijing examination style."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2023.q14",
+    6
+   ],
+   "id": "math.gen.bjgk-2023.q14-g6",
+   "type": "blank",
+   "text": "已知各项均为正数的等比数列 $\\{a_n\\}$ 的前 $n$ 项和为 $S_n$，$S_2=3$，且 $S_4+18$ 是 $S_2$ 与 $S_6$ 的等差中项，则 $\\{a_n\\}$ 的公比为____；若 $b_n=\\frac{a_n}{(a_n+1)(a_{n+1}+1)}$，数列 $\\{b_n\\}$ 的前 $n$ 项和为 $T_n$，则 $T_n$ 的取值范围是____．",
    "n": 27,
    "guess": "generated",
-   "confidence": 0.87,
-   "reason": "The decorative volunteer-service context surrounds a generic combination calculation with little distinctive Beijing-paper construction."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2026.q20",
-    2
-   ],
-   "id": "math.gen.bjgk-2026.q20-g2",
-   "type": "open",
-   "text": "设函数 $f(x)=m\\mathrm{e}^{x}-x^{n}$（$m$ 为实数，$n$ 为正整数）。已知曲线 $y=f(x)$ 在点 $(2,f(2))$ 处的切线与 $x$ 轴平行，且该切线经过点 $(0,4)$。\n(1) 求 $m,n$ 的值；\n(2) 求 $f(x)$ 的极值点个数；\n(3) 求直线 $l:y=kx+4$（$k\\in\\mathbf{R}$）与曲线 $y=f(x)$ 的公共点个数。",
-   "n": 28,
-   "guess": "real",
-   "confidence": 0.68,
-   "reason": "The discrete parameter determination followed by stationary-point and intersection counts forms a coherent, distinctive calculus investigation."
+   "confidence": 0.88,
+   "reason": "The elaborate sum condition followed by telescoping and an imprecise discrete-sequence range request feels overengineered."
   },
   {
    "truth": "real",
    "key": [
-    "math.bp.bjgk-2021.q5"
+    "math.bp.bjgk-2020.q9"
    ],
-   "id": "math.bp.bjgk-2021.q5",
+   "id": "math.bp.bjgk-2020.q9",
    "type": "choice",
-   "text": "若双曲线 $\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1$ 的离心率为 $2$，且过点 $(\\sqrt{2},\\sqrt{3})$，则双曲线的方程为（ ）\nA. $2x^2-y^2=1$\nB. $x^2-\\frac{y^2}{3}=1$\nC. $5x^2-3y^2=1$\nD. $\\frac{x^2}{2}-\\frac{y^2}{6}=1$",
-   "n": 29,
+   "text": "已知 $\\alpha,\\beta\\in\\mathbf{R}$，则“存在 $k\\in\\mathbf{Z}$ 使得 $\\alpha=k\\pi+(-1)^k\\beta$”是“$\\sin\\alpha=\\sin\\beta$”的（ ）\nA. 充分而不必要条件\nB. 必要而不充分条件\nC. 充分必要条件\nD. 既不充分也不必要条件",
+   "n": 28,
    "guess": "generated",
-   "confidence": 0.82,
-   "reason": "The generic substitution exercise and omission of the customary positivity conditions on the hyperbola parameters suggest imitation."
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2017-wen.q13"
-   ],
-   "id": "math.bp.bjgk-2017-wen.q13",
-   "type": "blank",
-   "text": "能够说明“设 $a$，$b$，$c$ 是任意实数．若 $a>b>c$，则 $a+b>c$”是假命题的一组整数 $a$，$b$，$c$ 的值依次为____.",
-   "n": 30,
-   "guess": "real",
-   "confidence": 0.98,
-   "reason": "The open-ended integer counterexample is a recognizable Beijing-style assessment of mathematical reasoning."
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2023.q18",
-    2
-   ],
-   "id": "math.gen.bjgk-2023.q18-g2",
-   "type": "open",
-   "text": "为了解某城市的空气质量变化规律，环保部门收集了该城市连续 30 天的每日空气质量等级数据。空气质量等级分为三类：“优”“良”“污”（“污”表示当天出现污染）。数据如下表所示．\n<table><tr><td>时段</td><td>空气质量等级</td></tr><tr><td>第 1 天到第 15 天</td><td>良 优 优 良 污 污 良 优 良 良 优 污 良 优 优</td></tr><tr><td>第 16 天到第 30 天</td><td>优 良 污 良 良 优 良 优 污 污 良 优 优 良 优</td></tr></table>\n用频率估计概率．\n(1) 分别估计该城市某天空气质量为“优”“良”“污”的概率；\n(2) 假设该城市每天的空气质量等级相互独立．在未来的日子里任取 3 天，已知这 3 天中至少有 1 天为“污”，试估计这 3 天中恰有 2 天为“优”的概率；\n(3) 假设该城市每天的空气质量等级只受前一天空气质量等级的影响．判断第 31 天空气质量为“优”“良”“污”的概率估计值哪个最大，并估计第 31 天和第 32 天空气质量均为“优”的概率．",
-   "n": 31,
-   "guess": "generated",
-   "confidence": 0.95,
-   "reason": "“污”的分类简称及从独立抽样突然转向马尔可夫估计的设问组合不太符合北京卷的自然表述。"
+   "confidence": 0.69,
+   "reason": "The compressed general solution of a trigonometric equation is an atypical vehicle for Beijing's sufficient-and-necessary-condition questions."
   },
   {
    "truth": "real",
@@ -454,180 +414,245 @@
    "id": "math.bp.bjgk-2016-li.q5",
    "type": "choice",
    "text": "已知 $x$，$y\\in\\mathbf{R}$，且 $x>y>0$，则（ ）\nA. $\\frac{1}{x}-\\frac{1}{y}>0$\nB. $\\sin x-\\sin y>0$\nC. $\\left(\\frac{1}{2}\\right)^x-\\left(\\frac{1}{2}\\right)^y<0$\nD. $\\ln x+\\ln y>0$",
-   "n": 32,
+   "n": 29,
    "guess": "real",
-   "confidence": 0.88,
-   "reason": "题干简洁，四个选项分别考查常见函数性质，符合北京卷基础选择题的风格。"
+   "confidence": 0.72,
+   "reason": "The terse comparison of familiar functions with carefully invalidated distractors suits a routine Beijing question."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2017-wen.q1"
+   ],
+   "id": "math.bp.bjgk-2017-wen.q1",
+   "type": "choice",
+   "text": "已知全集 $U=\\mathbf{R}$，集合 $A=\\{x\\mid x<-2\\text{ 或 }x>2\\}$，则 $C_UA=$（ ）\nA. $(-2,2)$\nB. $(-\\infty,-2)\\cup(2,+\\infty)$\nC. $[-2,2]$\nD. $(-\\infty,-2]\\cup[2,+\\infty)$",
+   "n": 30,
+   "guess": "real",
+   "confidence": 0.78,
+   "reason": "The direct complement calculation and endpoint-based distractors follow the conventional opening set question format."
   },
   {
    "truth": "generated",
    "key": [
-    "math.bp.bjgk-2020.q13",
-    3
+    "math.bp.bjgk-2017-wen.q13",
+    5
    ],
-   "id": "math.gen.bjgk-2020.q13-g3",
+   "id": "math.gen.bjgk-2017-wen.q13-g5",
    "type": "blank",
-   "text": "已知菱形 $ABCD$ 的边长为 $2$，$\\angle BAD=60^\\circ$，点 $P$ 满足 $\\overrightarrow{PA}+\\overrightarrow{PB}+\\overrightarrow{PC}=\\overrightarrow{0}$，则 $\\left|\\overrightarrow{PD}\\right|=$____；$\\overrightarrow{PB}\\cdot\\overrightarrow{PD}=$____.",
-   "n": 33,
+   "text": "已知命题 $p$：$\\forall a,b\\in\\mathbf{Z}$，若 $a>b$，则 $a^2>b^2$．$p$ 的否定为____；满足 $-2\\le b<a\\le 2$，且能说明 $p$ 是假命题的整数对 $(a,b)$ 共有____个．",
+   "n": 31,
    "guess": "real",
-   "confidence": 0.84,
-   "reason": "菱形与重心向量条件配合自然，两个填空的计算量和结果均符合北京卷习惯。"
+   "confidence": 0.91,
+   "reason": "The linked negation and finite-counterexample count are characteristic of Beijing’s compact, two-blank questions."
   },
   {
    "truth": "real",
    "key": [
-    "math.bp.bjgk-2023.q4"
+    "math.bp.bjgk-2018-li.q19"
    ],
-   "id": "math.bp.bjgk-2023.q4",
-   "type": "choice",
-   "text": "下列函数中，在区间 $(0,+\\infty)$ 上单调递增的是（ ）\nA. $f(x)=-\\ln x$\nB. $f(x)=\\frac{1}{2^x}$\nC. $f(x)=-\\frac{1}{x}$\nD. $f(x)=3^{|x-1|}$",
-   "n": 34,
-   "guess": "generated",
-   "confidence": 0.64,
-   "reason": "选项较像按单调性知识点机械拼接，绝对值指数函数的加入略显刻意。"
-  },
-  {
-   "truth": "real",
-   "key": [
-    "math.bp.bjgk-2018-wen.q1"
-   ],
-   "id": "math.bp.bjgk-2018-wen.q1",
-   "type": "choice",
-   "text": "已知集合 $A=\\{x\\mid |x|<2\\}$，$B=\\{-2,0,1,2\\}$，则 $A\\cap B=$（ ）\nA. $\\{0,1\\}$\nB. $\\{-1,0,1\\}$\nC. $\\{-2,0,1,2\\}$\nD. $\\{-1,0,1,2\\}$",
-   "n": 35,
-   "guess": "real",
-   "confidence": 0.79,
-   "reason": "集合表示、端点处理和选项设置都符合北京卷首道基础题的常见形式。"
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2025.q3",
-    1
-   ],
-   "id": "math.gen.bjgk-2025.q3-g1",
-   "type": "choice",
-   "text": "双曲线 $3y^2-x^2=3$ 的焦点坐标为（ ）\nA. $(\\pm 2,0)$\nB. $(\\pm\\sqrt{2},0)$\nC. $(0,\\pm\\sqrt{2})$\nD. $(0,\\pm 2)$",
-   "n": 36,
-   "guess": "real",
-   "confidence": 0.94,
-   "reason": "非标准形式的双曲线方程与焦点方向、焦距两类干扰项搭配十分典型。"
-  },
-  {
-   "truth": "generated",
-   "key": [
-    "math.bp.bjgk-2018-wen.q7",
-    3
-   ],
-   "id": "math.gen.bjgk-2018-wen.q7-g3",
-   "type": "choice",
-   "text": "在平面直角坐标系中，点 $P$ 在单位圆 $x^2+y^2=1$ 上，角 $\\alpha$ 以 $Ox$ 为始边、$OP$ 为终边．单位圆上有四段劣弧（均不含端点）：\n①：端点为 $\\left(\\frac{\\sqrt3}{2},\\frac12\\right)$ 与 $\\left(\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2}\\right)$；\n②：端点为 $\\left(\\frac12,\\frac{\\sqrt3}{2}\\right)$ 与 $(0,1)$；\n③：端点为 $\\left(-\\frac{\\sqrt2}{2},\\frac{\\sqrt2}{2}\\right)$ 与 $\\left(-\\frac{\\sqrt3}{2},\\frac12\\right)$；\n④：端点为 $\\left(-\\frac{\\sqrt3}{2},-\\frac12\\right)$ 与 $\\left(-\\frac{\\sqrt2}{2},-\\frac{\\sqrt2}{2}\\right)$．\n已知点 $P$ 在上述某一段弧上，且 $\\cos\\alpha<\\sin\\alpha<\\tan\\alpha$，则点 $P$ 可能所在的圆弧是（ ）\nA. ①②\nB. ②③\nC. ②④\nD. ③④",
-   "n": 37,
+   "id": "math.bp.bjgk-2018-li.q19",
+   "type": "open",
+   "text": "已知抛物线 $C:y^2=2px$ 经过点 $P(1,2)$。过点 $Q(0,1)$ 的直线 $l$ 与抛物线 $C$ 有两个不同的交点 $A$，$B$，且直线 $PA$ 交 $y$ 轴于 $M$，直线 $PB$ 交 $y$ 轴于 $N$。\n(1) 求直线 $l$ 的斜率的取值范围；\n(2) 设 $O$ 为原点，$\\overrightarrow{QM}=\\lambda\\overrightarrow{QO}$，$\\overrightarrow{QN}=\\mu\\overrightarrow{QO}$，求证：$\\frac{1}{\\lambda}+\\frac{1}{\\mu}$ 为定值.",
+   "n": 32,
    "guess": "generated",
    "confidence": 0.98,
-   "reason": "用大量坐标逐段定义圆弧的冗长表达明显不同于北京卷通常直接配图的处理。"
+   "reason": "The permitted line can pass through P, making PA or PB undefined, an omission unlikely in an official paper."
   },
   {
    "truth": "real",
    "key": [
-    "math.bp.bjgk-2021.q11"
+    "math.bp.bjgk-2021.q14"
    ],
-   "id": "math.bp.bjgk-2021.q11",
+   "id": "math.bp.bjgk-2021.q14",
    "type": "blank",
-   "text": "在 $\\left(x^3-\\frac{1}{x}\\right)^4$ 的展开式中，常数项为____．（用数字作答）",
+   "text": "若点 $A(\\cos\\theta,\\sin\\theta)$ 关于 $y$ 轴的对称点为 $B\\left(\\cos\\left(\\theta+\\frac{\\pi}{6}\\right),\\sin\\left(\\theta+\\frac{\\pi}{6}\\right)\\right)$，则 $\\theta$ 的一个取值为____．",
+   "n": 33,
+   "guess": "real",
+   "confidence": 0.85,
+   "reason": "The symmetry condition and request for one possible angle closely match Beijing’s concise trigonometric fill-in style."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2021.q13",
+    5
+   ],
+   "id": "math.gen.bjgk-2021.q13-g5",
+   "type": "blank",
+   "text": "如图，在正方形网格中，小正方形的边长为 $1$，向量 $\\mathbf{a}$，$\\mathbf{b}$，$\\mathbf{c}$ 的起点与终点均在格点上．若 $(\\mathbf{a}+\\lambda\\mathbf{b})\\perp\\mathbf{c}$，则 $\\lambda=$____；向量 $\\mathbf{a}$ 在向量 $\\mathbf{c}$ 上的投影向量为____（用 $\\mathbf{c}$ 表示）．",
+   "n": 34,
+   "guess": "generated",
+   "confidence": 0.63,
+   "reason": "The appended projection-vector blank feels like a generic extension of a standard lattice-vector exercise."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2024.q9",
+    5
+   ],
+   "id": "math.gen.bjgk-2024.q9-g5",
+   "type": "choice",
+   "text": "已知 $0<x<1$，则（ ）\nA. $2^x>x+1$\nB. $\\log_2(x+1)>x$\nC. $\\log_2(x+1)<x$\nD. $2^{-x}>1-\\frac{x}{2}$",
+   "n": 35,
+   "guess": "real",
+   "confidence": 0.73,
+   "reason": "The options neatly contrast exponential and logarithmic graphs with their endpoint chords, a plausible Beijing multiple-choice design."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2024.q4",
+    6
+   ],
+   "id": "math.gen.bjgk-2024.q4-g6",
+   "type": "choice",
+   "text": "$(x^2-\\frac{1}{\\sqrt{x}})^5$ 的展开式中，常数项为（ ）\nA. $-10$\nB. $-5$\nC. $5$\nD. $10$",
+   "n": 36,
+   "guess": "generated",
+   "confidence": 0.74,
+   "reason": "The radical denominator and routine constant-term calculation feel less typical than Beijing’s usual binomial-question formulations."
+  },
+  {
+   "truth": "generated",
+   "key": [
+    "math.bp.bjgk-2019-wen.q16",
+    4
+   ],
+   "id": "math.gen.bjgk-2019-wen.q16-g4",
+   "type": "open",
+   "text": "设 $\\{a_n\\}$ 是公差不为零的等差数列，其前 $n$ 项和为 $S_n$，$S_3=21$，且 $a_1$，$a_4$，$a_5$ 成等比数列．\n（1）求 $\\{a_n\\}$ 的通项公式；\n（2）记 $T_n=|a_1|+|a_2|+\\cdots+|a_n|$，求满足 $T_n\\ge100$ 的 $n$ 的最小值．",
+   "n": 37,
+   "guess": "generated",
+   "confidence": 0.86,
+   "reason": "The absolute-value sum and arbitrary threshold form a routine textbook sequel rather than a distinctive Beijing sequence problem."
+  },
+  {
+   "truth": "real",
+   "key": [
+    "math.bp.bjgk-2017-li.q8"
+   ],
+   "id": "math.bp.bjgk-2017-li.q8",
+   "type": "choice",
+   "text": "根据有关资料，围棋状态空间复杂度的上限 $M$ 约为 $3^{361}$，而可观测宇宙中普通物质的原子总数 $N$ 约为 $10^{80}$，则下列各数中与 $\\frac{M}{N}$ 最接近的是（ ）\n（参考数据：$\\lg 3\\approx 0.48$）\nA. $10^{33}$\nB. $10^{53}$\nC. $10^{73}$\nD. $10^{93}$",
    "n": 38,
    "guess": "real",
-   "confidence": 0.94,
-   "reason": "指数选择使常数项唯一且计算简洁，“用数字作答”也是典型试卷用语。"
+   "confidence": 0.99,
+   "reason": "The Go-state comparison with the observable universe is a recognizable Beijing gaokao estimation question."
   },
   {
    "truth": "generated",
    "key": [
-    "math.bp.bjgk-2018-li.q8",
-    3
+    "math.bp.bjgk-2017-li.q14",
+    4
    ],
-   "id": "math.gen.bjgk-2018-li.q8-g3",
-   "type": "choice",
-   "text": "设集合 $A=\\{(x,y)\\mid y\\geqslant x-2,\\ x+2y<6,\\ ax-y\\leqslant 1\\}$，点 $P(a,2)$，则（ ）\nA. 对任意实数 $a>0$，$P\\in A$\nB. 当且仅当 $a\\geqslant 2$ 时，$P\\notin A$\nC. 当且仅当 $a<-\\sqrt{3}$ 或 $a\\geqslant\\sqrt{3}$ 时，$P\\notin A$\nD. 当且仅当 $a<-\\sqrt{3}$ 或 $a>\\sqrt{3}$ 时，$P\\notin A$",
+   "id": "math.gen.bjgk-2017-li.q14-g4",
+   "type": "blank",
+   "text": "甲、乙、丙三名同学利用周末背诵英语单词，他们一天中的学习情况如图所示，其中点 $A_i$ 的横、纵坐标分别为第 $i$ 名同学上午的学习时间（单位：小时）和背诵的单词数，点 $B_i$ 的横、纵坐标分别为第 $i$ 名同学下午的学习时间（单位：小时）和背诵的单词数，$i=1,2,3$．记 $p_i$ 为第 $i$ 名同学这一天中平均每小时背诵的单词数，则 $p_1,p_2,p_3$ 中最大的值为____．",
    "n": 39,
    "guess": "real",
-   "confidence": 0.7,
-   "reason": "将含参数点代入平面区域条件并辨析边界，符合旧北京卷集合选择题的命题方式。"
+   "confidence": 0.94,
+   "reason": "The graphical comparison of combined learning rates is characteristic of Beijing’s contextual reasoning questions."
   },
   {
-   "truth": "generated",
+   "truth": "real",
    "key": [
-    "math.bp.bjgk-2016-wen.q11",
-    1
+    "math.bp.bjgk-2024.q1"
    ],
-   "id": "math.gen.bjgk-2016-wen.q11-g1",
-   "type": "blank",
-   "text": "某几何体的三视图描述如下（单位：cm，图中所有线均为实线，无虚线）：正视图与侧视图完全相同，都是由边长为 $2$ 的正方形和其上方一个等腰三角形拼成的五边形，在平面直角坐标系中其顶点依次为 $(0,0),(2,0),(2,2),(1,3),(0,2)$，并且图中画有线段连接 $(0,2)$ 与 $(2,2)$；俯视图是边长为 $2$ 的正方形，并画出了它的两条对角线。则该几何体的表面积为____$\\text{cm}^2$。",
+   "id": "math.bp.bjgk-2024.q1",
+   "type": "choice",
+   "text": "已知集合 $M=\\{x\\mid -3<x<1\\}$，$N=\\{x\\mid -1\\le x<4\\}$，则 $M\\cup N=$（ ）\nA. $\\{x\\mid -1\\le x<1\\}$\nB. $\\{x\\mid x>-3\\}$\nC. $\\{x\\mid -3<x<4\\}$\nD. $\\{x\\mid x<4\\}$",
    "n": 40,
    "guess": "generated",
-   "confidence": 0.99,
-   "reason": "以顶点坐标和线段说明完整替代三视图，题干呈现明显的人工文字化构造痕迹。"
+   "confidence": 0.72,
+   "reason": "The interval endpoints and elementary distractors look like a generic imitation of an opening set-operation question."
   }
  ],
- "robustness": [
-  {
-   "run": "seed 13, gpt-6.1-sol (primary)",
-   "accuracy": 0.675,
-   "by_type": {
-    "choice": 0.556,
-    "blank": 0.8,
-    "open": 0.75
+ "phase_h": {
+  "runs": [
+   {
+    "seed": 13,
+    "judge": "gpt-6.1-sol",
+    "accuracy": 0.55,
+    "confusion": {
+     "generated->generated": 10,
+     "generated->real": 10,
+     "real->generated": 8,
+     "real->real": 12
+    },
+    "accuracy_by_type": {
+     "choice": 0.556,
+     "blank": 0.7,
+     "open": 0.417
+    }
    },
-   "confusion": {
-    "generated->generated": 13,
-    "generated->real": 7,
-    "real->generated": 6,
-    "real->real": 14
-   }
-  },
-  {
-   "run": "seed 7, gpt-6.1-sol",
-   "accuracy": 0.625,
-   "by_type": {
-    "choice": 0.667,
-    "blank": 0.6,
-    "open": 0.583
+   {
+    "seed": 7,
+    "judge": "gpt-6.1-sol",
+    "accuracy": 0.575,
+    "confusion": {
+     "generated->generated": 11,
+     "generated->real": 9,
+     "real->generated": 8,
+     "real->real": 12
+    },
+    "accuracy_by_type": {
+     "choice": 0.667,
+     "blank": 0.4,
+     "open": 0.583
+    }
    },
-   "confusion": {
-    "generated->generated": 13,
-    "generated->real": 7,
-    "real->generated": 8,
-    "real->real": 12
-   }
-  },
-  {
-   "run": "seed 29, gpt-6.1-sol",
-   "accuracy": 0.75,
-   "by_type": {
-    "choice": 0.833,
-    "blank": 0.7,
-    "open": 0.667
+   {
+    "seed": 29,
+    "judge": "gpt-6.1-sol",
+    "accuracy": 0.65,
+    "confusion": {
+     "generated->generated": 11,
+     "generated->real": 9,
+     "real->generated": 5,
+     "real->real": 15
+    },
+    "accuracy_by_type": {
+     "choice": 0.667,
+     "blank": 0.6,
+     "open": 0.667
+    }
    },
-   "confusion": {
-    "generated->generated": 17,
-    "generated->real": 3,
-    "real->generated": 7,
-    "real->real": 13
-   }
-  },
-  {
-   "run": "seed 13, gemini-4-neon",
-   "accuracy": 0.975,
-   "by_type": {
-    "choice": 0.944,
-    "blank": 1.0,
-    "open": 1.0
+   {
+    "seed": 41,
+    "judge": "gpt-6.1-sol",
+    "accuracy": 0.45,
+    "confusion": {
+     "generated->generated": 8,
+     "generated->real": 12,
+     "real->generated": 10,
+     "real->real": 10
+    },
+    "accuracy_by_type": {
+     "choice": 0.611,
+     "blank": 0.2,
+     "open": 0.417
+    }
    },
-   "confusion": {
-    "generated->generated": 20,
-    "real->generated": 1,
-    "real->real": 19
+   {
+    "seed": 53,
+    "judge": "gpt-6.1-sol",
+    "accuracy": 0.525,
+    "confusion": {
+     "generated->generated": 8,
+     "generated->real": 12,
+     "real->generated": 7,
+     "real->real": 13
+    },
+    "accuracy_by_type": {
+     "choice": 0.556,
+     "blank": 0.6,
+     "open": 0.417
+    }
    }
-  }
- ]
+  ],
+  "mean": 0.55,
+  "pass": true
+ }
 }
