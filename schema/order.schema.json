@@ -1,0 +1,211 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "https://github.com/bartuer/hskb/schema/order.schema.json",
+ "title": "question order -- WHAT to ask before HOW (study plan 14 Context 'The question order'); exam orders in kb/<subject>/orders.jsonl, student orders per user in yqe orders/<user>/<subject>.jsonl",
+ "type": "object",
+ "required": [
+  "id",
+  "subject",
+  "why",
+  "knowledge",
+  "type",
+  "difficulty",
+  "time_s",
+  "fill"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^(math|physics|chemtry|biology|chinese|english)\\.ord\\.(ex|wk\\.[A-Za-z0-9_-]+)\\.[0-9]{4}$"
+  },
+  "subject": {
+   "enum": [
+    "math",
+    "physics",
+    "chemtry",
+    "biology",
+    "chinese",
+    "english"
+   ]
+  },
+  "why": {
+   "oneOf": [
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "kind",
+      "point",
+      "weight",
+      "items",
+      "papers",
+      "evidence"
+     ],
+     "properties": {
+      "kind": {
+       "const": "exam"
+      },
+      "point": {
+       "type": "string"
+      },
+      "weight": {
+       "type": "number",
+       "exclusiveMinimum": 0
+      },
+      "items": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "papers": {
+       "type": "integer",
+       "minimum": 1
+      },
+      "evidence": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "kind",
+      "point",
+      "p_weak",
+      "evidence"
+     ],
+     "properties": {
+      "kind": {
+       "const": "weak-point"
+      },
+      "point": {
+       "type": "string"
+      },
+      "p_weak": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "evidence": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    },
+    {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "kind",
+      "cluster",
+      "name",
+      "p_weak",
+      "evidence"
+     ],
+     "properties": {
+      "kind": {
+       "const": "weak-cluster"
+      },
+      "cluster": {
+       "type": "string"
+      },
+      "name": {
+       "type": "string"
+      },
+      "p_weak": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 1
+      },
+      "persistence": {
+       "type": "number"
+      },
+      "evidence": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "type": "string"
+       }
+      }
+     }
+    }
+   ]
+  },
+  "knowledge": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "string",
+    "pattern": "^(math|physics|chemtry|biology|chinese|english)\\.K(\\.[0-9]+)+$"
+   }
+  },
+  "method": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "cluster": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "type": {
+   "enum": [
+    "choice",
+    "blank",
+    "open",
+    "essay",
+    "listening"
+   ]
+  },
+  "difficulty": {
+   "type": "array",
+   "minItems": 2,
+   "maxItems": 2,
+   "items": {
+    "type": "number",
+    "minimum": 0,
+    "maximum": 1
+   }
+  },
+  "time_s": {
+   "type": "array",
+   "minItems": 2,
+   "maxItems": 2,
+   "items": {
+    "type": "number",
+    "exclusiveMinimum": 0,
+    "maximum": 7200
+   }
+  },
+  "avoid_stem_clusters": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "fill": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "difficulty_src": {
+   "enum": [
+    "position-proxy",
+    "evidence",
+    "measured"
+   ]
+  }
+ }
+}
