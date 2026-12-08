@@ -1,0 +1,80 @@
+{
+ "subject": "math",
+ "line": "science (li 2016-2019 + unified)",
+ "lam": 0.5,
+ "validation": {
+  "0.3": 1.0157,
+  "0.5": 0.9946999999999999,
+  "0.7": 1.0058,
+  "0.85": 1.0315,
+  "1.0": 1.0614
+ },
+ "rows": [
+  {
+   "year": 2023,
+   "prev": "bjgk-2022",
+   "l3_forecast": 0.2393,
+   "l3_naive": 0.2744,
+   "leaf_forecast": 0.7572,
+   "leaf_naive": 0.815,
+   "meth_k": 47,
+   "meth_forecast": 0.8,
+   "meth_naive": 0.8,
+   "ret_n": 2,
+   "ret_set": 21,
+   "ret_forecast": 0,
+   "ret_naive": 0,
+   "beats_l3": true
+  },
+  {
+   "year": 2024,
+   "prev": "bjgk-2023",
+   "l3_forecast": 0.1629,
+   "l3_naive": 0.1868,
+   "leaf_forecast": 0.6568,
+   "leaf_naive": 0.7804,
+   "meth_k": 45,
+   "meth_forecast": 0.776,
+   "meth_naive": 0.755,
+   "ret_n": 2,
+   "ret_set": 21,
+   "ret_forecast": 0,
+   "ret_naive": 1,
+   "beats_l3": true
+  },
+  {
+   "year": 2025,
+   "prev": "bjgk-2024",
+   "l3_forecast": 0.1896,
+   "l3_naive": 0.249,
+   "leaf_forecast": 0.5563,
+   "leaf_naive": 0.5971,
+   "meth_k": 49,
+   "meth_forecast": 0.76,
+   "meth_naive": 0.74,
+   "ret_n": 1,
+   "ret_set": 21,
+   "ret_forecast": 1,
+   "ret_naive": 0,
+   "beats_l3": true
+  },
+  {
+   "year": 2026,
+   "prev": "bjgk-2025",
+   "l3_forecast": 0.4331,
+   "l3_naive": 0.4545,
+   "leaf_forecast": 0.9171,
+   "leaf_naive": 0.9272,
+   "meth_k": 50,
+   "meth_forecast": 0.833,
+   "meth_naive": 0.812,
+   "ret_n": 3,
+   "ret_set": 21,
+   "ret_forecast": 0,
+   "ret_naive": 0,
+   "beats_l3": true
+  }
+ ],
+ "beats_l3": 4,
+ "pass": true
+}
