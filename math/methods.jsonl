@@ -147,3 +147,20 @@
 {"id": "math.M.147", "name": "几何模型制作", "name_en": "Geometric Model Construction", "example": "制作时，沿各图的外轮廓剪下。", "src": "llm"}
 {"id": "math.M.148", "name": "信息技术辅助几何观察", "name_en": "Technology-assisted Geometric Observation", "example": "使用“旋转3D视图”工具拖动视图。", "src": "llm"}
 {"id": "math.M.149", "name": "平移变换", "name_en": "Translation transformation", "example": "将∠CPD平移，使顶点P与O重合。", "src": "llm"}
+{"id": "math.M.150", "name": "行列式判定方程组唯一解", "name_en": "Determinant criterion for a unique solution", "example": "关于参数的方程组系数行列式不为0。", "src": "llm"}
+{"id": "math.M.151", "name": "势函数法", "name_en": "Potential function method", "example": "所以进行2025次f变换时，其第一项的正负号最多发生N-1次改变。", "src": "llm"}
+{"id": "math.M.152", "name": "图的连通性判定", "name_en": "Graph connectivity determination", "example": "且此图连通。", "src": "llm"}
+{"id": "math.M.153", "name": "欧拉回路构造", "name_en": "Eulerian circuit construction", "example": "所以只能在起点结束，形成闭合路线。", "src": "llm"}
+{"id": "math.M.154", "name": "图的连通性应用", "name_en": "Application of graph connectivity", "example": "若还有未走过的边，由连通性，已有路线中必有顶点与未走过的边相接。", "src": "llm"}
+{"id": "math.M.155", "name": "欧拉回路判定", "name_en": "Eulerian circuit criterion", "example": "所以它存在欧拉回路，即经过每条边恰好一次并回到出发点的路线。", "src": "llm"}
+{"id": "math.M.156", "name": "中国剩余定理", "name_en": "Chinese remainder theorem", "example": "由中国剩余定理，存在x≡r(mod 2)且x≡s(mod 3)。", "src": "llm"}
+{"id": "math.M.157", "name": "线性无关判定", "name_en": "Linear independence criterion", "example": "因此 α_1,…,α_n 线性无关。", "src": "llm"}
+{"id": "math.M.158", "name": "基的判定", "name_en": "Basis criterion", "example": "n 个线性无关的 n 维向量构成 ℝ^n 的一组基。", "src": "llm"}
+{"id": "math.M.159", "name": "拉格朗日乘数法", "name_en": "Lagrange multiplier method", "example": "由拉格朗日条件n-m_v=λv，加入3边际收益为0。", "src": "llm"}
+{"id": "math.M.160", "name": "正整数良序原理", "name_en": "Well-ordering principle", "example": "正整数不能无限严格递减。", "src": "llm"}
+{"id": "math.M.161", "name": "连续函数保号性", "name_en": "Sign preservation of continuous functions", "example": "当g(0)≠0时，g在0附近的符号由g(0)=2a-1决定。", "src": "llm"}
+{"id": "math.M.162", "name": "范德蒙恒等式", "name_en": "Vandermonde identity", "example": "分母=C(n²,2n−1)。", "src": "llm"}
+{"id": "math.M.163", "name": "线性规划顶点法", "name_en": "Linear programming vertex method", "example": "线性函数在三角形上的最小值可在顶点处取得。", "src": "llm"}
+{"id": "math.M.164", "name": "中位数最优化", "name_en": "Median optimization", "example": "直线上到若干点距离之和最小的位置是这些点的中位数。", "src": "llm"}
+{"id": "math.M.165", "name": "进位制表示分析", "name_en": "Positional numeral representation analysis", "example": "对任意正整数m，2m的二进制表示是在m的二进制表示末尾添上一个0。", "src": "llm"}
+{"id": "math.M.166", "name": "进位制转换", "name_en": "Numeral base conversion", "example": "1＝(1)₂。", "src": "llm"}
