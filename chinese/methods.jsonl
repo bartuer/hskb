@@ -1,0 +1,43 @@
+{"id": "chinese.M.1", "name": "审题定位答题区间", "name_en": "read the question and locate the answer region in the text", "src": "seed"}
+{"id": "chinese.M.2", "name": "筛选整合文本信息", "name_en": "select and combine information", "src": "seed"}
+{"id": "chinese.M.3", "name": "分层概括要点", "name_en": "summarise in layered points", "src": "seed"}
+{"id": "chinese.M.4", "name": "把握文章主旨与观点", "name_en": "grasp the main idea / the author's view", "src": "seed"}
+{"id": "chinese.M.5", "name": "推断作者意图与态度", "name_en": "infer the author's intent / attitude", "src": "seed"}
+{"id": "chinese.M.6", "name": "分析论证结构与方法", "name_en": "analyse argument structure / method", "src": "seed"}
+{"id": "chinese.M.7", "name": "分析表现手法与修辞", "name_en": "analyse a technique / rhetorical device", "src": "seed"}
+{"id": "chinese.M.8", "name": "分析结构与行文思路", "name_en": "analyse structure / line of thought", "src": "seed"}
+{"id": "chinese.M.9", "name": "分析人物形象", "name_en": "analyse a character", "src": "seed"}
+{"id": "chinese.M.10", "name": "分析情节与环境作用", "name_en": "analyse plot / setting and its function", "src": "seed"}
+{"id": "chinese.M.11", "name": "赏析语言风格与表达效果", "name_en": "appreciate language style / effect", "src": "seed"}
+{"id": "chinese.M.12", "name": "结合语境解释词句含义", "name_en": "explain a word / sentence in context", "src": "seed"}
+{"id": "chinese.M.13", "name": "比较异同", "name_en": "compare two texts / views", "src": "seed"}
+{"id": "chinese.M.14", "name": "联系材料迁移运用", "name_en": "link materials / apply to a new case", "src": "seed"}
+{"id": "chinese.M.15", "name": "文言实词虚词推断", "name_en": "infer a classical content / function word", "src": "seed"}
+{"id": "chinese.M.16", "name": "文言句式判断", "name_en": "identify a classical sentence pattern", "src": "seed"}
+{"id": "chinese.M.17", "name": "文言翻译（落实关键词）", "name_en": "translate classical Chinese (key words rendered)", "src": "seed"}
+{"id": "chinese.M.18", "name": "文言断句", "name_en": "punctuate classical text", "src": "seed"}
+{"id": "chinese.M.19", "name": "古代文化常识判断", "name_en": "ancient cultural knowledge", "src": "seed"}
+{"id": "chinese.M.20", "name": "诗歌意象与意境分析", "name_en": "poem: imagery / mood", "src": "seed"}
+{"id": "chinese.M.21", "name": "诗歌情感与主旨把握", "name_en": "poem: emotion / theme", "src": "seed"}
+{"id": "chinese.M.22", "name": "诗歌手法鉴赏", "name_en": "poem: appreciate a technique", "src": "seed"}
+{"id": "chinese.M.23", "name": "名句默写与识记", "name_en": "recite / recall a famous line", "src": "seed"}
+{"id": "chinese.M.24", "name": "字音字形辨析", "name_en": "pronunciation / character form", "src": "seed"}
+{"id": "chinese.M.25", "name": "词语与成语辨析", "name_en": "word / idiom usage", "src": "seed"}
+{"id": "chinese.M.26", "name": "病句辨析与修改", "name_en": "spot and fix a faulty sentence", "src": "seed"}
+{"id": "chinese.M.27", "name": "语句衔接与连贯", "name_en": "sentence linkage / coherence", "src": "seed"}
+{"id": "chinese.M.28", "name": "标点符号运用", "name_en": "punctuation", "src": "seed"}
+{"id": "chinese.M.29", "name": "名著内容与人物理解", "name_en": "classic novel: content / characters", "src": "seed"}
+{"id": "chinese.M.30", "name": "审题立意", "name_en": "essay: interpret the prompt and set the thesis", "src": "seed"}
+{"id": "chinese.M.31", "name": "构思谋篇与选材", "name_en": "essay: plan the structure and choose material", "src": "seed"}
+{"id": "chinese.M.32", "name": "论据与论证展开", "name_en": "essay: evidence and argument", "src": "seed"}
+{"id": "chinese.M.33", "name": "记叙描写与抒情", "name_en": "essay: narration / description / feeling", "src": "seed"}
+{"id": "chinese.M.34", "name": "组织语言规范作答", "name_en": "write the answer in proper form", "src": "seed"}
+{"id": "chinese.M.35", "name": "逐项检验排除", "name_en": "test each option and eliminate", "src": "seed"}
+{"id": "chinese.M.36", "name": "结论检验与作答", "name_en": "check and state the answer", "src": "seed"}
+{"id": "chinese.M.37", "name": "逆向推理", "name_en": "Backward reasoning", "example": "再逆推“人师”一语的前提条件。", "src": "llm"}
+{"id": "chinese.M.38", "name": "假设检验", "name_en": "Hypothesis testing", "example": "采用“逆向检验”的方法：先假设删去第③段，再逐项检查对全文的影响。", "src": "llm"}
+{"id": "chinese.M.39", "name": "数量关系计算", "name_en": "Quantitative calculation", "example": "雨燕体重31—41克，上限只有约1.2—2克。", "src": "llm"}
+{"id": "chinese.M.40", "name": "长句拆分与重组", "name_en": "Sentence splitting and restructuring", "example": "提取句子主干，明确品牌及其打造主体：“海淀食堂”是北京市海淀区打造的助餐服务品牌。", "src": "llm"}
+{"id": "chinese.M.41", "name": "句子成分分析", "name_en": "Sentence constituent analysis", "example": "原句主干是“海淀食堂是……品牌”，其余是多层定语。", "src": "llm"}
+{"id": "chinese.M.42", "name": "评分标准标记", "name_en": "Rubric Labeling", "example": "rubric", "src": "llm"}
+{"id": "chinese.M.43", "name": "文学常识核对", "name_en": "Literary Knowledge Verification", "example": "《边城》的故事发生在湘西小城茶峒。", "src": "llm"}
