@@ -1,0 +1,99 @@
+{"id": "physics.M.1", "name": "提取题给信息", "name_en": "extract the given information (text, figure, table)", "src": "seed"}
+{"id": "physics.M.2", "name": "确定研究对象与过程", "name_en": "choose the object / system and the process", "src": "seed"}
+{"id": "physics.M.3", "name": "建立物理模型", "name_en": "build a physical model (point mass, ideal gas, uniform field ...)", "src": "seed"}
+{"id": "physics.M.4", "name": "受力分析", "name_en": "free-body / force analysis", "src": "seed"}
+{"id": "physics.M.5", "name": "运动过程分析", "name_en": "analyse the motion stage by stage", "src": "seed"}
+{"id": "physics.M.6", "name": "运动学公式计算", "name_en": "kinematics equations", "src": "seed"}
+{"id": "physics.M.7", "name": "牛顿第二定律列式", "name_en": "write Newton's second law", "src": "seed"}
+{"id": "physics.M.8", "name": "整体法与隔离法", "name_en": "whole-system vs isolated-body method", "src": "seed"}
+{"id": "physics.M.9", "name": "圆周运动向心力分析", "name_en": "circular motion: centripetal force", "src": "seed"}
+{"id": "physics.M.10", "name": "万有引力与天体运动", "name_en": "gravitation / orbits", "src": "seed"}
+{"id": "physics.M.11", "name": "动能定理", "name_en": "work-energy theorem", "src": "seed"}
+{"id": "physics.M.12", "name": "机械能守恒与能量守恒", "name_en": "conservation of mechanical / total energy", "src": "seed"}
+{"id": "physics.M.13", "name": "动量定理与动量守恒", "name_en": "impulse-momentum / conservation of momentum", "src": "seed"}
+{"id": "physics.M.14", "name": "功与功率计算", "name_en": "work and power calculation", "src": "seed"}
+{"id": "physics.M.15", "name": "电场力与电场能分析", "name_en": "electric force / field / potential energy", "src": "seed"}
+{"id": "physics.M.16", "name": "带电粒子在场中运动", "name_en": "charged particle in a field", "src": "seed"}
+{"id": "physics.M.17", "name": "电路分析与欧姆定律", "name_en": "circuit analysis / Ohm's law", "src": "seed"}
+{"id": "physics.M.18", "name": "电磁感应（楞次定律/法拉第定律）", "name_en": "electromagnetic induction: Lenz / Faraday", "src": "seed"}
+{"id": "physics.M.19", "name": "安培力与洛伦兹力", "name_en": "Ampere / Lorentz force", "src": "seed"}
+{"id": "physics.M.20", "name": "交流电与变压器", "name_en": "alternating current / transformer", "src": "seed"}
+{"id": "physics.M.21", "name": "振动与波的分析", "name_en": "oscillation / wave analysis", "src": "seed"}
+{"id": "physics.M.22", "name": "光的折射反射与干涉", "name_en": "optics: reflection, refraction, interference", "src": "seed"}
+{"id": "physics.M.23", "name": "热学与气体状态方程", "name_en": "thermodynamics / gas laws", "src": "seed"}
+{"id": "physics.M.24", "name": "原子与原子核物理", "name_en": "atomic / nuclear physics", "src": "seed"}
+{"id": "physics.M.25", "name": "图像分析（斜率/面积）", "name_en": "read a graph: slope / area", "src": "seed"}
+{"id": "physics.M.26", "name": "临界与极值条件分析", "name_en": "critical / extreme condition", "src": "seed"}
+{"id": "physics.M.27", "name": "矢量合成与分解", "name_en": "compose / resolve vectors", "src": "seed"}
+{"id": "physics.M.28", "name": "对称与等效法", "name_en": "symmetry / equivalence method", "src": "seed"}
+{"id": "physics.M.29", "name": "比例与估算", "name_en": "proportion / order-of-magnitude estimate", "src": "seed"}
+{"id": "physics.M.30", "name": "单位与量纲检验", "name_en": "units / dimensional check", "src": "seed"}
+{"id": "physics.M.31", "name": "实验原理与器材选择", "name_en": "experiment principle / choose apparatus", "src": "seed"}
+{"id": "physics.M.32", "name": "实验数据处理与误差分析", "name_en": "process data / error analysis", "src": "seed"}
+{"id": "physics.M.33", "name": "科学论证与解释现象", "name_en": "argue scientifically / explain a phenomenon", "src": "seed"}
+{"id": "physics.M.34", "name": "逐项检验排除", "name_en": "test each option and eliminate", "src": "seed"}
+{"id": "physics.M.35", "name": "结论检验与作答", "name_en": "check and state the answer", "src": "seed"}
+{"id": "physics.M.36", "name": "目标倒推法", "name_en": "Backward reasoning", "example": "a．从所求场强倒推，需要先求试探电荷受到的电场力，再利用场强定义。", "src": "llm"}
+{"id": "physics.M.37", "name": "控制变量法", "name_en": "Control of variables", "example": "探究加速度与质量的关系，应采用控制变量法：保持两小车所受合外力相同，改变小车的质量。", "src": "llm"}
+{"id": "physics.M.38", "name": "几何关系推导", "name_en": "Geometric deduction", "example": "因此CP与y轴的夹角为60°。", "src": "llm"}
+{"id": "physics.M.39", "name": "代数运算", "name_en": "Algebraic calculation", "example": "所以R＝2a/√3。", "src": "llm"}
+{"id": "physics.M.40", "name": "微分方程求解", "name_en": "Solving differential equations", "example": "解上述方程得I(t)=\\frac ER\\left(1-e^{-Rt/L}\\right)。", "src": "llm"}
+{"id": "physics.M.41", "name": "安培定则判定磁场方向", "name_en": "Ampere's right-hand rule", "example": "根据图示绕向和安培定则，M在线圈内部产生的磁场方向向右。", "src": "llm"}
+{"id": "physics.M.42", "name": "磁极方向判定", "name_en": "Determining magnetic pole orientation", "example": "因此M的右端与P的左端均为N极。", "src": "llm"}
+{"id": "physics.M.43", "name": "安培定则判定电流方向", "name_en": "Determining current direction using Ampere's right-hand rule", "example": "结合P的绕向和安培定则，感应电流从P的左端流入、右端流出。", "src": "llm"}
+{"id": "physics.M.44", "name": "阿基米德原理计算", "name_en": "Archimedes principle calculation", "example": "气球受到的浮力为f=ρ(T_b)gV。", "src": "llm"}
+{"id": "physics.M.45", "name": "密度与重力计算", "name_en": "Density and weight calculation", "example": "气球内空气的重力为G=ρ(T_a)gV。", "src": "llm"}
+{"id": "physics.M.46", "name": "密度与质量计算", "name_en": "Density and mass calculation", "example": "(ii) 球内热空气的质量为m_a=ρ_aV。", "src": "llm"}
+{"id": "physics.M.47", "name": "重力计算", "name_en": "Weight calculation", "example": "因此G内=m_ag。", "src": "llm"}
+{"id": "physics.M.48", "name": "质量守恒", "name_en": "Conservation of mass", "example": "水流稳定时，单位时间内到达玩具底面的水的质量等于单位时间内喷出的水的质量，为ρSv₀。", "src": "llm"}
+{"id": "physics.M.49", "name": "求导法", "name_en": "Differentiation", "example": "则a=ωvₘcos(ωt)。", "src": "llm"}
+{"id": "physics.M.50", "name": "积分计算", "name_en": "Integration", "example": "于是Uc－Ub＝∫₀ˡBωr dr＝½Bωl²。", "src": "llm"}
+{"id": "physics.M.51", "name": "角动量守恒", "name_en": "Conservation of angular momentum", "example": "故角动量守恒：mr₂v入=mr₁v出。", "src": "llm"}
+{"id": "physics.M.52", "name": "比值定义法辨析", "name_en": "Ratio definition analysis", "example": "比值定义法是用两个物理量的比值定义一个新的物理量，以描述研究对象的某种性质。", "src": "llm"}
+{"id": "physics.M.53", "name": "运动轨迹包络线法", "name_en": "Trajectory envelope method", "example": "取包络线（安全抛物线）：d=v²/(2a)−aR²/(2v²)。", "src": "llm"}
+{"id": "physics.M.54", "name": "斯特藩–玻尔兹曼定律应用", "name_en": "Stefan–Boltzmann law application", "example": "I=\\sigma T_{\\text{火}}^4。", "src": "llm"}
+{"id": "physics.M.55", "name": "黑体辐射定律应用", "name_en": "Application of blackbody radiation law", "example": "② P₁/(4πR₁²)=σT₁⁴。", "src": "llm"}
+{"id": "physics.M.56", "name": "圆周运动运动学关系", "name_en": "Circular motion kinematic relations", "example": "线速度v=ωr。", "src": "llm"}
+{"id": "physics.M.57", "name": "类比法", "name_en": "Analogy", "example": "由题意，磁动势、磁通量和磁阻分别类比电路中的电动势、电流和电阻。", "src": "llm"}
+{"id": "physics.M.58", "name": "高斯定律应用", "name_en": "Gauss's law application", "example": "根据（1）的结果可知E_bA=4πkq。", "src": "llm"}
+{"id": "physics.M.59", "name": "电动势定义应用", "name_en": "Application of electromotive force definition", "example": "ε=W非/|q|。", "src": "llm"}
+{"id": "physics.M.60", "name": "安培环路定律应用", "name_en": "Application of Ampere's circuital law", "example": "由对称性及安培环路定律，B·2πr=0。", "src": "llm"}
+{"id": "physics.M.61", "name": "压强定义应用", "name_en": "Application of pressure definition", "example": "p=F/a²。", "src": "llm"}
+{"id": "physics.M.62", "name": "体积流量关系应用", "name_en": "Application of volumetric flow relation", "example": "设液态钠的流速为v，根据流量的定义有Q=a²v。", "src": "llm"}
+{"id": "physics.M.63", "name": "微元法", "name_en": "Infinitesimal element method", "example": "将充电过程分成许多小段。", "src": "llm"}
+{"id": "physics.M.64", "name": "力的示意图绘制", "name_en": "Force diagram drawing", "example": "从木棒与墙面的接触处沿支持力方向画出带箭头的线段，标为N。", "src": "llm"}
+{"id": "physics.M.65", "name": "力的图示法", "name_en": "Force diagram construction", "example": "力的图示要表示力的大小、方向和作用点。", "src": "llm"}
+{"id": "physics.M.66", "name": "分类讨论法", "name_en": "Case analysis", "example": "题目未说明两球原来带同种还是异种电荷，因此逐一讨论。", "src": "llm"}
+{"id": "physics.M.67", "name": "磁通量计算", "name_en": "Magnetic flux calculation", "example": "磁通量公式为Φ=BS cosθ，其中θ是磁场方向与线圈平面法线的夹角。", "src": "llm"}
+{"id": "physics.M.68", "name": "动量定义应用", "name_en": "Application of momentum definition", "example": "根据动量的定义，初动量p₁=mv₁=5×5=25 kg·m/s。", "src": "llm"}
+{"id": "physics.M.69", "name": "动量变化量定义应用", "name_en": "Application of momentum change definition", "example": "动量的变化量等于末动量减去初动量：Δp=p₂-p₁。", "src": "llm"}
+{"id": "physics.M.70", "name": "小量近似法", "name_en": "Small-quantity approximation", "example": "由数学关系lim(θ→0)(sinθ/θ)=1，偏角很小时有sinθ≈θ。", "src": "llm"}
+{"id": "physics.M.71", "name": "反例法", "name_en": "Counterexample method", "example": "从题目中的“所有”入手检验：只要找到一种固态与液态之间的转变不经过液晶态的物质，就能否定这一说法。", "src": "llm"}
+{"id": "physics.M.72", "name": "资料检索与核验", "name_en": "Source retrieval and verification", "example": "可在中国政府网（www.gov.cn）检索《新时代的中国北斗》白皮书、《数字中国建设整体布局规划》。", "src": "llm"}
+{"id": "physics.M.73", "name": "液体静压公式应用", "name_en": "Hydrostatic pressure formula application", "example": "水中深度为h处的压强为p=p₀+ρgh，其中p₀为水面上方的大气压强。", "src": "llm"}
+{"id": "physics.M.74", "name": "液体压强分析", "name_en": "Hydrostatic pressure analysis", "example": "将试管稍向上提起，管内气体受到的压强减小。", "src": "llm"}
+{"id": "physics.M.75", "name": "资料分类整理", "name_en": "Information classification", "example": "可按时间顺序，将材料的性能、加工技术与用途联系起来整理。", "src": "llm"}
+{"id": "physics.M.76", "name": "资料核查", "name_en": "Source verification", "example": "核查时应注意：材料最早出现的时间不等于广泛使用的时间。", "src": "llm"}
+{"id": "physics.M.77", "name": "资料检索", "name_en": "Information retrieval", "example": "可查阅《中国大百科全书》中有关陶瓷、青铜器、钢铁、高分子材料及半导体的条目。", "src": "llm"}
+{"id": "physics.M.78", "name": "力矩分析", "name_en": "Torque analysis", "example": "重力对转轴产生使斗向左转的力矩。", "src": "llm"}
+{"id": "physics.M.79", "name": "力矩平衡法", "name_en": "Torque equilibrium", "example": "保持平衡时有Th=mgd。", "src": "llm"}
+{"id": "physics.M.80", "name": "运动示意图绘制", "name_en": "Motion diagram drawing", "example": "以汽车逆时针运动为例，先画一个圆，取最右端为位置A。", "src": "llm"}
+{"id": "physics.M.81", "name": "轨迹绘制", "name_en": "Trajectory plotting", "example": "作图时，以x为横轴、y为纵轴，在第一象限描出这条曲线：它从原点出发，起初切线沿y轴方向，随后向右弯曲，且逐渐变平。", "src": "llm"}
+{"id": "physics.M.82", "name": "观测归纳法", "name_en": "Observational induction", "example": "开普勒通过分析、归纳第谷积累的大量精确的行星观测数据，发现绕同一中心天体运动的各行星，其轨道半长轴的三次方与公转周期的平方之比相同。", "src": "llm"}
+{"id": "physics.M.83", "name": "时间膨胀公式应用", "name_en": "Time dilation formula application", "example": "根据狭义相对论的时间膨胀公式，地面上的人认为这段过程经历的时间为Δt=Δτ/√(1−v²/c²)。", "src": "llm"}
+{"id": "physics.M.84", "name": "洛伦兹变换", "name_en": "Lorentz transformation", "example": "根据洛伦兹变换，火车系中Δt′＝γ[Δt－vΔx/c²]，其中γ＝1/√(1－v²/c²)。", "src": "llm"}
+{"id": "physics.M.85", "name": "反证法", "name_en": "Proof by contradiction", "example": "这与选定零电势参考点后，电场中每一点的电势都有唯一确定的值相矛盾。", "src": "llm"}
+{"id": "physics.M.86", "name": "逐层递推法", "name_en": "Layer-by-layer recursive reasoning", "example": "如此逐层推至整个电路，可知整个电路的等效电阻必增大。证毕。", "src": "llm"}
+{"id": "physics.M.87", "name": "效率定义应用", "name_en": "Efficiency definition application", "example": "装置的效率为水吸收的热量与消耗电能之比，即η＝Q吸/W×100%。", "src": "llm"}
+{"id": "physics.M.88", "name": "动能公式应用", "name_en": "Kinetic energy formula application", "example": "这部分空气的动能为ΔE=½Δmv²。", "src": "llm"}
+{"id": "physics.M.89", "name": "结构示意图绘制", "name_en": "Structural schematic drawing", "example": "设计示意图（侧视）：\n 钢制缝衣针、大头针\n    ─── ──\n ┌────────┐\n └────────┘ ← 薄底塑料浅盘\n    [永磁体] ← 粘接在盘底外侧", "src": "llm"}
+{"id": "physics.M.90", "name": "冲量定义应用", "name_en": "Application of impulse definition", "example": "对于恒力，冲量为矢量I＝Ft。", "src": "llm"}
+{"id": "physics.M.91", "name": "光的直线传播分析", "name_en": "Rectilinear propagation of light analysis", "example": "根据光沿直线传播，太阳上每个点发出的光通过三角形孔，都会在光屏上形成一个三角形光斑。", "src": "llm"}
+{"id": "physics.M.92", "name": "比热容公式应用", "name_en": "Specific heat capacity formula application", "example": "这段时间内散失的热量约为Q₁=cmΔT。", "src": "llm"}
+{"id": "physics.M.93", "name": "德布罗意关系应用", "name_en": "De Broglie relation application", "example": "根据德布罗意关系，物体的波长λ=h/p。", "src": "llm"}
+{"id": "physics.M.94", "name": "燃料热值公式应用", "name_en": "Fuel calorific value formula application", "example": "若燃气热值为q（J/m³），则燃气完全燃烧放出的热量为Q放＝q(V₂－V₁)。", "src": "llm"}
+{"id": "physics.M.95", "name": "容抗与感抗分析", "name_en": "Capacitive and inductive reactance analysis", "example": "电容的容抗为X_C＝1/(2πfC)。", "src": "llm"}
+{"id": "physics.M.96", "name": "转动惯量计算", "name_en": "Moment of inertia calculation", "example": "转动惯量I=m(L/2)²+mL²。", "src": "llm"}
+{"id": "physics.M.97", "name": "转动定律应用", "name_en": "Application of rotational dynamics", "example": "故ω₀²=M/(Iθ)。", "src": "llm"}
+{"id": "physics.M.98", "name": "电流定义应用", "name_en": "Application of current definition", "example": "根据I=q/t=N'e/t。", "src": "llm"}
+{"id": "physics.M.99", "name": "直接比较法", "name_en": "Direct comparison", "example": "C. 直接比较法：是直接比较两个物理量的大小，如比较长度。", "src": "llm"}
