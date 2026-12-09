@@ -1,0 +1,48 @@
+{"id": "biology.M.1", "name": "提取题给信息", "name_en": "extract the given information (text, figure, table)", "src": "seed"}
+{"id": "biology.M.2", "name": "新情境信息迁移", "name_en": "transfer textbook knowledge to a new context / passage", "src": "seed"}
+{"id": "biology.M.3", "name": "结构与功能相适应分析", "name_en": "structure-function reasoning", "src": "seed"}
+{"id": "biology.M.4", "name": "细胞结构与物质组成判断", "name_en": "cell structure / molecular composition", "src": "seed"}
+{"id": "biology.M.5", "name": "物质跨膜运输分析", "name_en": "transport across membranes", "src": "seed"}
+{"id": "biology.M.6", "name": "酶与ATP分析", "name_en": "enzymes / ATP", "src": "seed"}
+{"id": "biology.M.7", "name": "光合作用与细胞呼吸分析", "name_en": "photosynthesis / cellular respiration", "src": "seed"}
+{"id": "biology.M.8", "name": "细胞分裂过程分析（有丝/减数）", "name_en": "cell division: mitosis / meiosis", "src": "seed"}
+{"id": "biology.M.9", "name": "细胞分化衰老与凋亡", "name_en": "differentiation / ageing / apoptosis", "src": "seed"}
+{"id": "biology.M.10", "name": "遗传规律与分离比推断", "name_en": "Mendelian ratios: segregation / independent assortment", "src": "seed"}
+{"id": "biology.M.11", "name": "遗传系谱图分析", "name_en": "pedigree analysis", "src": "seed"}
+{"id": "biology.M.12", "name": "伴性遗传与连锁判断", "name_en": "sex-linked inheritance / linkage", "src": "seed"}
+{"id": "biology.M.13", "name": "遗传概率计算", "name_en": "genetic probability calculation", "src": "seed"}
+{"id": "biology.M.14", "name": "DNA复制转录与翻译分析", "name_en": "DNA replication / transcription / translation", "src": "seed"}
+{"id": "biology.M.15", "name": "基因表达调控与表观遗传", "name_en": "gene regulation / epigenetics", "src": "seed"}
+{"id": "biology.M.16", "name": "变异类型判断（突变/重组/染色体）", "name_en": "classify a variation: mutation / recombination / chromosomal", "src": "seed"}
+{"id": "biology.M.17", "name": "进化与种群基因频率", "name_en": "evolution / allele frequency", "src": "seed"}
+{"id": "biology.M.18", "name": "神经调节分析", "name_en": "nervous regulation: reflex arc, potentials, synapse", "src": "seed"}
+{"id": "biology.M.19", "name": "激素调节与反馈", "name_en": "hormonal regulation / feedback", "src": "seed"}
+{"id": "biology.M.20", "name": "免疫调节分析", "name_en": "immune regulation", "src": "seed"}
+{"id": "biology.M.21", "name": "植物激素作用分析", "name_en": "plant hormones", "src": "seed"}
+{"id": "biology.M.22", "name": "内环境稳态分析", "name_en": "homeostasis of the internal environment", "src": "seed"}
+{"id": "biology.M.23", "name": "种群与群落分析", "name_en": "populations / communities", "src": "seed"}
+{"id": "biology.M.24", "name": "生态系统能量流动与物质循环", "name_en": "ecosystem energy flow / matter cycling", "src": "seed"}
+{"id": "biology.M.25", "name": "生态计算（能量传递/种群数量）", "name_en": "ecological calculation: energy transfer / population size", "src": "seed"}
+{"id": "biology.M.26", "name": "生物技术与工程原理", "name_en": "biotechnology: gene / cell / fermentation engineering", "src": "seed"}
+{"id": "biology.M.27", "name": "实验目的与变量确定", "name_en": "experiment aim / independent, dependent, controlled variables", "src": "seed"}
+{"id": "biology.M.28", "name": "实验设计与对照设置", "name_en": "design an experiment / set controls", "src": "seed"}
+{"id": "biology.M.29", "name": "预测实验结果与结论", "name_en": "predict results and conclusions", "src": "seed"}
+{"id": "biology.M.30", "name": "图表数据分析", "name_en": "analyse a graph / table of data", "src": "seed"}
+{"id": "biology.M.31", "name": "构建模型与概念图", "name_en": "build a model / concept map", "src": "seed"}
+{"id": "biology.M.32", "name": "科学论证与解释现象", "name_en": "argue scientifically / explain a phenomenon", "src": "seed"}
+{"id": "biology.M.33", "name": "社会责任与应用判断", "name_en": "apply to health, environment, society", "src": "seed"}
+{"id": "biology.M.34", "name": "逐项检验排除", "name_en": "test each option and eliminate", "src": "seed"}
+{"id": "biology.M.35", "name": "结论检验与作答", "name_en": "check and state the answer", "src": "seed"}
+{"id": "biology.M.36", "name": "目标逆推分析", "name_en": "Goal-oriented backward reasoning", "example": "按“从目标倒推需要满足的条件”来分析。", "src": "llm"}
+{"id": "biology.M.37", "name": "组合计数", "name_en": "Combinatorial counting", "example": "共有C₄²＝6种组合。", "src": "llm"}
+{"id": "biology.M.38", "name": "几何量计算", "name_en": "Geometric calculation", "example": "若模型是边长为a的正方体，则表面积为6a²。", "src": "llm"}
+{"id": "biology.M.39", "name": "数学运算", "name_en": "Mathematical calculation", "example": "比值为6/a。", "src": "llm"}
+{"id": "biology.M.40", "name": "几何体积计算", "name_en": "Geometric volume calculation", "example": "当a≥1时，整个“细胞”的体积为a³。", "src": "llm"}
+{"id": "biology.M.41", "name": "资料检索与核实", "name_en": "Information retrieval and verification", "example": "寻找答案可优先采用网络检索，使用“减数分裂异常”“染色体不分离”“未减数配子”等关键词。", "src": "llm"}
+{"id": "biology.M.42", "name": "同位素示踪法", "name_en": "Isotope tracing", "example": "赫尔希和蔡斯分别用³²P标记噬菌体的DNA、用³⁵S标记噬菌体的蛋白质外壳。", "src": "llm"}
+{"id": "biology.M.43", "name": "类比推理", "name_en": "Analogical reasoning", "example": "与26个字母能组成无数词句、二进制的0和1能存储海量信息相同。", "src": "llm"}
+{"id": "biology.M.44", "name": "提出假说", "name_en": "Hypothesis formulation", "example": "提出假说：神经元与心肌细胞之间通过化学信号传递信息。", "src": "llm"}
+{"id": "biology.M.45", "name": "实验观察与记录", "name_en": "Experimental observation and recording", "example": "实验过程中及时记录现象和原始数据。", "src": "llm"}
+{"id": "biology.M.46", "name": "交流与评价", "name_en": "Communication and evaluation", "example": "与同学交换记录，从真实性、完整性、准确性和条理性等方面互评。", "src": "llm"}
+{"id": "biology.M.47", "name": "生物绘图", "name_en": "Biological drawing", "example": "生物绘图用铅笔，点点表示明暗，图注、比例清楚。", "src": "llm"}
+{"id": "biology.M.48", "name": "提出科学问题", "name_en": "Formulating scientific questions", "example": "精子依靠什么分子识别同种卵细胞？", "src": "llm"}
