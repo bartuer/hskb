@@ -82,3 +82,4 @@
 {"id": "english.M.82", "name": "图文匹配", "name_en": "Matching Images to Text", "example": "Place a picture of a teacher helping students beside the opening.", "src": "llm"}
 {"id": "english.M.83", "name": "记忆提取", "name_en": "Memory retrieval", "example": "根据对这套题听力内容的印象，寄往美国的是中国的绿茶。", "src": "llm"}
 {"id": "english.M.84", "name": "重复成分省略", "name_en": "Ellipsis of repeated elements", "example": "than 后的 wearing 可以省略。", "src": "llm"}
+{"id": "english.M.85", "name": "无依据猜测", "name_en": "Unsupported guessing", "example": "这个职业最有特色,听力题常拿它作考点,所以在无依据时只能凭此猜测。", "src": "llm"}

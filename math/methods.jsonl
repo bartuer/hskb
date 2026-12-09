@@ -164,3 +164,5 @@
 {"id": "math.M.164", "name": "中位数最优化", "name_en": "Median optimization", "example": "直线上到若干点距离之和最小的位置是这些点的中位数。", "src": "llm"}
 {"id": "math.M.165", "name": "进位制表示分析", "name_en": "Positional numeral representation analysis", "example": "对任意正整数m，2m的二进制表示是在m的二进制表示末尾添上一个0。", "src": "llm"}
 {"id": "math.M.166", "name": "进位制转换", "name_en": "Numeral base conversion", "example": "1＝(1)₂。", "src": "llm"}
+{"id": "math.M.167", "name": "向量叉积计算", "name_en": "Vector cross product computation", "example": "叉积=(8,-8,-4)。", "src": "llm"}
+{"id": "math.M.168", "name": "向量叉积求面积", "name_en": "Area calculation using vector cross products", "example": "面积=1/2×12=6。", "src": "llm"}
