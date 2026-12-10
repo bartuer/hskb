@@ -3204,7 +3204,7 @@
 {"id": "math.tb-pepa-bx2.9.2.105", "source": "tb-pepa-bx2", "page": 222, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:50Z", "first_problems": ["第（1）、（2）、（3）问均将原文“总样本”写成了“总体样本”，各多出一个“体”字。"], "fixed_tried": true}
 {"id": "math.tb-pepa-bx2.10.1.103", "source": "tb-pepa-bx2", "page": 238, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:45Z"}
 {"id": "math.tb-pepa-bx2.6.2.3", "source": "tb-pepa-bx2", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:47Z"}
-{"id": "math.tb-pepa-xb1.1.0.12", "source": "tb-pepa-xb1", "page": 54, "exact": false, "first_exact": false, "problems": ["记录的figures非空，但原页未见第12题四棱锥S-ABCD的对应配图。"], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:50Z", "first_problems": ["记录声明有配图，但原页第12题没有对应配图。"], "fixed_tried": true}
+{"id": "math.tb-pepa-xb1.1.0.12", "source": "tb-pepa-xb1", "page": 54, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:50Z", "first_problems": ["记录声明有配图，但原页第12题没有对应配图。"], "fixed_tried": true, "reread": {"outcome": "deep", "round": 9, "ts": "2026-12-10T07:59:35Z"}}
 {"id": "math.tb-pepa-xb1.2.0.5", "source": "tb-pepa-xb1", "page": 107, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:50Z"}
 {"id": "math.tb-pepa-xb1.1.1.6", "source": "tb-pepa-xb1", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:48Z"}
 {"id": "math.tb-pepa-xb1.1.3.102", "source": "tb-pepa-xb1", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T11:19:50Z"}
@@ -4596,5 +4596,5 @@
 {"id": "math.xc-em.2025.q5", "source": "xc-em-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:47:20Z"}
 {"id": "math.xc-em.2025.q2", "source": "xc-em-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:47:37Z"}
 {"id": "math.xc-em.2025.q10", "source": "xc-em-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:47:37Z"}
-{"id": "math.hd-ym.2023.q5", "source": "hd-ym-2023", "page": null, "exact": false, "first_exact": false, "fixed_tried": true, "problems": ["no page: item not located in the source pdf (repage found none)"], "model": null, "ts": "2026-12-09T14:48:29Z"}
-{"id": "math.xc-ym.2018-li.q1", "source": "xc-ym-2018-li", "page": null, "exact": false, "first_exact": false, "fixed_tried": true, "problems": ["no page: item not located in the source pdf (repage found none)"], "model": null, "ts": "2026-12-09T14:48:29Z"}
+{"id": "math.hd-ym.2023.q5", "source": "hd-ym-2023", "page": 3, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "reread": {"outcome": "deep", "round": 1, "ts": "2026-12-10T07:57:10Z"}}
+{"id": "math.xc-ym.2018-li.q1", "source": "xc-ym-2018-li", "page": 1, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "reread": {"outcome": "deep", "round": 1, "ts": "2026-12-10T07:57:10Z"}}
