@@ -1,0 +1,26 @@
+{"id": "math.hd-qm.2024.q16.1", "outcome": "reread", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "physics.hd-em-2020-fk.q17.1", "outcome": "reread", "x": {"gpt-6.1-sol": [false, ["记录的 figures 非空，但所提供的两页原图中均无对应的实验装置图或图像，仅有文字提及图2、图3、图4。"]], "claude-sonnet-5-5": [false, ["The stem text of sub-question (1) matches the page. However, the record lists 6 figures, and neither page image contains any figure. The text refers to 图2, 图3 and 图4, but no plots appear on these pages. The figure attachments cannot be confirmed against the page."]]}}
+{"id": "physics.hd-em-2020-fk.q17.2", "outcome": "reread", "x": {"gpt-6.1-sol": [false, ["记录的 figures 非空，但提供的两页原图中均未出现相应实验图或图线（包括题干所指的图2）。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "physics.hd-em-2020-fk.q17.3", "outcome": "reread", "x": {"gpt-6.1-sol": [false, ["记录的figures非空，但所提供的两页图片中均未出现题干所述的图3（四幅关系图）。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "physics.xc-em.2021.q19.1", "outcome": "fixed", "x": {"gpt-6.1-sol": [false, ["记录标注有图片，但所给页面中没有对应的题目插图。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "physics.xc-ym.2018.q23.1", "outcome": "fixed", "x": {"gpt-6.1-sol": [false, ["（1）b中原文为“并求出电容器的电容C₀”，记录写成了“电容C”，缺少下标0。", "记录的figures非空，但所给页面中没有对应的电容器充电电路图及i-t图像；第二张图片中的图属于另一道题。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "biology.hd-qm.2017.q3", "outcome": "fixed", "x": {"gpt-6.1-sol": [false, ["题干不符：原图有“使肿瘤生长”等表述，并非记录中的“使癌细胞‘永生’。癌细胞因此持续分裂”。", "A项不符：原图为染色体“螺旋化”相关表述，记录写成了“解螺旋”。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "biology.hd-ym.2017.q29.4", "outcome": "fixed", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "biology.hd-ym-2023-var16-18.u21.5", "outcome": "fixed", "x": {"gpt-6.1-sol": [false, ["记录缺少选项：A. 除草；B. 遮光；C. 疏果；D. 松土。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "biology.tb-pep-xb3.u1.3.1", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "biology.xc-qm.2021.q19.3", "outcome": "reread", "x": {"gpt-6.1-sol": [false, ["记录关联了两幅图，但页面中未见对应的 CRISPR/Cas9 示意图，仅有“图1”“图2（3）”标注；第二页的图属于第20题。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "chinese.hd-em.2021.q8", "outcome": "fixed", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "chinese.hd-qm.2016.q11.2", "outcome": "reread", "x": {"gpt-6.1-sol": [false, ["题干中“伯旼之贤”应为“伯皎之贤”。"]], "claude-sonnet-5-5": [false, ["The record has an extra word “者”. The page reads “伯旼之贤所可称道，盖如是而已”, with no “者” after “称道”, but the record has “所可称道者，盖如是而已”."]]}}
+{"id": "chinese.hd-qm.2019.q6.3", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "chinese.xc-ym.2018.q12.2", "outcome": "fixed", "x": {"gpt-6.1-sol": [false, ["题干中的“译为现代汉语”与原图不符，原图为“译成现代汉语”。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "chinese.xc-ym.2024.q12", "outcome": "reread", "x": {"gpt-6.1-sol": [false, ["A项前半句“手把冻醪秋露重”与原图文字不符。"]], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.hd-ym.2018.q0", "outcome": "reread", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.tb-bnu-bx1.u1.lesson2.2", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.tb-bnu-bx1.u3.lesson1.10", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.tb-bnu-bx3.u8.wb.lesson3.1", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.tb-pep-bx1.u1.usingwords.4", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [false, ["In item 4 the record ends with 'if you try your best now.' The page reads 'if you try your best.' The word 'now' is extra and does not appear on the page."]]}}
+{"id": "english.tb-pep-bx3.u5.reading.5", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.tb-pep-xb1.u5.reading.2.4", "outcome": "repage", "x": {"gpt-6.1-sol": [false, ["The stem adds “Read the text and then answer the questions on page 93.”, which does not appear on the supplied pages."]], "claude-sonnet-5-5": [false, ["The stem begins with \"Read the text and then answer the questions on page 93.\" This sentence does not appear on the page. The page shows only the question itself, numbered 4 in the list, and the sentence is also wrong in saying \"on page 93\", since the page shown is page 93. The question sentence \"Based on the context, what do you think the sentence 'Life in big cities is not all it's cracked up to be' means?\" matches the page."]]}}
+{"id": "english.tb-pep-xb3.u4.usingwords.2.7", "outcome": "reread", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.tb-pep-xb4.u5.vocabulary.3", "outcome": "repage", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
+{"id": "english.xc-em.2019.q47", "outcome": "reread", "x": {"gpt-6.1-sol": [true, []], "claude-sonnet-5-5": [true, []]}}
