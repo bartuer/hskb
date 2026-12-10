@@ -3518,4 +3518,4 @@
 {"id": "biology.hd-em.2024.q12", "source": "hd-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:47:48Z"}
 {"id": "biology.hd-em.2024.q11", "source": "hd-em-2024", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:48:04Z"}
 {"id": "biology.hd-qm.2017.q26", "source": "hd-qm-2017", "page": 4, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:59Z", "reread": {"outcome": "deep", "round": 1, "ts": "2026-12-10T07:57:10Z"}}
-{"id": "biology.hd-ym.2017.q31.1", "source": "hd-ym-2017", "page": null, "exact": false, "first_exact": false, "fixed_tried": true, "problems": ["no page: item not located in the source pdf (repage found none)"], "model": null, "ts": "2026-12-09T14:48:59Z"}
+{"id": "biology.hd-ym.2017.q31.1", "source": "hd-ym-2017", "page": 14, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:59Z", "reread": {"outcome": "figure-reread", "checker": "gpt-6.1-sol", "ts": "2026-12-10T21:43:19Z"}}
