@@ -1,0 +1,457 @@
+[
+{
+"id": "biology.bjgk.2018.q31.4",
+"type": "blank",
+"category": "key-wrong",
+"reason": "This is the 2018 Beijing biology item, where the blank refers to adjusting the 'proportion' (比例) of biomass among species in the food web, so the key '方向' (direction) does not fit and is most likely misaligned or wrong, while the AI answer '比例' matches the original answer.",
+"error": null
+},
+{
+"id": "biology.bjgk.2023.q20.3",
+"type": "blank",
+"category": "key-wrong",
+"reason": "The logical research sequence is to mutagenize m (②), screen suppressor mutants (④), identify the responsible genes (③), and only then determine the encoded proteins' localization and function (①), so the correct order is ②④③①, which matches the published answer to this 2021 Beijing question and suggests the key's swap of ① and ③ is a transcription error.",
+"error": null
+},
+{
+"id": "biology.bjgk.2023.q21.2",
+"type": "blank",
+"category": "stem-incomplete",
+"reason": "The answer depends on the labeled points (O, P, Q, R, etc.) in the referenced figure, which is missing from the question text, so the solvers could only guess which points mark the start and end of DNA replication.",
+"error": null
+},
+{
+"id": "biology.hd-qm.2017.q20",
+"type": "choice",
+"category": "key-wrong",
+"reason": "E. coli and yeast are common host (recipient) cells, not vectors, so B is false; D (Agrobacterium-mediated transfer into plant cells) is the correct statement, as all six AI tries answered.",
+"error": null
+},
+{
+"id": "biology.hd-qm.2017.q3.3",
+"type": "blank",
+"category": "key-wrong",
+"reason": "The official key \"小于患者的相应差值\" (smaller than the patients' corresponding difference) is a numerical comparison that belongs to a different sub-question, so it cannot answer this two-blank item about where the nanogold particles gather and how B protein works.",
+"error": null
+},
+{
+"id": "biology.hd-qm.2017.q8",
+"type": "choice",
+"category": "key-wrong",
+"reason": "In this classic chicken barred-feather cross the trait is clearly sex-linked, so statement A is true; the incorrect statement is D (the parent barred rooster is Z^BZ^B while the offspring rooster is Z^BZ^b), and both solvers consistently chose D, so the key A appears wrong.",
+"error": null
+},
+{
+"id": "biology.hd-qm.2017.q9",
+"type": "choice",
+"category": "key-wrong",
+"reason": "By standard biology, A (prenatal diagnosis) is the reasonable measure, while D is wrong because the mode of inheritance is determined by surveying affected families, not random population sampling, so the official key of D appears incorrect.",
+"error": null
+},
+{
+"id": "biology.hd-ym-2023-bs.q19",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Statement B is the false one, since trypan blue stains dead cells and cannot enter living, metabolically active cells; statement A is correct because Hydrilla (黑藻) leaves stay alive in clear water, so the key 'A' is wrong and the AI's unanimous 'B' is right.",
+"error": null
+},
+{
+"id": "biology.hd-ym-2023-var16-18.u16.3",
+"type": "open",
+"category": "stem-incomplete",
+"reason": "The answer depends entirely on the bar chart of ARC/DMH/LH activity, which is only an image reference and not available as data, so the solvers apparently guessed ARC from textbook knowledge of leptin action, while the key's answer (LH) rests on chart values we cannot see.",
+"error": null
+},
+{
+"id": "biology.hd-ym.2025.q20.4",
+"type": "blank",
+"category": "stem-incomplete",
+"reason": "The choice of WT over d14, and what the D14M construct does, depend on how D14M was defined in earlier parts of the shared question, which are missing from the text we hold, so the AI could not justify the key's WT background.",
+"error": null
+},
+{
+"id": "biology.xc-em.2023.q20.5",
+"type": "open",
+"category": "key-wrong",
+"reason": "The official key explains how dexamethasone causes diabetes (via the K and P genes and gluconeogenesis), but the question asks how MCF7 cells become drug-resistant, so the key belongs to a different part of the problem.",
+"error": null
+},
+{
+"id": "biology.xc-qm.2021.q18.3",
+"type": "open",
+"category": "stem-incomplete",
+"reason": "The question says to combine 'all the information above,' but the results from parts (1)–(2) and the diagram layout exist only as an unseen image, so the stem we hold lacks the data needed to fix the box order (the key is also only an image).",
+"error": null
+},
+{
+"id": "biology.xc-ym.2023.q21.5",
+"type": "open",
+"category": "stem-incomplete",
+"reason": "The key's steps (darkness, red light, blue light, red+blue light) depend on a light-controlled genetic circuit described in earlier parts or a figure that the stem we hold omits, so the AI could only give generic fermentation steps.",
+"error": null
+},
+{
+"id": "chemtry.gkmm.2023.mcqs66",
+"type": "choice",
+"category": "key-wrong",
+"reason": "This appears to be 2023 新课标卷 Q13 (recalled from memory, not checked against the source), whose answer is A: curve I is [Ag(NH3)2]+, while AgCl solubility tracks c(Cl-) on curve IV. Option B's Ksp = 10^-9.75 is the correct AgCl value (≈1.8×10^-10), so the key 'B' looks wrong, and all six AI answers of A agree with this.",
+"error": null
+},
+{
+"id": "chemtry.hd-em.2018.q27.1",
+"type": "blank",
+"category": "key-wrong",
+"reason": "The official key is the equation for roasting PbS to PbO and SO2, which has nothing to do with the asked thermochemical equation for natural-gas (CH4) steam reforming, so the key belongs to a different question.",
+"error": null
+},
+{
+"id": "chemtry.hd-em.2025.q15.4",
+"type": "blank",
+"category": "stem-incomplete",
+"reason": "Both parts depend entirely on the unit-cell figure, which the solvers could not see, so their guessed formulas (In₂Se₃, InSe, In₂Se) and cell geometries (hexagonal vs. square base) differ from each other and from the key's InSe₂ with an a²c volume.",
+"error": null
+},
+{
+"id": "chemtry.xc-qm.2016.q10",
+"type": "choice",
+"category": "key-wrong",
+"reason": "After mixing, I⁻ (0.1 mol/L) is in excess over Fe³⁺ (0.05 mol/L), so the AgNO₃ test (②) proves nothing; equilibrium is shown by leftover limiting Fe³⁺ (①) plus formed Fe²⁺ (③), so D is correct and key A is wrong.",
+"error": null
+},
+{
+"id": "chinese.bjgk.2022.q6",
+"type": "choice",
+"category": "key-wrong",
+"reason": "In context 暴 contrasts with 长 (long-lasting dynasties), so A's gloss 暴：短促 is correct, while in 祸几及身 the word 几 means 几乎 (almost), not 大多, so D is the incorrect gloss and the official key A appears to be wrong.",
+"error": null
+},
+{
+"id": "chinese.hd-em.2018.q2",
+"type": "choice",
+"category": "key-wrong",
+"reason": "“并无二致” means “no difference at all,” so glossing it as “没有多大区别” with the near-synonym “相差无几” is the faulty option C, while B's “炫目 may also be written 眩目” matches my recollection of standard dictionary usage (not verified), so the key B looks wrong.",
+"error": null
+},
+{
+"id": "chinese.hd-qm.2021.q4",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Option B is unsupported because Material 2 lists unscientific spatial-development control only as one of several causes, alongside long-term high-intensity development, and never calls it the most important; option C is well supported by both materials (dense population, large industry, clustered high-risk enterprises), so the AI's unanimous C looks correct and the key B looks wrong.",
+"error": null
+},
+{
+"id": "chinese.hd-qm.2023.q16",
+"type": "choice",
+"category": "key-wrong",
+"reason": "The passage describes the dunes as '如凝固的波涛' (like frozen waves), so option B's claim of dunes 'rolling forward' is the clearly incorrect explanation, whereas D's reading of 熬 as enduring hardship until roots grow is reasonable; this makes B the likely correct answer and suggests the key D is wrong.",
+"error": null
+},
+{
+"id": "chinese.xc-em.2018.q16",
+"type": "choice",
+"category": "equivalent",
+"reason": "The official key '$\\mathbb{A}$' is simply option A rendered in a LaTeX blackboard-bold font, and all six AI answers chose A, so the mismatch is a formatting/grading artifact rather than a real disagreement.",
+"error": null
+},
+{
+"id": "chinese.xc-em.2018.q19",
+"type": "choice",
+"category": "key-wrong",
+"reason": "None of these words appear in the 搬家 passage, and on the merits C is correct (涵 means 包含, as in 涵盖) while D is wrong (誉 in 赞誉 means 称赞, not 名声), so the key D looks wrong or was taken from a different question.",
+"error": null
+},
+{
+"id": "chinese.xc-qm.2020.q5",
+"type": "choice",
+"category": "stem-incomplete",
+"reason": "The question asks about the dotted (加点) words, but the stem we hold has no dot marks, so the tested words in each pair are ambiguous: if 之 in A is the dotted word, A reads as identical, which conflicts with key D.",
+"error": null
+},
+{
+"id": "chinese.xc-ym.2017.q18",
+"type": "choice",
+"category": "equivalent",
+"reason": "Every AI answer is C, which matches the official key C; the key's extra note that choosing A earns 1 point probably made the string comparison fail, so this is a grading problem rather than a wrong answer.",
+"error": null
+},
+{
+"id": "chinese.xc-ym.2018.q3",
+"type": "choice",
+"category": "key-wrong",
+"reason": "As written, option A is wrong because 迩 is read ěr, not ér; option C is correct (中 is read zhòng and 中肯 means apt or appropriate), so the key A looks mistaken or mismatched and both AIs' unanimous C is right.",
+"error": null
+},
+{
+"id": "chinese.xc-ym.2020.q1",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Material 1 says global health and epidemic-prevention work was driven by modern medicine, scientific progress and improved government functions, so D is the item that is not an effect of epidemics. Option A, public panic, is explicitly described as an effect, which makes the key 'A' look wrong.",
+"error": null
+},
+{
+"id": "english.bjgk.2017.q53",
+"type": "choice",
+"category": "key-wrong",
+"reason": "The sentence 'But ___ all this, Hannah still has the ordinary life...' calls for the concessive idiom 'for all this' (= despite all this), which pairs with 'But' and 'still', so A is correct and the key's C 'besides' does not fit the contrast.",
+"error": null
+},
+{
+"id": "english.bjgk.2023.q11",
+"type": "blank",
+"category": "key-wrong",
+"reason": "The narrative is a simple past account, so blank 11 should be 'threw', as all six AI attempts answered; the official answer 'would throw' is grammatically unjustified here, and the key also omits blank 12 ('exactly').",
+"error": null
+},
+{
+"id": "english.bjgk.2023.q39",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Blank 39 is followed by 'Nevertheless, not much will change', which calls for E (recent efforts to improve teaching have emerged), the accepted answer for this passage; C contradicts the passage's claim that teaching is undervalued, so the key is wrong.",
+"error": null
+},
+{
+"id": "english.gkb.2013.mcqs92",
+"type": "choice",
+"category": "key-wrong",
+"reason": "The standard idiom is \"not ... more than one can help\" (meaning no more than one can avoid), so D \"help\" is correct; all six AI attempts chose D, and the key's C (\"stop\") does not fit the idiom, which suggests the key is mis-keyed.",
+"error": null
+},
+{
+"id": "english.gkb.2015.readingcomp41",
+"type": "open",
+"category": "key-wrong",
+"reason": "The passage says the author planned to have dinner at the Jack Dusty restaurant that very night, so Q27's answer is C (Eat in a restaurant), not the key's A (Go to a farm); the AI answers for the other three items match the key.",
+"error": null
+},
+{
+"id": "english.gkb.2022.readingcomp123",
+"type": "open",
+"category": "key-wrong",
+"reason": "Paragraph 1 ends by saying 'it is the harbor that makes the city', so Q12 is C (the key to Sydney's development) rather than the key's D, and the AI consensus on Q13–15 (D, A, A) otherwise matches the official key.",
+"error": null
+},
+{
+"id": "english.hd-ym.2025.q35",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Option D ('Over the years, researchers have been exploring this subjective feeling') fits blank 36, where it leads directly into 'In 1943, Abraham Maslow was the first psychologist…', while G naturally elaborates the dictionary definition at blank 35, so the key appears shifted from the neighboring blank.",
+"error": null
+},
+{
+"id": "english.hd-ym.2025.q36",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Blank 36 sits right before the history of research starting with Maslow in 1943, so D ('Over the years, researchers have been exploring this subjective feeling') fits; G elaborates the dictionary definition and belongs to blank 35, so the key appears shifted to the adjacent blank.",
+"error": null
+},
+{
+"id": "english.xc-em.2021.q27",
+"type": "choice",
+"category": "key-wrong",
+"reason": "The passage directly says the bridges and underpasses at Manhattan's entry and exit points cause the slowdowns, and that driver behavior there produces a smoother-flowing beltway rather than jams, so B is supported and the key C (which echoes the general claim that 'road infrastructure and driver behavior' shape road networks) looks mis-keyed.",
+"error": null
+},
+{
+"id": "english.xc-qm.2016.q71",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Blank 71 continues the chronological history of trampolining (Eskimos, then firemen in 1887, then early-1900s circus performers), so G is clearly correct, and the key E (a safety tip about nets) does not fit and looks misaligned with another blank.",
+"error": null
+},
+{
+"id": "english.xc-qm.2016.q72",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Blank 72 comes right before 'In 1942 they began making trampolines to sell to the public', so C ('The men wanted to share their idea with the whole world') fits, while the key's B introduces danger and belongs at blank 73, which suggests the key is misaligned with the blank numbers.",
+"error": null
+},
+{
+"id": "english.xc-qm.2016.q73",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Blank 73 opens a paragraph about trampoline injuries, so B ('fun, but they can also be dangerous') is clearly correct, while the key A ('improve their balance and moves') fits blank 75, which follows 'good source of exercise', suggesting the key is misaligned with the blank.",
+"error": null
+},
+{
+"id": "english.xc-qm.2016.q74",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Blank 74 sits in a list of injury causes, so D ('Injuries also happen when many people are jumping at the same time') clearly fits; G is about early-1900s circus performers and belongs to blank 71, so the key appears misaligned.",
+"error": null
+},
+{
+"id": "english.xc-qm.2016.q75",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Blank 75 follows a sentence praising trampolines as exercise, so option A (they improve balance and moves) clearly fits, while F (building the first trampoline on a steel frame) belongs at blank 72, which suggests the key is misaligned to a different blank.",
+"error": null
+},
+{
+"id": "english.xc-qm.2024.q17",
+"type": "blank",
+"category": "key-wrong",
+"reason": "The key \"happier\" fits a comparative-adjective blank from elsewhere in the passage, not blanks 18–20 (on; who; entirely), which the AI answered correctly, so the key belongs to a different item.",
+"error": null
+},
+{
+"id": "math.bjgk.2020.q15",
+"type": "blank",
+"category": "key-wrong",
+"reason": "This is 2020 Beijing gaokao Problem 15, whose official answer is ①②③ (④ is false because 甲's treatment ability is strongest on [t1,t2], not [0,t1]), so the given key ①②④ is wrong and all six AI answers match the true answer.",
+"error": null
+},
+{
+"id": "math.bjgk.2023.q21.3",
+"type": "open",
+"category": "proof-or-open",
+"reason": "The item asks for an existence proof, so the AI responses ('证明见解析') cannot be meaningfully compared to the official key as final answers.",
+"error": null
+},
+{
+"id": "math.bjgk.2024.q20.2",
+"type": "open",
+"category": "proof-or-open",
+"reason": "This is a proof item, showing that the tangent line never passes through the origin, so comparing final answers is not meaningful; the AI outputs only say \"proof in solution\" and cannot be matched against the key's derivation.",
+"error": null
+},
+{
+"id": "math.gkb.2013.iiopenendedq23",
+"type": "open",
+"category": "proof-or-open",
+"reason": "Both parts are proofs of inequalities, so the key is a full derivation and the AI answers are placeholder 'see solution' statements, which leaves no final answer to compare.",
+"error": null
+},
+{
+"id": "math.gkb.2013.iopenendedqu23",
+"type": "open",
+"category": "proof-or-open",
+"reason": "Both parts are proofs of inequalities, so the AI answers say \"proof see solution\" and there is no final value to compare against the key's proof.",
+"error": null
+},
+{
+"id": "math.gkb.2015.iopenendedqu37",
+"type": "open",
+"category": "proof-or-open",
+"reason": "Both parts are proofs, so there is no single final answer to match: the official key is a full derivation and the AI outputs are only 'see proof' placeholders.",
+"error": null
+},
+{
+"id": "math.gkb.2016.ifillinthebl31",
+"type": "open",
+"category": "key-wrong",
+"reason": "Proposition (4) is true, since parallel lines make equal angles with parallel planes, so the correct answer is ②③④ (also the published answer to this 2016 national paper question), and the key '(2)(3)' wrongly omits (4).",
+"error": null
+},
+{
+"id": "math.gkb.2017.iiopenendedq58",
+"type": "open",
+"category": "proof-or-open",
+"reason": "Both parts ask for proofs of the given inequalities, so comparing the AI's \"证明见解析\" (\"see the worked proof\") against the key's proof text by final answer is not meaningful.",
+"error": null
+},
+{
+"id": "math.gkb.2019.ifillinthebl56",
+"type": "open",
+"category": "key-wrong",
+"reason": "For a 4:1 win, team 甲 must win game 5 at home (0.6) and exactly 3 of the first 4 games: (2·0.6·0.4·0.25 + 0.36·2·0.25)·0.6 = 0.30·0.6 = 0.18, which matches the known answer to this problem (2019 national paper I, Q15), so the key 0.216 is wrong.",
+"error": null
+},
+{
+"id": "math.gkb.2019.iopenendedqu78",
+"type": "open",
+"category": "proof-or-open",
+"reason": "Both parts ask the solver to prove an inequality, so there is no final value to compare and the AI's \"证明见解析\" (\"see the proof\") answers cannot be meaningfully matched against the key's proof.",
+"error": null
+},
+{
+"id": "math.gkmm.2019.mcqs52",
+"type": "choice",
+"category": "stem-incomplete",
+"reason": "The answer depends entirely on the flowchart, which is not included, so the loop structure and termination condition that decide between C and D cannot be checked; both AIs' C matches the well-known 2019 National III version, but the key's D may come from a modified diagram.",
+"error": null
+},
+{
+"id": "math.hd-em.2022.q18.1",
+"type": "open",
+"category": "key-wrong",
+"reason": "All six AI attempts reproduce the key's (ii) distribution and expectation exactly but consistently give 2/5 for (i), the complement of the key's 3/5, which suggests the key's value for (i) is a complement error (or mistakenly reuses E(X)=3/5); without the figure this cannot be fully confirmed.",
+"error": null
+},
+{
+"id": "math.hd-ym.2024.q21.1",
+"type": "open",
+"category": "stem-incomplete",
+"reason": "The given Q has only 8 terms but m=3 requires m^2=9, so a term was dropped in transcription; computed on the stem as written b_3=5 (a_5=3 is the first term after position 3 exceeding 2), while the key's b_3=6 fits a 9-term original such as 3,1,2,2,1,3,1,2,3.",
+"error": null
+},
+{
+"id": "math.xc-em-2016-li.u19.1",
+"type": "open",
+"category": "stem-incomplete",
+"reason": "With the stem's perimeter of 4, the square's side is a = 1 and b = c = 1/√2, which gives the AI's x² + 2y² = 1; the key x²/2 + y² = 1 instead matches the well-known version of this problem with perimeter 4√2, so the √2 was most likely lost from our stem text.",
+"error": null
+},
+{
+"id": "math.xc-em-2016-li.u19.2",
+"type": "open",
+"category": "key-wrong",
+"reason": "The square condition gives b = c and a = 1, so the ellipse is x²+2y²=1; requiring DE·DF < 0 for every line through B yields 6m²−1 < 0, i.e. 0 < m < √6/6, which matches all six AI answers rather than the key's √3/3.",
+"error": null
+},
+{
+"id": "math.xc-qm.2018-wen.q7",
+"type": "choice",
+"category": "stem-incomplete",
+"reason": "As written, f'(0)=cosφ and f(π)=-sinφ, so the condition gives tanφ=-1, while symmetry about x=π/2 requires φ=kπ; neither implies the other, so the AI's D is correct for this stem, but the key C matches the condition f(0)=f(π) (sinφ=0 ⇔ φ=kπ), so the held stem most likely has a stray prime (the source question was not checked).",
+"error": null
+},
+{
+"id": "physics.bjgk.2025.q15.1",
+"type": "choice",
+"category": "key-wrong",
+"reason": "Option C as written (short the test leads and set the ohm zero before measuring resistance) is standard correct multimeter procedure, so BC appears right and a key of B alone looks wrong, unless the original option C was worded differently.",
+"error": null
+},
+{
+"id": "physics.bjgk.2025.q20.3",
+"type": "open",
+"category": "proof-or-open",
+"reason": "This is an open-ended estimation and derivation item: the key's 2.57×10^11 N/C comes from setting eEa = 13.6 eV, while the AI's 5.1×10^11 V/m (force balance) and 1.3×10^11 V/m (energy over the orbit diameter) follow other reasonable models of the same order of magnitude, so comparing exact final values is not meaningful.",
+"error": null
+},
+{
+"id": "physics.hd-em.2017.q21.2",
+"type": "blank",
+"category": "stem-incomplete",
+"reason": "Every sub-part depends on figures that we hold only as image placeholders: the circuit in Fig. 5 decides which contacts and probe colours are correct, the dial in Fig. 6 gives the readings, and the I–Rx graphs in Fig. 7 are the answer choices. The solvers' scattered guesses (D vs AC, 21 vs 22, 180 vs 190, C vs AC) match not having the figures, while the key matches the standard answer.",
+"error": null
+},
+{
+"id": "physics.hd-qm.2021.q12.2",
+"type": "blank",
+"category": "model-wrong",
+"reason": "The micrometer image is provided, and Gemini's readings of 0.665–0.669 mm show it was readable; the solvers simply misread the scale against the correct key of 0.673–0.677 mm, and Claude's 0.200 mm is far off.",
+"error": null
+},
+{
+"id": "physics.hd-ym-2025-fk.q14",
+"type": "choice",
+"category": "key-wrong",
+"reason": "By the table, A, B and C are all true. The period is 3.0 d. At t = 1.5 d, λ1 is redshifted, so star 1 is receding. λ2 passes through the rest wavelength 5895.9 Å near t ≈ 1.25 d while going from red to blue (receding to approaching), which puts star 2 near its farthest point. Only D is false, since star 1 has the larger wavelength amplitude and therefore the larger orbital radius. So the AI's D is right and the key's inclusion of C is wrong.",
+"error": null
+},
+{
+"id": "physics.hd-ym-2026-fk.q21.2",
+"type": "open",
+"category": "key-wrong",
+"reason": "All electrons share the period T = 2πm/(eB), so between d1 and d2 the maximum phase deviation from 2π is smallest near the midpoint; the spot therefore first shrinks and then grows, which contradicts the key's 'gradually increases', while part a matches the key.",
+"error": null
+},
+{
+"id": "physics.xc-ym.2025.q20.1",
+"type": "open",
+"category": "stem-incomplete",
+"reason": "Choosing between θ=90° and θ=270° depends on the plate polarity and the orientation shown in Figures 1 and 2, which we do not have, and with the table as transcribed (mode 3: −B with the same U) no single direction can balance in both modes 2 and 3, so the stem is likely mis-transcribed or missing figure information; the AI's v₀=U/(Bd) matches the key.",
+"error": null
+}
+]
