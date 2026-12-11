@@ -97,3 +97,4 @@
 {"id": "physics.M.97", "name": "转动定律应用", "name_en": "Application of rotational dynamics", "example": "故ω₀²=M/(Iθ)。", "src": "llm"}
 {"id": "physics.M.98", "name": "电流定义应用", "name_en": "Application of current definition", "example": "根据I=q/t=N'e/t。", "src": "llm"}
 {"id": "physics.M.99", "name": "直接比较法", "name_en": "Direct comparison", "example": "C. 直接比较法：是直接比较两个物理量的大小，如比较长度。", "src": "llm"}
+{"id": "physics.M.100", "name": "微小量放大法", "name_en": "Small-quantity amplification", "example": "设计方案的核心是引入“微小量放大法”，将微小位移Δh转化为肉眼清晰可见的宏观变化ΔH。", "src": "llm"}

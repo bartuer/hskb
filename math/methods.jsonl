@@ -166,3 +166,5 @@
 {"id": "math.M.166", "name": "进位制转换", "name_en": "Numeral base conversion", "example": "1＝(1)₂。", "src": "llm"}
 {"id": "math.M.167", "name": "向量叉积计算", "name_en": "Vector cross product computation", "example": "叉积=(8,-8,-4)。", "src": "llm"}
 {"id": "math.M.168", "name": "向量叉积求面积", "name_en": "Area calculation using vector cross products", "example": "面积=1/2×12=6。", "src": "llm"}
+{"id": "math.M.169", "name": "代入消元法", "name_en": "Substitution elimination", "example": "将x=4-2y代入2x-3y=5，得2(4-2y)-3y=5。", "src": "llm"}
+{"id": "math.M.170", "name": "加减消元法", "name_en": "Elimination by addition and subtraction", "example": "与②相减，得7y=3。", "src": "llm"}
