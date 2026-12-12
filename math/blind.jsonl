@@ -5,7 +5,7 @@
 {"id": "math.bjgk.2016-li.q16.1", "source": "bjgk-2016-li", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:42Z"}
 {"id": "math.bjgk.2016-li.q15.2", "source": "bjgk-2016-li", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:42Z"}
 {"id": "math.bjgk.2016-li.q7", "source": "bjgk-2016-li", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:44Z"}
-{"id": "math.bjgk.2016-li.q20.2", "source": "bjgk-2016-li", "page": 2, "exact": false, "first_exact": false, "problems": ["原图中为“存在 $a_n$ 使得 $a_n>a_1$”，记录误写为 $a_m$。"], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:42Z", "first_problems": ["题干中应为“存在 $a_m$ 使得 $a_m>a_1$”，记录误写为 $a_n$。"], "fixed_tried": true}
+{"id": "math.bjgk.2016-li.q20.2", "source": "bjgk-2016-li", "page": 2, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:42Z", "first_problems": ["题干中应为“存在 $a_m$ 使得 $a_m>a_1$”，记录误写为 $a_n$。"], "fixed_tried": true, "reread": {"outcome": "fixed", "models": ["claude-opus-5-5", "gemini-4-neon"], "ts": "2026-12-12"}}
 {"id": "math.bjgk.2016-li.q6", "source": "bjgk-2016-li", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:45Z"}
 {"id": "math.bjgk.2016-li.q2", "source": "bjgk-2016-li", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:47Z"}
 {"id": "math.bjgk.2016-li.q1", "source": "bjgk-2016-li", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T03:06:46Z"}
