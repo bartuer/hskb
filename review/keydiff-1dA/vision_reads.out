@@ -1,0 +1,8 @@
+math.hd-qm.2018-li.q15.1 claude-opus-5-5 {"conditions": "在ΔABC中，点D在AC边上，且AD=3BC, AB=√7, ∠ADB=π/3, ∠C=π/6"}
+math.hd-qm.2018-li.q15.1 gemini-4-neon {"conditions": "AD=3BC, AB=√7, ∠ADB=π/3, ∠C=π/6"}
+math.hd-qm.2018-li.q17.2 claude-opus-5-5 {"stem": "(17)（本小题14分）如题1，梯形ABCD中，AD//BC, CD⊥BC, BC=CD=1, AD=2, E为AD中点.将ΔABE沿BE翻折到ΔA₁BE的位置，如图2.\n（Ⅰ）求证：平面ΔA₁DE⊥平面BCDE；\n（Ⅱ）求直线A₁B与平面A₁CD所成角的正弦值；\n（Ⅲ）设M，N分别为A₁E和BC的中点，试比较三棱锥M－A₁CD和三棱锥N－A₁CD（图中未画出）的体[text cut off by the figure]", "fold_condition": "none"}
+math.hd-qm.2018-li.q17.2 gemini-4-neon {"stem": "（17）（本小题14分）\n如题1，梯形ABCD中，AD//BC, CD⊥BC, BC=CD=1, AD=2, E为AD中点. 将ΔABE沿BE翻折到ΔA₁BE的位置，如图2.\n（Ⅰ）求证：平面ΔA₁DE⊥平面BCDE；\n（Ⅱ）求直线A₁B与平面A₁CD所成角的正弦值；\n（Ⅲ）设M, N分别为A₁E和BC的中点，试比较三棱锥M-A₁CD和三棱锥N-A₁CD（图中未画出）的体[后续文字被图1遮挡]", "fold_condition": "none"}
+physics.bjgk.2024.q9 claude-opus-5-5 {"optionB": "1 = 6.2s时，手机位于平衡位置上方", "amplitude": "4 m/s²", "period": "0.8 s"}
+physics.bjgk.2024.q9 gemini-4-neon {"optionB": "B. 1=6.2s时，手机位于平衡位置上方", "amplitude": "4 m/s²", "period": "0.8 s"}
+physics.xc-ym.2025.q20.1 claude-opus-5-5 {"mode1": ["0", "0"], "mode2": ["B", "U"], "mode3": ["-B", "U"]}
+physics.xc-ym.2025.q20.1 gemini-4-neon {"mode1": ["0", "0"], "mode2": ["B", "U"], "mode3": ["-B", "U"]}
