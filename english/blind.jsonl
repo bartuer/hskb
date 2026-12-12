@@ -6898,3 +6898,5 @@
 {"id": "english.bjgk.2024.q18", "source": "bjgk-2024", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:48:57Z"}
 {"id": "english.bjgk.2025.q6", "source": "bjgk-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:48:55Z"}
 {"id": "english.bjgk.2025.q44", "source": "bjgk-2025", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:48:58Z", "first_problems": ["题干含乱码“#m .#”“1.H;”，与原页文字不符。", "原页“2. 建议的理由。”“提示词：倡议 proposal”“注意：1. 词数100左右；2. 开头和结尾已给出，不计入总词数。”在记录中缺失或被错误识别。"], "fixed_tried": true}
+{"id": "english.hd-em.2024.q42", "source": "hd-em-2024", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:26:31Z"}
+{"id": "english.hd-ym.2018.q20", "source": "hd-ym-2018", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:26:31Z"}
