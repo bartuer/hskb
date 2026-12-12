@@ -833,7 +833,7 @@
 {"id": "chinese.hd-em.2018.q19", "source": "hd-em-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:02Z"}
 {"id": "chinese.hd-em.2018.q12.1", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:36Z", "first_problems": ["①中“令必健者”与原图文字不符，该处存在识别错误。"], "fixed_tried": true, "reread": {"outcome": "fixed", "round": 2, "ts": "2026-12-10T01:48:27Z"}}
 {"id": "chinese.hd-em.2018.q12.2", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:10Z", "first_problems": ["原文为“有章殊不怿”，记录误作“有章殊不意”。"], "fixed_tried": true}
-{"id": "chinese.hd-em.2018.q2-24", "source": "hd-em-2018", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:06Z", "first_problems": ["题干引文中“儿子看看老铁”应为“儿子看着老铁”。"], "fixed_tried": true}
+{"id": "chinese.hd-em.2018.q22", "source": "hd-em-2018", "page": 9, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:06Z", "first_problems": ["题干引文中“儿子看看老铁”应为“儿子看着老铁”。"], "fixed_tried": true}
 {"id": "chinese.hd-em.2018.q15", "source": "hd-em-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:09Z"}
 {"id": "chinese.hd-em.2019.q11", "source": "hd-em-2019", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:16Z", "first_problems": ["C项“满纸鳅蛇结”中的“鳅”与原图不符，原图为“蚯”。"], "fixed_tried": true, "reread": {"outcome": "fixed", "round": 1, "ts": "2026-12-10T01:48:27Z"}}
 {"id": "chinese.hd-em.2019.q17.2", "source": "hd-em-2019", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:20:13Z"}
@@ -970,7 +970,7 @@
 {"id": "chinese.xc-em.2017.q19", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:35Z"}
 {"id": "chinese.xc-em.2017.q1", "source": "xc-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:34Z"}
 {"id": "chinese.xc-em.2017.q6", "source": "xc-em-2017", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:34Z"}
-{"id": "chinese.xc-em.2017.q2-12", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:44Z"}
+{"id": "chinese.xc-em.2017.q12", "source": "xc-em-2017", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:44Z"}
 {"id": "chinese.xc-em.2017.q21.1", "source": "xc-em-2017", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:40Z"}
 {"id": "chinese.xc-em.2017.q4", "source": "xc-em-2017", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:40Z"}
 {"id": "chinese.xc-em.2017.q17.3", "source": "xc-em-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:23:41Z"}
@@ -1899,3 +1899,5 @@
 {"id": "chinese.hd-em.2017.q14", "source": "hd-em-2017", "page": null, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "web_stem": {"ts": "2026-12-11T07:46:24Z", "why": "the printed page is missing from our pdf; stem restored verbatim from a published copy of the paper (see item stem_src / web_key)"}}
 {"id": "chinese.hd-ym.2018.q8", "source": "hd-ym-2018", "page": 8, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "reread": {"outcome": "figure-reread", "checker": "gpt-6.1-sol", "ts": "2026-12-10T21:43:19Z"}}
 {"id": "chinese.xc-em.2021.q21.2", "source": "xc-em-2021", "page": null, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "web_stem": {"ts": "2026-12-11T07:46:24Z", "why": "the printed page is missing from our pdf; stem restored verbatim from a published copy of the paper (see item stem_src / web_key)"}}
+{"id": "chinese.hd-qm.2018.q8", "source": "hd-qm-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:34:04Z"}
+{"id": "chinese.xc-em.2016.q8", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:34:04Z"}
