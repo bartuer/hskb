@@ -1047,7 +1047,6 @@
 {"id": "chinese.xc-ym.2018.q7", "source": "xc-ym-2018", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:25:57Z"}
 {"id": "chinese.xc-ym.2018.q4", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:03Z"}
 {"id": "chinese.xc-ym.2018.q8", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:05Z"}
-{"id": "chinese.xc-ym.2018.q3", "source": "xc-ym-2018", "page": 2, "exact": false, "first_exact": false, "problems": ["A项“迩”的注音原图为“ěr”，记录误为“ér”。"], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:20Z", "first_problems": ["A项原图中“迩”的注音为“ér”，记录为“ěr”。", "C项原图中“中”的注音为“zhòng”，记录为“zhōng”。"], "fixed_tried": true}
 {"id": "chinese.xc-ym.2018.q16", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:22Z"}
 {"id": "chinese.xc-ym.2018.q1", "source": "xc-ym-2018", "page": 1, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:20Z", "first_problems": ["C项原文为“不过人道比天道更容易把握”，记录写成了“不过人道比天道更易于把握”。"], "fixed_tried": true, "reread": {"outcome": "fixed", "round": 3, "ts": "2026-12-10T01:48:27Z"}}
 {"id": "chinese.xc-ym.2018.q12.1", "source": "xc-ym-2018", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-02T21:26:32Z"}
@@ -1901,3 +1900,4 @@
 {"id": "chinese.xc-em.2021.q21.2", "source": "xc-em-2021", "page": null, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "web_stem": {"ts": "2026-12-11T07:46:24Z", "why": "the printed page is missing from our pdf; stem restored verbatim from a published copy of the paper (see item stem_src / web_key)"}}
 {"id": "chinese.hd-qm.2018.q8", "source": "hd-qm-2018", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:34:04Z"}
 {"id": "chinese.xc-em.2016.q8", "source": "xc-em-2016", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:34:04Z"}
+{"id": "chinese.xc-ym.2018.q3", "source": "xc-ym-2018", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T11:20:37Z"}

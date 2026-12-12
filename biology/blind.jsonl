@@ -859,7 +859,6 @@
 {"id": "biology.xc-qm.2018.q11", "source": "xc-qm-2018", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T18:16:08Z"}
 {"id": "biology.xc-qm.2018.q26.1", "source": "xc-qm-2018", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T18:16:13Z"}
 {"id": "biology.xc-qm.2018.q23.3", "source": "xc-qm-2018", "page": 20, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T18:16:14Z", "first_problems": ["题干开头应为“由图可知，4号植株”，记录误写为“T₀代4号植株”。"], "fixed_tried": true}
-{"id": "biology.xc-qm.2018.q24.3", "source": "xc-qm-2018", "page": 22, "exact": false, "first_exact": false, "problems": ["原文为“基因甲基化模式可采用限制酶切和电泳技术检测”，记录误写为“限制酶切割和电泳技术检测”，多了“割”字。"], "model": "gpt-6-sol", "ts": "2026-12-02T18:16:17Z", "first_problems": ["第②问末句原文为“结果如下表3”，记录写成“结果如表3”，漏了“下”。"], "fixed_tried": true}
 {"id": "biology.xc-qm.2018.q23.2", "source": "xc-qm-2018", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T18:16:15Z"}
 {"id": "biology.xc-qm.2018.q26.2", "source": "xc-qm-2018", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T18:16:14Z"}
 {"id": "biology.xc-qm.2018.q2", "source": "xc-qm-2018", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6-sol", "ts": "2026-12-02T18:16:13Z"}
@@ -3523,3 +3522,4 @@
 {"id": "biology.hd-qm.2017.q33.1", "source": "hd-qm-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:27:17Z"}
 {"id": "biology.hd-qm.2017.q33.4", "source": "hd-qm-2017", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:27:21Z"}
 {"id": "biology.hd-qm.2017.q33.3", "source": "hd-qm-2017", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T04:28:56Z", "first_problems": ["结果描述中，原文为“患者该DNA片段用MspⅠ切割后……”，记录误写为“正常人该DNA片段用MspⅠ切割后……”。"], "fixed_tried": true, "note": "manual check: 3 vision reads of p006 (claude-opus-5-5, gemini-4-neon, gpt-6.1-sol) all read \"正常人该DNA片段\"; web copy wenku 999f2252 / easylearn 1709777418604525045 has the same (3) text word for word; record matches source -- reviewer false negative"}
+{"id": "biology.xc-qm.2018.q24.3", "source": "xc-qm-2018", "page": 22, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-12T11:20:24Z"}
