@@ -1,0 +1,1144 @@
+{
+"chemtry.xc-em.2022.q18.7": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "溶液的pH（酸碱性）、反应物的相对用量",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gemini-4-neon": {
+"answer": "溶液的pH",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "溶液的pH",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "物质的性质（如氧化性、还原性）、溶液的pH",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"chemtry.hd-em.2025.q15.4": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "In₂Se₃；$\\dfrac{4\\times467}{\\sqrt3\\,a^{2}c\\,N_A}\\times10^{30}$",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "In2Se；\\frac{6.18\\times 10^{32}}{a^2 c N_A}",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "In₂Se₃；\\(\\dfrac{934\\times10^{30}}{N_{\\mathrm A}a^2c}\\)",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "In₂Se₃；\\(\\dfrac{934\\times10^{30}}{N_{\\mathrm A}a^2c}\\)",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gpt-6.1-sol"
+]
+},
+"chinese.hd-em.2018.q2": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "C",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "C",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "第2题题干及A—D选项与原卷一致，但所附共享材料存在多处OCR错漏。例如：材料一“行袁”“炫目的曲面”“强感的共鸣”应为“行囊”“炫目的画面”“强烈的共鸣”，“券娃”“日蓝年迈”“帖念”应为“养娃”“日益年迈”“惦念”，“空果”“及观”“选方”“屏募”应为“空巢”“反观”“远方”“屏幕”，且部分标点缺失；材料二“戏刷”“GIDP”“头盏”“幻党”“静谥”应为“戏剧”“GDP”“头盔”“幻觉”“静谧”；材料三“教投”“迁徒”“教字化”“通真”“是不出户”“延仲”“人美社会”应为“教授”“迁徙”“数字化”“逼真”“足不出户”“延伸”“人类社会”。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"chinese.xc-em.2018.q19": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "C",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "C",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "题目及A—D选项与印刷版一致，但共享材料完全不符。印刷版为“阅读下面的材料，完成1—8题”，本题是第1题，所依据的材料一介绍港珠澳大桥的施工难题、技术标准和工程管理理念；RECORD却配入了小说《搬家》及“完成1924题”等文字。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"chinese.hd-qm.2021.q4": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "C",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "C",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"chinese.hd-qm.2024.q16": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gemini-4-neon": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "C",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "C",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "第16题题干、引文和四个选项与原卷一致，但共享材料存在转录错误。如：①②中的“张夫五”应为“张大五”；①“金宇”应为“金字”；②“波德菜尔”应为“波德莱尔”；⑥“高湖点”应为“高潮点”；⑦“它更是舞蹈的特性”应为“它又是舞蹈的特性”；⑧“高湖的顷刻”应为“高潮的顷刻”。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"chinese.xc-ym.2020.q1": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "D",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "D",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "D",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "D",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"chinese.xc-ym.2017.q18": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "B",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "C",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon"
+]
+},
+"chinese.xc-qm.2020.q5": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "A",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "A",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "A",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "A",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "材料中，原文“是折枝之类也”被录为“是折技之类也”；原文“以及人之幼；天下可运于掌”的分号被录为冒号。记录还未保留选项中的加点标记：A项为两个“之”，B项为两个“为”，C项为两个“而”，D项为两个“然”。题干及选项文字本身与印刷版一致。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"chinese.xc-em.2017.q5": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "D",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "D",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gpt-6.1-sol": {
+"answer": "B",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "B",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gpt-6.1-sol"
+]
+},
+"math.hd-ym.2024.q21.1": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "b_1=1；b_3=5",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "$b_1=1$；$b_3=5$",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "1；5",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "1；5",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"math.hd-qm.2018-li.q15.1": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "1",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gemini-4-neon": {
+"answer": "\\sqrt{\\frac{7(28+3\\sqrt{3})}{757}}",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "\\(DC=\\sqrt{\\frac{7}{28-3\\sqrt3}}\\)",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "DC=\\sqrt{\\frac{7}{28-3\\sqrt3}}",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"math.hd-qm.2018-li.q17.2": {
+"tally": {
+"gpt-6.1-sol": {
+"answer": "条件不足，所求正弦值不能唯一确定；若记翻折后∠A₁ED=θ，则所求正弦值为√(1+cosθ)/2。",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "条件不足，无法确定唯一的正弦值（原题未给出翻折角或其他限定条件）。",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gpt-6.1-sol"
+]
+},
+"english.gkb.2013.readingcomp30": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "D；B；B；C",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gemini-4-neon": {
+"answer": "A；B；B；C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "A；B；B；C",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "A；B；B；C",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "未提供原始试卷或教材图片，无法找到印刷题目并核对，故不能确认 RECORD 与原文一致；此处 false 不表示已确认存在印刷差异。以下依据所给 RECORD 作答。"
+}
+},
+"astra_agree_with": [
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"english.gkb.2015.readingcomp42": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "B；A；D；A",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "B；A；D；A",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gpt-6.1-sol": {
+"answer": "B；A；D；A",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "B；A；D；A",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "未提供原始试卷或教材页面图片，无法核对 RECORD 是否与印刷版一致；此处 false 仅表示无法确认，并非已发现文字差异。以下依据 RECORD 作答。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"english.gkb.2015.readingcomp43": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "D；A；C；B",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gemini-4-neon": {
+"answer": "D；A；C；B",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "D；A；C；B",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "D；A；C；B",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "未提供原始页面图片，无法找到印刷题目并核对，因此不能确认 RECORD 与原文一致；此处 false 表示未能核实，并非已确认不一致。文本中的“care quick”和“‘Think me’”疑似转录错误，需对照原页确认。以下仅依据所提供的 RECORD 作答。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"english.bjgk.2023.q11": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "threw；exactly",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "threw；exactly",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "threw；exactly",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "threw；exactly",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"english.bjgk.2023.q39": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "E",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "E",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "E",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "E",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"english.xc-qm.2024.q17": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "on;who;entirely",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "on；who；entirely",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "on；who；entirely",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "on；who；entirely",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "记录有多处OCR乱码、漏字及单词粘连，与印刷版不一致。第18—20空所在原文为：People who had spent one hour less per day __18__ smartphones during the one-week intervention were more likely to successfully change their habits over the long term than those __19__ had put their smartphones away __20__ (entire) for a week. 此前一句应为：Cutting back was more effective than total digital detox (戒瘾)."
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"english.hd-em.2023.q34": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "A",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "C",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gpt-6.1-sol": {
+"answer": "A",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "A",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "第34题题干及A—D选项与印刷版一致，但共享材料有多处转录错误：haveadigitally应为have a digitally；ven start应为even start；up-todate应为up-to-date；wil be key应为will be key；their skil应为their skills；indigitalcapabilities应为in digital capabilities；Creatinga应为Creating a；well andgood应为well and good；fullpotential应为full potential；human skils应为human skills。此外还有部分句间空格缺失。记录首段未出现在所提供图片中，无法核对该段。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gpt-6.1-sol"
+]
+},
+"english.bjgk.2017.q53": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "A",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "B",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "B",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "B",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"physics.bjgk.2025.q15.1": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "BC",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "BC",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "BC",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "BC",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"physics.bjgk.2025.q16.4": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "0.81；1.6",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gemini-4-neon": {
+"answer": "0.81；1.6",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gpt-6.1-sol": {
+"answer": "0.81；1.6",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "0.81；1.6",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"physics.bjgk.2025.q20.3": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "外电场场强至少约为 E = ke/a² ≈ 5.1×10¹¹ V/m（数量级为 10¹¹ V/m）",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "外电场的电场强度至少达到 $1.3\\times 10^{11}\\,\\mathrm{V/m}$（或从受力角度估算为 $5.1\\times 10^{11}\\,\\mathrm{V/m}$，即数量级在 $10^{11}\\,\\mathrm{V/m}$）",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "按外电场力克服基态轨道库仑引力的模型估算，E≳ke/a²≈5.1×10¹¹ N/C。",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "按外电场力克服库仑引力的模型，E≥ke/a²≈5.1×10¹¹ N/C。",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gpt-6.1-sol"
+]
+},
+"physics.hd-em.2017.q21.2": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "D；22.0；190；BAD；C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "D；21.0；180；BAD；C",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "C；22.0；180；BAD；C",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "AC；22.0；180；BAD；C",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gpt-6.1-sol"
+]
+},
+"physics.hd-qm.2021.q12.2": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "0.200",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "0.665",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "0.180",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "0.180",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gpt-6.1-sol"
+]
+},
+"physics.bjgk.2023.q16.2": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "b；移动滑片P时，电压表和电流表的示数几乎不变（无法调节，不能获得多组数据）",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gemini-4-neon": {
+"answer": "b；电压表和电流表（测量电路）被短路，两电表示数均为零，且当滑片移至最右端时会造成电源短路（烧坏电源）",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "b；金属丝被短路，电流表、电压表示数均为零；滑片移至最右端时会造成电源短路",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "b；电流表、电压表示数均为零，无法测量，且滑片移至右端时会造成电源短路，可能损坏电源或滑动变阻器",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"physics.xc-qm.2024.q15.1": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "0.335（0.333～0.337 均可）",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "0.368",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gpt-6.1-sol": {
+"answer": "0.370",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "0.370",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gpt-6.1-sol"
+]
+},
+"physics.bjgk.2024.q9": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "BD",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "D",
+"matches_key": true,
+"key_hits": "2/3"
+},
+"gpt-6.1-sol": {
+"answer": "B",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "BD",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5"
+]
+},
+"physics.xc-qm.2017.q4": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "D",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "C",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gpt-6.1-sol": {
+"answer": "D",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "C",
+"matches_key": true,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": []
+},
+"physics.hd-ym-2026-fk.q21.2": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "a. Δd=2πmΔv/(eB)；b. 斑先变小后变大（在d₁、d₂之间某处最小；到d₂处时略大于在d₁处时）",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "a. $\\Delta d = \\frac{2\\pi m \\Delta v}{eB}$；b. 先变小后变大",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "Δd＝2πmΔv/(eB)；先减小后增大（原书所给“逐渐增大”不符合题设）",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "Δd＝2πmΔv/(eB)；先减小后增大",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"physics.xc-ym.2025.q20.1": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "θ=270°方向；v₀=U/(Bd)",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "$\\theta=270^\\circ$；$v_0=\\frac{U}{Bd}$",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "模式1：90°、270°均可；模式2：270°；模式3：90°，故不存在三种模式下均能射出的同一方向；模式2、3均有v₀=U/(Bd)",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "模式1：90°、270°方向均有电子射出；模式2：270°方向有电子射出；模式3：90°方向有电子射出（不存在三种模式下均有电子射出的同一个方向）；模式2、3中射出电子的速度大小均为v₀=U/(Bd)",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gpt-6.1-sol"
+]
+},
+"physics.hd-em.2023.q16.3": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "BC",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gemini-4-neon": {
+"answer": "BCD",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "BCD",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "BCD",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"physics.hd-em.2016.q21.1": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "0.685",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "1.180",
+"matches_key": false,
+"key_hits": "1/3"
+},
+"gpt-6.1-sol": {
+"answer": "0.675",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "0.670",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": []
+},
+"physics.xc-qm.2021.q15": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "AD",
+"matches_key": true,
+"key_hits": "3/3"
+},
+"gemini-4-neon": {
+"answer": "D",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "ABD",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "AD",
+"matches_key": true,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": []
+},
+"biology.bjgk.2023.q20.3": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "②④③①",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "②④③①",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "②→④→③→①",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "②④③①",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"biology.bjgk.2023.q21.2": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "O；P",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "O；P",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "O；P",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "O；P",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"biology.bjgk.2018.q31.4": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "比例",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "比例",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "比例",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "比例",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"biology.hd-ym.2025.q20.4": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "d14；外施SL一段时间后，转入甲的水稻细胞内荧光强度逐渐减弱（D14-荧光蛋白含量下降），转入乙的水稻细胞内荧光强度基本不变（D14M-荧光蛋白含量基本不变）",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "d14；外施SL一段时间后，转入甲的水稻荧光强度逐渐减弱，转入乙的水稻荧光强度无明显变化",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "d14；外施SL一段时间后，甲组荧光强度逐渐降低，乙组荧光强度基本不变",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "d14；外施SL一段时间后，甲组细胞内荧光强度逐渐降低，乙组细胞内荧光强度基本不变",
+"matches_key": false,
+"stem_ok": false,
+"stem_problems": "材料中“开KZ展研究”应为“开展研究”，多出“KZ”；第(4)问题干与印刷版一致。"
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"biology.hd-ym-2023-var16-18.u16.3": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "ARC（弓状核）；与生理盐水组相比，STZ处理使ARC、DMH、LH三个核团的活性均升高（即均被STZ激活）；再注射瘦素后，ARC的活性大幅下降，几乎恢复到生理盐水组水平，而DMH和LH的活性只略有下降，下降幅度远小于ARC",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "ARC；与STZ组相比，STZ+瘦素组ARC相对活性显著降低（至生理盐水组水平），而DMH和LH相对活性降低幅度较小（或变化不明显）",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "ARC；与STZ＋生理盐水组相比，STZ＋瘦素组的ARC核团活性下降最明显，恢复至接近生理盐水对照组水平，而DMH和LH核团活性仅略有下降",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "ARC；与仅用STZ处理相比，STZ＋瘦素处理后ARC核团的活性下降幅度最大，基本恢复至生理盐水对照组水平，而DMH和LH核团的活性变化较小",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+},
+"biology.xc-qm.2021.q18.3": {
+"tally": {
+"claude-opus-5-5": {
+"answer": "LOX；+；ABA；+；JA",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gemini-4-neon": {
+"answer": "LOX；+；ABA；+；JA",
+"matches_key": false,
+"key_hits": "0/3"
+},
+"gpt-6.1-sol": {
+"answer": "LOX；+；ABA；+；JA",
+"matches_key": false
+},
+"gpt-6-astra": {
+"answer": "LOX；+；ABA；+；JA",
+"matches_key": false,
+"stem_ok": true,
+"stem_problems": ""
+}
+},
+"astra_agree_with": [
+"claude-opus-5-5",
+"gemini-4-neon",
+"gpt-6.1-sol"
+]
+}
+}
