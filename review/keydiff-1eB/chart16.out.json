@@ -1,0 +1,26 @@
+{
+ "LH": {
+  "STZ+leptin": 673,
+  "STZ": 727,
+  "saline": 368,
+  "STZ_activation": 359,
+  "leptin_drop": 54,
+  "leptin_drop_share_of_activation": 0.15
+ },
+ "DMH": {
+  "STZ+leptin": 272,
+  "STZ": 310,
+  "saline": 118,
+  "STZ_activation": 192,
+  "leptin_drop": 38,
+  "leptin_drop_share_of_activation": 0.2
+ },
+ "ARC": {
+  "STZ+leptin": 43,
+  "STZ": 525,
+  "saline": 48,
+  "STZ_activation": 477,
+  "leptin_drop": 482,
+  "leptin_drop_share_of_activation": 1.01
+ }
+}
