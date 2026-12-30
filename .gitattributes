@@ -12,3 +12,6 @@
 # plan 22 (2026-12-30): GitHub LFS budget for hskb is exhausted -> Chaoyang/Dongcheng mock raw files are plain git (small: ~1.5 MB per paper)
 */raw/cy-*/** -filter -diff -merge
 */raw/dc-*/** -filter -diff -merge
+# plan 22 (2026-12-30): LFS budget exhausted -> Chaoyang/Dongcheng OCR figures are plain git too (MinerU crops, small)
+*/ocr/cy-*/** -filter -diff -merge
+*/ocr/dc-*/** -filter -diff -merge
