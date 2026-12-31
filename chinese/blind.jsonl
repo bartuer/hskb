@@ -1981,3 +1981,23 @@
 {"id": "chinese.cy-em.2021.q3", "source": "cy-em-2021", "page": 1, "exact": false, "first_exact": false, "problems": ["题干“根据材料”应为“根据材料二”。", "A项“连多滑雪发烧友”应为“许多滑雪发烧友”。", "C项“经开展了”应为“已经开展了”，漏了“已”字。"], "model": "gpt-6.1-sol", "ts": "2026-12-30T21:10:13Z"}
 {"id": "chinese.cy-em.2021.q16.2", "source": "cy-em-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-30T21:10:17Z"}
 {"id": "chinese.cy-em.2021.q9", "source": "cy-em-2021", "page": 4, "exact": false, "first_exact": false, "problems": ["A项“因交亲的原因”应为“因父亲的原因”。", "C项“声望可震动四”应为“声望可震动四方”，漏了“方”字。"], "model": "gpt-6.1-sol", "ts": "2026-12-30T21:10:19Z"}
+{"id": "chinese.cy-em.2022.q4", "source": "cy-em-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:23Z"}
+{"id": "chinese.cy-em.2022.q9", "source": "cy-em-2022", "page": 11, "exact": false, "first_exact": false, "problems": ["C项原图为“自己见王次数太少”，记录为“自己见王的次数太少”，多了“的”字。"], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:23Z"}
+{"id": "chinese.cy-em.2022.q3", "source": "cy-em-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:27Z"}
+{"id": "chinese.cy-em.2022.q19", "source": "cy-em-2022", "page": 26, "exact": false, "first_exact": false, "problems": ["D项段落序号有误：原图为“第⑪段”，记录为“第⑭段”。"], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:26Z"}
+{"id": "chinese.cy-em.2022.q1", "source": "cy-em-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:23Z"}
+{"id": "chinese.cy-em.2022.q2", "source": "cy-em-2022", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:21Z"}
+{"id": "chinese.cy-em.2022.q18", "source": "cy-em-2022", "page": 26, "exact": false, "first_exact": false, "problems": ["B项“万马驰鸣”应为“万马驰骋”。"], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:23Z"}
+{"id": "chinese.cy-em.2022.q27", "source": "cy-em-2022", "page": 38, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:22Z"}
+{"id": "chinese.cy-em.2022.q8", "source": "cy-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:26Z"}
+{"id": "chinese.cy-em.2022.q15.3", "source": "cy-em-2022", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:26Z"}
+{"id": "chinese.cy-em.2022.q13", "source": "cy-em-2022", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:26Z"}
+{"id": "chinese.cy-em.2022.q25", "source": "cy-em-2022", "page": 34, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:27Z"}
+{"id": "chinese.cy-em.2022.q22.1", "source": "cy-em-2022", "page": 30, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:27Z"}
+{"id": "chinese.cy-em.2022.q11", "source": "cy-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:26Z"}
+{"id": "chinese.cy-em.2022.q10", "source": "cy-em-2022", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:29Z"}
+{"id": "chinese.cy-em.2022.q20", "source": "cy-em-2022", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:29Z"}
+{"id": "chinese.cy-em.2022.q16", "source": "cy-em-2022", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:29Z"}
+{"id": "chinese.cy-em.2022.q26", "source": "cy-em-2022", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:31Z"}
+{"id": "chinese.cy-em.2022.q15.2", "source": "cy-em-2022", "page": 19, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:30Z"}
+{"id": "chinese.cy-em.2022.q14", "source": "cy-em-2022", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:27:30Z"}
