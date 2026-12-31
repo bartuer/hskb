@@ -2061,3 +2061,23 @@
 {"id": "chinese.dc-ym.2025.q12", "source": "dc-ym-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:55:57Z"}
 {"id": "chinese.dc-ym.2025.w5", "source": "dc-ym-2025", "page": 37, "exact": false, "first_exact": false, "problems": ["图片中为第21题微写作，内容是针对生活中预制事物越来越多的现象谈认识，要求不超过150字；未出现记录中的第25题、“先声”命题及不少于700字的记叙文要求，题号和题干均不符。"], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:55:59Z"}
 {"id": "chinese.dc-ym.2025.q20.2", "source": "dc-ym-2025", "page": 36, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T02:55:59Z"}
+{"id": "chinese.dc-qm.2026.q23", "source": "dc-qm-2026", "page": 33, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:06Z"}
+{"id": "chinese.dc-qm.2026.q1", "source": "dc-qm-2026", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:06Z"}
+{"id": "chinese.dc-qm.2026.q2", "source": "dc-qm-2026", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:06Z"}
+{"id": "chinese.dc-qm.2026.q14.4", "source": "dc-qm-2026", "page": 20, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:08Z", "first_problems": ["题干开头原文为“横线处填写作品原句”，记录多了“在”字。", "第（4）题原文为“对人生的体悟”，记录误作“对人生的休悟”。"], "fixed": "text fixed from the blind check findings (extra 在 / 休->体), cj11_yiqine_6 2026-12-31"}
+{"id": "chinese.dc-qm.2026.w2", "source": "dc-qm-2026", "page": 41, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:08Z"}
+{"id": "chinese.dc-qm.2026.q9", "source": "dc-qm-2026", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:13Z"}
+{"id": "chinese.dc-qm.2026.q21", "source": "dc-qm-2026", "page": 31, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:06Z"}
+{"id": "chinese.dc-qm.2026.q11", "source": "dc-qm-2026", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:08Z"}
+{"id": "chinese.dc-qm.2026.q14.3", "source": "dc-qm-2026", "page": 20, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:11Z", "first_problems": ["题干开头多出“在”字，原文为“横线处填写作品原句”，记录为“在横线处填写作品原句”。"], "fixed": "text fixed from the blind check findings (extra 在 / 休->体), cj11_yiqine_6 2026-12-31"}
+{"id": "chinese.dc-qm.2026.q10", "source": "dc-qm-2026", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:09Z"}
+{"id": "chinese.dc-qm.2026.q15", "source": "dc-qm-2026", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:10Z"}
+{"id": "chinese.dc-qm.2026.q5", "source": "dc-qm-2026", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:09Z"}
+{"id": "chinese.dc-qm.2026.q16", "source": "dc-qm-2026", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:10Z"}
+{"id": "chinese.dc-qm.2026.q14.1", "source": "dc-qm-2026", "page": 20, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:12Z", "first_problems": ["题干开头多了“在”字：原文为“横线处填写作品原句”，记录为“在横线处填写作品原句”。"], "fixed": "text fixed from the blind check findings (extra 在 / 休->体), cj11_yiqine_6 2026-12-31"}
+{"id": "chinese.dc-qm.2026.q25", "source": "dc-qm-2026", "page": 35, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:12Z"}
+{"id": "chinese.dc-qm.2026.q8", "source": "dc-qm-2026", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:13Z"}
+{"id": "chinese.dc-qm.2026.q19", "source": "dc-qm-2026", "page": 27, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:12Z"}
+{"id": "chinese.dc-qm.2026.q3", "source": "dc-qm-2026", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:13Z"}
+{"id": "chinese.dc-qm.2026.q4", "source": "dc-qm-2026", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:13Z"}
+{"id": "chinese.dc-qm.2026.q13", "source": "dc-qm-2026", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-31T03:29:14Z"}
