@@ -4685,3 +4685,92 @@
 {"id": "math.dc-ym.2023.q20.2", "source": "dc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:33Z"}
 {"id": "math.dc-ym.2023.q5", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:33Z"}
 {"id": "math.dc-ym.2023.q8", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:35Z"}
+{"id": "math.cy-em.2021.q16.1", "source": "cy-em-2021", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:23Z"}
+{"id": "math.cy-em.2021.q4", "source": "cy-em-2021", "page": 12, "exact": false, "first_exact": false, "problems": ["所给两页中没有记录所述的正弦函数图象求表达式题，题干与页面内容不符。", "页面中没有记录所列的A、B、C、D四个选项。", "页面中没有该题所述的正弦函数图象；可见图象为第15题的S型函数图象。"], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:26Z", "first_problems": ["两页图片中均无记录所述的正弦函数图象及求其表达式的题干。", "两页图片中均无记录中的A、B、C、D四个选项。", "记录所需的正弦函数图象未出现在页面上；页面中的图象为第15题的S型函数图象。"], "fixed_tried": true}
+{"id": "math.cy-em.2021.q20.1", "source": "cy-em-2021", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:23Z"}
+{"id": "math.cy-em.2021.q8", "source": "cy-em-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:24Z"}
+{"id": "math.cy-em.2021.q6", "source": "cy-em-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:27Z"}
+{"id": "math.cy-em.2021.q14", "source": "cy-em-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:24Z"}
+{"id": "math.cy-em.2021.q17.1", "source": "cy-em-2021", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:24Z"}
+{"id": "math.cy-em.2021.q3", "source": "cy-em-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:23Z"}
+{"id": "math.cy-em.2021.q16.2", "source": "cy-em-2021", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:27Z"}
+{"id": "math.cy-em.2021.q9", "source": "cy-em-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:27Z"}
+{"id": "math.cy-em.2021.q20.2", "source": "cy-em-2021", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:27Z"}
+{"id": "math.cy-em.2021.q1", "source": "cy-em-2021", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:26Z"}
+{"id": "math.cy-em.2021.q12", "source": "cy-em-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:27Z"}
+{"id": "math.cy-em.2021.q18.2", "source": "cy-em-2021", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:29Z"}
+{"id": "math.cy-em.2021.q19.3", "source": "cy-em-2021", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:28Z"}
+{"id": "math.cy-em.2021.q17.2", "source": "cy-em-2021", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:31Z"}
+{"id": "math.cy-em.2021.q21.3", "source": "cy-em-2021", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:31Z"}
+{"id": "math.cy-em.2021.q21.1", "source": "cy-em-2021", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:30Z"}
+{"id": "math.cy-em.2021.q17.3", "source": "cy-em-2021", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:30Z"}
+{"id": "math.cy-em.2021.q21.2", "source": "cy-em-2021", "page": 28, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:30Z"}
+{"id": "math.cy-em.2021.q19.2", "source": "cy-em-2021", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:31Z"}
+{"id": "math.cy-em.2021.q15", "source": "cy-em-2021", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:32Z"}
+{"id": "math.cy-em.2021.q18.1", "source": "cy-em-2021", "page": 20, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:36Z", "first_problems": ["图片中未出现题干“（1）求证：AB⊥平面AA₁C₁C”；所示页面为答案与解析，仅在证明过程中出现了该结论。"], "fixed_tried": true}
+{"id": "math.cy-em.2021.q5", "source": "cy-em-2021", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:33Z"}
+{"id": "math.cy-em.2021.q11", "source": "cy-em-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:33Z"}
+{"id": "math.cy-em.2021.q13", "source": "cy-em-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:34Z"}
+{"id": "math.cy-em.2021.q19.1", "source": "cy-em-2021", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:34Z"}
+{"id": "math.cy-em.2021.q10", "source": "cy-em-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:35Z"}
+{"id": "math.cy-em.2021.q2", "source": "cy-em-2021", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:34Z"}
+{"id": "math.cy-em.2021.q7", "source": "cy-em-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:35Z"}
+{"id": "math.cy-em.2022.q4", "source": "cy-em-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:36Z"}
+{"id": "math.cy-em.2022.q9", "source": "cy-em-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:36Z"}
+{"id": "math.cy-em.2022.q3", "source": "cy-em-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:37Z"}
+{"id": "math.cy-em.2022.q18.2", "source": "cy-em-2022", "page": 7, "exact": false, "first_exact": false, "problems": ["记录的 figures 非空，但原页该小题只有文字，没有相应图形。"], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:38Z", "first_problems": ["记录的 figures 非空，但原页该小题没有对应的图。"], "fixed_tried": true}
+{"id": "math.cy-em.2022.q1", "source": "cy-em-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:37Z"}
+{"id": "math.cy-em.2022.q2", "source": "cy-em-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:38Z"}
+{"id": "math.cy-em.2022.q18.1", "source": "cy-em-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:39Z"}
+{"id": "math.cy-em.2022.q21.3", "source": "cy-em-2022", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:44Z", "first_problems": ["集合 A 后括号内的符号不符：原图中 x₁、x₂、x₄、x₃ 之间显示为点状符号，并非记录中的“≥”。"], "fixed_tried": true, "manual": "cj11 2027-01-02: the page image renders the inequality glyph as dots (font substitution in the docx->pdf); the split's \\geq / \\leq is the mathematically required relation; fix replaced it with the dots -> restored, needs_review"}
+{"id": "math.cy-em.2022.q8", "source": "cy-em-2022", "page": 1, "exact": false, "first_exact": false, "problems": ["所提供的两页图片中没有记录所述的 ISO216 纸张尺寸题，题干及其 A—D 选项均未在页面中出现；图片仅包含第1—7题。"], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:40Z", "first_problems": ["所给两页图片中没有记录所述的 ISO216 纸张尺寸题干，也没有该题的四个选项；图片展示的是第（1）至（7）题，记录与页面内容不符。"], "fixed_tried": true}
+{"id": "math.cy-em.2022.q16.2", "source": "cy-em-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:39Z"}
+{"id": "math.cy-em.2022.q13", "source": "cy-em-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:40Z"}
+{"id": "math.cy-em.2022.q21.1", "source": "cy-em-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:40Z"}
+{"id": "math.cy-em.2022.q17.2", "source": "cy-em-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:42Z"}
+{"id": "math.cy-em.2022.q11", "source": "cy-em-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:41Z"}
+{"id": "math.cy-em.2022.q5", "source": "cy-em-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:42Z"}
+{"id": "math.cy-em.2022.q20.2", "source": "cy-em-2022", "page": 7, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:51Z", "first_problems": ["原图中 f(x₁) 与 g(x₂) 之间显示为“,,”，记录将其写为“≤”，与页面不一致。"], "fixed_tried": true, "manual": "cj11 2027-01-02: the page image renders the inequality glyph as dots (font substitution in the docx->pdf); the split's \\geq / \\leq is the mathematically required relation; fix replaced it with the dots -> restored, needs_review"}
+{"id": "math.cy-em.2022.q19.1", "source": "cy-em-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:43Z"}
+{"id": "math.cy-em.2022.q21.2", "source": "cy-em-2022", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:42Z"}
+{"id": "math.cy-em.2022.q10", "source": "cy-em-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:43Z"}
+{"id": "math.cy-em.2022.q12", "source": "cy-em-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:44Z"}
+{"id": "math.cy-em.2022.q6", "source": "cy-em-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:45Z"}
+{"id": "math.cy-em.2022.q16.1", "source": "cy-em-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:45Z"}
+{"id": "math.cy-em.2022.q18.3", "source": "cy-em-2022", "page": 7, "exact": false, "first_exact": false, "problems": ["figures字段非空，但原页该小题只有文字，没有对应的图形。"], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:48Z", "first_problems": ["记录的 figures 非空，但原页中该题没有对应的图形。"], "fixed_tried": true}
+{"id": "math.cy-em.2022.q17.1", "source": "cy-em-2022", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:47Z"}
+{"id": "math.cy-em.2022.q15", "source": "cy-em-2022", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:47Z"}
+{"id": "math.cy-em.2022.q20.1", "source": "cy-em-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:47Z"}
+{"id": "math.cy-em.2022.q19.2", "source": "cy-em-2022", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:48Z"}
+{"id": "math.cy-em.2022.q7", "source": "cy-em-2022", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:49Z"}
+{"id": "math.cy-em.2022.q14", "source": "cy-em-2022", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:48Z"}
+{"id": "math.cy-em.2025.q17.2", "source": "cy-em-2025", "page": 23, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:52Z"}
+{"id": "math.cy-em.2025.q21.3", "source": "cy-em-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:51Z"}
+{"id": "math.cy-em.2025.q12", "source": "cy-em-2025", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:50Z"}
+{"id": "math.cy-em.2025.q20.1", "source": "cy-em-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:51Z"}
+{"id": "math.cy-em.2025.q18.1", "source": "cy-em-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:51Z"}
+{"id": "math.cy-em.2025.q13", "source": "cy-em-2025", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:52Z"}
+{"id": "math.cy-em.2025.q2", "source": "cy-em-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:52Z"}
+{"id": "math.cy-em.2025.q19.1", "source": "cy-em-2025", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:54Z"}
+{"id": "math.cy-em.2025.q3", "source": "cy-em-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:54Z"}
+{"id": "math.cy-em.2025.q19.2", "source": "cy-em-2025", "page": 26, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:55Z"}
+{"id": "math.cy-em.2025.q1", "source": "cy-em-2025", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:54Z"}
+{"id": "math.cy-em.2025.q18.3", "source": "cy-em-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:54Z"}
+{"id": "math.cy-em.2025.q16.1", "source": "cy-em-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:56Z"}
+{"id": "math.cy-em.2025.q21.1", "source": "cy-em-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:55Z"}
+{"id": "math.cy-em.2025.q20.2", "source": "cy-em-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:56Z"}
+{"id": "math.cy-em.2025.q17.1", "source": "cy-em-2025", "page": 21, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:59Z"}
+{"id": "math.cy-em.2025.q20.3", "source": "cy-em-2025", "page": 29, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:58Z"}
+{"id": "math.cy-em.2025.q14", "source": "cy-em-2025", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:58Z"}
+{"id": "math.cy-em.2025.q5", "source": "cy-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:57Z"}
+{"id": "math.cy-em.2025.q16.2", "source": "cy-em-2025", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:00Z"}
+{"id": "math.cy-em.2025.q11", "source": "cy-em-2025", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:59Z"}
+{"id": "math.cy-em.2025.q9", "source": "cy-em-2025", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:59Z"}
+{"id": "math.cy-em.2025.q6", "source": "cy-em-2025", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:57:59Z"}
+{"id": "math.cy-em.2025.q8", "source": "cy-em-2025", "page": 3, "exact": false, "first_exact": false, "problems": ["所给两页图片中没有记录所述的函数 f(x)=x-x^3、切线及 h(x) 的题目，也没有记录中的 A—D 选项，无法与原页对应。"], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:01Z", "first_problems": ["所给页面中没有记录所述的函数 f(x)=x-x^3 及切线问题，也没有记录中的 A—D 选项；页面展示的是第4题二项式展开、第5题绝对值函数和第6题矩形向量问题。"], "fixed_tried": true}
+{"id": "math.cy-em.2025.q15", "source": "cy-em-2025", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:03Z"}
+{"id": "math.cy-em.2025.q7", "source": "cy-em-2025", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:01Z"}
+{"id": "math.cy-em.2025.q4", "source": "cy-em-2025", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:02Z"}
+{"id": "math.cy-em.2025.q18.2", "source": "cy-em-2025", "page": 24, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:03Z"}
+{"id": "math.cy-em.2025.q10", "source": "cy-em-2025", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:03Z"}
+{"id": "math.cy-em.2025.q21.2", "source": "cy-em-2025", "page": 32, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:58:02Z"}
