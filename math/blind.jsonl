@@ -4598,3 +4598,90 @@
 {"id": "math.xc-em.2025.q10", "source": "xc-em-2025", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2026-12-09T14:47:37Z"}
 {"id": "math.hd-ym.2023.q5", "source": "hd-ym-2023", "page": 3, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "reread": {"outcome": "deep", "round": 1, "ts": "2026-12-10T07:57:10Z"}}
 {"id": "math.xc-ym.2018-li.q1", "source": "xc-ym-2018-li", "page": 1, "exact": true, "first_exact": false, "fixed_tried": true, "problems": [], "model": null, "ts": "2026-12-09T14:48:29Z", "reread": {"outcome": "deep", "round": 1, "ts": "2026-12-10T07:57:10Z"}}
+{"id": "math.cy-em.2023.q8", "source": "cy-em-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:58Z"}
+{"id": "math.cy-em.2023.q9", "source": "cy-em-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:58Z"}
+{"id": "math.cy-em.2023.q16.2", "source": "cy-em-2023", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:58Z"}
+{"id": "math.cy-em.2023.q2", "source": "cy-em-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:59Z"}
+{"id": "math.cy-em.2023.q21.1", "source": "cy-em-2023", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:58Z"}
+{"id": "math.cy-em.2023.q17.3", "source": "cy-em-2023", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:59Z"}
+{"id": "math.cy-em.2023.q19.1", "source": "cy-em-2023", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:59Z"}
+{"id": "math.cy-em.2023.q1", "source": "cy-em-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:13:59Z"}
+{"id": "math.cy-em.2023.q16.1", "source": "cy-em-2023", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:01Z"}
+{"id": "math.cy-em.2023.q19.2", "source": "cy-em-2023", "page": 15, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:01Z"}
+{"id": "math.cy-em.2023.q15", "source": "cy-em-2023", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:02Z"}
+{"id": "math.cy-em.2023.q6", "source": "cy-em-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:01Z"}
+{"id": "math.cy-em.2023.q11", "source": "cy-em-2023", "page": 2, "exact": false, "first_exact": false, "problems": ["所给页面中没有记录所述的函数定义域题，无法与原图对应；页面展示的是第4至8题。"], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:02Z", "first_problems": ["所给页面中没有记录中的题目“函数f(x)=√((x-1)/(x²+1))的定义域为____”，无法与原图对应；页面展示的是第4至8题。"], "fixed_tried": true}
+{"id": "math.cy-em.2023.q18.2", "source": "cy-em-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:02Z"}
+{"id": "math.cy-em.2023.q3", "source": "cy-em-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:01Z"}
+{"id": "math.cy-em.2023.q14", "source": "cy-em-2023", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:02Z"}
+{"id": "math.cy-em.2023.q20.1", "source": "cy-em-2023", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:04Z"}
+{"id": "math.cy-em.2023.q20.2", "source": "cy-em-2023", "page": 17, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:05Z"}
+{"id": "math.cy-em.2023.q12", "source": "cy-em-2023", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:05Z"}
+{"id": "math.cy-em.2023.q21.3", "source": "cy-em-2023", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:05Z"}
+{"id": "math.cy-em.2023.q13", "source": "cy-em-2023", "page": 8, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:08Z", "first_problems": ["题干末尾缺少“（答案不唯一）”。"], "fixed_tried": true}
+{"id": "math.cy-em.2023.q17.2", "source": "cy-em-2023", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:07Z"}
+{"id": "math.cy-em.2023.q21.2", "source": "cy-em-2023", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:06Z"}
+{"id": "math.cy-em.2023.q4", "source": "cy-em-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:06Z"}
+{"id": "math.cy-em.2023.q17.1", "source": "cy-em-2023", "page": 13, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:08Z"}
+{"id": "math.cy-em.2023.q18.1", "source": "cy-em-2023", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:08Z"}
+{"id": "math.cy-em.2023.q5", "source": "cy-em-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:08Z"}
+{"id": "math.cy-em.2023.q10", "source": "cy-em-2023", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:09Z"}
+{"id": "math.cy-em.2023.q7", "source": "cy-em-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:09Z"}
+{"id": "math.cy-ym.2021.q21.2", "source": "cy-ym-2021", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:09Z"}
+{"id": "math.cy-ym.2021.q17.2", "source": "cy-ym-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:09Z"}
+{"id": "math.cy-ym.2021.q5", "source": "cy-ym-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:11Z"}
+{"id": "math.cy-ym.2021.q8", "source": "cy-ym-2021", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:11Z"}
+{"id": "math.cy-ym.2021.q13", "source": "cy-ym-2021", "page": 8, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:12Z"}
+{"id": "math.cy-ym.2021.q18.1", "source": "cy-ym-2021", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:12Z"}
+{"id": "math.cy-ym.2021.q16.1", "source": "cy-ym-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:13Z"}
+{"id": "math.cy-ym.2021.q1", "source": "cy-ym-2021", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:13Z"}
+{"id": "math.cy-ym.2021.q16.2", "source": "cy-ym-2021", "page": 11, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:12Z"}
+{"id": "math.cy-ym.2021.q9", "source": "cy-ym-2021", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:13Z"}
+{"id": "math.cy-ym.2021.q3", "source": "cy-ym-2021", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:14Z"}
+{"id": "math.cy-ym.2021.q21.1", "source": "cy-ym-2021", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:14Z"}
+{"id": "math.cy-ym.2021.q18.2", "source": "cy-ym-2021", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:16Z"}
+{"id": "math.cy-ym.2021.q2", "source": "cy-ym-2021", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:16Z"}
+{"id": "math.cy-ym.2021.q15", "source": "cy-ym-2021", "page": 10, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:18Z"}
+{"id": "math.cy-ym.2021.q19.2", "source": "cy-ym-2021", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:16Z"}
+{"id": "math.cy-ym.2021.q6", "source": "cy-ym-2021", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:15Z"}
+{"id": "math.cy-ym.2021.q20.2", "source": "cy-ym-2021", "page": 18, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:18Z"}
+{"id": "math.cy-ym.2021.q17.1", "source": "cy-ym-2021", "page": 12, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:17Z"}
+{"id": "math.cy-ym.2021.q7", "source": "cy-ym-2021", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:17Z"}
+{"id": "math.cy-ym.2021.q14", "source": "cy-ym-2021", "page": 9, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:19Z"}
+{"id": "math.cy-ym.2021.q18.3", "source": "cy-ym-2021", "page": 14, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:20Z"}
+{"id": "math.cy-ym.2021.q12", "source": "cy-ym-2021", "page": 17, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:20Z", "first_problems": ["原页题干为“已知函数 f(x)=(ax-1)e^x（a∈R）”，并要求“（Ⅰ）求 f(x) 的单调区间；（Ⅱ）若直线 y=ax+a 与曲线 y=f(x) 相切，求证：a∈(-1,2/3)”。记录中的分段函数及求 f(0)、值域的填空题均与原页不符。"], "fixed_tried": true, "manual": "cj11 2027-01-02: the vision fix had overwritten q12 with q20 (wrong page window); paper re-split, q12 restored (piecewise 2^x / -log2 x, answers 1; (-inf,2)) -- matches the page"}
+{"id": "math.cy-ym.2021.q20.1", "source": "cy-ym-2021", "page": 11, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:20Z", "first_problems": ["小问编号应为（Ⅱ），记录为（Ⅰ）。", "原文为“求f(x)的单调递增区间”，记录为“求f(x)的单调区间”，漏掉“递增”。"], "fixed_tried": true, "manual": "cj11 2027-01-02: source text checked; the vision fix regressed the stem (q20.1 took q16.2's stem, q18.3 lost the relation, q19.2 gained an outer |.|) -> restored from the text layer, tagged needs_review"}
+{"id": "math.cy-ym.2021.q11", "source": "cy-ym-2021", "page": 7, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:20Z"}
+{"id": "math.cy-ym.2021.q4", "source": "cy-ym-2021", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:20Z"}
+{"id": "math.cy-ym.2021.q21.3", "source": "cy-ym-2021", "page": 20, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:20Z"}
+{"id": "math.cy-ym.2021.q10", "source": "cy-ym-2021", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:20Z"}
+{"id": "math.cy-ym.2021.q19.1", "source": "cy-ym-2021", "page": 16, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:23Z"}
+{"id": "math.dc-ym.2023.q7", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:24Z"}
+{"id": "math.dc-ym.2023.q9", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:24Z"}
+{"id": "math.dc-ym.2023.q15.1", "source": "dc-ym-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:24Z"}
+{"id": "math.dc-ym.2023.q11", "source": "dc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:23Z"}
+{"id": "math.dc-ym.2023.q16.3", "source": "dc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:24Z"}
+{"id": "math.dc-ym.2023.q19.1", "source": "dc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:23Z"}
+{"id": "math.dc-ym.2023.q14", "source": "dc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:25Z"}
+{"id": "math.dc-ym.2023.q17.1", "source": "dc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:25Z"}
+{"id": "math.dc-ym.2023.q13", "source": "dc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:26Z"}
+{"id": "math.dc-ym.2023.q15.2", "source": "dc-ym-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:27Z"}
+{"id": "math.dc-ym.2023.q19.2", "source": "dc-ym-2023", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:37Z", "first_problems": ["原图所求式为 $\\left|\\frac{|MD|}{|MN|}\\right|$，记录遗漏了分式外层的绝对值符号。"], "fixed_tried": true, "manual": "cj11 2027-01-02: source text checked; the vision fix regressed the stem (q20.1 took q16.2's stem, q18.3 lost the relation, q19.2 gained an outer |.|) -> restored from the text layer, tagged needs_review"}
+{"id": "math.dc-ym.2023.q2", "source": "dc-ym-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:26Z"}
+{"id": "math.dc-ym.2023.q18.2", "source": "dc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:27Z"}
+{"id": "math.dc-ym.2023.q17.2", "source": "dc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:28Z"}
+{"id": "math.dc-ym.2023.q20.3", "source": "dc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:28Z"}
+{"id": "math.dc-ym.2023.q16.1", "source": "dc-ym-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:30Z"}
+{"id": "math.dc-ym.2023.q16.2", "source": "dc-ym-2023", "page": 4, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:29Z"}
+{"id": "math.dc-ym.2023.q10", "source": "dc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:29Z"}
+{"id": "math.dc-ym.2023.q20.1", "source": "dc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:30Z"}
+{"id": "math.dc-ym.2023.q18.1", "source": "dc-ym-2023", "page": 5, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:30Z"}
+{"id": "math.dc-ym.2023.q1", "source": "dc-ym-2023", "page": 1, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:31Z"}
+{"id": "math.dc-ym.2023.q4", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:31Z"}
+{"id": "math.dc-ym.2023.q3", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:32Z"}
+{"id": "math.dc-ym.2023.q6", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:32Z"}
+{"id": "math.dc-ym.2023.q12", "source": "dc-ym-2023", "page": 3, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:32Z"}
+{"id": "math.dc-ym.2023.q18.3", "source": "dc-ym-2023", "page": 6, "exact": true, "first_exact": false, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:35Z", "first_problems": ["原图“求证：M N”中未显示集合关系符号，记录添加了“\\subsetneq”（真包含于）。"], "fixed_tried": true, "manual": "cj11 2027-01-02: source text checked; the vision fix regressed the stem (q20.1 took q16.2's stem, q18.3 lost the relation, q19.2 gained an outer |.|) -> restored from the text layer, tagged needs_review"}
+{"id": "math.dc-ym.2023.q20.2", "source": "dc-ym-2023", "page": 6, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:33Z"}
+{"id": "math.dc-ym.2023.q5", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:33Z"}
+{"id": "math.dc-ym.2023.q8", "source": "dc-ym-2023", "page": 2, "exact": true, "first_exact": true, "problems": [], "model": "gpt-6.1-sol", "ts": "2027-01-02T11:14:35Z"}
