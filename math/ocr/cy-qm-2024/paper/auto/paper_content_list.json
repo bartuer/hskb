@@ -1,0 +1,4053 @@
+[
+    {
+        "type": "text",
+        "text": "2024 北京朝阳高三（上）期末",
+        "text_level": 1,
+        "bbox": [
+            319,
+            102,
+            680,
+            127
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "数学 2024.1",
+        "text_level": 1,
+        "bbox": [
+            428,
+            154,
+            568,
+            178
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "（考试时间 120 分钟 满分 150 分）",
+        "bbox": [
+            349,
+            209,
+            650,
+            230
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "本试卷分为选择题 40 分和非选择题 110 分",
+        "text_level": 1,
+        "bbox": [
+            312,
+            259,
+            687,
+            279
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "第一部分（选择题 共 40 分）",
+        "bbox": [
+            361,
+            307,
+            626,
+            329
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "一、选择题共 10 小题，每小题 4 分，共 40 分，在每小题列出的四个选项中，选出符合题目",
+        "text_level": 1,
+        "bbox": [
+            87,
+            356,
+            892,
+            378
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "要求的一项.",
+        "text_level": 1,
+        "bbox": [
+            85,
+            413,
+            198,
+            432
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "equation",
+        "img_path": "images/43fa58534e558c00db016ec25d65e60658730319397129eec487a3d89ed98b6c.jpg",
+        "text": "$$\nA = \\{ x | 0 \\leq x \\leq 3 \\} \\quad B = \\{ x | \\log _ { 3 } x < 1 \\} \\quad _ { \\mathbb { M } } A \\cup B = \\mathbf { \\Phi } _ { ( } \\qquad \\mathbf { \\Phi } _ { ( } )\n$$",
+        "text_format": "latex",
+        "bbox": [
+            183,
+            451,
+            662,
+            481
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. B. [0,3) C. D. ",
+        "bbox": [
+            87,
+            498,
+            779,
+            525
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            554,
+            176,
+            571
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            602,
+            154,
+            619
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【分析】先解对数函数不等式化简集合 $B$ ，然后利用并集运算求解即可.",
+        "bbox": [
+            92,
+            649,
+            640,
+            668
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "【详解】因为 (id:) $B = \\left\\{ x \\vert \\log _ { 3 } x < 1 \\right\\} = \\left\\{ x \\vert 0 < x < 3 \\right\\}$ 又 $\\mathcal { A } = \\{ x \\mid 0 \\leq x \\leq 3 \\} , \\mathtt  F F L \\} \\mathcal { A } \\bigcup B = \\{ x \\mid 0 \\leq x \\leq 3 \\} = \\left[ 0 , 3 \\right] .$ ",
+        "bbox": [
+            87,
+            686,
+            552,
+            762
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "故选：A",
+        "bbox": [
+            87,
+            793,
+            157,
+            809
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "2. 设 $a \\in \\mathbf { R }$ ，若复数 $\\textstyle { \\bigl ( } a - 2 \\mathrm { i } { \\bigr ) } { \\bigl ( } 2 + \\mathrm { i } { \\bigr ) }$ 在复平面内对应的点位于虚轴上，则 （ ）",
+        "bbox": [
+            85,
+            829,
+            734,
+            858
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM",
+        "bbox": [
+            85,
+            49,
+            300,
+            77
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "答疑巩固学情分析",
+        "bbox": [
+            729,
+            3,
+            910,
+            54
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "discarded",
+        "text": "第1页/共36页",
+        "bbox": [
+            445,
+            909,
+            554,
+            927
+        ],
+        "page_idx": 0
+    },
+    {
+        "type": "text",
+        "text": "A. -4 B. C. D. 4 ",
+        "bbox": [
+            85,
+            95,
+            746,
+            120
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            149,
+            174,
+            166
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            197,
+            154,
+            214
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【分析】由复数乘法运算可得该复数在复平面内对应的点为 $\\left( 2 a + 2 , a - 4 \\right)$ ，由复数的几何意义可解得$a = - 1 $ ",
+        "bbox": [
+            90,
+            234,
+            912,
+            316
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【详解】根据题意可得 $\\mathbf { ( } a - 2 \\mathbf { i } { \\mathbf { ) } } { \\left( 2 + \\mathbf { i } \\right) } = 2 a + a \\mathbf { i } - 4 \\mathbf { i } - 2 \\mathbf { i } ^ { 2 } = 2 a + 2 + { \\left( a - 4 \\right) } \\mathbf { i }$ 所以在复平面内对应的点为 $\\left( 2 a + 2 , a - 4 \\right)$ ，即 $\\left( 2 a + 2 , a - 4 \\right)$ 在虚轴上，因此可得 $2 a + 2 = 0$ ，即 $a = - 1$ ；",
+        "bbox": [
+            85,
+            332,
+            650,
+            460
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "故选：B",
+        "bbox": [
+            87,
+            487,
+            157,
+            504
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "3. 若 $0 < a < 1$ ，则（ ）",
+        "bbox": [
+            85,
+            531,
+            300,
+            551
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "A. $a ^ { \\frac { 1 } { 3 } } < a ^ { \\frac { 1 } { 2 } }$ B. $2 ^ { a } < 3 ^ { a }$ C. $\\log _ { a } \\frac { 1 } { 2 } > \\log _ { a } \\frac { 1 } { 3 }$ D. sin a>cosa ",
+        "bbox": [
+            85,
+            570,
+            631,
+            648
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【答案】B【解析】",
+        "bbox": [
+            95,
+            670,
+            174,
+            687
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            718,
+            154,
+            734
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "【分析】利用指数函数单调性比较大小判断 A，利用幂函数单调性比较大小判断 B，利用对数函数单调性比较大小判断C，举特例判断D.",
+        "bbox": [
+            87,
+            763,
+            910,
+            839
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "1 1【详解】对于 $\\mathtt { A }$ ，因为 $0 < a < 1$ ，所以指数函数 $y = a ^ { x }$ 单调递减，所以 $a ^ { \\bar { 3 } } > a ^ { \\bar { 2 } }$ ，错误；",
+        "bbox": [
+            92,
+            857,
+            766,
+            887
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "discarded",
+        "text": "第2页/共36页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 1
+    },
+    {
+        "type": "text",
+        "text": "对于 B，因为 ，所以幂函数 在 上单调递增，所以 $2 ^ { a } < 3 ^ { a }$ ，正确；对于 C，因为 $0 < a < 1$ ，所以对数函数 $y = \\log _ { a } x$ 单调递减，所以 $\\log _ { a } { \\frac { 1 } { 2 } } < \\log _ { a } { \\frac { 1 } { 3 } }$ ，错误；对于 D，当 时，满足 $0 < a < 1$ ，有 $\\sin { \\frac { \\pi } { 6 } } = { \\frac { 1 } { 2 } } < \\cos { \\frac { \\pi } { 6 } } = { \\frac { \\sqrt { 3 } } { 2 } } ,$ ，  \n此时不满足 $\\sin a > \\cos a$ ，错误.",
+        "bbox": [
+            82,
+            95,
+            803,
+            306
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "故选：B",
+        "bbox": [
+            87,
+            331,
+            157,
+            349
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "4. 在 $\\triangle A B C$ 中，若 id $a = { \\sqrt { 2 } } , \\angle A = { \\frac { \\pi } { 6 } } , { \\mathrm { , } }$ (id: $\\displaystyle { \\cos { C } = - \\frac { 1 } { 3 } }$ ，则 $c = \\mathrm { ~ ( ~ ) ~ }$ ",
+        "bbox": [
+            85,
+            369,
+            591,
+            407
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "A. B. $\\mathrm { ~ C . ~ } \\frac { 8 \\sqrt { 3 } } { 9 }$ D. ",
+        "bbox": [
+            87,
+            432,
+            749,
+            474
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            508,
+            176,
+            525
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            556,
+            154,
+            573
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【分析】利用同角三角函数的基本关系式、正弦定理来求得正确答案.",
+        "bbox": [
+            94,
+            602,
+            625,
+            621
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "【详解】由于 $C = - \\frac { 1 } { 3 } < 0$ ，所以 $C$ 为钝角，所以 $\\sin C = { \\sqrt { 1 - \\left( - { \\frac { 1 } { 3 } } \\right) ^ { 2 } } } = { \\frac { 2 { \\sqrt { 2 } } } { 3 } } ,$ ，由正弦定理得 $\\frac { a } { \\sin A } = \\frac { c } { \\sin C } , \\frac { \\sqrt { 2 } } { \\frac { 1 } { 2 } } = \\frac { c } { \\frac { 2 \\sqrt { 2 } } { 3 } } , c = 2 \\sqrt { 2 } \\times \\frac { 2 \\sqrt { 2 } } { 3 } = \\frac { 8 } { 3 } .$ ",
+        "bbox": [
+            90,
+            640,
+            731,
+            687
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            703,
+            578,
+            766
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "故选：D ",
+        "bbox": [
+            87,
+            802,
+            157,
+            819
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "5. 在平面直角坐标系 中，已知点 $A { \\big ( } 0 , 1 { \\big ) } , B { \\big ( } 2 , 1 { \\big ) }$ ，动点 $P$ 满足 ${ \\overrightarrow { P A } } \\cdot { \\overrightarrow { P B } } = 0$ ，则 $\\left| O P \\right|$ 的最大值为（",
+        "bbox": [
+            84,
+            840,
+            885,
+            868
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "discarded",
+        "text": "第3页/共36页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 2
+    },
+    {
+        "type": "text",
+        "text": "）",
+        "bbox": [
+            87,
+            105,
+            100,
+            122
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A. B. C. D. ",
+        "bbox": [
+            84,
+            165,
+            789,
+            193
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            222,
+            176,
+            240
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            269,
+            154,
+            287
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【分析】求出点 $P$ 的轨迹是以 为圆心，半径为 $1$ 的圆，再利用圆上点到定点距离的最值求法可得结果.",
+        "bbox": [
+            89,
+            312,
+            905,
+            336
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "【详解】设 $P ( x , y )$ ，易知 $\\overrightarrow { \\vert P A } = \\ l \\big ( - x , 1 - y \\big ) , \\overrightarrow { P B } = \\ l \\big ( 2 - x , 1 - y \\big ) \\ l ,$ ，  \n由 ${ \\overrightarrow { P A } } \\cdot { \\overrightarrow { P B } } = 0$ $= 0 \\mathtt { \\_ m f _ { \\ 4 } } \\mathtt { e } ^ { - x } \\big ( 2 - x \\big ) + \\big ( 1 - y \\big ) ^ { 2 } = 0 \\ \\underbrace { * \\mathtt { a } \\mathtt { z m } \\mathtt { d } \\mathtt { f } \\mathtt { g } } _ { \\mathtt { \\_ m i n d } } \\big ( x - 1 \\big ) ^ { 2 } + \\big ( y - 1 \\big ) ^ { 2 } = 1 \\ ,$ ，  \n即动点 $P$ 的轨迹是以 为圆心，半径为 $1$ 的圆，  \n又 ，可得 $\\left| O P \\right|$ 的最大值为 $O \\big ( 0 , 0 \\big )$ 到圆心 的距离再加上半径，  \n$ \\phantom { \\frac { 1 } { 2 } }  O P  _ { \\mathrm { m a x } } = \\sqrt { 1 ^ { 2 } + 1 ^ { 2 } } + 1 = \\sqrt { 2 } + 1 .$ ",
+        "bbox": [
+            85,
+            353,
+            682,
+            571
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "故选：D ",
+        "bbox": [
+            87,
+            602,
+            159,
+            620
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "6. 如图，在正方体 中，点 是平面 $A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 }$ 内一点，且 平面 ，则  \ntan $\\angle D M D _ { \\imath }$ 的最大值为（ ）",
+        "bbox": [
+            85,
+            638,
+            857,
+            725
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "image",
+        "img_path": "images/665c9d23cd778925f1eacb732a0f67d64df66a69408f1da270626e01efbd9d22.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            739,
+            321,
+            883
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            49,
+            300,
+            77
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "discarded",
+        "text": "第4页/共36页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 3
+    },
+    {
+        "type": "text",
+        "text": "A. B. C. $\\sqrt { 2 }$ D. ",
+        "bbox": [
+            92,
+            108,
+            746,
+            130
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            167,
+            176,
+            185
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            215,
+            154,
+            233
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【分析】点 是平面 $A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 }$ 内一点，且 $M B / /$ 平面 ， 先考虑平面 $A _ { 1 } B C _ { 1 } / /$ 平面 ， 从而得tan $\\angle D M D _ { 1 } = \\frac { D D _ { 1 } } { M D _ { 1 } }$ $M$ 在直线 $A _ { 1 } C _ { 1 }$ 上， 取最大值时 $M D _ { \\mathrm { 1 } }$ 取最小值，此时 $A _ { 1 } C _ { 1 } \\cap B _ { 1 } D _ { 1 } = M$ ，求解即可.",
+        "bbox": [
+            89,
+            252,
+            912,
+            357
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "【详解】",
+        "bbox": [
+            95,
+            449,
+            154,
+            467
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "image",
+        "img_path": "images/6dd9b7b3ea8db96a768e1457e9518482bc26931d876471be9da5054cfdfd2fcd.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            173,
+            381,
+            391,
+            523
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "正方体 中，  \n连接 $B D$ ，交 于点 ，再连接 和  \n由于 $A A _ { 1 } / / C C _ { 1 }$ ， 且 $A A _ { 1 } = C C _ { 1 }$ ，∴四边形 $A A _ { 1 } C _ { 1 } C$ 是平行四边形，  \n所以 ,id:) $A C / / A _ { 1 } C _ { 1 }$   \n又 $A C \\subset$ 平面 $A C D _ { 1 }$ ， 且 $A _ { 1 } C _ { 1 } \\not \\subset$ 平面 $A C D _ { 1 }$ ， ，  \n所 AC∥ 平面 同理证明 平面 ，  \n因为 $A _ { 1 } C _ { 1 } / /$ 平面 $A C D _ { 1 }$ ， 平面 ACD1 AC1 c 平面 (cid:) $A _ { 1 } C _ { 1 } B$ ， 平面 $A _ { 1 } C _ { 1 } B$ ， 且  \n$A _ { 1 } C _ { 1 } \\cap A _ { 1 } B = A _ { 1 }$   \n所以平面 $A _ { 1 } B C _ { 1 } / /$ 平面 $A C D _ { 1 }$ ， 且平面 $A _ { 1 } B C _ { 1 } \\cap$ 平面 $A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 } = A _ { 1 } C _ { 1 }$ ，  \n从而得，若 $M B / /$ 平面 $A C D _ { 1 }$ ， 点 是平面 内一点，且 平面 $A _ { 1 } B C _ { 1 }$   \n则 ，即 在直线 $A _ { 1 } C _ { 1 }$ 上时，都满足 平面 ，  \n因为 $D D _ { 1 } \\bot$ 平面 $A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 }$ ， 所以 ${ \\cal D } { \\cal D } _ { 1 } \\bot { \\cal M } { \\cal D } _ { 1 }$ ，tan $\\angle D M D _ { 1 } = \\frac { D D _ { 1 } } { M D _ { 1 } }$   \n显然 ，当 $\\angle D M D _ { 1 }$ 最大时，即 $M D _ { \\mathrm { 1 } }$ 取最小值时，  \n此时点 $M$ 满足 $A _ { 1 } C _ { 1 } \\cap B _ { 1 } D _ { 1 } = M$ ，连接 $B M$   \n可设正方体 $A B C D - A _ { 1 } B _ { 1 } C _ { 1 } D _ { 1 }$ 的棱长为 ，t $\\tan \\angle D M D _ { 1 } = \\frac { D D _ { 1 } } { M D _ { 1 } } = \\frac { 1 } { \\frac { \\sqrt { 2 } } { 2 } } = \\sqrt { 2 }$   \n所以",
+        "bbox": [
+            82,
+            539,
+            779,
+            858
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "discarded",
+        "text": "第5页/共36页",
+        "bbox": [
+            445,
+            910,
+            552,
+            927
+        ],
+        "page_idx": 4
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            91,
+            727,
+            552
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "故选：C． ",
+        "bbox": [
+            87,
+            588,
+            163,
+            605
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "7. 设函数 $f ( x ) = x + { \\frac { m } { x - 2 } } \\left( m \\in \\mathbb { R } \\right)$ 的定义域为 ，则“ $- 3 < m \\leq 0$ ”是“ $f ( x )$ 在区间 内有且仅有一个零点”的（ ）",
+        "bbox": [
+            85,
+            627,
+            909,
+            730
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "A. 充分而不必要条件 B. 必要而不充分条件C. 充分必要条件 D. 既不充分也不必要条件",
+        "bbox": [
+            87,
+            756,
+            707,
+            824
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "【答案】A【解析】",
+        "bbox": [
+            95,
+            852,
+            176,
+            870
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "discarded",
+        "text": "第6页/共36页",
+        "bbox": [
+            445,
+            910,
+            552,
+            926
+        ],
+        "page_idx": 5
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            104,
+            154,
+            122
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【分析】令 $f ( x ) = 0$ ，的 $x ^ { 2 } - 2 x + m = 0$ ，设 $\\ u _ { \\cdot } \\ d { } g \\left( x \\right) = x ^ { 2 } - 2 x + m , x \\in ( - 1 , 2 )$ ，转化为 $y = g \\left( x \\right)$ 在区间上只有一个解，结合二次函数的性质，求得 $m \\in \\left( - 3 , 0 \\right) \\cup \\left\\{ 1 \\right\\}$ ，结合充分条件、必要条件的判定方法，即可求解.",
+        "bbox": [
+            87,
+            141,
+            905,
+            282
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "【详解】由函数 $f ( x ) = x + { \\frac { m } { x - 2 } } \\left( m \\in \\mathbb { R } \\right)$ 的定义域为 ，  \n显然 $m$ 为 $_ 0$ 时，函数在区间内有且只有一个零点，满足；  \n令 $f ( x ) = 0$ ，可得 $x + \\frac { m } { x - 2 } = 0$ ，即 $x ^ { 2 } - 2 x + m = 0$ ，  \ni $_ { \\texttt { z } } g \\big ( x \\big ) = x ^ { 2 } - 2 x + m , x \\in ( - 1 , 2 ) $ ，  \n要使得函数 $y = g \\left( x \\right)$ 在区间 $( - 1 , 2 )$ 上只有一个解，  \n则满足 $\\begin{array}{c} \\begin{array} { c } { { \\{ g ( - 1 ) = 3 + m > 0  } } \\\\ { {  \\Delta = ( - 2 ) ^ { 2 } - 4 m = 0 \\stackrel { \\overrightarrow { \\Xi } \\overrightarrow { \\mathcal { X } } } { | \\ g ( 2 ) = m < 0  } } } \\end{array} ,  \\begin{array} { c } { { \\widehat { \\mathcal { W } } \\hfill ( \\frac { m  } { \\sqrt { 3 } \\omega } ) } } \\\\ { { \\widehat { \\mathcal { W } } \\hfill ( \\frac { m  } { \\sqrt { 3 } \\omega } ) } } \\end{array}    \\end{array} _ { m } = 1 \\stackrel { \\overrightarrow { \\Xi } \\overrightarrow { \\mathcal { X } } } { - } 3 < m < 0 ^ { \\prime } \\ X ,$   \n即函数 $y = f \\left( x \\right)$ 在区间 $( - 1 , 2 )$ 上只有一个零点时，可得 $\\left( - 3 , 0 \\right] \\cup \\left\\{ 1 \\right\\}$ ，  \n所以“ $- 3 < m \\leq 0$ ”是“ $y = f \\left( x \\right)$ 在区间 $( - 1 , 2 )$ 内有且仅有一个零点”的充分不必要条件.",
+        "bbox": [
+            84,
+            303,
+            756,
+            726
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "故选：A.",
+        "bbox": [
+            87,
+            746,
+            163,
+            763
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "8. 设抛物线 $C : y ^ { 2 } = 2 p x ( p > 0 )$ 的焦点为 ，点 是 的准线与 的对称轴的交点，点 在 上.若  \n$\\angle P E F = 3 0 ^ { \\circ }$ sin ∠ PFE =，则 （ ）",
+        "bbox": [
+            85,
+            784,
+            884,
+            870
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            49,
+            300,
+            77
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "discarded",
+        "text": "第7页/共36页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 6
+    },
+    {
+        "type": "text",
+        "text": "A. \\$\\frac { }\\$ B. \\$\\frac{ }\\$ C. $\\frac { \\sqrt { 2 } } { 2 }$ D. \\$\\rac }\\$ ",
+        "bbox": [
+            87,
+            93,
+            768,
+            134
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            167,
+            176,
+            185
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            215,
+            154,
+            233
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【分析】先设 $P ( x _ { 0 } , y _ { 0 } )$ ，分别表示出 和 即可.",
+        "bbox": [
+            92,
+            254,
+            600,
+            280
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "【详解】抛物线 $C : y ^ { 2 } = 2 p x ( p > 0 )$ 的焦点为 $F ( { \\frac { p } { 2 } } , 0 )$ ",
+        "bbox": [
+            94,
+            303,
+            526,
+            338
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "点 $E$ 是 $C$ 的准线与 $C$ 的对称轴的交点，其坐标为 $E ( - \\frac { p } { 2 } , 0 )$ ",
+        "bbox": [
+            87,
+            370,
+            561,
+            404
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "点 在 上，设为 (cid:) $P$ C ，若 ，则 $\\tan \\angle P E F = \\frac { \\mid y _ { 0 } \\mid } { x _ { 0 } + \\frac { p } { 2 } } = \\frac { \\sqrt { 3 } } { 3 } \\ .$ 且 $\\vert P F \\vert = x _ { 0 } + \\frac { p } { 2 }$ ，则 $\\sin \\angle P F E = \\frac { \\vert y _ { 0 } \\vert } { \\vert P F \\vert } = \\frac { \\sqrt { 3 } } { 3 } .$ ",
+        "bbox": [
+            85,
+            431,
+            684,
+            536
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "故选：D. ",
+        "bbox": [
+            87,
+            574,
+            161,
+            592
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "9. 根据经济学理论，企业生产的产量受劳动投入、资本投入和技术水平的影响，用 $\\mathcal { Q }$ 表示产量， $L$ 表示劳动投入， $K$ 表示资本投入， $A$ 表示技术水平，则它们的关系可以表示为 $\\scriptstyle Q = A K ^ { \\alpha } L ^ { \\beta }$ ，其中$A > 0 , K > 0 , L > 0 , 0 < \\alpha < 1 , 0 < \\beta < 1 ~ .$ 不变， 与 均变为原来的 倍时，下面结论中正确的是（）",
+        "bbox": [
+            84,
+            619,
+            910,
+            810
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "α< \\$\\fac }\\$ β< 1A. 存在 和 ，使得 $\\mathcal { Q }$ 不变",
+        "bbox": [
+            87,
+            826,
+            386,
+            864
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "第8页/共36页",
+        "bbox": [
+            445,
+            910,
+            552,
+            926
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            49,
+            300,
+            77
+        ],
+        "page_idx": 7
+    },
+    {
+        "type": "text",
+        "text": "1 1  \nB. 存在 和 ，使得 $\\mathcal { Q }$ 变为原来的 倍$\\alpha \\beta = \\frac { 1 } { \\it { \\Omega } }$   \nC. 若 ，则 $\\mathcal { Q }$ 最多可变为原来的 倍  \nD. 若 $\\alpha ^ { 2 } + \\beta ^ { 2 } = \\frac { 1 } { 2 }$ ，则 最多可变为原来的 倍",
+        "bbox": [
+            85,
+            93,
+            470,
+            266
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【答案】D【解析】",
+        "bbox": [
+            95,
+            303,
+            176,
+            321
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            350,
+            154,
+            367
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【分析】对于AB，由不等式的性质结合指数函数单调性即可判断；对于CD，结合基本不等式及其相关推论以及指数函数单调性即可判断.",
+        "bbox": [
+            89,
+            397,
+            912,
+            472
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "【详解】设当 不变， 与 均变为原来的 倍时， ，对于 $\\mathtt { A }$ ，若 $0 < \\alpha , \\beta < \\frac { 1 } { 2 }$ ，则 $1 = 2 ^ { 0 + 0 } < 2 ^ { \\alpha + \\beta } < 2 ^ { \\frac { 1 } { 2 } + \\frac { 1 } { 2 } } = 2$ ，故 $\\mathtt { A }$ 错误；  \n$\\beta > \\frac { 1 } { 2 }$ 1.1  \n对于 $\\mathrm { B }$ ，若 和 ，则 ，故 B 错误；  \n对于 C，若 $\\alpha \\beta = \\frac { 1 } { 4 }$ ，则 $2 ^ { \\alpha + \\beta } \\geq 2 ^ { 2 { \\sqrt { \\alpha \\beta } } } = 2$ ，即若 $\\alpha \\beta = \\frac { 1 } { 4 }$ ，故 C 错误；  \n对于 $_ \\mathrm { D }$ ，若 $\\alpha ^ { 2 } + \\beta ^ { 2 } = \\frac { 1 } { 2 } , \\frac { } { } \\oplus \\alpha ^ { 2 } + 2 \\alpha \\beta + \\beta ^ { 2 } \\le 2 \\Big ( \\alpha ^ { 2 } + \\beta ^ { 2 } \\Big ) , 0 < \\alpha < 1 , 0 < \\beta < 1$   \n$2 ^ { \\alpha + \\beta } \\leq 2 ^ { \\sqrt { 2 \\left( \\alpha ^ { 2 } + \\beta ^ { 2 } \\right) } } = 2$ ，故 D 正确.",
+        "bbox": [
+            84,
+            491,
+            816,
+            841
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "故选：D. ",
+        "bbox": [
+            87,
+            869,
+            161,
+            885
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "discarded",
+        "text": "第9页/共36页",
+        "bbox": [
+            445,
+            909,
+            552,
+            927
+        ],
+        "page_idx": 8
+    },
+    {
+        "type": "text",
+        "text": "10. 在 中， ，当 时， 的最小值为 4．若$\\overrightarrow { A M } = \\overrightarrow { M B } , \\overrightarrow { A P } = \\sin ^ { 2 } \\theta \\overrightarrow { A B } + \\cos ^ { 2 } \\theta \\overrightarrow { A C }$ ，其中 (id:) $\\theta \\in \\left[ { \\frac { \\pi } { 6 } } , { \\frac { \\pi } { 3 } } \\right]$ $\\left| \\overrightarrow { M P } \\right|$ ",
+        "bbox": [
+            87,
+            95,
+            719,
+            123
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            158,
+            771,
+            199
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "A. 2 B. 4 C. D. ",
+        "bbox": [
+            87,
+            225,
+            773,
+            252
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【答案】C【解析】",
+        "bbox": [
+            95,
+            280,
+            176,
+            297
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            328,
+            154,
+            344
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【分析】由 $\\left| { \\overrightarrow { A B } } + \\lambda { \\overrightarrow { B C } } \\right|$ 的最小值为 可得 $\\triangle A B C$ 的形状为等腰直角三角形，建立平面直角坐标系将向量坐标化，利用平面向量共线定理以及 $\\theta$ 的取值范围表示出 的表达式，再由二次函数单调性即可求得$\\left| \\overrightarrow { M P } \\right| _ { \\mathrm { m a x } } = 2 \\sqrt { 5 } .$ ",
+        "bbox": [
+            87,
+            363,
+            897,
+            502
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "【详解】如下图所示：",
+        "bbox": [
+            94,
+            530,
+            260,
+            548
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/a6d2e82d5a06a719f7e7185c34a6b168e9796abf403fff3147e0d8cd8173335c.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            565,
+            285,
+            645
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "text",
+        "text": "在直线 $B C$ 上取一点 $D$ ，使得 $\\overrightarrow { B D } = \\lambda B C$ ，  \n所以 ${ \\overrightarrow { A B } } + \\lambda { \\overrightarrow { B C } } = { \\overrightarrow { A B } } + { \\overrightarrow { B D } } = { \\overrightarrow { A D } }$ ，当 $A D \\perp B C$ 时， $\\left| { \\overrightarrow { A B } } + \\lambda { \\overrightarrow { B C } } \\right|$ 取得最小值为 ，即 $\\left| \\overrightarrow { A D } \\right| = 4$ ；又 $A B = A C = 4 { \\sqrt { 2 } }$ ，所以可得 $\\triangle A B C$ 是以 $A$ 为顶点的等腰直角三角形，  \n建立以 $A$ 为坐标原点的平面直角坐标系，如下图所示：  \n又 ${ \\overrightarrow { A M } } = { \\overrightarrow { M B } }$ 可得 $M$ 为 $A B$ 的中点，  \n由 $\\overrightarrow { A P } = \\sin ^ { 2 } \\theta \\overrightarrow { A B } + \\cos ^ { 2 } \\theta \\overrightarrow { A C }$ 以及 $\\sin ^ { 2 } \\theta + \\cos ^ { 2 } \\theta = 1$ 可得 $P$ 在 $B C$ 上，  \n可得 $A \\big ( 0 , 0 \\big ) , B \\big ( 0 , 4 \\sqrt { 2 } \\big ) , C \\big ( 4 \\sqrt { 2 } , 0 \\big ) , M \\big ( 0 , 2 \\sqrt { 2 } \\big ) ,$   \n所以 $\\overrightarrow { A B } = \\Big ( 0 , 4 \\sqrt { 2 } \\Big ) , \\overrightarrow { A C } = \\Big ( 4 \\sqrt { 2 } , 0 \\Big )$ ，可得 $P \\Big ( 4 \\sqrt { 2 } \\cos ^ { 2 } \\theta , 4 \\sqrt { 2 } \\sin ^ { 2 } \\theta \\Big )$ ，  \n则 $| \\overrightarrow { M P } = \\left( 4 \\sqrt { 2 } \\cos ^ { 2 } \\theta , 4 \\sqrt { 2 } \\sin ^ { 2 } \\theta - 2 \\sqrt { 2 } \\right) ,$ ，令 ，由 $\\cos ^ { 2 } \\theta = t ^ { \\prime }$ $\\mathbf { \\partial } _ { \\mathbf { \\hat { \\mathbf { g } } } } \\theta \\in \\left[ { \\frac { \\pi } { 6 } } , { \\frac { \\pi } { 3 } } \\right] _ { \\mathbf { \\overline { { \\mathbf { g } } } } { \\big / } \\sharp \\mathbf { \\Xi } } \\cos ^ { 2 } \\theta = t \\in \\left[ { \\frac { 1 } { 4 } } , { \\frac { 3 } { 4 } } \\right] ,$ ，  \n所以 ${ \\overrightarrow { M P } } = \\left( 4 { \\sqrt { 2 } } t , 2 { \\sqrt { 2 } } - 4 { \\sqrt { 2 } } t \\right) , \\ \\left| { \\overrightarrow { M P } } \\right| = { \\sqrt { \\left( 4 { \\sqrt { 2 } } t \\right) ^ { 2 } + \\left( 2 { \\sqrt { 2 } } - 4 { \\sqrt { 2 } } t \\right) ^ { 2 } } } = { \\sqrt { 6 4 t ^ { 2 } - 3 2 t + 8 } } \\ ,$ ，  \n由二次函数 $\\mathrm { ; }  \\\\ { \\mathrm { ; } } \\\\  \\mathrm { = } 6 4 t ^ { 2 } - 3 2 t + 8 \\left\\{ \\ddagger ^ { t } \\in \\left[ \\frac { 1 } { 4 } , \\frac { 3 } { 4 } \\right] \\pm \\boxplus \\neq | \\overline { { \\mathfrak { h } } } | \\} \\frac { \\partial \\neq | \\mathfrak { h } | } { \\partial \\widehat { \\mathfrak { h } } } \\boxed { \\Longleftrightarrow } \\begin{array} { l l } { | \\overrightarrow { \\boxplus } \\mathrm { , } } \\\\ { \\overline { { \\mathfrak { h } P } } \\mathrm { , } } \\end{array} \\right. \\overline { { \\mathord { \\left[ M P \\right] } } } _ { \\mathrm { m a x } } = \\sqrt { 6 4 \\times \\left( \\frac { 3 } { 4 } \\right) ^ { 2 } - 3 2 \\times \\frac { 3 } { 4 } + 8 } = 2 \\sqrt { 5 }$ ",
+        "bbox": [
+            84,
+            673,
+            828,
+            840
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "discarded",
+        "text": "第10页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 9
+    },
+    {
+        "type": "image",
+        "img_path": "images/d47683de9c796d5141496fb18346774ad38af2354a315eb56584f9df8f3043a0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            91,
+            314,
+            219
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            237,
+            900,
+            653
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "故选：C ",
+        "bbox": [
+            87,
+            677,
+            157,
+            695
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "【点睛】关键点睛：本题关键在于利用 $\\left| { \\overrightarrow { A B } } + \\lambda { \\overrightarrow { B C } } \\right|$ 的最小值为 判断出 $\\triangle A B C$ 的形状，将向量坐标化并表示出模长表达式利用函数单调性可求得结果.",
+        "bbox": [
+            89,
+            714,
+            900,
+            800
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM",
+        "bbox": [
+            85,
+            49,
+            300,
+            77
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第11页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            926
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "discarded",
+        "text": "第二部分（非选择题 共 110 分）",
+        "bbox": [
+            346,
+            834,
+            640,
+            854
+        ],
+        "page_idx": 10
+    },
+    {
+        "type": "text",
+        "text": "二、填空题共 5 小题，每小题 5 分，共 25 分.",
+        "text_level": 1,
+        "bbox": [
+            85,
+            103,
+            484,
+            124
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "11. 在 $\\left( x + { \\frac { 2 } { x } } \\right) ^ { \\cdot }$ 展开式中， 的系数为 _.(用数值表示)",
+        "bbox": [
+            85,
+            145,
+            591,
+            185
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【答案】 40",
+        "bbox": [
+            95,
+            217,
+            188,
+            237
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            267,
+            154,
+            285
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【分析】根据二项式的通项公式进行求解即可.",
+        "bbox": [
+            94,
+            313,
+            450,
+            332
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【详解】解： $T _ { r + 1 } = C _ { 5 } ^ { r } \\cdot x ^ { 5 - r } \\cdot \\left( { \\frac { 2 } { x } } \\right) ^ { r } = C _ { 5 } ^ { r } \\cdot 2 ^ { r } \\cdot x ^ { 5 - 2 r }$ 令 $5 - 2 r = 1$ ，则 $r = 2$ $T _ { _ { 2 + 1 } } = C _ { 5 } ^ { 2 } \\cdot 2 ^ { 2 } \\cdot x = 4 0 x$ ，即 的系数为 ，",
+        "bbox": [
+            87,
+            354,
+            480,
+            493
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "故答案为：",
+        "bbox": [
+            87,
+            521,
+            205,
+            541
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "12. 已知等差数列 的公差为 $2 , S _ { n }$ 为其前 $_ n$ 项和，且 $a _ { _ 2 } , a _ { 4 } , a _ { 8 }$ 成等比数列，则 _ $S _ { n } =$ ",
+        "bbox": [
+            85,
+            560,
+            902,
+            645
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【答案】 ①. . ②",
+        "bbox": [
+            95,
+            670,
+            364,
+            692
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            722,
+            154,
+            739
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【分析】根据等差数列通项公式的基本量的计算可得 q = 2 ，结合等差数列的通项公式和前 项求和公式计算即可求解.",
+        "bbox": [
+            87,
+            759,
+            914,
+            843
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "【详解】由题意知，等差数列 的公差为 ，",
+        "bbox": [
+            94,
+            863,
+            487,
+            890
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "discarded",
+        "text": "第12页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 11
+    },
+    {
+        "type": "text",
+        "text": "由 $a _ { _ 2 } , a _ { _ 4 } , a _ { _ 8 }$ 成等比数列，得 $a _ { 4 } ^ { 2 } = a _ { 2 } a _ { 8 }$ ，",
+        "bbox": [
+            85,
+            97,
+            379,
+            123
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "$_ { | } ( a _ { 1 } + 3 d ) ^ { 2 } = ( a _ { 1 } + d ) ( a _ { 1 } + 7 d )$ ，整理得 $2 d ^ { 2 } = 2 d a _ { 1 }$ ，解得 $a _ { \\mathrm { 1 } } = 2$ ，",
+        "bbox": [
+            85,
+            141,
+            608,
+            170
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "equation",
+        "img_path": "images/07423d58ef3f84f207e7d41ac2e0dac10808d6c69b165da497b1bdb559ff4c46.jpg",
+        "text": "$$\na _ { 4 } = a _ { 1 } + 3 d = 8 , S _ { n } = n a _ { 1 } + \\frac { n ( n - 1 ) } { 2 } d = 2 n + n ( n - 1 ) = n ^ { 2 } + n . \n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            189,
+            630,
+            225
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "故答案为：8； $n ^ { 2 } + n$ ",
+        "bbox": [
+            87,
+            263,
+            260,
+            284
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "13. 已知双曲线 $\\frac { x ^ { 2 } } { a ^ { 2 } } - \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 ( a > 0 , b > 0 )$ 的一条渐近线过点 ，则其离心率为",
+        "bbox": [
+            89,
+            304,
+            806,
+            341
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "\\$\\frac}\\$【答案】 2【解析】",
+        "bbox": [
+            95,
+            368,
+            194,
+            407
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            445,
+            154,
+            462
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【分析】将点代入渐近线方程得 ${ \\frac { b ^ { 2 } } { a ^ { 2 } } } = { \\frac { 1 } { 4 } }$ ，结合离心率公式即可得解.",
+        "bbox": [
+            94,
+            483,
+            616,
+            520
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【详解】由题意双曲线渐近线方程为 $\\frac { x ^ { 2 } } { a ^ { 2 } } - \\frac { y ^ { 2 } } { b ^ { 2 } } = 0 ( a > 0 , b > 0 )$ ，它过点 ，所以 $\\frac { 4 } { a ^ { 2 } } - \\frac { 1 } { b ^ { 2 } } = 0$ ，即 ${ \\frac { b ^ { 2 } } { a ^ { 2 } } } = { \\frac { 1 } { 4 } }$ ，所以其离心率为 $e = { \\frac { c } { a } } = { \\sqrt { \\frac { a ^ { 2 } + b ^ { 2 } } { a ^ { 2 } } } } = { \\sqrt { 1 + { \\frac { b ^ { 2 } } { a ^ { 2 } } } } } = { \\sqrt { 1 + { \\frac { 1 } { 4 } } } } = { \\frac { \\sqrt { 5 } } { 2 } } .$ ",
+        "bbox": [
+            94,
+            548,
+            689,
+            587
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            89,
+            613,
+            820,
+            656
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "故答案为： $\\frac { \\sqrt { 5 } } { 2 }$ . ",
+        "bbox": [
+            85,
+            681,
+            218,
+            719
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "14. 设函数 $f \\left( x \\right) = \\left\\{ \\begin{array} { l l } { \\sqrt { 1 - x ^ { 2 } } , x \\in \\left[ - 1 , 1 \\right] } \\\\ { 2 \\left| x - a \\right| - 2 , x \\in \\left( 1 , 3 \\right] } \\end{array} \\right.$ ，当 $a = 0$ 时， 的最大值为 _；若 无最大值，则实数 $^ { a }$ 的一个取值为",
+        "bbox": [
+            85,
+            746,
+            907,
+            850
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【答案】 $\\textcircled{1}$ . $\\textcircled{2}$ . （答案不唯一）",
+        "bbox": [
+            94,
+            876,
+            442,
+            897
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "discarded",
+        "text": "第13页/共36页",
+        "bbox": [
+            440,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 12
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            104,
+            154,
+            122
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【分析】当 时， $f ( x ) = \\left\\{ { \\begin{array} { l } { { \\sqrt { 1 - x ^ { 2 } } } , { x \\in [ - 1 , 1 ] } } \\\\ { { 2 x - 2 } , { x \\in ( 1 , 3 ] } } \\end{array} } \\right.$ ，分别求解两部分函数最大值，然后求出函数 的最大值；按照 $a \\leq 1$ 和 $a > 1$ 分类讨论，利用单调性分析最值位置，按照题意列不等式求解即可.",
+        "bbox": [
+            92,
+            142,
+            914,
+            190
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            85,
+            224,
+            821,
+            246
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "【详解】当 $a = 0$ 时， $f ( x ) = \\left\\{ \\begin{array} { l l } { \\sqrt { 1 - x ^ { 2 } } , x \\in [ - 1 , 1 ] } \\\\ { 2 x - 2 , x \\in ( 1 , 3 ] } \\end{array} , \\right.$   \n当 $x \\in [ - 1 , 1 ]$ 时， $x ^ { 2 } \\in [ 0 , 1 ]$ ，有 $1 - x ^ { 2 } \\in [ 0 , 1 ]$ ，从而 $y = \\sqrt { 1 - x ^ { 2 } } \\in \\left[ 0 , 1 \\right]$ ，  \n即当 $x = 0$ 时， $y = \\sqrt { 1 - x ^ { 2 } }$ 有最大值 1；  \n当 $x \\in ( 1 , 3 ]$ 时， $y = 2 x - 2 \\in ( 0 , 4 ]$ ，即当 $x = 3$ 时， $y = 2 x - 2$ 有最大值 4；  \n综上，当 时， $f ( x ) = \\left\\{ { \\begin{array} { l } { { \\sqrt { 1 - x ^ { 2 } } } , { x \\in [ - 1 , 1 ] } } \\\\ { { 2 x - 2 } , { x \\in ( 1 , 3 ] } } \\end{array} } \\right.$ 有最大值 4；  \n当 $a \\leq 1$ 时，函数 $y = 2 \\vert x - a \\vert - 2$ 在 上单调递增，则 $f ( x )$ 存在最大值为 $\\operatorname* { m a x } \\left\\{ f ( 0 ) , f ( 3 ) \\right\\}$ ；当 $1 < a < 3$ 时，函数 $y = 2 \\vert x - a \\vert - 2$ 在 先单调递减，再单调递增，  \n若函数 无最大值，则 $\\begin{array}{c} \\left\\{ \\begin{array} { l l } { \\displaystyle 2 \\big | 1 - a \\big | - 2 > 2 \\big | 3 - a \\big | - 2 } \\\\ { \\displaystyle 2 \\big | 1 - a \\big | - 2 > f \\big ( 0 \\big ) = 1 } \\\\ { 1 < a < 3 } \\end{array} \\right. , \\verb + \\sum O _ { \\tt N M } \\sum _ { 2 } \\leq  \\\\ { \\displaystyle \\frac { a } { 2 } < a < 3 } \\end{array} ,$   \n$f ( x )$   \n当 $a \\ge 3$ 时，函数 $y = 2 \\left| x - a \\right| - 2$ 在 单调递减，  \n若函数 $f ( x )$ 无最大值，则 $\\left\\{ { \\begin{array} { l } { 2 { \\left| 1 - a \\right| } - 2 > f { \\left( 0 \\right) } = 1 } \\\\ { a \\geq 3 } \\end{array} } \\right.$ ，解得 ，  \n综上，当 $f ( x )$ 无最大值时， $a > \\frac { 5 } { 2 }$ ，故实数 $^ { a }$ 的一个取值为 （答案不唯一）.",
+        "bbox": [
+            82,
+            259,
+            850,
+            884
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            49,
+            300,
+            77
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "discarded",
+        "text": "第14页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 13
+    },
+    {
+        "type": "text",
+        "text": "故答案为： ； （答案不唯一）",
+        "bbox": [
+            87,
+            102,
+            344,
+            122
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "15. 中国传统数学中开方运算暗含着迭代法，清代数学家夏鸾翔在其著作《少广缒凿》中用迭代法给出一个“开平方捷术”，用符号表示为：已知正实数 ，取一正数 作为 的第一个近似值，定义",
+        "bbox": [
+            85,
+            151,
+            902,
+            228
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "N ,n为奇数anan+1 = 2 ，则 $a _ { 1 } , a _ { 2 } , \\cdots , a _ { n } , \\cdots \\quad \\sqrt { N } \\qquad N = 1 0 , \\ a _ { 1 } = 3$ 是 的一列近似值.当 时，给出下列四个结论： $\\begin{array} { r } { \\vdots \\texttt { \\text O } _ { \\texttt { i } } ^ { a _ { 3 } ^ { 2 } > 1 0 } : \\texttt { \\text O } _ { \\texttt { i } } ^ { a _ { 4 } a _ { s } > 1 0 } : \\texttt { \\text O } _ { \\texttt { i } } \\stackrel { } { \\text O } { \\text O } ^ { \\exists } n \\geq 2 , \\quad a _ { 2 n - 1 } < a _ { 2 n + 1 } : \\texttt { \\text O } _ { \\texttt { i } } \\forall n \\geq 2 , \\quad | a _ { 2 n } ^ { 2 } - 1 0 | \\prec | a _ { 2 n - 1 } ^ { 2 } - 1 0 | . } \\end{array}$ 有正确结论的序号是",
+        "bbox": [
+            90,
+            280,
+            904,
+            361
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            393,
+            899,
+            478
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【答案】①④【解析】",
+        "bbox": [
+            95,
+            506,
+            198,
+            524
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            554,
+            154,
+            570
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【分析】对于 $\\textcircled{1} \\textcircled{2}$ 直接迭代计算判断即可；对于 $\\textcircled{3} \\textcircled{4}$ ，先证明引理 “数列 从第三项起，奇数项大于，偶数项小于 ”，进一步根据不等式或者基本不等式的性质进行判断.",
+        "bbox": [
+            90,
+            590,
+            894,
+            676
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "【详解】对于 $\\textcircled{1}$ ， $a _ { 2 } = \\displaystyle \\frac { 1 0 } { 3 } ~ , ~ a _ { 3 } ^ { 2 } = \\left( \\displaystyle \\frac { 3 + \\displaystyle \\frac { 1 0 } { 3 } } { 2 } \\right) ^ { 2 } = \\displaystyle \\frac { 3 6 1 } { 3 6 } > \\displaystyle \\frac { 3 6 0 } { 3 6 } = 1 0$ ，故 $\\textcircled{1}$ 正确；",
+        "bbox": [
+            92,
+            692,
+            680,
+            769
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "text",
+        "text": "对于 $\\textcircled{2}$ ，",
+        "bbox": [
+            87,
+            808,
+            151,
+            825
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "discarded",
+        "text": "第15页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 14
+    },
+    {
+        "type": "equation",
+        "img_path": "images/a8ddf0f526c3f5cac69ccc2a5fb921bdbd3d9c8cb5c928a8aafe5be74ebe2a83.jpg",
+        "text": "$$\n\\displaystyle 4 = \\frac { 1 0 } { 1 9 } = \\frac { 6 0 } { 1 9 } , a _ { s } = \\frac { \\frac { 1 9 } { 6 } + \\frac { 6 0 } { 1 9 } } { 2 } = \\frac { 7 2 1 } { 2 2 8 } , a _ { 4 } a _ { s } = \\frac { 6 0 } { 1 9 } \\times \\frac { 7 2 1 } { 2 2 8 } < \\frac { 6 0 } { 2 2 8 } \\times \\frac { 7 2 2 } { 1 9 } = \\frac { 3 0 } { 1 1 4 } \\times \\frac { 2 \\times 1 9 ^ { 2 } } { 1 9 } = \\frac { 3 0 } { 5 7 } \\times 1 9 = \\frac { 3 0 } { 1 9 }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            104,
+            93,
+            823,
+            166
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "错误；",
+        "bbox": [
+            87,
+            216,
+            136,
+            233
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "为了说明选项 $\\textcircled{3} \\textcircled{4}$ ，引理：我们先来讨论 $a _ { 2 n + 1 } , a _ { 2 n } \\underline { { \\sf _ { E } } } \\sqrt { N }$ 的关系；",
+        "bbox": [
+            89,
+            252,
+            600,
+            281
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "由于 是偶数，所以 $a _ { 2 n + 1 } = \\frac { a _ { 2 n } + a _ { 2 n - 1 } } { 2 }$ ，对于 $a _ { 2 n }$ 而言，由于 $2 n - 1$ 为奇数，所以 $a _ { 2 n } = \\frac { N } { a _ { 2 n - 1 } }$ 所以有 $2 a _ { 2 n + 1 } = \\frac { N } { a _ { 2 n - 1 } } + a _ { 2 n - 1 }$ ",
+        "bbox": [
+            85,
+            303,
+            835,
+            409
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "由于数列 $\\left\\{ a _ { n } \\right\\}$ 每一项均为正，所以利用均值不等式，有 $2 a _ { 2 n + 1 } = \\frac { N } { a _ { 2 n - 1 } } + a _ { 2 n - 1 } > 2 \\sqrt { N }$ ，取不到等号，即$a _ { 2 n + 1 } > \\sqrt { N } \\atop ,$ ",
+        "bbox": [
+            85,
+            434,
+            897,
+            536
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "同时有 $a _ { 2 n } = \\frac { N } { a _ { 2 n - 1 } } < \\frac { N } { \\sqrt { N } } = \\sqrt { N }$ ，因此数列 $\\left\\{ a _ { n } \\right\\}$ 从第三项起，奇数项大于 $\\sqrt { N }$ ，偶数项小于 $\\sqrt { N }$ ；",
+        "bbox": [
+            90,
+            555,
+            863,
+            594
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "对于 $\\textcircled{3}$ ，当 $n \\geq 2$ 时，由于 $2 n$ 是偶数，所以",
+        "bbox": [
+            85,
+            629,
+            431,
+            649
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/ef76190b1fcaeaef2f5ec537dd65e1f17d53e8ea22b4ceec0070eae85185a89c.jpg",
+        "text": "$$\na _ { 2 n - 1 } - a _ { 2 n + 1 } = { \\frac { a _ { 2 n - 2 } + a _ { 2 n - 3 } } { 2 } } - { \\frac { a _ { 2 n } + a _ { 2 n - 1 } } { 2 } } = { \\frac { 1 } { 2 } } { \\big ( } a _ { 2 n - 2 } - a _ { 2 n } + a _ { 2 n - 3 } - a _ { 2 n - 1 } { \\big ) }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            90,
+            676,
+            648,
+            712
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5cd2e628f5f2b8552dbc63f0dc841d852792392051e36c00c0e67e565f6fd0e0.jpg",
+        "text": "$$\n= \\frac { 1 } { 2 } \\left( \\frac { N } { a _ { 2 n - 3 } } - \\frac { N } { a _ { 2 n - 1 } } + a _ { 2 n - 3 } - a _ { 2 n - 1 } \\right) = \\frac { 1 } { 2 } \\left[ N \\left( \\frac { a _ { 2 n - 1 } - a _ { 2 n - 3 } } { a _ { 2 n - 3 } \\cdot \\le a _ { 2 n - 1 } } \\right) + \\left( a _ { 2 n - 3 } - a _ { 2 n - 1 } \\right) \\right]\n$$",
+        "text_format": "latex",
+        "bbox": [
+            90,
+            719,
+            677,
+            765
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "equation",
+        "img_path": "images/be4ba868c3d42cc0a98ac97deeb713f7bde5598b84a2d3e0e622cbf3301832c6.jpg",
+        "text": "$$\n= \\frac { a _ { 2 n - 3 } - a _ { 2 n - 1 } } { 2 } \\cdot \\left( 1 - \\frac { N } { a _ { 2 n - 3 } \\cdot a _ { 2 n - 1 } } \\right) = \\frac { a _ { 2 n - 3 } - a _ { 2 n - 1 } } { 2 } \\cdot \\frac { a _ { 2 n - 3 } \\cdot a _ { 2 n - 1 } - N } { a _ { 2 n - 3 } \\cdot a _ { 2 n - 1 } } \\ ,\n$$",
+        "text_format": "latex",
+        "bbox": [
+            90,
+            782,
+            600,
+            826
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "由于数列从第 3 项起，奇次项均大于 ， 以及每一项均为正，",
+        "bbox": [
+            85,
+            848,
+            578,
+            878
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "discarded",
+        "text": "第16页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 15
+    },
+    {
+        "type": "text",
+        "text": "$\\frac { a _ { 2 n - 3 } \\cdot a _ { 2 n - 1 } - N } { 2 a _ { 2 n - 3 } \\cdot a _ { 2 n - 1 } } > 0$ ",
+        "bbox": [
+            87,
+            93,
+            290,
+            134
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "于是， $n \\geq 2$ 时，相邻奇次项之差同号，又由于 $a _ { 3 } = { \\frac { 1 9 } { 6 } } , a _ { 5 } = { \\frac { 7 2 1 } { 2 2 8 } }$ ，  \n所以 $a _ { 3 } - a _ { 5 } = \\frac { 1 9 } { 6 } - \\frac { 7 2 1 } { 2 2 8 } = \\frac { 1 9 \\times 3 8 - 7 2 1 } { 2 2 8 } = \\frac { 7 2 2 - 7 2 1 } { 2 2 8 } > 0 \\ : , \\ : \\ : \\ : \\boxed { a _ { 3 } > a _ { 5 } } \\ : .$ ，  \n从而 $n \\geq 2$ 时，恒有 ，故③错误；  \n对于④，当 时，根据上述引理可知 ，  \n所以有 $a _ { 2 n } ^ { 2 } < N = 1 0 , a _ { 2 n - 1 } ^ { 2 } > N = 1 0$ ，  \n从而有 $\\mid a _ { 2 n } ^ { 2 } - 1 0 \\mid - \\mid a _ { 2 n - 1 } ^ { 2 } - 1 0 \\mid = 1 0 - a _ { 2 n } ^ { 2 } - a _ { 2 n - 1 } ^ { 2 } + 1 0 = 2 N - \\left( a _ { 2 n } ^ { 2 } + a _ { 2 n - 1 } ^ { 2 } \\right) ~ ,$ ，  \n利用均值不等式有 $a _ { 2 n } ^ { 2 } + a _ { 2 n - 1 } ^ { 2 } > 2 a _ { 2 n } \\cdot a _ { 2 n - 1 }$ 代入上式得 $2 N - \\left( a _ { 2 n } ^ { 2 } + a _ { 2 n - 1 } ^ { 2 } \\right) < 2 \\left( N - a _ { 2 n } a _ { 2 n - 1 } \\right) < 0$ 即 $\\mid a _ { 2 n } ^ { 2 } - 1 0 \\mid < \\mid a _ { 2 n - 1 } ^ { 2 } - 1 0 \\mid$ ，故④正确.",
+        "bbox": [
+            84,
+            159,
+            779,
+            562
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "故答案为： $\\textcircled{1} \\textcircled{4}$ . ",
+        "bbox": [
+            85,
+            588,
+            220,
+            606
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "【点睛】关键点睛：对于 $\\textcircled{3} \\textcircled{4}$ 的判断，关键是先证明引理 “数列 $\\left\\{ a _ { n } \\right\\}$ 从第三项起，奇数项大于 $\\sqrt { N }$ ，偶数项小于 ${ \\sqrt { N } } ,$ ，由此即可顺利得解.",
+        "bbox": [
+            87,
+            625,
+            897,
+            711
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "三、解答题共 6 小题，共 85 分.解答应写出文字说明，演算步骤或证明过程.",
+        "text_level": 1,
+        "bbox": [
+            84,
+            737,
+            754,
+            759
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "16. 已知函数 $f \\left( x \\right) = \\cos ^ { 2 } x + \\sqrt { 3 } \\sin x \\cos x + m \\left( m \\in \\mathbf { R } \\right) _ { \\left\\{ \\begin{array} { l l } { } \\end{array} \\right. }$ 的图象过原点.",
+        "bbox": [
+            85,
+            777,
+            643,
+            804
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（1）求 $m$ 的值及 $f ( x )$ 的最小正周期；",
+        "bbox": [
+            97,
+            832,
+            383,
+            853
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "discarded",
+        "text": "第17页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 16
+    },
+    {
+        "type": "text",
+        "text": "（2）若函数 $f ( x )$ 在区间 $[ 0 , t ]$ 上单调递增，求正数 $t$ 的最大值.",
+        "bbox": [
+            95,
+            101,
+            574,
+            122
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1） $m = - 1 , T = \\pi$ （2）",
+        "bbox": [
+            94,
+            148,
+            336,
+            227
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            266,
+            154,
+            284
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【分析】（1）利用函数图象过原点求得 $m = - 1$ ，然后利用三角恒等变换化简函数，利用周期公式求解周期；",
+        "bbox": [
+            87,
+            311,
+            905,
+            387
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "（2）先利用换元法求解函数的单调递增区间，利用子集关系建立不等式求解即可.",
+        "bbox": [
+            95,
+            416,
+            724,
+            435
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【小问 1 详解】",
+        "bbox": [
+            94,
+            463,
+            206,
+            481
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "$f ( 0 ) = 1 + m = 0 _ { \\underset { \\leqq } { \\sum } m } = - 1 _ { \\cdot \\mathbb { R } \\mathbb { F } \\mathbb { L } \\times \\mathcal { L } } f ( x ) = \\cos ^ { 2 } x + \\sqrt { 3 } \\sin x \\cos x - 1$ $= { \\frac { \\cos 2 x + 1 } { 2 } } + { \\frac { \\sqrt { 3 } } { 2 } } \\sin 2 x - 1 = { \\frac { \\sqrt { 3 } } { 2 } } \\sin 2 x + { \\frac { 1 } { 2 } } \\cos 2 x - { \\frac { 1 } { 2 } } = \\sin ( 2 x + { \\frac { \\pi } { 6 } } ) - { \\frac { 1 } { 2 } } .$ ",
+        "bbox": [
+            87,
+            500,
+            605,
+            585
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "所以 $f ( x )$ 的最小正周期为 $T = { \\frac { 2 \\pi } { 2 } } = \\pi$ ",
+        "bbox": [
+            85,
+            612,
+            393,
+            649
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "【小问 2 详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            688,
+            206,
+            706
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "equation",
+        "img_path": "images/5310a604383e71257155348fb6f7eb3930a00284a35bade8fa6a2c301ad15b8c.jpg",
+        "text": "$$\n2 k \\pi - { \\frac { \\pi } { 2 } } \\leqslant 2 x + { \\frac { \\pi } { 6 } } \\leqslant 2 k \\pi + { \\frac { \\pi } { 2 } } \\quad  \\\\ { \\leqslant { \\frac { k \\pi - { \\frac { \\pi } { 2 } } } { 2 } } \\leqslant { { x } \\leqslant { k \\pi } + { \\frac { \\pi } { 2 } } } \\quad ( k \\in \\mathbf { Z } ) } \\quad , \\quad \\Longleftrightarrows \\quad { \\frac { k \\pi - { \\frac { \\pi } { 3 } } } { 3 } } \\leqslant { { x } \\leqslant { k \\pi } + { \\frac { \\pi } { 6 } } } \\quad  ( k \\in \\mathbf { Z } ) ~ .\n$$",
+        "text_format": "latex",
+        "bbox": [
+            105,
+            727,
+            697,
+            763
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "所以 $f ( x )$ 的单调递增区间为 $[ k \\pi - \\frac { \\pi } { 3 } , k \\pi + \\frac { \\pi } { 6 } ] _ { \\mathbf { \\mu \\nu } ( k \\in \\mathbf { Z } ) } \\ .$ ",
+        "bbox": [
+            85,
+            794,
+            529,
+            829
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "第18页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 17
+    },
+    {
+        "type": "text",
+        "text": "(id:) $0 \\in [ - \\frac { \\pi } { 3 } , \\frac { \\pi } { 6 } ]$ 因为 $f ( x )$ 在区间 $[ 0 , t ]$ 上单调递增，且 ，此时 $k = 0$ ，$t \\leqslant { \\frac { \\pi } { - } }$ π所以 ，故 $t$ 的最大值为 .",
+        "bbox": [
+            85,
+            97,
+            594,
+            198
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "17. 如图，在四棱锥 $P - A B C D$ 中， $\\angle A B C = 9 0 ^ { \\circ }$ $A B = 2 D C$ ，侧面 $P B C$ 底面 $A B C D$ ， $E$ 是  \nPA的中点.",
+        "bbox": [
+            87,
+            233,
+            907,
+            311
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "image",
+        "img_path": "images/43781ad8415f0f533f7c40d36b69d6d163fc86d6b4cc4519ba7ec5da30dadbf0.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            326,
+            334,
+            449
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（1）求证： $D E / /$ 平面 $P B C$ ；",
+        "bbox": [
+            99,
+            473,
+            326,
+            494
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "（2）已知 $A B = B C = 2$ ， $P B = P C$ ，再从条件 $\\textcircled{1}$ 、条件 $\\textcircled{2}$ 、条件 $\\textcircled{3}$ 这三个条件中选择一个作为已知，使四棱锥 $P - A B C D$ 唯一确定，求二面角 $E - B D - C$ 的余弦值.",
+        "bbox": [
+            92,
+            521,
+            902,
+            543
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            576,
+            589,
+            598
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "\\$\\\\frac{}\\$条件 $\\textcircled{1}$ ： $A P = 2 \\sqrt { 2 }$ ；条件 $\\textcircled{2}$ ： $A P \\bot B C$ ；条件 $\\textcircled{3}$ ：直线 $A P$ 与平面 所成角的正切值为 .",
+        "bbox": [
+            85,
+            617,
+            887,
+            657
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "注：如果选择的条件不符合要求，第（2）问得0 分；如果选择多个符合要求的条件分别解答，按第一个解答计分.",
+        "bbox": [
+            84,
+            693,
+            912,
+            768
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "【答案】（1）取 $P B$ 的中点 $F$ ，连接 $C F , E F$ ，因为 是 的中点，所以 .",
+        "bbox": [
+            87,
+            794,
+            452,
+            863
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "discarded",
+        "text": "第19页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 18
+    },
+    {
+        "type": "text",
+        "text": "又因为 ，  \n所以 $E F / / D C$ 且 $E F = D C$ ，  \n所以四边形 $C D E F$ 为平行四边形，  \n所以 ，  \n又因为 $D E \\ne$ 平面 $P B C$ ， $C F \\subset$ 平面 $P B C$ ，所以 $D E / /$ 平面 $P B C$ ；",
+        "bbox": [
+            84,
+            98,
+            445,
+            361
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "image",
+        "img_path": "images/39c956840b3f1cf6d3769506f9fde7d198fe8f2c801a0ded681b69cc5c2a0e1b.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            376,
+            332,
+            500
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "（2）选条件 $\\textcircled{1}$ 或 $\\textcircled{3}$ ：余弦值为 ；选条件 $\\textcircled{2}$ 不行.$- { \\frac { \\sqrt { 6 } } { 4 } }$ ",
+        "bbox": [
+            386,
+            435,
+            798,
+            499
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            530,
+            154,
+            548
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "【分析】（1）取 $P B$ 的中点 $F$ ，连接 $C F , E F$ ，证明四边形 $C D E F$ 为平行四边形，则 $D E / / C F$ ，再根据线面平行的判定定理即可得证；",
+        "bbox": [
+            87,
+            574,
+            905,
+            652
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "（2）取 $B C$ 的中点 $o$ ，连接 $P O$ ，先根据面面垂直的性质证明 $P O \\perp$ 平面 $A B C D$ ，以 $o$ 为原点建立空间直角坐标系，  \n选 $\\textcircled{1}$ ，连接 $_ { A O }$ ，先求出 $O P$ ，再利用向量法求解即可.  \n选 $\\textcircled{2}$ ，由条件可得 $O A \\subset$ 平面 $O P A$ ，则 $O A \\bot B C$ ，这与已知矛盾.  \n选 $\\textcircled{3}$ ，连接 $_ { A O }$ ，由 $P O \\perp$ 平面 $A B C D$ ，得 $\\angle P A O$ 是直线 $A P$ 与平面 $A B C D$ 所成角，进而可求出 $O P$ ，",
+        "bbox": [
+            84,
+            676,
+            904,
+            903
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "discarded",
+        "text": "第20页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 19
+    },
+    {
+        "type": "text",
+        "text": "再利用向量法求解即可.",
+        "bbox": [
+            87,
+            104,
+            272,
+            121
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【小问 1 详解】",
+        "bbox": [
+            94,
+            152,
+            206,
+            170
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "略",
+        "text_level": 1,
+        "bbox": [
+            87,
+            200,
+            110,
+            216
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "【小问 2 详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            247,
+            206,
+            265
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "取 $B C$ 的中点 $o$ ，连接 $P O$ ，  \n因为 $P B = P C$ ，所以 $P O \\perp B C$ ，  \n又因为侧面 $P B C \\perp$ 底面 $A B C D$ ，  \n且平面 $P B C { \\sim }$ 平面 $A B C D = B C$ ， $P O \\subset$ 平面 $P B C$ ，  \n所以 $P O$ 平面 $A B C D$ ，  \n如图，在平面 $A B C D$ 中，作 $O y / / B A$ ，  \n则 $P O \\bot B C , P O \\bot O y , O y \\bot B C$ ，  \n以 $o$ 为原点建立空间直角坐标系 $O - x y z$ ，",
+        "bbox": [
+            85,
+            290,
+            519,
+            646
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "image",
+        "img_path": "images/43b7dc6930640e07c6691281f9da9d46f740fb32e810d6e95336ba9d73870d0f.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            104,
+            662,
+            351,
+            800
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "选条件 $\\textcircled{1}$ ：连接 ，在 中，因为 $A B = 2$ ， $B O = 1$ ，所以 $A O = { \\sqrt { 5 } }$ ，在 $\\Re { \\ : \\triangle } P A O$ 中，因为 $A P = 2 \\sqrt { 2 }$ ， $A O = { \\sqrt { 5 } }$ ，所以 ，",
+        "bbox": [
+            85,
+            821,
+            717,
+            896
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            87,
+            51,
+            299,
+            77
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "discarded",
+        "text": "第21页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 20
+    },
+    {
+        "type": "text",
+        "text": "所以 $A ( - 1 , 2 , 0 ) , B ( - 1 , 0 , 0 ) , C ( 1 , 0 , 0 ) , D ( 1 , 1 , 0 ) , P ( 0 , 0 , \\sqrt { 3 } ) , E \\left( - \\frac { 1 } { 2 } , 1 , \\frac { \\sqrt { 3 } } { 2 } \\right) ,$ 所以 $\\overrightarrow { B E } = \\left( \\frac { 1 } { 2 } , 1 , \\frac { \\sqrt { 3 } } { 2 } \\right) , \\overrightarrow { B D } = \\left( 2 , 1 , 0 \\right) _ { ! }$ ，  \n设平面 的法向量是 $\\stackrel {  } { m } = ( x , y , z )$ ，  \n$\\stackrel { \\vec { m } \\cdot \\overrightarrow { B E } } { \\overbrace { m \\cdot B D } } = 0 , \\stackrel { \\overbrace { 2 } ^ { 1 } x + y + \\frac { \\sqrt { 3 } } { 2 } z = 0 } { 2 x + y = 0 } ,$   \n令 ，则 ， 于是 $\\vec { m } = ( 1 , - 2 , \\sqrt { 3 } )$ ，  \n因为 $P O \\perp$ 平面 $A B C D$ ，所以 $\\stackrel {  } { n } = ( 0 , 0 , 1 )$ 是平面 的一条法向量，$\\cos \\langle \\vec { m } , \\vec { n } \\rangle = \\frac { \\vec { m } \\cdot \\vec { n } } { \\left| \\vec { m } \\right| \\left| \\vec { n } \\right| } = \\frac { \\sqrt { 3 } } { 2 \\sqrt { 2 } } = \\frac { \\sqrt { 6 } } { 4 } ,$ ，  \n由题知，二面角 $E - B D - C$ 为钝二面角，  \n所以其余弦值为 $- { \\frac { \\sqrt { 6 } } { 4 } }$ .  \n选条件 $\\textcircled{2}$ ：因为 $A P \\bot B C , P O \\bot B C , A P \\cap P O = P , A P , P O \\subset$ 平面 $O P A$ ，  \n所以 $B C \\bot$ 平面 $O P A$ ，  \n又 $O A \\subset$ 平面 $O P A$ ，所以 $O A \\bot B C$ ，  \n而 $A B \\perp B C$ ， $A B , A O \\subset$ 平面 $A B C D$ ，所以 $A B$ 与 $_ { A O }$ 平行或重合，  \n这与 $A B \\cap A O = A$ 矛盾，",
+        "bbox": [
+            84,
+            91,
+            682,
+            611
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            84,
+            637,
+            680,
+            852
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "discarded",
+        "text": "第22页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 21
+    },
+    {
+        "type": "text",
+        "text": "所以条件 $\\textcircled{2}$ 不行.",
+        "bbox": [
+            87,
+            104,
+            220,
+            122
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "选条件 $\\textcircled{3}$ ：连接 $A O$ ，因为 $P O$ 平面 $A B C D$ ，  \n所以 $\\angle P A O$ 是直线 $A P$ 与平面 $A B C D$ 所成角，  \nta $_ 1 \\angle P A O = \\frac { P O } { A O } = \\frac { \\sqrt { 1 5 } } { 5 }$   \n所以 ，  \n在 $\\mathbb { R } \\mathrm { t } \\triangle A B O$ 中，因为 $A B = 2 , \\ B O = 1$ ，所以 ，  \n在 $\\mathbf { R t } \\triangle P A O$ 中，因为 $A O = \\sqrt { 5 } , \\frac { P O } { A O } = \\frac { \\sqrt { 1 5 } } { 5 } , \\frac { 5 \\sqrt { 5 } } { 5 } \\vert \\sqrt { 5 } \\vert \\vert P O = \\sqrt { 3 }$ ，下同选条件 $\\textcircled{1}$ .",
+        "bbox": [
+            84,
+            148,
+            574,
+            447
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "18. 某学校开展健步走活动，要求学校教职员工上传 11 月 4 日至 11 月 10 日的步数信息.教师甲、乙这七天",
+        "bbox": [
+            87,
+            474,
+            904,
+            493
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "text",
+        "text": "的步数情况如图 1 所示.",
+        "bbox": [
+            87,
+            530,
+            270,
+            548
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/d1918dcbd5f039d58718dab69fc132803eaca2991ffa7c82ab3e62b2e8c6eb8e.jpg",
+        "image_caption": [
+            "图1"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            562,
+            621,
+            730
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "discarded",
+        "text": "第23页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 22
+    },
+    {
+        "type": "image",
+        "img_path": "images/7235e303dd77533e369f1a30dc1b9b39b0ca4de4ca0c019245238563eed5ced9.jpg",
+        "image_caption": [
+            "图2"
+        ],
+        "image_footnote": [],
+        "bbox": [
+            100,
+            92,
+            448,
+            241
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（1）从 11 月 4 日至 11 月 10 日中随机选取一天，求这一天甲比乙的步数多的概率；",
+        "bbox": [
+            95,
+            279,
+            727,
+            297
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（2）从 11 月 4 日至 11 月 10 日中随机选取三天，记乙的步数不少于 20000 的天数为 $X$ ，求 $X$ 的分布列及数学期望；",
+        "bbox": [
+            87,
+            325,
+            907,
+            400
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "（3）根据 11 月 4 日至 11 月 10 日某一天的数据制作的全校 800 名教职员工步数的频率分布直方图如图 2 所示.已知这一天甲与乙的步数在全校 800 名教职员工中从多到少的排名分别为第 501 名和第 221 名，判断这是哪一天的数据.（只需写出结论）.",
+        "bbox": [
+            87,
+            428,
+            907,
+            560
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【答案】 （1） \\$\\frac}\\$（2）分布列为",
+        "bbox": [
+            94,
+            579,
+            225,
+            615
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            95,
+            655,
+            208,
+            673
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "table",
+        "img_path": "images/9943ee8d4e040e7e327a722e0e965d72c4e9aaefd82debaf9337c99c7702c20c.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td></tr><tr><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>$\\frac}$</td><td rowspan=1 colspan=1>$\\frac{}$</td><td rowspan=1 colspan=1>$\\frac{}$</td></tr></table>",
+        "bbox": [
+            89,
+            690,
+            791,
+            781
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "6数学期望为 （3）11 月 6 日",
+        "bbox": [
+            85,
+            783,
+            352,
+            820
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            859,
+            154,
+            875
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZxXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "discarded",
+        "text": "第24页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 23
+    },
+    {
+        "type": "text",
+        "text": "【分析】（1）根据古典概型即可求得；",
+        "bbox": [
+            97,
+            104,
+            389,
+            122
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "（2）求出随机变量 $X$ 的所有可能取值，求出对应概率即可得出分布列和期望值；",
+        "bbox": [
+            95,
+            152,
+            714,
+            170
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "（3）先求出各区间内的人数，从而确定甲乙步数所在的区间，进而得出结论.",
+        "bbox": [
+            95,
+            198,
+            689,
+            217
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【小问 1 详解】",
+        "bbox": [
+            94,
+            247,
+            206,
+            265
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "设“甲比乙的步数多”为事件 $A$ ， ",
+        "bbox": [
+            87,
+            293,
+            349,
+            312
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "在 11 月 4 日至 11 月 10 日中，只有 11 月 5 日和 11 月 9 日这两天甲比乙的步数多，所以 $P { \\big ( } A { \\big ) } = { \\frac { 2 } { 7 } }$ ",
+        "bbox": [
+            85,
+            341,
+            710,
+            416
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【小问 2 详解】",
+        "bbox": [
+            94,
+            456,
+            206,
+            473
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "由图可知，7 天中乙的步数不少于 20000 的天数有 11 月 4 日和 11 月 10 日这两天，所以 的所有可能取值为 ，",
+        "bbox": [
+            85,
+            501,
+            712,
+            569
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "equation",
+        "img_path": "images/82bf74ca3d07eb88c19d864aa16189959885c24c928d81f3ee577a7721dc9027.jpg",
+        "text": "$$\nP \\big ( X = 0 \\big ) = \\frac { \\mathrm { C } _ { 5 } ^ { 3 } } { \\mathrm { C } _ { 7 } ^ { 3 } } = \\frac { 2 } { 7 } \\mathrm { ~ , ~ } ~ P \\big ( X = 1 \\big ) = \\frac { \\mathrm { C } _ { 5 } ^ { 2 } \\mathrm { C } _ { 2 } ^ { 1 } } { \\mathrm { C } _ { 7 } ^ { 3 } } = \\frac { 4 } { 7 } \\mathrm { ~ , ~ } ~ P \\big ( X = 2 \\big ) = \\frac { \\mathrm { C } _ { 5 } ^ { 1 } \\mathrm { C } _ { 2 } ^ { 2 } } { \\mathrm { C } _ { 7 } ^ { 3 } } = \\frac { 1 } { 7 } \\mathrm { ~ ; ~ }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            124,
+            587,
+            702,
+            629
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "可得分布列为",
+        "bbox": [
+            87,
+            664,
+            198,
+            682
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "table",
+        "img_path": "images/5fcd7d51f79f0e2a56f5d5e41ddc2064692de27319f2f6800f7b9d7fbcb21218.jpg",
+        "table_caption": [],
+        "table_footnote": [],
+        "table_body": "<table><tr><td rowspan=1 colspan=1>X</td><td rowspan=1 colspan=1>0</td><td rowspan=1 colspan=1>1</td><td rowspan=1 colspan=1>2</td></tr><tr><td rowspan=1 colspan=1>P</td><td rowspan=1 colspan=1>$\\frac }$</td><td rowspan=1 colspan=1>$\\fac{}$</td><td rowspan=1 colspan=1>$\\frac{}$</td></tr></table>",
+        "bbox": [
+            89,
+            700,
+            791,
+            791
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "所以 (id:) $E ( X ) = 0 \\times \\frac { 2 } { 7 } + 1 \\times \\frac { 4 } { 7 } + 2 \\times \\frac { 1 } { 7 } = \\frac { 6 } { 7 }$ ；",
+        "bbox": [
+            87,
+            793,
+            391,
+            829
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "【小问 3 详解】",
+        "bbox": [
+            94,
+            869,
+            206,
+            885
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "discarded",
+        "text": "第25页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 24
+    },
+    {
+        "type": "text",
+        "text": "由频率分布直方图可知，步数在各区间内的人数如下：",
+        "bbox": [
+            85,
+            104,
+            505,
+            123
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "内的人数有 $8 0 0 \\times 0 . 0 2 \\times 5 = 8 0$ 人；  \n内的人数有 $8 0 0 \\times 0 . 0 3 \\times 5 = 1 2 0 .$ 人；  \n内的人数有 $8 0 0 \\times 0 . 0 4 \\times 5 = 1 6 0 .$ 人；  \n内的人数有 $8 0 0 \\times 0 . 0 6 \\times 5 = 2 4 0 .$ 人；  \n内的人数有 $8 0 0 \\times 0 . 0 4 \\times 5 = 1 6 0 .$ 人；  \n内的人数有 $8 0 0 \\times 0 . 0 1 \\times 5 = 4 0 \\ j$ 人；  \n因为这一天甲与乙的步数在全校 800 名教职员工中从多到少的排名分别为第 501 名和第 221 名，所以甲的步数在区间 内，乙的步数在区间 内，  \n符合题意的只有 $1 1$ 月 6 日这一天，所这是 $1 1$ 月 6 日的数据.",
+        "bbox": [
+            78,
+            120,
+            825,
+            561
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "19. 已知函数 .",
+        "bbox": [
+            87,
+            569,
+            425,
+            596
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（1）若曲线 $y = f ( x )$ 在点 $( 1 , 0 )$ 处的切线为 $x$ 轴，求 $^ { a }$ 的值；",
+        "bbox": [
+            95,
+            623,
+            563,
+            645
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（2）讨论 $f ( x )$ 在区间 $( 1 , + \\infty )$ 内极值点的个数；",
+        "bbox": [
+            97,
+            670,
+            462,
+            693
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（3）若 $f ( x )$ 在区间 $( 1 , + \\infty )$ 内有零点 $t$ ，求证： $t < a ^ { 2 }$ .",
+        "bbox": [
+            95,
+            719,
+            515,
+            740
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "【答案】 （1）",
+        "bbox": [
+            95,
+            769,
+            250,
+            787
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "（2）当 $a \\leq 1$ 时， $f ( x )$ 在区间 $( 1 , + \\infty )$ 内的极值点个数为 0；  \n当 $a > 1$ 时， $f ( x )$ 在区间 $( 1 , + \\infty )$ 内的极值点个数为 1.（3）由（2）知当 $a \\leq 1$ 时， $f ( x )$ 在区间 $( 1 , + \\infty )$ 上单调递增，  \n所以 $f ( x ) > f ( 1 ) = 0$ ， $f ( x )$ 在区间 $( 1 , + \\infty )$ 内无零点.  \n当 $a > 1$ 时， $f ( x )$ 的单调递减区间为 $( 1 , a )$ ，单调递增区间为 $( a , + \\infty )$ .所以 $f ( a ) < f ( 1 ) = 0$ .  \n若 $f ( x )$ 在区间 $( 1 , + \\infty )$ 内有零点 $t$ ，则 $t \\in ( a , + \\infty )$ .  \n而 $f ( a ^ { 2 } ) = a ^ { 2 } - 2 a \\ln { a } - 1$ ，设 $g ( x ) = x ^ { 2 } - 2 x \\ln x - 1 ( x > 1 )$ ，  \n则 $g ^ { \\prime } ( x ) = 2 x - 2 ( 1 + \\ln x ) = 2 ( x - 1 - \\ln x ) .$ .  \n设 ，则 ，  \n所以 $h ( x )$ 在区间 $( 1 , + \\infty )$ 上单调递增.  \n所以 $h ( x ) > h ( 1 ) = 0$ ，即 $g ^ { \\prime } ( x ) > 0$ .  \n所以 $g ( x )$ 在区间 $( 1 , + \\infty )$ 上单调递增.  \n所以g(a)> g(1) = 0, ，即 .  \n又 $f ( t ) = 0 , \\ a ^ { 2 } > a$ ，  \n所以 $t < a ^ { 2 }$ .",
+        "bbox": [
+            87,
+            813,
+            554,
+            883
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "discarded",
+        "text": "第26页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 25
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            82,
+            96,
+            630,
+            747
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            770,
+            154,
+            787
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "【分析】（1）先求函数 $f ( x )$ 的导函数 $f ^ { \\prime } ( x ) = 1 - { \\frac { a } { x } }$ ，若 $f ( x )$ 在点 $( 1 , 0 )$ 处的切线为 $x$ 轴，只需 $f ^ { \\prime } ( 1 ) = 0$ ，",
+        "bbox": [
+            94,
+            810,
+            915,
+            845
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "discarded",
+        "text": "第27页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 26
+    },
+    {
+        "type": "text",
+        "text": "求解即可；",
+        "text_level": 1,
+        "bbox": [
+            87,
+            104,
+            169,
+            122
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（2）针对导函数 bid:) $f ^ { \\prime } ( x ) = { \\frac { x - a } { x } }$ ，分 $a \\leq 1$ 和 $a > 1$ 两种情况讨论求解即可；",
+        "bbox": [
+            95,
+            145,
+            662,
+            179
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（3）当 $a \\leq 1$ 时显然在区间 $( 1 , + \\infty )$ 内无零点；当 $a > 1$ 时，构造函数 $g ( x ) = x ^ { 2 } - 2 x \\ln x - 1 ( x > 1 )$ 并研究其单调性即可.",
+        "bbox": [
+            87,
+            215,
+            914,
+            292
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【小问 1 详解】",
+        "bbox": [
+            94,
+            322,
+            206,
+            338
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "由 $f ( x ) = x - a \\ln x - 1 \\left( a \\in \\mathbf { R } \\right)$ 得： $f ^ { \\prime } ( x ) = 1 - { \\frac { a } { x } }$ ，",
+        "bbox": [
+            85,
+            361,
+            458,
+            395
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "依题意， $f ^ { ' } ( 1 ) = 1 - a = 0$ ，得 $a = 1$ ",
+        "bbox": [
+            85,
+            424,
+            378,
+            453
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "经验证， $f ( x ) = x - \\ln x - 1$ 在点 $( 1 , 0 )$ 处的切线为 $y = 0$ ，所以 $a = 1$ ",
+        "bbox": [
+            87,
+            478,
+            620,
+            500
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "【小问 2 详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            530,
+            206,
+            548
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "由题得 (id:) $f ^ { \\prime } ( x ) = 1 - { \\frac { a } { x } } = { \\frac { x - a } { x } } .$ ",
+        "bbox": [
+            87,
+            569,
+            319,
+            605
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（i）若 $a \\leq 1$ ，当 $x \\in ( 1 , + \\infty )$ 时， $f ^ { \\prime } ( x ) > 0$ 恒成立，所以 $f ( x )$ 在区间 $( 1 , + \\infty )$ 上单调递增，所以 $f ( x )$ 无极值点.",
+        "bbox": [
+            87,
+            638,
+            547,
+            709
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "（ii）若 $a > 1$ ，当 $x \\in ( 1 , a )$ 时， $f ^ { \\prime } ( x ) < 0$ ，故 $f ( x )$ 在区间 $( 1 , a )$ 上单调递减，当 $x \\in ( a , + \\infty )$ 时， $f ^ { \\prime } ( x ) > 0$ ，故 $f ( x )$ 在区间 $( a , + \\infty )$ 上单调递增.",
+        "bbox": [
+            85,
+            736,
+            610,
+            852
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "discarded",
+        "text": "第28页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 27
+    },
+    {
+        "type": "text",
+        "text": "所以 $x = a$ 为 $f ( x )$ 的极小值点，且 $f ( x )$ 无极大值点.  \n综上，当 $a \\leq 1$ 时， $f ( x )$ 在区间 $( 1 , + \\infty )$ 内的极值点个数为 0；  \n当 $a > 1$ 时， $f ( x )$ 在区间 $( 1 , + \\infty )$ 内的极值点个数为 1.",
+        "bbox": [
+            85,
+            99,
+            564,
+            218
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "【小问 3 详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            247,
+            206,
+            265
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "略",
+        "text_level": 1,
+        "bbox": [
+            87,
+            296,
+            110,
+            311
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "20. 已知椭圆 $E : \\frac { x ^ { 2 } } { a ^ { 2 } } + \\frac { y ^ { 2 } } { b ^ { 2 } } = 1 \\left( a > b > 0 \\right)$ 的左顶点为 $A$ ，上顶点为 $B$ ，原点 $o$ 到直线 $A B$ 的距离为 ， \\$2\\\\ra}\\$  \nΔAOB 1的面积为",
+        "bbox": [
+            85,
+            334,
+            889,
+            435
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "（1）求椭圆 $E$ 的方程；",
+        "bbox": [
+            97,
+            462,
+            270,
+            482
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "（2）过点 的直线 $l$ 与椭圆 $E$ 交于不同的两点 ，过点 作 轴的垂线分别与直线 $A D , A B$ 交于点 $M , N$ .判断点 $N$ 是否为线段 $C M$ 的中点，说明理由.",
+        "bbox": [
+            85,
+            500,
+            904,
+            587
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "【答案】 （1） ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$ （2）点 $N$ 为线段 $C M$ 的中点，理由如下：由题知直线 的斜率存在，如下图所示：",
+        "bbox": [
+            95,
+            604,
+            299,
+            643
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            677,
+            420,
+            747
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "discarded",
+        "text": "第29页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            926
+        ],
+        "page_idx": 28
+    },
+    {
+        "type": "image",
+        "img_path": "images/a9e334d13f0aec189db1c93aedf4353ed5041edff99db4c94676ee7f368516d9.jpg",
+        "image_caption": [],
+        "image_footnote": [],
+        "bbox": [
+            102,
+            91,
+            332,
+            252
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "text",
+        "text": "设过点 $P \\left( - 2 , 1 \\right)$ 的直线 的方程为 $y - 1 = k ( x + 2 )$ ，即 $y = k ( x + 2 ) + 1 .$ 联立 $\\left\\{ \\begin{array} { l l } { y = k ( x + 2 ) + 1 } \\\\ { x ^ { 2 } + 4 y ^ { 2 } = 4 } \\end{array} \\right.$ ，整理得 $( 1 + 4 k ^ { 2 } ) x ^ { 2 } + ( 1 6 k ^ { 2 } + 8 k ) x + 1 6 k ^ { 2 } + 1 6 k = 0 \\cdot$ 由 $\\Delta = ( 1 6 k ^ { 2 } + 8 k ) ^ { 2 } - 4 ( 1 + 4 k ^ { 2 } ) ( 1 6 k ^ { 2 } + 1 6 k ) = - 6 4 k > 0$ ，得 $k < 0$ .  \n设 $\\underset { ! } { C } { \\left( x _ { 1 } , y _ { 1 } \\right) } , \\ D { \\left( x _ { 2 } , y _ { 2 } \\right) }$ ，  \n则 $x _ { 1 } + x _ { 2 } = - \\frac { 1 6 k ^ { 2 } + 8 k } { 1 + 4 k ^ { 2 } } , x _ { 1 } x _ { 2 } = \\frac { 1 6 k ^ { 2 } + 1 6 k } { 1 + 4 k ^ { 2 } } .$   \n直线 $A D$ 的方程为 $y = { \\frac { y _ { 2 } } { x _ { 2 } + 2 } } { \\big ( } x + 2 { \\big ) }$   \n令 $x = x _ { \\mathrm { 1 } }$ ，得点 $M$ 的纵坐标 $y _ { M } = \\frac { y _ { 2 } ( x _ { 1 } + 2 ) } { x _ { 2 } + 2 } .$   \n直线 $A B$ 的方程为 $y = \\frac { 1 } { 2 } ( x + 2 )$ ，  \n令 $x = x _ { \\mathrm { 1 } }$ ，得点 $N$ 的纵坐标 $y _ { N } = \\frac { 1 } { 2 } ( x _ { 1 } + 2 )$ .  \n要证点 $N$ 为线段 $C M$ 的中点，只需证明 $y _ { _ { N } } = \\frac { 1 } { 2 } ( y _ { _ { M } } + y _ { _ { 1 } } )$ ，即 ${ \\frac { y _ { _ { M } } + y _ { _ { 1 } } } { 2 y _ { _ { N } } } } = 1 \\qquad .$ ",
+        "bbox": [
+            84,
+            263,
+            692,
+            848
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "discarded",
+        "text": "第30页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 29
+    },
+    {
+        "type": "equation",
+        "img_path": "images/f0fcce7ec02e51423870777ef208d3bf1ed7444296c309236d5de52441b9107a.jpg",
+        "text": "$$\n\\frac { y _ { M } + y _ { 1 } } { 2 y _ { N } } = \\frac { y _ { 2 } ( x _ { 1 } + 2 ) + y _ { 1 } ( x _ { 2 } + 2 ) } { ( x _ { 1 } + 2 ) ( x _ { 2 } + 2 ) } = \\frac { 2 k ( x _ { 1 } + 2 ) ( x _ { 2 } + 2 ) + ( x _ { 1 } + x _ { 2 } + 4 ) } { ( x _ { 1 } + 2 ) ( x _ { 2 } + 2 ) }\n$$",
+        "text_format": "latex",
+        "bbox": [
+            122,
+            93,
+            606,
+            129
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/50829f404d4ea691891b286fe64e0c3030ae1893ce449ba1f013529f32a019b8.jpg",
+        "text": "$$\n= 2 k + \\frac { x _ { 1 } + x _ { 2 } + 4 } { x _ { 1 } x _ { 2 } + 2 ( x _ { 1 } + x _ { 2 } ) + 4 } = 2 k + \\frac { - \\frac { 1 6 k ^ { 2 } + 8 k } { 1 + 4 k ^ { 2 } } + 4 } { \\displaystyle \\frac { 1 6 k ^ { 2 } + 1 6 k } { 1 + 4 k ^ { 2 } } + 2 ( - \\frac { 1 6 k ^ { 2 } + 8 k } { 1 + 4 k ^ { 2 } } ) + 4 k } = \n$$",
+        "text_format": "latex",
+        "bbox": [
+            89,
+            160,
+            569,
+            227
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "equation",
+        "img_path": "images/d3511993b1f0ad91d2a5210d022651b04100c5c1d011202076f53573f237b63f.jpg",
+        "text": "$$\n= 2 k + \\frac { - ( 1 6 k ^ { 2 } + 8 k ) + 4 + 1 6 k ^ { 2 } } { 1 6 k ^ { 2 } + 1 6 k - 2 ( 1 6 k ^ { 2 } + 8 k ) + 4 ( 1 + 4 k ^ { 2 } ) } = 2 k + \\frac { 4 - 8 k } { 4 } = 2 k + 1 - 2 k = 1\n$$",
+        "text_format": "latex",
+        "bbox": [
+            87,
+            242,
+            631,
+            277
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "即 $y _ { { \\scriptscriptstyle M } } + y _ { { \\scriptscriptstyle 1 } } = 2 y _ { { \\scriptscriptstyle N } }$ ，",
+        "bbox": [
+            85,
+            316,
+            223,
+            335
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "所以点 $N$ 为线段 $C M$ 的中点.",
+        "bbox": [
+            87,
+            363,
+            319,
+            384
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            413,
+            154,
+            430
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "$\\scriptstyle \\int a = 2$ 【分析】（1）利用点到直线距离和三角形面积构造方程组可解得 $\\left\\{ b = 1 \\right.$ ，可得椭圆 $E$ 的方程为${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1 \\ ;$ ",
+        "bbox": [
+            89,
+            449,
+            912,
+            574
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "（2）设出直线 的方程为 $y = k ( x + 2 ) + 1$ ，与椭圆方程联立并设 $C \\left( { x _ { 1 } , y _ { 1 } } \\right)$ ， $D \\left( x _ { 2 } , y _ { 2 } \\right)$ ，求出直线 $A D$ 和 $A B$ 的方程，解得 $y _ { M } = { \\frac { y _ { 2 } ( x _ { 1 } + 2 ) } { x _ { 2 } + 2 } } \\sp y _ { M } = { \\frac { 1 } { 2 } } ( x _ { 1 } + 2 )$ ，利用韦达定理化简可证明 $y _ { { \\scriptscriptstyle M } } + y _ { { \\scriptscriptstyle 1 } } = 2 y _ { { \\scriptscriptstyle N } }$ ，即可得出",
+        "bbox": [
+            84,
+            599,
+            902,
+            706
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "结论. ",
+        "bbox": [
+            87,
+            750,
+            131,
+            766
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "【小问 1 详解】",
+        "bbox": [
+            94,
+            797,
+            206,
+            814
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "由题可知 .",
+        "bbox": [
+            87,
+            834,
+            447,
+            862
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "discarded",
+        "text": "第31页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 30
+    },
+    {
+        "type": "text",
+        "text": "因为 $\\triangle A O B$ 的面积为 ，所以 $S _ { \\scriptscriptstyle \\Delta A O B } = \\frac 1 2 a b = 1$ ",
+        "bbox": [
+            85,
+            96,
+            457,
+            131
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "因为点 到直线 的距离为 ，所以",
+        "bbox": [
+            87,
+            160,
+            714,
+            199
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "所以 $\\left\\{ { a b = 2 \\atop a ^ { 2 } + b ^ { 2 } = 5 } \\right.$ ，解得 ，(c1d:1",
+        "bbox": [
+            85,
+            227,
+            347,
+            292
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "所以椭圆 $E$ 的方程为 ${ \\frac { x ^ { 2 } } { 4 } } + y ^ { 2 } = 1$ ",
+        "bbox": [
+            85,
+            312,
+            352,
+            349
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【小问 2 详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            387,
+            206,
+            405
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "略",
+        "text_level": 1,
+        "bbox": [
+            87,
+            436,
+            110,
+            451
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "【点睛】方法点睛：利用韦达定理法解决直线与圆锥曲线相交问题的基本步骤如下：",
+        "bbox": [
+            94,
+            482,
+            734,
+            500
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（1）设直线方程，设交点坐标为 $\\left( x _ { 1 } , y _ { 1 } \\right) , \\left( x _ { 2 } , y _ { 2 } \\right)$ ；",
+        "bbox": [
+            97,
+            519,
+            487,
+            548
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（2）联立直线与圆锥曲线的方程，得到关于 $x$ （或 $y$ ）的一元二次方程，注意 $\\Delta$ 的判断；",
+        "bbox": [
+            90,
+            576,
+            776,
+            596
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（3）列出韦达定理；",
+        "bbox": [
+            97,
+            625,
+            250,
+            643
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（4）将所求问题或题中的关系转化为 $x _ { 1 } + x _ { 2 }$ 、 $x _ { 1 } x _ { 2 }$ （或 $y _ { 1 } + y _ { 2 }$ 、 $y _ { 1 } y _ { 2 }$ ）的形式；",
+        "bbox": [
+            94,
+            665,
+            726,
+            690
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（5）代入韦达定理求解.",
+        "bbox": [
+            97,
+            720,
+            282,
+            738
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "21. 已知 $\\left\\{ a _ { n } \\right\\}$ 是各项均为正整数的无穷递增数列，对于 $\\ b { k } \\in \\mathbf { N } ^ { * }$ ，定义集合 $B _ { k } = \\left\\{ i \\in \\mathbf { N } ^ { * } | ~ a _ { i } < k \\right\\}$ ，设 $b _ { k }$ 为集合 中的元素个数，若 $B _ { k } = \\emptyset$ 时，规定",
+        "bbox": [
+            84,
+            757,
+            905,
+            843
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "（1）若 ，写出 $b _ { 1 } , b _ { 2 } , b _ { 3 }$ 及 的值；",
+        "bbox": [
+            95,
+            862,
+            421,
+            889
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 H 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "discarded",
+        "text": "第32页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 31
+    },
+    {
+        "type": "text",
+        "text": "$\\left\\{ b _ { n } \\right\\}$ 是等差数列，求数列 $\\left\\{ a _ { n } \\right\\}$ 的通项公式；",
+        "bbox": [
+            97,
+            95,
+            524,
+            123
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "（3）设集合 $S = \\left\\{ s \\vert \\ s = n + a _ { n } , n \\in \\mathbf { N } ^ { ^ { * } } \\right\\} , T = \\left\\{ t \\vert \\ t = n + b _ { n } , n \\in \\mathbf { N } ^ { ^ { * } } \\right\\}$ ，求证： $S \\cup T = \\mathbf { N } ^ { * }$ 且 $S \\cap T = \\emptyset$ ",
+        "bbox": [
+            92,
+            141,
+            882,
+            170
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "$b _ { 1 } = 0 , b _ { 2 } = 0 , b _ { 3 } = 1 , b _ { 1 0 } = 3$ 【答案】 （1）",
+        "bbox": [
+            95,
+            189,
+            418,
+            217
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "（2） $a _ { n } = n$ ",
+        "bbox": [
+            97,
+            239,
+            191,
+            265
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "（3）证明如下：  \n因为对于 $n \\in \\mathbf { N } ^ { * } , B _ { n } \\subseteq B _ { n + 1 }$ ，所以 $b _ { n } \\leq b _ { n + 1 }$ ．  \n所以 $n + b _ { n } \\leqslant n + b _ { n + 1 } < n + 1 + b _ { n + 1 }$ ，即数列 $\\left\\{ { n + b _ { n } } \\right\\}$ 是递增数列．  \n先证明 $S \\cap T = \\emptyset$ ．  \n假设 $S \\cap T \\neq \\emptyset$ ，设正整数 $p \\in S \\cap T$   \n由于 $p \\in S$ ，故存在正整数 $i < p$ 使得 $p = i + a _ { i }$ ，所以 $a _ { i } = p - i$ ．  \n因为 $\\left\\{ a _ { n } \\right\\}$ 是各项均为正整数的递增数列，所以 $a _ { i + 1 } \\geqslant p - i + 1$ ．  \n所以 $b _ { p - i } = i - 1 , b _ { p - i + 1 } = i - 2$   \n所以 (cd:) ${ \\binom { p - i } { p - i } } + b _ { p - i } = p - i + i - 1 = p - 1 , { \\binom { p - i + 1 } { p - i + 1 } } + b _ { p - i + 1 } = p - i + 1 + i - 2 = p - 1  .$   \n又因为数列 $\\left\\{ { n + b _ { n } } \\right\\}$ 是递增数列，所以 $p \\notin T$ ，矛盾．  \n所以 $S \\cap T = \\emptyset$ ．  \n再证明  \n由题可知 ．",
+        "bbox": [
+            84,
+            271,
+            734,
+            883
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "discarded",
+        "text": "第33页/共36页",
+        "bbox": [
+            442,
+            909,
+            557,
+            927
+        ],
+        "page_idx": 32
+    },
+    {
+        "type": "text",
+        "text": "$q \\in \\mathbf { N } _ { \\mathbf { \\theta } \\box { \\Xi } } ^ { * } q \\not \\in S$ ，因为数列 $\\left\\{ n + a _ { n } \\right\\}$ 是各项均为正整数的递增数列，所以存在正整数 ，使得 $q < j + a _ { j }$ $\\underset { \\ b { \\widehat { \\curlyeqprec } } } { j _ { 0 } } = \\operatorname* { m i n } \\left\\{ j \\mid q < j + a _ { j } \\right\\} .$ 若 ${ j _ { 0 } } = 1$ ，则 $q < 1 + a _ { 1 }$ ，即 $a _ { \\scriptscriptstyle 1 } > q - 1$ ，所以 $a _ { \\scriptscriptstyle 1 } \\geqslant q$ ．所以 $b _ { q } = 0$ ，所以 $q + b _ { q } = q \\in T$ 若j>1 ，则 ，所以 $a _ { j _ { 0 } - 1 } < q - j _ { 0 } + 1 \\leqslant a _ { j _ { 0 } }$ 所以 ，所以 $\\left( q - j _ { 0 } + 1 \\right) + b _ { q - j _ { 0 } + 1 } = q - j _ { 0 } + 1 + j _ { 0 } - 1 = q  _ { . }$ 因为 $\\left( q - j _ { 0 } + 1 \\right) + b _ { q - j _ { 0 } + 1 } \\in T$ ，所以所以 $\\mathbf { N } ^ { * } \\subseteq S \\cup T$ ．综上， $S \\cup T = \\mathbf { N } ^ { * }$ 且 $S \\cap T = \\emptyset$ ．",
+        "bbox": [
+            82,
+            93,
+            626,
+            601
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "【解析】",
+        "bbox": [
+            95,
+            627,
+            154,
+            644
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "【分析】（1）根据题意先分别求出 ， ， ， ，则易得 $b _ { 1 } , b _ { 2 } , b _ { 3 }$ 及 的值；",
+        "bbox": [
+            92,
+            664,
+            741,
+            693
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "（2）由题可知 (q≥1d ，分析判断 $a _ { 1 } = m \\geq 2$ 时，与题设矛盾，推得 ； 再假设存 ∈N 使得 ，经推理得出与 b}) 是等差数列矛盾，可得 $d _ { n } = 1$ ，利用等差数列基本量运算即得；",
+        "bbox": [
+            89,
+            713,
+            905,
+            797
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "（3）根据定义得到数列 $\\left\\{ { n + b _ { n } } \\right\\}$ 是递增数列；用反证法证明 $S \\cap T = \\emptyset$ ，假设存在正整数 $p \\in S \\cap T$ ，若p∈S ，则推出 ，与假设矛盾，所以 $S \\cap T = \\emptyset$ ； $S \\cup T = \\mathbf { N } ^ { * }$ ，所以要证 $S \\cup T = \\mathbf { N } ^ { * }$ ，只需证， 且 qS ，能推出 ， 所以 ， 所 以 ，所以结论成立.",
+        "bbox": [
+            95,
+            815,
+            912,
+            845
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "discarded",
+        "text": "第34页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 33
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            93,
+            914,
+            179
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "【小问 1 详解】",
+        "bbox": [
+            94,
+            206,
+            206,
+            225
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "依题意， $B _ { 1 } = \\left\\{ i \\in { \\bf N } ^ { * } | 2 ^ { i } < 1 \\right\\} = \\emptyset _ { \\quad , } B _ { 2 } = \\left\\{ i \\in { \\bf N } ^ { * } | 2 ^ { i } < 2 \\right\\} = \\emptyset _ { , } B _ { 3 } = \\left\\{ i \\in { \\bf N } ^ { * } | 2 ^ { i } < 3 \\right\\} = \\left\\{ 1 \\right\\} _ { , }$ ，$B _ { 1 0 } = \\left\\{ i \\in { \\bf N } ^ { * } | 2 ^ { i } < 1 0 \\right\\} = \\left\\{ 1 , 2 , 3 \\right\\} ,$ ，  \n故得 $b _ { 1 } = 0 , b _ { 2 } = 0 , b _ { 3 } = 1 , b _ { 1 0 } = 3 _ { \\phantom { \\dagger } } ,$ ；",
+        "bbox": [
+            84,
+            242,
+            793,
+            376
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "【小问 2 详解】",
+        "text_level": 1,
+        "bbox": [
+            94,
+            405,
+            206,
+            424
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "由题可知 $a _ { \\scriptscriptstyle 1 } \\geq 1$ ，所以 $B _ { 1 } = \\varnothing$ ，所以 $b _ { 1 } = 0$   \n若 $a _ { 1 } = m \\geq 2$ ，则 $B _ { 2 } = \\mathcal { O } , B _ { m + 1 } = \\left\\{ 1 \\right\\}$ ，  \n所以 $b _ { 2 } = 0 , b _ { m + 1 } = 1$ ，与 $\\left\\{ b _ { n } \\right\\}$ 是等差数列矛盾．  \n所以 ．  \n设 $d _ { n } = a _ { n + 1 } - a _ { n } \\left( n \\in \\mathbf { N } ^ { * } \\right)$ ，因为 $\\left\\{ a _ { n } \\right\\}$ 是各项均为正整数的递增数列，所以 $\\boldsymbol { d } _ { n } \\in \\mathbf { N } ^ { * }$ ．  \n假设存在 $\\ b { k } \\in \\mathbf { N } ^ { * }$ 使得 $d _ { k } \\geqslant 2$   \n设 $a _ { k } = t$ ，由 $a _ { k + 1 } - a _ { k } \\geqslant 2$ 得 $a _ { k + 1 } \\geqslant t + 2$ ．  \n由 $a _ { k } = t < t + 1 < t + 2 \\leqslant a _ { k + 1 }$ 得 $b _ { t } < k , b _ { t + 1 } = b _ { t + 2 } = k$ ，与 $\\left\\{ b _ { n } \\right\\}$ 是等差数列矛盾．  \n所以对任意 都有 bid: $d _ { n } = 1$ ",
+        "bbox": [
+            84,
+            435,
+            742,
+            857
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.COM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "discarded",
+        "text": "第35页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            927
+        ],
+        "page_idx": 34
+    },
+    {
+        "type": "text",
+        "text": "所以数列 $\\left\\{ a _ { n } \\right\\}$ 是等差数列， $a _ { n } = 1 + { \\bigl ( } n - 1 { \\bigr ) } = n$ ",
+        "bbox": [
+            85,
+            93,
+            460,
+            122
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "【小问 3 详解】",
+        "bbox": [
+            94,
+            152,
+            206,
+            170
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "略",
+        "bbox": [
+            87,
+            200,
+            110,
+            216
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "【点睛】方法点睛：本题主要考查集合新定义问题，属于难题.对于集合新定义问题的解题策略，首先，要明确新定义的特点；其次，根据定义中的步骤对具体题目进行推理和运算，最后得到结论.",
+        "bbox": [
+            97,
+            247,
+            907,
+            265
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "text",
+        "text": "",
+        "bbox": [
+            87,
+            302,
+            786,
+            321
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "discarded",
+        "text": "学科网 组卷网WWW.ZXXK.CDM zujuan.xkw.com",
+        "bbox": [
+            85,
+            51,
+            300,
+            77
+        ],
+        "page_idx": 35
+    },
+    {
+        "type": "discarded",
+        "text": "第36页/共36页",
+        "bbox": [
+            442,
+            910,
+            557,
+            926
+        ],
+        "page_idx": 35
+    }
+]
